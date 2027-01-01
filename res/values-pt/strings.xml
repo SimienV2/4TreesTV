@@ -136,7 +136,7 @@
     <string name="text_bluetooth" formatted="false">"Bluetooth"</string>
     <string name="text_bm_inputs_overlay" formatted="false">"Painel de entradas de TV (sobreposição)"</string>
     <string name="text_bookmark_favorite" formatted="false">"Marcador / favorito"</string>
-    <string name="text_browse_all_341_tv_models" formatted="false">"📋 Ver todos os 341 modelos de TV"</string>
+    <string name="text_browse_all_341_tv_models" formatted="false">"Ver todos os 341 modelos de TV"</string>
     <string name="text_built_in_actions" formatted="false">"AÇÕES INCLUÍDAS"</string>
     <string name="text_button_mapper_7fa6e3" formatted="false">"Mapeador de botões"</string>
     <string name="text_button_mapper_accessibility_service" formatted="false">"Serviço de acessibilidade do mapeador de botões"</string>
@@ -208,7 +208,7 @@
     <string name="text_cleanyourtv_beta" formatted="false">"CLEANYOURTV (BETA)"</string>
     <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de" formatted="false">"O CleanYourTV (Beta) executa os perfis de limpeza diretamente"</string>
     <string name="text_cleanyourtv_downloaded_to_download_folde" formatted="false">"CleanYourTV transferido para a pasta Download."</string>
-    <string name="text_cleanyourtv_files_missing" formatted="false">"⚠️ Ficheiros CleanYourTV em falta"</string>
+    <string name="text_cleanyourtv_files_missing" formatted="false">"Ficheiros CleanYourTV em falta"</string>
     <string name="text_clear_aeec76" formatted="false">"Limpo"</string>
     <string name="text_clear_all_remapped_buttons" formatted="false">"Limpar todos os botões remapeados"</string>
     <string name="text_clear_continue_watching_history" formatted="false">"Limpar histórico de continuar a ver"</string>
@@ -240,8 +240,8 @@
     <string name="text_control_panel_actions_and_items_reset_to" formatted="false">"Ações e itens do Painel de Controlo repostos por omissão."</string>
     <string name="text_control_panel_items_show_hide" formatted="false">"ITENS DO PAINEL DE CONTROLO (MOSTRAR / OCULTAR)"</string>
     <string name="text_control_panel_overlay" formatted="false">"Painel de controlo (sobreposição)"</string>
-    <string name="text_core_system_package" formatted="false">"⚠️ Pacote nuclear do sistema"</string>
-    <string name="text_core_system_package_disabling_may_affect" formatted="false">"⚠️ Pacote nuclear do sistema — desativar pode afetar o sistema"</string>
+    <string name="text_core_system_package" formatted="false">"Pacote nuclear do sistema"</string>
+    <string name="text_core_system_package_disabling_may_affect" formatted="false">"Pacote nuclear do sistema — desativar pode afetar o sistema"</string>
     <string name="text_could_not_check_for_updates" formatted="false">"Não foi possível procurar atualizações."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw" formatted="false">"Não foi possível ligar ao ADB — ativa a depuração USB/rede"</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75" formatted="false">"Não foi possível ligar ao ADB local na porta 5555.
@@ -265,8 +265,8 @@ Verifica a depuração"</string>
     <string name="text_cp_bg_mode" formatted="false">"Fundo do painel de controlo"</string>
     <string name="text_cp_bg_transparent" formatted="false">"Transparente"</string>
     <string name="text_create_your_profile" formatted="false">"Cria o teu perfil"</string>
-    <string name="text_critical_system_service" formatted="false">"🛑 Serviço crítico do sistema"</string>
-    <string name="text_critical_system_service_protected_cannot" formatted="false">"🛑 Serviço crítico do sistema — protegido (não pode ser desativado)"</string>
+    <string name="text_critical_system_service" formatted="false">"Serviço crítico do sistema"</string>
+    <string name="text_critical_system_service_protected_cannot" formatted="false">"Serviço crítico do sistema — protegido (não pode ser desativado)"</string>
     <string name="text_critical_system_service_protected" formatted="false">" [Serviço crítico do sistema — protegido]"</string>
     <string name="text_current_place" formatted="false">"Local atual"</string>
     <string name="text_current_version" formatted="false">"Versão atual"</string>
@@ -314,7 +314,7 @@ Verifica a depuração"</string>
     <string name="text_depth_effect_foreground_removed" formatted="false">"Primeiro plano de profundidade removido."</string>
     <string name="text_depth_effect_foreground_updated" formatted="false">"Primeiro plano de profundidade atualizado."</string>
     <string name="text_detected_automatically" formatted="false">"Detetado automaticamente"</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"⚠️ Detetado: a tua rede Wi-Fi atual É propriedade do setupwraith"</string>
+    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"Detetado: a tua rede Wi-Fi atual É propriedade do setupwraith"</string>
     <string name="text_developer" formatted="false">"Programador"</string>
     <string name="text_developer_options" formatted="false">"Opções de programador…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a" formatted="false">"Não percebi — prime o microfone para tentar de novo"</string>
@@ -400,7 +400,7 @@ Verifica a depuração"</string>
     <string name="text_filter_b3bfd1" formatted="false">"Filtrar"</string>
     <string name="text_filter_bf262c" formatted="false">"Filtrar ›"</string>
     <string name="text_filter_favorites" formatted="false">"Filtro: ★ favoritos"</string>
-    <string name="text_filter_system_apps_b26cf2" formatted="false">"🔍 Filtrar apps de sistema…"</string>
+    <string name="text_filter_system_apps_b26cf2" formatted="false">"Filtrar apps de sistema…"</string>
     <string name="text_filter_system_apps_f2c530" formatted="false">"Filtrar apps de sistema"</string>
     <string name="text_filter_tv_models" formatted="false">"Filtrar modelos de TV"</string>
     <string name="text_finish_setting_up" formatted="false">"Concluir configuração"</string>
@@ -532,7 +532,7 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_manage_system_apps_in_tv_settings" formatted="false">"Gerir apps de sistema nas definições da TV…"</string>
     <string name="text_manual_debloat_all_system_apps_22aced" formatted="false">"Limpeza manual (todas as apps de sistema)"</string>
     <string name="text_manual_debloat_all_system_apps_99b35c" formatted="false">"Limpeza manual (todas as apps de sistema)…"</string>
-    <string name="text_manual_debloat_warning" formatted="false">"⚠️ Aviso de limpeza manual"</string>
+    <string name="text_manual_debloat_warning" formatted="false">"Aviso de limpeza manual"</string>
     <string name="text_manual_setup" formatted="false">"Configuração manual"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"Mapeie qualquer botão do comando com toque único (1x), duplo (2x) e triplo (3x) para abrir o Painel de controlo, Aplicações recentes ou qualquer aplicação."</string>
     <string name="text_matching_models_for" formatted="false">"MODELOS CORRESPONDENTES A "</string>
@@ -556,7 +556,7 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_models_by_system_app_similarity" formatted="false">"Modelos por semelhança de apps de sistema"</string>
     <string name="text_move" formatted="false">"Mover"</string>
     <string name="text_move_icon" formatted="false">"Mover icon"</string>
-    <string name="text_move_to_other_apps" formatted="false">"Mover para Outras aplicações"</string>
+    <string name="text_move_to_other_apps" formatted="false">"Mover para Aplicações"</string>
     <string name="text_movie" formatted="false">"Filme"</string>
     <string name="text_movies_tv" formatted="false">"Filmes e TV"</string>
     <string name="text_mute_unmute_164" formatted="false">"Silenciar / repor som (164)"</string>
@@ -655,13 +655,13 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_open_system_file_picker" formatted="false">"Abrir seletor de ficheiros do sistema…"</string>
     <string name="text_open_system_selector_if_supported_by_tv" formatted="false">"Abrir seletor do sistema (se a TV suportar) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil" formatted="false">"Abrir modo ambiente / proteção de ecrã da TV (ou alternativa incluída)"</string>
-    <string name="text_open_wi_fi_settings" formatted="false">"📶 Abrir definições de Wi-Fi…"</string>
+    <string name="text_open_wi_fi_settings" formatted="false">"Abrir definições de Wi-Fi…"</string>
     <string name="text_optional" formatted="false">" [Opcional]"</string>
     <string name="text_options" formatted="false">"OPÇÕES"</string>
     <string name="text_or_open" formatted="false">"Ou abre "</string>
     <string name="text_orange" formatted="false">"Laranja"</string>
-    <string name="text_other_apps_5ccac2" formatted="false">"Outras aplicações"</string>
-    <string name="text_other_apps_bdcc9c" formatted="false">"Outras aplicações"</string>
+    <string name="text_other_apps_5ccac2" formatted="false">"Aplicações"</string>
+    <string name="text_other_apps_bdcc9c" formatted="false">"Aplicações"</string>
     <string name="text_packages" formatted="false">"pacotes"</string>
     <string name="text_page_navigation" formatted="false">"NAVEGAÇÃO DE PÁGINAS"</string>
     <string name="text_pair_now" formatted="false">"Emparelhar agora"</string>
@@ -725,7 +725,7 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_quick_brand_filters" formatted="false">"FILTROS RÁPIDOS DE MARCA"</string>
     <string name="text_quick_settings" formatted="false">"Definições rápidas"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s usada de %s"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"✅ Wi-Fi readicionado (Continuar)"</string>
+    <string name="text_re_added_wi_fi_continue" formatted="false">"Wi-Fi readicionado (Continuar)"</string>
     <string name="text_re_enable_all_packages_disabled_by_clean" formatted="false">"Reativar todos os pacotes desativados pelo CleanYourTV via ADB"</string>
     <string name="text_re_enable_all_stock_launchers" formatted="false">"Reativar todos os launchers originais"</string>
     <string name="text_recent_apps" formatted="false">"Aplicações recentes"</string>
@@ -816,8 +816,8 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_say_a_movie_show_or_app" formatted="false">"Diz um filme, série ou app"</string>
     <string name="text_scan_apps_adb" formatted="false">"Procurar apps (ADB)"</string>
     <string name="text_scan_installed_apps" formatted="false">"Analisar apps instaladas"</string>
-    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"🔍 Analisar apps de sistema instaladas para encontrar o modelo"</string>
-    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"🔍 Analisar apps de sistema instaladas via ADB"</string>
+    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"Analisar apps de sistema instaladas para encontrar o modelo"</string>
+    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"Analisar apps de sistema instaladas via ADB"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a" formatted="false">"Lê o código ou abre este endereço num telemóvel ou computador na mesma rede"</string>
     <string name="text_scan_with_your_phone_and_approve" formatted="false">"Lê com o telemóvel e aprova."</string>
     <string name="text_scanning_tv_system_apps" formatted="false">"A analisar apps de sistema da TV…"</string>
@@ -829,8 +829,8 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_search_946f53" formatted="false">"Pesquisar"</string>
     <string name="text_search_button" formatted="false">"Botão de Pesquisa"</string>
     <string name="text_search_by_name" formatted="false">"Pesquisar por nome"</string>
-    <string name="text_search_def46e" formatted="false">"🔍 Pesquisar…"</string>
-    <string name="text_search_filter_by_brand_or_model" formatted="false">"🔍 Pesquisar / filtrar por marca ou modelo…"</string>
+    <string name="text_search_def46e" formatted="false">"Pesquisar…"</string>
+    <string name="text_search_filter_by_brand_or_model" formatted="false">"Pesquisar / filtrar por marca ou modelo…"</string>
     <string name="text_search_for_a_city_or_town" formatted="false">"Pesquisar uma cidade…"</string>
     <string name="text_search_tv_model_or_brand" formatted="false">"Pesquisar modelo ou marca de TV"</string>
     <string name="text_searching" formatted="false">"A pesquisar…"</string>
@@ -896,7 +896,7 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_skip_now" formatted="false">"Saltar agora ›"</string>
     <string name="text_skip_restore_continue" formatted="false">"Saltar restauro e continuar"</string>
     <string name="text_skip_setup" formatted="false">"Ignorar configuração"</string>
-    <string name="text_skip_setupwraith" formatted="false">"🛡️ Ignorar setupwraith"</string>
+    <string name="text_skip_setupwraith" formatted="false">"Ignorar setupwraith"</string>
     <string name="text_skip_this_step" formatted="false">"Saltar este passo"</string>
     <string name="text_skip_to_the_next_reddit_wallpaper" formatted="false">"Saltar para o próximo papel de parede Reddit"</string>
     <string name="text_skipping_this_slide" formatted="false">"A saltar este ecrã"</string>
@@ -1052,7 +1052,7 @@ Erro de multimédia %2$d (%3$d)"</string>
     <string name="text_wi_fi" formatted="false">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location" formatted="false">"Nome do Wi-Fi (localização)"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"Wi-Fi, imagem, som e restantes definições da TV"</string>
-    <string name="text_wi_fi_settings" formatted="false">"📶 Definições de Wi-Fi…"</string>
+    <string name="text_wi_fi_settings" formatted="false">"Definições de Wi-Fi…"</string>
     <string name="text_widget_settings" formatted="false">"DEFINIÇÕES DE WIDGETS"</string>
     <string name="text_wind" formatted="false">"Vento "</string>
     <string name="text_yellow" formatted="false">"Amarelo"</string>
@@ -1065,7 +1065,7 @@ Erro de multimédia %2$d (%3$d)"</string>
     <string name="text_your_name" formatted="false">"O teu nome"</string>
     <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"O teu nome e um avatar. Cada perfil mantém as suas apps e fundo"</string>
     <string name="text_your_selected_tv_model_s_files_in_the_do" formatted="false">"Os ficheiros do teu modelo de TV selecionado na pasta Download foram"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"⚠️ A tua rede Wi-Fi atualmente é propriedade do setupwraith"</string>
+    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"A tua rede Wi-Fi atualmente é propriedade do setupwraith"</string>
     <string name="text_youtube_music_optional" formatted="false">"YouTube Music (opcional)"</string>
     <string name="text_zoom" formatted="false">"Zoom"</string>
     <string name="text_zoom_in" formatted="false">"Aumentar zoom"</string>
@@ -1084,7 +1084,7 @@ Erro de multimédia %2$d (%3$d)"</string>
     <string name="weather_condition_snow">"Neve"</string>
     <string name="weather_condition_thunderstorms">"Trovoadas"</string>
     <string name="message_downloaded_1_s_tv_models_ready" formatted="false">"Transferidos (%1$s modelos de TV prontos)"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour" formatted="false">"⚠️ Ficheiros da TV selecionada em falta (%1$s) — transfere o CleanYourTV"</string>
+    <string name="message_selected_tv_files_missing_1_s_download_cleanyour" formatted="false">"Ficheiros da TV selecionada em falta (%1$s) — transfere o CleanYourTV"</string>
     <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t" formatted="false">"Modelo de TV selecionado:
 %1$s
 
@@ -1110,11 +1110,11 @@ Queres eliminar os ficheiros?"</string>
     <string name="message_port_1_s_open_ready_to_pair" formatted="false">"Porta %1$s aberta · Pronto a emparelhar"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over" formatted="false">"Isto executa 'settings put global adb_enabled 0' via ADB"</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an" formatted="false">"O manter ativo monitoriza o serviço de acessibilidade e repara-o"</string>
-    <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"⚠️ Aviso de segurança:
+    <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"Aviso de segurança:
 
 O manter ativo monitoriza e restaura o serviço de acessibilidade"</string>
     <string name="message_warning_manual_debloat_lists_all_system_apps_ins" formatted="false">"AVISO: a limpeza manual lista TODAS as apps de sistema instaladas"</string>
-    <string name="message_browse_search_all_1_s_tv_models" formatted="false">"📋 Ver / pesquisar todos os %1$s modelos de TV"</string>
+    <string name="message_browse_search_all_1_s_tv_models" formatted="false">"Ver / pesquisar todos os %1$s modelos de TV"</string>
     <string name="message_scanning_installed_system_packages_over_adb_and" formatted="false">"A analisar pacotes de sistema instalados via ADB e a comparar entre %1$s modelos de TV…"</string>
     <string name="message_all_1_s_tv_models" formatted="false">"Todos os %1$s modelos de TV"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio" formatted="false">"WRITE_SECURE_SETTINGS e todas as permissões do launcher concedidas"</string>
@@ -1166,7 +1166,7 @@ O manter ativo monitoriza e restaura o serviço de acessibilidade"</string>
     <string name="profile_color_silver" formatted="false">"Prata"</string>
     <string name="setup_adb_close_steps" formatted="false">"1. Abre Definições da TV → Sistema → Acerca e clica em Build 7 vezes para desbloquear as opções de programador"</string>
     <string name="setup_adb_keep_steps" formatted="false">"1. Abre Definições da TV → Sistema → Acerca e clica em Build 7 vezes para desbloquear as opções de programador"</string>
-    <string name="cyt_disable_selected_packages" formatted="false">"✅ Desativar pacotes selecionados (%1$s)"</string>
+    <string name="cyt_disable_selected_packages" formatted="false">"Desativar pacotes selecionados (%1$s)"</string>
     <string name="cyt_restore_all_saved_packages" formatted="false">"Restaurar todos os pacotes guardados (%1$s)"</string>
     <string name="cyt_all_tv_models" formatted="false">"Todos os modelos de TV (%1$s)"</string>
     <string name="cyt_disabled_apps" formatted="false">"Apps desativadas (%1$s — toca numa app para reativar)"</string>
@@ -1311,7 +1311,7 @@ Queres analisar?"</string>
     <string name="adb_status_wifi_paired_on">"ADB WiFi emparelhado · Depuração sem fios ativa"</string>
     <string name="adb_wifi_autopair_title">"Emparelhamento automático ADB WiFi"</string>
     <string name="adb_wifi_autopairing">"A emparelhar automaticamente com a Depuração sem fios…"</string>
-    <string name="adb_wifi_banner_click_start">"🔍 Clique em “Iniciar sobreposição de emparelhamento” para emparelhar sobre as Opções de programador"</string>
+    <string name="adb_wifi_banner_click_start">"Clique em “Iniciar sobreposição de emparelhamento” para emparelhar sobre as Opções de programador"</string>
     <string name="adb_wifi_banner_handsfree_ready">"✓ Emparelhamento automático pronto (lê automaticamente a porta e o código de 6 dígitos no ecrã)"</string>
     <string name="adb_wifi_banner_overlay_ready">"✓ Sobreposição sempre visível pronta (deteta a porta + mostra teclado numérico no ecrã)"</string>
     <string name="adb_wifi_btn_display_over_apps">"Apresentar sobre outras aplicações"</string>
@@ -1337,7 +1337,7 @@ Queres analisar?"</string>
     <string name="adb_wifi_instructions">"Como funciona o emparelhamento automático ADB WiFi (Chromecast Google TV Android 14 / Android 11+):\n1. Ative as Opções de programador (Definições → Sistema → Acerca de → clique 7 vezes em Compilação do SO).\n2. Clique em “Iniciar sobreposição de emparelhamento →” abaixo (abre as Opções de programador com um assistente flutuante).\n3. ATIVE a Depuração sem fios → abra “Emparelhar dispositivo com código de emparelhamento”.\n4. Permaneça nesse ecrã! O 4TreesTV deteta automaticamente a porta de emparelhamento, lê o código de 6 dígitos no ecrã e emparelha automaticamente."</string>
     <string name="adb_wifi_invalid_pair_port">"Número de porta de emparelhamento inválido."</string>
     <string name="adb_wifi_keypad_prompt">"Introduza o código de 6 dígitos apresentado à direita (Voltar para ocultar o teclado):"</string>
-    <string name="adb_wifi_listening">"🔍 A aguardar serviço de emparelhamento de Depuração sem fios…"</string>
+    <string name="adb_wifi_listening">"A aguardar serviço de emparelhamento de Depuração sem fios…"</string>
     <string name="adb_wifi_overlay_failed">"Não foi possível mostrar a sobreposição. Ative a Acessibilidade ou Apresentar sobre outras aplicações."</string>
     <string name="adb_wifi_overlay_instr_a11y">"Abra Depuração sem fios → “Emparelhar dispositivo com código de emparelhamento”. A porta e o código serão lidos automaticamente."</string>
     <string name="adb_wifi_overlay_instr_keypad">"Abra Depuração sem fios → “Emparelhar dispositivo com código de emparelhamento”. A porta será preenchida e o teclado aparecerá."</string>
@@ -1355,7 +1355,7 @@ Queres analisar?"</string>
     <string name="adb_wifi_port_code_detail">"Porta: %1$d  ·  Código: %2$s"</string>
     <string name="adb_wifi_ready_all_granted">"✓ ADB WiFi pronto! Todas as permissões concedidas."</string>
     <string name="adb_wifi_requires_android_11">"O ADB WiFi requer Android 11 ou posterior."</string>
-    <string name="adb_wifi_requires_android_11_detail">"⚠️ É necessário Android 11+ para o ADB WiFi (este dispositivo tem Android %1$s)."</string>
+    <string name="adb_wifi_requires_android_11_detail">"É necessário Android 11+ para o ADB WiFi (este dispositivo tem Android %1$s)."</string>
     <string name="adb_wifi_returning_settings">"A regressar às Definições…"</string>
     <string name="adb_wifi_returning_setup">"A regressar à Configuração…"</string>
     <string name="adb_wifi_toast_paired_granted">"ADB WiFi emparelhado e todas as permissões concedidas!"</string>
@@ -1467,7 +1467,7 @@ Queres analisar?"</string>
     <string name="football_favorite_team_added">"Equipa favorita adicionada: %1$s"</string>
     <string name="message_app_back_home">"%1$s voltou ao Ecrã inicial"</string>
     <string name="message_app_hidden">"%1$s ocultada (Definições &gt; Aplicações &gt; Aplicações ocultas)"</string>
-    <string name="message_app_moved_to_other_apps">"%1$s movida para Outras aplicações"</string>
+    <string name="message_app_moved_to_other_apps">"%1$s movida para Aplicações"</string>
     <string name="message_app_not_installed">"%1$s não está instalada nesta TV"</string>
     <string name="message_app_restored_home">"%1$s restaurada para o Ecrã inicial."</string>
     <string name="message_cannot_open_app">"Não é possível abrir %1$s"</string>

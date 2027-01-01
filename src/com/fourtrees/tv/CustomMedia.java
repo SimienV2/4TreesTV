@@ -294,7 +294,7 @@ public final class CustomMedia {
         root.setPaddingRelative(padH, padV, padH, padV);
         GradientDrawable cardBg = new GradientDrawable();
         cardBg.setCornerRadius(20 * u);
-        cardBg.setColor(0xFF1C1C22);
+        cardBg.setColor(Look.GREEN);
         cardBg.setStroke(Math.max(1, Math.round(1.2f * u)), 0x26FFFFFF);
         root.setBackground(cardBg);
 
@@ -492,7 +492,7 @@ public final class CustomMedia {
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         actLp.topMargin = Math.round(16 * u);
 
-        final AlertDialog dlg = new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        final AlertDialog dlg = new AlertDialog.Builder(activity, R.style.TreesDialog)
                 .setView(root)
                 .create();
 
@@ -569,8 +569,8 @@ public final class CustomMedia {
         btn.setBackground(bg);
 
         btn.setOnFocusChangeListener((v, has) -> {
-            bg.setColor(has ? Color.WHITE : 0x22FFFFFF);
-            btn.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x22FFFFFF);
+            btn.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             v.animate().scaleX(has ? 1.05f : 1f).scaleY(has ? 1.05f : 1f).setDuration(140).start();
         });
         btn.setOnClickListener(v -> onClick.run());
@@ -2656,9 +2656,9 @@ public final class CustomMedia {
                 ? title + " (" + (allowIco ? "JPG, PNG, ICO" : "JPG, PNG") + ")"
                 : currentDir.getAbsolutePath();
 
-        new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        new AlertDialog.Builder(activity, R.style.TreesDialog)
                 .setTitle(dlgTitle)
-                .setItems(labels.toArray(new String[0]), (d, which) -> {
+                .setItems(Look.icons(labels.toArray(new String[0])), (d, which) -> {
                     if (which >= 0 && which < actions.size()) {
                         actions.get(which).run();
                     }
@@ -2772,9 +2772,9 @@ public final class CustomMedia {
                 ? title
                 : currentDir.getAbsolutePath();
 
-        new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        new AlertDialog.Builder(activity, R.style.TreesDialog)
                 .setTitle(dlgTitle)
-                .setItems(labels.toArray(new String[0]), (d, which) -> {
+                .setItems(Look.icons(labels.toArray(new String[0])), (d, which) -> {
                     if (which >= 0 && which < actions.size()) {
                         actions.get(which).run();
                     }
@@ -2999,13 +2999,13 @@ public final class CustomMedia {
                 if (activity.isFinishing()) return;
                 if (onDone != null) onDone.run();
                 if (success) {
-                    new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                    new AlertDialog.Builder(activity, R.style.TreesDialog)
                             .setTitle(I18n.resourceString(activity, R.string.text_settings_backed_up))
                             .setMessage(I18n.resourceString(activity, R.string.message_your_current_tvos_launcher_settings_have_been_sa, finalPath))
                             .setPositiveButton(I18n.resourceString(activity, R.string.text_ok), null)
                             .show();
                 } else {
-                    new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                    new AlertDialog.Builder(activity, R.style.TreesDialog)
                             .setTitle(I18n.resourceString(activity, R.string.text_backup_failed))
                             .setMessage(I18n.resourceString(activity, R.string.settings_backup_write_failed,
                                     finalErr != null ? "\n\n" + finalErr : "", SETTINGS_BACKUP_FILENAME))
@@ -3124,9 +3124,9 @@ public final class CustomMedia {
                 ? I18n.resourceString(activity, R.string.text_choose_folder_to_restore_settings)
                 : currentDir.getAbsolutePath();
 
-        new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        new AlertDialog.Builder(activity, R.style.TreesDialog)
                 .setTitle(dlgTitle)
-                .setItems(labels.toArray(new String[0]), (d, which) -> {
+                .setItems(Look.icons(labels.toArray(new String[0])), (d, which) -> {
                     if (which >= 0 && which < actions.size()) {
                         actions.get(which).run();
                     }
@@ -3156,7 +3156,7 @@ public final class CustomMedia {
                 if (activity.isFinishing()) return;
                 if (success) {
                     if (onRestored != null) onRestored.run();
-                    new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                    new AlertDialog.Builder(activity, R.style.TreesDialog)
                             .setTitle(I18n.resourceString(activity, R.string.text_settings_restored))
                             .setMessage(I18n.resourceString(activity, R.string.settings_restored_from_path,
                                     file.getAbsolutePath()))
@@ -3164,7 +3164,7 @@ public final class CustomMedia {
                             .setOnCancelListener(d -> activity.recreate())
                             .show();
                 } else {
-                    new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                    new AlertDialog.Builder(activity, R.style.TreesDialog)
                             .setTitle(I18n.resourceString(activity, R.string.text_restore_failed))
                             .setMessage(I18n.resourceString(activity, R.string.settings_restore_failed_from_path,
                                     file.getAbsolutePath() + (finalErr != null ? "\n\n" + finalErr : "")))

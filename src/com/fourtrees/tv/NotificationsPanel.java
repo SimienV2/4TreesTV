@@ -114,14 +114,13 @@ final class NotificationsPanel {
         settingsBtn.setClickable(true);
         settingsBtn.setContentDescription(I18n.resourceString(host, R.string.settings_notif_hidden_apps));
         final MainActivity.LiquidGlass gearGlass = new MainActivity.LiquidGlass(
-                dp(14), 0x22FFFFFF, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit)
-                .adaptive().darker(blurryBg ? 0x52 : 0x3E);
+                dp(14), Look.PANEL, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit);
         gearGlass.lens = dp(5);
         final GradientDrawable gearFocusBg = new GradientDrawable();
         gearFocusBg.setShape(GradientDrawable.OVAL);
-        gearFocusBg.setColor(0xF7FFFFFF);
+        gearFocusBg.setColor(Look.ACCENT);
         final Bitmap gearIconNormal = Glyphs.get("gear", dp(19), 0xE6FFFFFF);
-        final Bitmap gearIconFocus = Glyphs.get("gear", dp(19), 0xFF111318);
+        final Bitmap gearIconFocus = Glyphs.get("gear", dp(19), 0xFF1B1503);
         final ImageView gearIv = new ImageView(host);
         gearIv.setImageBitmap(gearIconNormal);
         settingsBtn.addView(gearIv, new FrameLayout.LayoutParams(dp(19), dp(19), Gravity.CENTER));
@@ -156,16 +155,15 @@ final class NotificationsPanel {
         clearAllBtn.setClickable(true);
         clearAllBtn.setPadding(dp(13), dp(6), dp(13), dp(6));
         final MainActivity.LiquidGlass clearGlass = new MainActivity.LiquidGlass(
-                dp(15), 0x22FFFFFF, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit)
-                .adaptive().darker(blurryBg ? 0x52 : 0x3E);
+                dp(15), Look.PANEL, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit);
         clearGlass.lens = dp(5);
         final GradientDrawable clearFocusBg = new GradientDrawable();
         clearFocusBg.setCornerRadius(dp(15));
-        clearFocusBg.setColor(0xF7FFFFFF);
+        clearFocusBg.setColor(Look.ACCENT);
         clearAllBtn.setBackground(clearGlass);
         clearAllBtn.setOnFocusChangeListener((v, has) -> {
             clearAllBtn.setBackground(has ? clearFocusBg : clearGlass);
-            clearAllBtn.setTextColor(has ? 0xFF111318 : 0xE6FFFFFF);
+            clearAllBtn.setTextColor(has ? 0xFF1B1503 : 0xE6FFFFFF);
             v.animate().scaleX(has ? 1.06f : 1f).scaleY(has ? 1.06f : 1f)
                     .setDuration(150).setInterpolator(MainActivity.EASE).start();
         });
@@ -332,8 +330,7 @@ final class NotificationsPanel {
         card.setClipToPadding(false);
         card.setPadding(dp(18), dp(18), dp(18), dp(18));
         MainActivity.LiquidGlass glass = new MainActivity.LiquidGlass(
-                dp(22), 0x24FFFFFF, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit)
-                .adaptive().darker(blurryBg ? 0x59 : 0x45);
+                dp(22), Look.PANEL, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit);
         glass.lens = dp(7);
         card.setBackground(glass);
 
@@ -378,15 +375,14 @@ final class NotificationsPanel {
         btn.setClickable(true);
         btn.setPadding(dp(16), dp(9), dp(16), dp(9));
         final MainActivity.LiquidGlass btnGlass = new MainActivity.LiquidGlass(
-                dp(18), 0x2FFFFFFF, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit)
-                .adaptive().darker(blurryBg ? 0x45 : 0x35);
+                dp(18), Look.PANEL, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit);
         final GradientDrawable btnFocusBg = new GradientDrawable();
         btnFocusBg.setCornerRadius(dp(18));
-        btnFocusBg.setColor(0xF7FFFFFF);
+        btnFocusBg.setColor(Look.ACCENT);
         btn.setBackground(btnGlass);
         btn.setOnFocusChangeListener((v, has) -> {
             btn.setBackground(has ? btnFocusBg : btnGlass);
-            btn.setTextColor(has ? 0xFF111318 : 0xFFFFFFFF);
+            btn.setTextColor(has ? 0xFF1B1503 : 0xFFFFFFFF);
             v.animate().scaleX(has ? 1.04f : 1f).scaleY(has ? 1.04f : 1f)
                     .setDuration(150).setInterpolator(MainActivity.EASE).start();
         });
@@ -408,8 +404,7 @@ final class NotificationsPanel {
         card.setGravity(Gravity.CENTER_VERTICAL);
         card.setPadding(dp(18), dp(18), dp(18), dp(18));
         MainActivity.LiquidGlass glass = new MainActivity.LiquidGlass(
-                dp(22), 0x1EFFFFFF, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit)
-                .adaptive().darker(blurryBg ? 0x59 : 0x45);
+                dp(22), Look.PANEL, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit);
         glass.lens = dp(7);
         card.setBackground(glass);
 
@@ -461,12 +456,11 @@ final class NotificationsPanel {
         card.setClipToPadding(false);
 
         final MainActivity.LiquidGlass glass = new MainActivity.LiquidGlass(
-                dp(20), 0x24FFFFFF, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit)
-                .adaptive().darker(blurryBg ? 0x59 : 0x45);
+                dp(20), Look.PANEL, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit);
         glass.lens = dp(7);
         final GradientDrawable focusBg = new GradientDrawable();
         focusBg.setCornerRadius(dp(20));
-        focusBg.setColor(0xF7FFFFFF);
+        focusBg.setColor(Look.ACCENT);
         card.setBackground(glass);
 
         // App icon badge
@@ -559,10 +553,10 @@ final class NotificationsPanel {
 
         card.setOnFocusChangeListener((v, has) -> {
             card.setBackground(has ? focusBg : glass);
-            appTv.setTextColor(has ? 0x99111318 : 0x9EFFFFFF);
-            timeTv.setTextColor(has ? 0x80111318 : 0x88FFFFFF);
-            if (titleTv != null) titleTv.setTextColor(has ? 0xFF111318 : 0xF5FFFFFF);
-            if (bodyTv != null) bodyTv.setTextColor(has ? 0xCC111318 : 0xC2FFFFFF);
+            appTv.setTextColor(has ? 0x991B1503 : 0x9EFFFFFF);
+            timeTv.setTextColor(has ? 0x801B1503 : 0x88FFFFFF);
+            if (titleTv != null) titleTv.setTextColor(has ? 0xFF1B1503 : 0xF5FFFFFF);
+            if (bodyTv != null) bodyTv.setTextColor(has ? 0xCC1B1503 : 0xC2FFFFFF);
             v.setTranslationZ(has ? dp(6) : 0);
             v.animate()
                     .scaleX(has ? 1.03f : 1f)

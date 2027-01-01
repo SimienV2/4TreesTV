@@ -45,7 +45,7 @@
     <string name="message_sleep_off_in_minutes">"Off in %1$s min"</string>
     <string name="message_cannot_open_app">"Can\'t open %1$s"</string>
     <string name="message_cannot_switch_input">"Can\'t switch to %1$s"</string>
-    <string name="message_app_moved_to_other_apps">"%1$s moved to Other Apps"</string>
+    <string name="message_app_moved_to_other_apps">"%1$s moved to Apps"</string>
     <string name="message_app_hidden">"%1$s hidden (Settings &gt; Apps &gt; Hidden apps)"</string>
     <string name="message_app_back_home">"%1$s is back on Home"</string>
     <string name="message_app_restored_home">"%1$s restored to Home Screen."</string>
@@ -162,7 +162,7 @@
     <string name="text_appearance" formatted="false">"Appearance"</string>
     <string name="text_appearance_and_scenes" formatted="false">"Appearance and scenes"</string>
     <string name="text_application" formatted="false">"APPLICATION"</string>
-    <string name="text_applications" formatted="false">"Applications"</string>
+    <string name="text_applications" formatted="false">"Apps"</string>
     <string name="text_apply" formatted="false">"Apply"</string>
     <string name="text_apps_825c0a" formatted="false">"Apps"</string>
     <string name="text_apps_ebb18e" formatted="false">"apps"</string>
@@ -194,7 +194,7 @@
     <string name="text_backup_failed" formatted="false">"Backup Failed"</string>
     <string name="text_backup_restore" formatted="false">"BACKUP &amp; RESTORE"</string>
     <string name="text_backup_settings_to_download" formatted="false">"Backup settings to Download"</string>
-    <string name="text_big_clock_night_scene_style" formatted="false">"Big Clock (Night Scene style)"</string>
+    <string name="text_big_clock_night_scene_style" formatted="false">"Big Clock (Scenic style)"</string>
     <string name="text_black" formatted="false">"Black"</string>
     <string name="text_bloatware_background_service" formatted="false">"Bloatware / background service"</string>
     <string name="text_blue" formatted="false">"Blue"</string>
@@ -202,7 +202,7 @@
     <string name="text_bluetooth" formatted="false">"Bluetooth"</string>
     <string name="text_bm_inputs_overlay" formatted="false">"TV Inputs Panel (Overlay)"</string>
     <string name="text_bookmark_favorite" formatted="false">"Bookmark / Favorite"</string>
-    <string name="text_browse_all_341_tv_models" formatted="false">"📋 Browse All 341 TV Models"</string>
+    <string name="text_browse_all_341_tv_models" formatted="false">"Browse All 341 TV Models"</string>
     <string name="text_built_in_actions" formatted="false">"BUILT-IN ACTIONS"</string>
     <string name="text_button_mapper_7fa6e3" formatted="false">"Button Mapper"</string>
     <string name="text_button_mapper_accessibility_service" formatted="false">"Button Mapper accessibility service"</string>
@@ -261,20 +261,20 @@
     <string name="text_choose_your_scenes" formatted="false">"Choose Your Scenes"</string>
     <string name="text_chromecast_built_in_google_cast_receiver" formatted="false">"Chromecast built-in / Google Cast receiver (optional — keep if you Cast from phone)"</string>
     <string name="text_city_name_e_g_istanbul" formatted="false">"City name, e.g. Istanbul"</string>
-    <string name="text_classic" formatted="false">"Classic"</string>
-    <string name="text_classic_background" formatted="false">"CLASSIC BACKGROUND"</string>
-    <string name="text_classic_clock_weather" formatted="false">"CLASSIC CLOCK &amp; WEATHER"</string>
-    <string name="text_classic_custom_wallpaper" formatted="false">"Classic Custom Wallpaper"</string>
-    <string name="text_classic_look" formatted="false">"Classic look"</string>
-    <string name="text_classic_photo" formatted="false">"Classic photo"</string>
-    <string name="text_classic_top_shelf" formatted="false">"Classic Top Shelf"</string>
-    <string name="text_classic_wallpapers" formatted="false">"CLASSIC WALLPAPERS"</string>
+    <string name="text_classic" formatted="false">"App Grid"</string>
+    <string name="text_classic_background" formatted="false">"APP GRID BACKGROUND"</string>
+    <string name="text_classic_clock_weather" formatted="false">"APP GRID CLOCK &amp; WEATHER"</string>
+    <string name="text_classic_custom_wallpaper" formatted="false">"App Grid Custom Wallpaper"</string>
+    <string name="text_classic_look" formatted="false">"App Grid"</string>
+    <string name="text_classic_photo" formatted="false">"App Grid photo"</string>
+    <string name="text_classic_top_shelf" formatted="false">"App Grid Top Shelf"</string>
+    <string name="text_classic_wallpapers" formatted="false">"APP GRID WALLPAPERS"</string>
     <string name="text_clean_up_space" formatted="false">"Clean Up Space?"</string>
     <string name="text_cleaning_up_files" formatted="false">"Cleaning Up Files…"</string>
     <string name="text_cleanyourtv_beta" formatted="false">"CLEANYOURTV (BETA)"</string>
     <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de" formatted="false">"CleanYourTV (Beta) runs the CleanYourTV debloat profiles directly on your TV over Local ADB without needing a PC. Choose your TV model (or scan by installed system app packages), disable stock launchers or bloatware, and restore them anytime with one tap."</string>
     <string name="text_cleanyourtv_downloaded_to_download_folde" formatted="false">"CleanYourTV downloaded to Download folder."</string>
-    <string name="text_cleanyourtv_files_missing" formatted="false">"⚠️ CleanYourTV Files Missing"</string>
+    <string name="text_cleanyourtv_files_missing" formatted="false">"CleanYourTV Files Missing"</string>
     <string name="text_clear_aeec76" formatted="false">"Clear"</string>
     <string name="text_clear_all_remapped_buttons" formatted="false">"Clear all remapped buttons"</string>
     <string name="text_clear_continue_watching_history" formatted="false">"Clear Continue Watching history"</string>
@@ -306,8 +306,8 @@
     <string name="text_control_panel_actions_and_items_reset_to" formatted="false">"Control Panel actions and items reset to default."</string>
     <string name="text_control_panel_items_show_hide" formatted="false">"CONTROL PANEL ITEMS (SHOW / HIDE)"</string>
     <string name="text_control_panel_overlay" formatted="false">"Control Panel (Overlay)"</string>
-    <string name="text_core_system_package" formatted="false">"⚠️ Core System Package"</string>
-    <string name="text_core_system_package_disabling_may_affect" formatted="false">"⚠️ Core system package — disabling may affect system stability"</string>
+    <string name="text_core_system_package" formatted="false">"Core System Package"</string>
+    <string name="text_core_system_package_disabling_may_affect" formatted="false">"Core system package — disabling may affect system stability"</string>
     <string name="text_could_not_check_for_updates" formatted="false">"Could not check for updates."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw" formatted="false">"Could not connect to ADB — enable USB/Network Debugging or use Step 3 / Step 4."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75" formatted="false">"Could not connect to local ADB on port 5555.\n\nPlease make sure USB Debugging / Network Debugging is turned ON in Developer Options, then try again — or choose Manual Setup."</string>
@@ -325,8 +325,8 @@
     <string name="text_cp_bg_mode" formatted="false">"Control Panel background"</string>
     <string name="text_cp_bg_transparent" formatted="false">"Transparent"</string>
     <string name="text_create_your_profile" formatted="false">"Create Your Profile"</string>
-    <string name="text_critical_system_service" formatted="false">"🛑 Critical System Service"</string>
-    <string name="text_critical_system_service_protected_cannot" formatted="false">"🛑 Critical system service — protected (cannot be disabled)"</string>
+    <string name="text_critical_system_service" formatted="false">"Critical System Service"</string>
+    <string name="text_critical_system_service_protected_cannot" formatted="false">"Critical system service — protected (cannot be disabled)"</string>
     <string name="text_critical_system_service_protected" formatted="false">" [Critical System Service — Protected]"</string>
     <string name="text_current_place" formatted="false">"Current place"</string>
     <string name="text_current_version" formatted="false">"Current version"</string>
@@ -374,7 +374,7 @@
     <string name="text_depth_effect_foreground_removed" formatted="false">"Depth effect foreground removed."</string>
     <string name="text_depth_effect_foreground_updated" formatted="false">"Depth effect foreground updated."</string>
     <string name="text_detected_automatically" formatted="false">"Detected automatically"</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"⚠️ Detected: Your current Wi-Fi network IS owned by setupwraith (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
+    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"Detected: Your current Wi-Fi network IS owned by setupwraith (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
     <string name="text_developer" formatted="false">"Developer"</string>
     <string name="text_developer_options" formatted="false">"Developer Options…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a" formatted="false">"Didn’t catch that — press the mic to try again"</string>
@@ -460,7 +460,7 @@
     <string name="text_filter_b3bfd1" formatted="false">"Filter"</string>
     <string name="text_filter_bf262c" formatted="false">"Filter ›"</string>
     <string name="text_filter_favorites" formatted="false">"Filter: ★ Favorites"</string>
-    <string name="text_filter_system_apps_b26cf2" formatted="false">"🔍 Filter system apps…"</string>
+    <string name="text_filter_system_apps_b26cf2" formatted="false">"Filter system apps…"</string>
     <string name="text_filter_system_apps_f2c530" formatted="false">"Filter System Apps"</string>
     <string name="text_filter_tv_models" formatted="false">"Filter TV Models"</string>
     <string name="text_finish_setting_up" formatted="false">"Finish Setting Up"</string>
@@ -523,7 +523,7 @@
     <string name="text_home_screen_weather_shortcut" formatted="false">"Home screen weather shortcut"</string>
     <string name="text_home_screen_widget_settings" formatted="false">"Home screen widget settings"</string>
     <string name="text_home_screen_widgets" formatted="false">"HOME SCREEN WIDGETS"</string>
-    <string name="text_home_settings_2f49b8" formatted="false">"Home settings"</string>
+    <string name="text_home_settings_2f49b8" formatted="false">"Home Settings"</string>
     <string name="text_home_settings_c5e57e" formatted="false">"Home Settings"</string>
     <string name="text_hourly_forecast" formatted="false">"HOURLY FORECAST"</string>
     <string name="text_how_to_watch" formatted="false">"HOW TO WATCH"</string>
@@ -585,10 +585,10 @@
     <string name="text_make_tvos_launcher_default_home" formatted="false">"Make 4TreesTV Default Home"</string>
     <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"Make 4TreesTV the Home Screen"</string>
     <string name="text_make_tvos_launcher_your_home_screen" formatted="false">"Make 4TreesTV your home screen?"</string>
-    <string name="text_manage_system_apps_in_tv_settings" formatted="false">"Manage system apps in TV settings…"</string>
+    <string name="text_manage_system_apps_in_tv_settings" formatted="false">"Manage system apps in TV Settings…"</string>
     <string name="text_manual_debloat_all_system_apps_22aced" formatted="false">"Manual debloat (All system apps)"</string>
     <string name="text_manual_debloat_all_system_apps_99b35c" formatted="false">"Manual debloat (All system apps)…"</string>
-    <string name="text_manual_debloat_warning" formatted="false">"⚠️ Manual Debloat Warning"</string>
+    <string name="text_manual_debloat_warning" formatted="false">"Manual Debloat Warning"</string>
     <string name="text_manual_setup" formatted="false">"Manual Setup"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"Map any button on your remote with Single Tap (1x), Double Tap (2x) and Triple Tap (3x) actions — open the Control Panel, Recent Apps Switcher, or any app."</string>
     <string name="text_matching_models_for" formatted="false">"MATCHING MODELS FOR "</string>
@@ -612,7 +612,7 @@
     <string name="text_models_by_system_app_similarity" formatted="false">"Models by System App Similarity"</string>
     <string name="text_move" formatted="false">"Move"</string>
     <string name="text_move_icon" formatted="false">"Move icon"</string>
-    <string name="text_move_to_other_apps" formatted="false">"Move to Other Apps"</string>
+    <string name="text_move_to_other_apps" formatted="false">"Move to Apps"</string>
     <string name="text_movie" formatted="false">"Movie"</string>
     <string name="text_movies_tv" formatted="false">"Movies &amp; TV"</string>
     <string name="text_mute_unmute_164" formatted="false">"Mute / Unmute (164)"</string>
@@ -629,10 +629,10 @@
     <string name="text_next_track" formatted="false">"Next Track"</string>
     <string name="text_next_wallpaper_b7a1c2" formatted="false">"Next wallpaper"</string>
     <string name="text_next_wallpaper_f38b4f" formatted="false">"Next Wallpaper"</string>
-    <string name="text_night_scenes_6b95bc" formatted="false">"Night scenes"</string>
-    <string name="text_night_scenes_b6104d" formatted="false">"NIGHT SCENES"</string>
-    <string name="text_night_scenes_clock" formatted="false">"NIGHT SCENES CLOCK"</string>
-    <string name="text_night_scenes_custom_wallpaper" formatted="false">"Night Scenes Custom Wallpaper"</string>
+    <string name="text_night_scenes_6b95bc" formatted="false">"Scenic"</string>
+    <string name="text_night_scenes_b6104d" formatted="false">"Scenic"</string>
+    <string name="text_night_scenes_clock" formatted="false">"SCENIC CLOCK"</string>
+    <string name="text_night_scenes_custom_wallpaper" formatted="false">"Scenic Custom Wallpaper"</string>
     <string name="text_no_apps_to_close" formatted="false">"No apps to close"</string>
     <string name="text_no_changelog_text_provided_for_this_rele" formatted="false">"No changelog text provided for this release."</string>
     <string name="text_no_disabled_packages_have_been_recorded" formatted="false">"No disabled packages have been recorded by CleanYourTV yet."</string>
@@ -709,13 +709,13 @@
     <string name="text_open_system_file_picker" formatted="false">"Open System File Picker…"</string>
     <string name="text_open_system_selector_if_supported_by_tv" formatted="false">"Open system selector (if supported by TV) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil" formatted="false">"Open TV Ambient Mode / Screensaver (or built-in fallback)"</string>
-    <string name="text_open_wi_fi_settings" formatted="false">"📶 Open Wi-Fi Settings…"</string>
+    <string name="text_open_wi_fi_settings" formatted="false">"Open Wi-Fi Settings…"</string>
     <string name="text_optional" formatted="false">" [Optional]"</string>
     <string name="text_options" formatted="false">"OPTIONS"</string>
     <string name="text_or_open" formatted="false">"Or open "</string>
     <string name="text_orange" formatted="false">"Orange"</string>
-    <string name="text_other_apps_5ccac2" formatted="false">"Other apps"</string>
-    <string name="text_other_apps_bdcc9c" formatted="false">"Other Apps"</string>
+    <string name="text_other_apps_5ccac2" formatted="false">"Apps"</string>
+    <string name="text_other_apps_bdcc9c" formatted="false">"Apps"</string>
     <string name="text_packages" formatted="false">"packages"</string>
     <string name="text_page_navigation" formatted="false">"PAGE NAVIGATION"</string>
     <string name="text_pair_now" formatted="false">"Pair now"</string>
@@ -778,7 +778,7 @@
     <string name="text_quick_brand_filters" formatted="false">"QUICK BRAND FILTERS"</string>
     <string name="text_quick_settings" formatted="false">"Quick settings"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s used of %s"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"✅ Re-added Wi-Fi (Continue)"</string>
+    <string name="text_re_added_wi_fi_continue" formatted="false">"Re-added Wi-Fi (Continue)"</string>
     <string name="text_re_enable_all_packages_disabled_by_clean" formatted="false">"Re-enable all packages disabled by CleanYourTV over ADB"</string>
     <string name="text_re_enable_all_stock_launchers" formatted="false">"Re-enable All Stock Launchers"</string>
     <string name="text_recent_apps" formatted="false">"Recent Apps"</string>
@@ -869,8 +869,8 @@
     <string name="text_say_a_movie_show_or_app" formatted="false">"Say a movie, show or app"</string>
     <string name="text_scan_apps_adb" formatted="false">"Scan Apps (ADB)"</string>
     <string name="text_scan_installed_apps" formatted="false">"Scan Installed Apps"</string>
-    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"🔍 Scan Installed System Apps to Find Matching Model"</string>
-    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"🔍 Scan Installed System Apps via ADB"</string>
+    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"Scan Installed System Apps to Find Matching Model"</string>
+    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"Scan Installed System Apps via ADB"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a" formatted="false">"Scan the code or open this address on a phone or computer on the same Wi-Fi."</string>
     <string name="text_scan_with_your_phone_and_approve" formatted="false">"Scan with your phone and approve."</string>
     <string name="text_scanning_tv_system_apps" formatted="false">"Scanning TV System Apps…"</string>
@@ -882,8 +882,8 @@
     <string name="text_search_946f53" formatted="false">"Search"</string>
     <string name="text_search_button" formatted="false">"Search Button"</string>
     <string name="text_search_by_name" formatted="false">"Search by name"</string>
-    <string name="text_search_def46e" formatted="false">"🔍 Search…"</string>
-    <string name="text_search_filter_by_brand_or_model" formatted="false">"🔍 Search / Filter by brand or model…"</string>
+    <string name="text_search_def46e" formatted="false">"Search…"</string>
+    <string name="text_search_filter_by_brand_or_model" formatted="false">"Search / Filter by brand or model…"</string>
     <string name="text_search_for_a_city_or_town" formatted="false">"Search for a city or town…"</string>
     <string name="text_search_tv_model_or_brand" formatted="false">"Search TV Model or Brand"</string>
     <string name="text_searching" formatted="false">"Searching…"</string>
@@ -949,7 +949,7 @@
     <string name="text_skip_now" formatted="false">"Skip now ›"</string>
     <string name="text_skip_restore_continue" formatted="false">"Skip Restore &amp; Continue"</string>
     <string name="text_skip_setup" formatted="false">"Skip Setup"</string>
-    <string name="text_skip_setupwraith" formatted="false">"🛡️ Skip setupwraith"</string>
+    <string name="text_skip_setupwraith" formatted="false">"Skip setupwraith"</string>
     <string name="text_skip_this_step" formatted="false">"Skip This Step"</string>
     <string name="text_skip_to_the_next_reddit_wallpaper" formatted="false">"Skip to the next Reddit wallpaper"</string>
     <string name="text_skipping_this_slide" formatted="false">"Skipping this slide"</string>
@@ -1031,7 +1031,7 @@
     <string name="text_tv_input_source" formatted="false">"TV Input / Source"</string>
     <string name="text_tv_model_matched" formatted="false">"TV Model Matched"</string>
     <string name="text_tv_settings_32ce87" formatted="false">"TV Settings"</string>
-    <string name="text_tv_settings_95b137" formatted="false">"TV settings"</string>
+    <string name="text_tv_settings_95b137" formatted="false">"TV Settings"</string>
     <string name="text_tv_speakers" formatted="false">"TV Speakers"</string>
     <string name="text_tvos_launcher_will_launch_immediately_on" formatted="false">"4TreesTV will launch immediately on system boot."</string>
     <string name="text_tvos_launcher_works_best_as_the_home_scr" formatted="false">"4TreesTV works best as the home screen. Allow these once; anything this TV doesn't support is skipped."</string>
@@ -1103,7 +1103,7 @@
     <string name="text_wi_fi" formatted="false">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location" formatted="false">"Wi-Fi Name (Location)"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"Wi-Fi, picture, sound and the rest of the TV"</string>
-    <string name="text_wi_fi_settings" formatted="false">"📶 Wi-Fi Settings…"</string>
+    <string name="text_wi_fi_settings" formatted="false">"Wi-Fi Settings…"</string>
     <string name="text_widget_settings" formatted="false">"WIDGET SETTINGS"</string>
     <string name="text_wind" formatted="false">"Wind "</string>
     <string name="text_yellow" formatted="false">"Yellow"</string>
@@ -1116,7 +1116,7 @@
     <string name="text_your_name" formatted="false">"Your name"</string>
     <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Your name and an avatar. Each profile keeps its own apps, background and Home Screen. Up to three people can have one."</string>
     <string name="text_your_selected_tv_model_s_files_in_the_do" formatted="false">"Your selected TV model's files in the Download folder were deleted.\n\nWould you like to download CleanYourTV again to continue?"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"⚠️ Your Wi-Fi network is currently owned by setupwraith. Before disabling setupwraith, open Wi-Fi Settings, Forget your Wi-Fi network, and re-connect so Wi-Fi stays saved."</string>
+    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"Your Wi-Fi network is currently owned by setupwraith. Before disabling setupwraith, open Wi-Fi Settings, Forget your Wi-Fi network, and re-connect so Wi-Fi stays saved."</string>
     <string name="text_youtube_music_optional" formatted="false">"YouTube Music (optional)"</string>
     <string name="text_zoom" formatted="false">"Zoom"</string>
     <string name="text_zoom_in" formatted="false">"Zoom in"</string>
@@ -1135,7 +1135,7 @@
     <string name="weather_condition_snow">"Snow"</string>
     <string name="weather_condition_thunderstorms">"Thunderstorms"</string>
     <string name="message_downloaded_1_s_tv_models_ready" formatted="false">"Downloaded (%1$s TV models ready)"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour" formatted="false">"⚠️ Selected TV files missing (%1$s) — Download CleanYourTV again"</string>
+    <string name="message_selected_tv_files_missing_1_s_download_cleanyour" formatted="false">"Selected TV files missing (%1$s) — Download CleanYourTV again"</string>
     <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t" formatted="false">"Selected TV model:\n%1$s\n\nWould you like to delete the other unnecessary CleanYourTV model files to clean up storage space?"</string>
     <string name="message_deleting_unnecessary_model_files_1_s_2_s" formatted="false">"Deleting unnecessary model files… (%1$s / %2$s)"</string>
     <string name="message_downloading_to_download_folder_1_s" formatted="false">"Downloading to Download folder… (%1$s)"</string>
@@ -1150,15 +1150,15 @@
     <string name="message_on_google_tv_sets_wi_fi_networks_saved_during_in" formatted="false">"On Google TV sets, Wi-Fi networks saved during initial setup belong to com.google.android.tungsten.setupwraith. Disabling setupwraith so the stock Google TV launcher stays dead will delete a Wi-Fi network owned by setupwraith.\n\nBefore disabling setupwraith:\n1. Open Wi-Fi Settings → select your Wi-Fi network → Forget network.\n2. Re-connect to your Wi-Fi network (it will now belong to com.android.tv.settings).\n3. Return here and tap \"I Forgot &amp; Re-added Wi-Fi — Continue\"."</string>
     <string name="message_no_disabled_app_list_has_been_saved_by_cleanyour" formatted="false">"No disabled app list has been saved by CleanYourTV yet.\n\nWhen you run Start Debloat, every disabled package is recorded here so you can inspect or re-enable individual apps or restore all of them."</string>
     <string name="message_no_saved_disabled_app_backup_was_found_and_no_tv" formatted="false">"No saved disabled-app backup was found, and no TV model is selected.\n\nPlease select your TV model first so Restore knows which packages to re-enable."</string>
-    <string name="message_your_current_tvos_launcher_settings_have_been_sa" formatted="false">"Your current 4TreesTV settings have been saved to:\n\n%1$s"</string>
+    <string name="message_your_current_tvos_launcher_settings_have_been_sa" formatted="false">"Your current 4TreesTV Settings have been saved to:\n\n%1$s"</string>
     <string name="message_persistent_adb_mode_keep_port_1_s_open" formatted="false">"Persistent ADB Mode (Keep port %1$s open)"</string>
     <string name="message_connected_paired_port_1_s_open" formatted="false">"Connected &amp; Paired (Port %1$s Open)"</string>
     <string name="message_port_1_s_open_ready_to_pair" formatted="false">"Port %1$s Open · Ready to Pair"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over" formatted="false">"This runs 'settings put global adb_enabled 0' over Local ADB and verifies that port 5555 is closed on your home network.\n\nIf WRITE_SECURE_SETTINGS is already granted, 4TreesTV will continue repairing Accessibility in-process without needing ADB!\n\nTip: For maximum security, you can also open Developer Options and click 'Revoke USB debugging authorizations'."</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an" formatted="false">"Keep Alive monitors the Accessibility Service and automatically restores it if your TV turns it off.\n\n✓ Because WRITE_SECURE_SETTINGS is granted on this TV, Keep Alive repairs Accessibility directly in-process without needing Network ADB (port 5555) to stay open."</string>
-    <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"⚠️ Security Warning:\n\nKeep Alive monitors and restores permissions if your TV turns them off in the background.\n\nWithout WRITE_SECURE_SETTINGS, Keep Alive requires Network Debugging (ADB on port 5555) to stay enabled on your home network. For better security, run Pair / Repair ADB in Secure Mode first so WRITE_SECURE_SETTINGS is granted and port 5555 can be closed.\n\nEnable Keep Alive anyway?"</string>
+    <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"Security Warning:\n\nKeep Alive monitors and restores permissions if your TV turns them off in the background.\n\nWithout WRITE_SECURE_SETTINGS, Keep Alive requires Network Debugging (ADB on port 5555) to stay enabled on your home network. For better security, run Pair / Repair ADB in Secure Mode first so WRITE_SECURE_SETTINGS is granted and port 5555 can be closed.\n\nEnable Keep Alive anyway?"</string>
     <string name="message_warning_manual_debloat_lists_all_system_apps_ins" formatted="false">"WARNING: Manual Debloat lists ALL system apps installed on your TV.\n\n• Only disable packages if you know exactly what you are doing.\n• Disabling core Android system services, TV input/tuner services, or Settings packages can break HDMI inputs, Wi-Fi, remote control, or cause a bootloop.\n\nProceed at your own risk?"</string>
-    <string name="message_browse_search_all_1_s_tv_models" formatted="false">"📋 Browse / Search All %1$s TV Models"</string>
+    <string name="message_browse_search_all_1_s_tv_models" formatted="false">"Browse / Search All %1$s TV Models"</string>
     <string name="message_scanning_installed_system_packages_over_adb_and" formatted="false">"Scanning installed system packages over ADB and comparing across %1$s TV models…"</string>
     <string name="message_all_1_s_tv_models" formatted="false">"All %1$s TV Models"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio" formatted="false">"WRITE_SECURE_SETTINGS and all launcher permissions are now active, and ADB (port 5555) has been closed for your security.\n\nTip: For maximum security, you can also select “Revoke USB debugging authorizations” in Developer Options."</string>
@@ -1228,7 +1228,7 @@
     <string name="profile_color_silver" formatted="false">"Silver"</string>
     <string name="setup_adb_close_steps" formatted="false">"1. Open TV Settings → System → About and click Build 7 times to unlock Developer Options.\n2. Open Settings → System → Developer Options and enable USB Debugging / Network Debugging.\n3. Return here and select Grant Permissions Now (ADB port 5555 will be closed automatically right after setup)."</string>
     <string name="setup_adb_keep_steps" formatted="false">"1. Open TV Settings → System → About and click Build 7 times to unlock Developer Options.\n2. Open Settings → System → Developer Options and enable USB Debugging / Network Debugging.\n3. Return here and select Grant Permissions Now (ADB will remain enabled for CleanYourTV)."</string>
-    <string name="cyt_disable_selected_packages" formatted="false">"✅ Disable Selected Packages (%1$s)"</string>
+    <string name="cyt_disable_selected_packages" formatted="false">"Disable Selected Packages (%1$s)"</string>
     <string name="cyt_restore_all_saved_packages" formatted="false">"Restore All Saved Packages (%1$s)"</string>
     <string name="cyt_all_tv_models" formatted="false">"All TV Models (%1$s)"</string>
     <string name="cyt_disabled_apps" formatted="false">"Disabled Apps (%1$s — Tap an app to re-enable)"</string>
@@ -1521,7 +1521,7 @@
     <string name="adb_status_wifi_paired_on">"ADB WiFi Paired · Wireless Debugging On"</string>
     <string name="adb_wifi_autopair_title">"ADB WiFi Auto-Pair"</string>
     <string name="adb_wifi_autopairing">"Auto-pairing with Wireless Debugging…"</string>
-    <string name="adb_wifi_banner_click_start">"🔍 Click “Start Auto-Pair Overlay” to pair right over Developer Options"</string>
+    <string name="adb_wifi_banner_click_start">"Click “Start Auto-Pair Overlay” to pair right over Developer Options"</string>
     <string name="adb_wifi_banner_handsfree_ready">"✓ Hands-Free Auto-Pair Ready (reads Port &amp; 6-digit Code automatically on screen)"</string>
     <string name="adb_wifi_banner_overlay_ready">"✓ Always-On-Top Overlay Ready (auto-detects Port + shows on-screen keypad)"</string>
     <string name="adb_wifi_btn_display_over_apps">"Display Over Other Apps"</string>
@@ -1547,7 +1547,7 @@
     <string name="adb_wifi_instructions">"How ADB WiFi Auto-Pair works (Chromecast Google TV Android 14 / Android 11+):\n1. Enable Developer Options (Settings → System → About → tap OS Build 7 times).\n2. Click “Start Auto-Pair Overlay →” below (opens Developer Options with a floating helper on top).\n3. Turn ON Wireless debugging → open “Pair device with pairing code”.\n4. Stay on that screen! 4TreesTV auto-detects the Pairing Port &amp; reads the 6-digit Code right off the screen and pairs automatically."</string>
     <string name="adb_wifi_invalid_pair_port">"Invalid pairing port number."</string>
     <string name="adb_wifi_keypad_prompt">"Enter the 6-digit code shown on the right (Back to hide keypad):"</string>
-    <string name="adb_wifi_listening">"🔍 Listening for Wireless Debugging pairing service…"</string>
+    <string name="adb_wifi_listening">"Listening for Wireless Debugging pairing service…"</string>
     <string name="adb_wifi_overlay_failed">"Could not show overlay. Please enable Accessibility or Display over other apps."</string>
     <string name="adb_wifi_overlay_instr_a11y">"Open Wireless debugging → “Pair device with pairing code”. Port &amp; code will be read automatically."</string>
     <string name="adb_wifi_overlay_instr_keypad">"Open Wireless debugging → “Pair device with pairing code”. Port will auto-fill &amp; keypad will appear."</string>
@@ -1565,7 +1565,7 @@
     <string name="adb_wifi_port_code_detail">"Port: %1$d  ·  Code: %2$s"</string>
     <string name="adb_wifi_ready_all_granted">"✓ ADB WiFi Ready! All permissions granted."</string>
     <string name="adb_wifi_requires_android_11">"ADB WiFi requires Android 11 or newer."</string>
-    <string name="adb_wifi_requires_android_11_detail">"⚠️ Android 11+ is required for ADB WiFi (this device is Android %1$s)."</string>
+    <string name="adb_wifi_requires_android_11_detail">"Android 11+ is required for ADB WiFi (this device is Android %1$s)."</string>
     <string name="adb_wifi_returning_settings">"Returning to Settings…"</string>
     <string name="adb_wifi_returning_setup">"Returning to Setup…"</string>
     <string name="adb_wifi_toast_paired_granted">"ADB WiFi paired and all permissions granted!"</string>
@@ -1678,7 +1678,7 @@
     <string name="text_wallpaper_quality">"Wallpaper quality"</string>
     <string name="text_wallpaper_quality_compressed">"Default (Compressed)"</string>
     <string name="text_wallpaper_quality_max">"Maximum (Native Resolution)"</string>
-    <string name="text_wallpaper_quality_hint">"Maximum keeps original local and Reddit wallpapers uncompressed and renders Night Scenes, Lock Screen, and the clock in ARGB_8888 at full native resolution. Uses more RAM on 1 GB TV boxes."</string>
+    <string name="text_wallpaper_quality_hint">"Maximum keeps original local and Reddit wallpapers uncompressed and renders Scenic pictures, Lock Screen, and the clock in ARGB_8888 at full native resolution. Uses more RAM on 1 GB TV boxes."</string>
 
 
     <string name="bm_open_all_apps">"Open All Apps"</string>

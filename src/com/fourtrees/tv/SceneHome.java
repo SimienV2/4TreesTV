@@ -281,7 +281,7 @@ final class SceneHome {
         GradientDrawable whoFocusRing = new GradientDrawable();
         whoFocusRing.setCornerRadius(dp(22));
         whoFocusRing.setColor(Color.TRANSPARENT);
-        whoFocusRing.setStroke(dp(2), Color.WHITE);
+        whoFocusRing.setStroke(dp(2), Look.ACCENT);
 
         whoBar.setOnFocusChangeListener((v, has) -> {
             v.setForeground(has ? whoFocusRing : null);
@@ -339,7 +339,7 @@ final class SceneHome {
         GradientDrawable weatherFocusRing = new GradientDrawable();
         weatherFocusRing.setCornerRadius(mSize / 2f);
         weatherFocusRing.setColor(Color.TRANSPARENT);
-        weatherFocusRing.setStroke(dp(2), Color.WHITE);
+        weatherFocusRing.setStroke(dp(2), Look.ACCENT);
 
         weatherBtn.setOnFocusChangeListener((v, has) -> {
             v.setForeground(has ? weatherFocusRing : null);
@@ -383,7 +383,7 @@ final class SceneHome {
         GradientDrawable searchFocusRing = new GradientDrawable();
         searchFocusRing.setCornerRadius(mSize / 2f);
         searchFocusRing.setColor(Color.TRANSPARENT);
-        searchFocusRing.setStroke(dp(2), Color.WHITE);
+        searchFocusRing.setStroke(dp(2), Look.ACCENT);
 
         searchBtn.setOnFocusChangeListener((v, has) -> {
             v.setForeground(has ? searchFocusRing : null);
@@ -437,7 +437,7 @@ final class SceneHome {
         GradientDrawable moonFocusRing = new GradientDrawable();
         moonFocusRing.setCornerRadius(mSize / 2f);
         moonFocusRing.setColor(Color.TRANSPARENT);
-        moonFocusRing.setStroke(dp(2), Color.WHITE);
+        moonFocusRing.setStroke(dp(2), Look.ACCENT);
 
         moonBtn.setOnFocusChangeListener((v, has) -> {
             v.setForeground(has ? moonFocusRing : null);
@@ -490,9 +490,9 @@ final class SceneHome {
             if (active) {
                 GradientDrawable abg = new GradientDrawable();
                 abg.setCornerRadius(dp(18));
-                abg.setColor(0xF2FFFFFF);
+                abg.setColor(Look.ACCENT);
                 pill.setBackground(abg);
-                pill.setTextColor(0xFF111114);
+                pill.setTextColor(Look.ON_ACCENT);
             } else {
                 pill.setTextColor(0xB8F4F4F6);
             }
@@ -1321,7 +1321,7 @@ final class SceneHome {
         GradientDrawable focusRing = new GradientDrawable();
         focusRing.setCornerRadius(r);
         focusRing.setColor(Color.TRANSPARENT);
-        focusRing.setStroke(dp(2), Color.WHITE);
+        focusRing.setStroke(dp(2), Look.ACCENT);
 
         // Left thumbnail (adapts width to preserve original image aspect ratio: 16:9, 1:1, 9:16, etc.)
         int tw = dp(84), th = dp(48);
@@ -1654,11 +1654,11 @@ final class SceneHome {
         final float minBubbleW = dp(44f);
         final Paint fillPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
         fillPaint.setStyle(Paint.Style.FILL);
-        fillPaint.setColor(0xEB1C1E24);
+        fillPaint.setColor(Look.DIALOG);
         final Paint borderPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
         borderPaint.setStyle(Paint.Style.STROKE);
         borderPaint.setStrokeWidth(strokeW);
-        borderPaint.setColor(0x2EFFFFFF);
+        borderPaint.setColor(Look.LINE);
 
         return new Drawable() {
             private final android.graphics.Path cachedPath = new android.graphics.Path();
@@ -1871,7 +1871,7 @@ final class SceneHome {
         final Paint ringPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
         ringPaint.setStyle(Paint.Style.STROKE);
         ringPaint.setStrokeWidth(strokeWidthPx);
-        ringPaint.setColor(useBlackRing ? 0xFF111114 : Color.WHITE);
+        ringPaint.setColor(Look.ACCENT);
 
         final RectF ringRect = new RectF();
         return new Drawable() {
@@ -1954,25 +1954,15 @@ final class SceneHome {
             }
         }
 
-        // Determine if Other Apps (...) button is needed:
-        // Hidden when otherPool is empty AND all homePool apps + Gear fit in totalSlots.
-        boolean hasAnyOtherOrOverflow = !otherPool.isEmpty() || (homePool.size() + 1 > totalSlots);
-
-        int maxDockApps = hasAnyOtherOrOverflow ? Math.max(1, totalSlots - 2) : Math.max(1, totalSlots - 1);
+        // The Apps folder is always in the dock: it is the way to Home Settings and TV Settings.
+        int maxDockApps = Math.max(1, totalSlots - 1);
         currentMaxSingleRowApps = maxDockApps;
 
         List<MainActivity.AppEntry> visibleApps = homePool.subList(0, Math.min(maxDockApps, homePool.size()));
 
-        MainActivity.AppEntry gearEntry = new MainActivity.AppEntry();
-        gearEntry.key = GEAR_KEY;
-        gearEntry.label = I18n.resourceString(host, R.string.text_settings);
-
-        MainActivity.AppEntry moreEntry = null;
-        if (hasAnyOtherOrOverflow) {
-            moreEntry = new MainActivity.AppEntry();
-            moreEntry.key = MORE_KEY;
-            moreEntry.label = I18n.resourceString(host, R.string.text_other_apps_5ccac2);
-        }
+        MainActivity.AppEntry moreEntry = new MainActivity.AppEntry();
+        moreEntry.key = MORE_KEY;
+        moreEntry.label = I18n.resourceString(host, R.string.text_other_apps_5ccac2);
 
         // Group apps into explicit dock rows (default row 0 overflows naturally into rows 1/2
         // identical to sequential layout, while apps explicitly moved to Row 2 / Row 3 appear
@@ -1983,8 +1973,7 @@ final class SceneHome {
         }
         if (dockRows <= 1) {
             buckets.get(0).addAll(visibleApps);
-            buckets.get(0).add(gearEntry);
-            if (moreEntry != null) buckets.get(0).add(moreEntry);
+            buckets.get(0).add(moreEntry);
         } else {
             for (MainActivity.AppEntry e : visibleApps) {
                 int prefRow = Math.min(dockRows - 1, Scenes.getAppDockRow(host, e.key));
@@ -2004,32 +1993,11 @@ final class SceneHome {
                     buckets.get(placed).add(e);
                 }
             }
-            // Place Gear (and More) into the first row that fits them together, or spill individually.
-            int specialCount = moreEntry != null ? 2 : 1;
-            int specialRow = -1;
+            // The Apps folder goes in the first row with a free slot.
             for (int r = 0; r < dockRows; r++) {
-                if (buckets.get(r).size() + specialCount <= cols) {
-                    specialRow = r;
+                if (buckets.get(r).size() < cols) {
+                    buckets.get(r).add(moreEntry);
                     break;
-                }
-            }
-            if (specialRow >= 0) {
-                buckets.get(specialRow).add(gearEntry);
-                if (moreEntry != null) buckets.get(specialRow).add(moreEntry);
-            } else {
-                for (int r = 0; r < dockRows; r++) {
-                    if (buckets.get(r).size() < cols) {
-                        buckets.get(r).add(gearEntry);
-                        break;
-                    }
-                }
-                if (moreEntry != null) {
-                    for (int r = 0; r < dockRows; r++) {
-                        if (buckets.get(r).size() < cols) {
-                            buckets.get(r).add(moreEntry);
-                            break;
-                        }
-                    }
                 }
             }
         }
@@ -2291,7 +2259,7 @@ final class SceneHome {
         int cols = Math.min(12, maxColsFit);
         int rows = Math.max(1, Math.min(3, dockRows));
         int totalSlots = cols * rows;
-        return hasOtherApps ? Math.max(1, totalSlots - 2) : Math.max(1, totalSlots - 1);
+        return Math.max(1, totalSlots - 1);  // one slot is always the Apps folder
     }
 
     private boolean showAppOnHomeDock(MainActivity.AppEntry targetApp) {
@@ -2317,22 +2285,9 @@ final class SceneHome {
             if (e.pkg != null) seenPkgs.add(e.pkg);
         }
 
-        int otherRemaining = 0;
-        for (MainActivity.AppEntry o : host.otherApps) {
-            if (o == targetApp) continue;
-            if (MainActivity.SETTINGS_KEY.equals(o.key) || MainActivity.TV_SETTINGS.equals(o.pkg)) continue;
-            if (o.pkg == null || !seenPkgs.contains(o.pkg)) {
-                otherRemaining++;
-            }
-        }
-
         // If targetApp is already in homePool beyond visible slots, check if dock already has max visible apps
         boolean alreadyInHome = homePool.contains(targetApp);
-        int visibleSlotsIfOther = Math.max(1, totalSlots - 2);
-        int visibleSlotsIfNoOther = Math.max(1, totalSlots - 1);
-        int effectiveCountAfter = alreadyInHome ? homePool.size() : (homePool.size() + 1);
-        boolean willHaveOtherOrOverflow = otherRemaining > 0 || (effectiveCountAfter + 1 > totalSlots);
-        int maxAllowed = willHaveOtherOrOverflow ? visibleSlotsIfOther : visibleSlotsIfNoOther;
+        int maxAllowed = Math.max(1, totalSlots - 1);
 
         int currentlyVisible = Math.min(homePool.size(), maxAllowed);
         if (alreadyInHome && homePool.indexOf(targetApp) < currentlyVisible) {
@@ -2406,9 +2361,7 @@ final class SceneHome {
                 if (o.pkg != null) seenPkgs.add(o.pkg);
             }
         }
-        if (popupApps.isEmpty()) {
-            popupApps.addAll(homePool);
-        }
+        popupApps.addAll(host.settingsEntries);
 
         int panelW = dp(636);
         int panelH = dp(404);
@@ -2417,7 +2370,7 @@ final class SceneHome {
         card.setClipChildren(true);
         card.setClipToPadding(true);
         MainActivity.LiquidGlass glass = new MainActivity.LiquidGlass(
-                dp(24), 0xB8181A22, host.glassSource, host.screenW, host.screenH, host.unit);
+                dp(24), Look.PANEL, host.glassSource, host.screenW, host.screenH, host.unit);
         glass.lens = dp(10);
         glass.rimStrength = 0.45f;
         card.setBackground(glass);
@@ -2477,8 +2430,8 @@ final class SceneHome {
         optIv.setImageBitmap(Glyphs.get("more", dp(15), 0xEBF4F4F6));
         optBtn.addView(optIv, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         optBtn.setOnFocusChangeListener((v, has) -> {
-            optBg.setColor(has ? 0xF2FFFFFF : 0x1EFFFFFF);
-            optIv.setImageBitmap(Glyphs.get("more", dp(15), has ? 0xFF111114 : 0xEBF4F4F6));
+            optBg.setColor(has ? Look.ACCENT : 0x1EFFFFFF);
+            optIv.setImageBitmap(Glyphs.get("more", dp(15), has ? Look.ON_ACCENT : 0xEBF4F4F6));
             v.animate().scaleX(has ? 1.08f : 1f).scaleY(has ? 1.08f : 1f).setDuration(140).start();
         });
         optBtn.setOnClickListener(v -> {
@@ -3124,7 +3077,8 @@ final class SceneHome {
                 return scaled;
             }
         }
-        Bitmap bmp = getSquareAppLogo(a.pkg);
+        Bitmap bmp = MainActivity.isSettingsEntry(a)
+                ? MainActivity.settingsArt(a, 192, 192) : getSquareAppLogo(a.pkg);
         if (bmp == null) {
             bmp = buildFullSquareIcon(a);
         }
@@ -3402,7 +3356,7 @@ final class SceneHome {
         int pad = dp(8);
         card.setPadding(pad, pad, pad, pad);
         MainActivity.LiquidGlass glass = new MainActivity.LiquidGlass(
-                dp(18), 0xBD1C181E, host.glassSource, host.screenW, host.screenH, host.unit);
+                dp(18), Look.PANEL, host.glassSource, host.screenW, host.screenH, host.unit);
         glass.lens = dp(7);
         card.setBackground(glass);
 
@@ -3548,10 +3502,10 @@ final class SceneHome {
         row.addView(texts, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
 
         row.setOnFocusChangeListener((v, has) -> {
-            bg.setColor(has ? Color.WHITE : Color.TRANSPARENT);
+            bg.setColor(has ? Look.ACCENT : Color.TRANSPARENT);
             ibg.setColor(has ? 0x12000000 : 0x1FFFFFFF);
-            iconIv.setImageBitmap(Glyphs.get(glyphName, dp(16), has ? 0xFF111114 : 0xEBF4F4F6));
-            t.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            iconIv.setImageBitmap(Glyphs.get(glyphName, dp(16), has ? Look.ON_ACCENT : 0xEBF4F4F6));
+            t.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             s.setTextColor(has ? 0x99000000 : 0x9EF4F4F6);
         });
         row.setOnClickListener(v -> onClick.run());
@@ -3570,7 +3524,7 @@ final class SceneHome {
         int pad = dp(20);
         card.setPadding(pad, pad, pad, pad);
         MainActivity.LiquidGlass glass = new MainActivity.LiquidGlass(
-                dp(22), 0xB8181820, host.glassSource, host.screenW, host.screenH, host.unit);
+                dp(22), Look.PANEL, host.glassSource, host.screenW, host.screenH, host.unit);
         glass.lens = dp(8);
         card.setBackground(glass);
         card.setElevation(dp(24));
@@ -3618,8 +3572,8 @@ final class SceneHome {
             pill.setBackground(pbg);
             pill.setTextColor(0xFFF4F4F6);
             pill.setOnFocusChangeListener((v, has) -> {
-                pbg.setColor(has ? 0xF2FFFFFF : 0x18FFFFFF);
-                pill.setTextColor(has ? 0xFF111114 : 0xFFF4F4F6);
+                pbg.setColor(has ? Look.ACCENT : 0x18FFFFFF);
+                pill.setTextColor(has ? Look.ON_ACCENT : 0xFFF4F4F6);
                 v.animate().scaleX(has ? 1.06f : 1f).scaleY(has ? 1.06f : 1f)
                         .setDuration(150).setInterpolator(MainActivity.LIFT).start();
             });
@@ -3694,8 +3648,8 @@ final class SceneHome {
         chip.setBackground(bg);
         chip.setTextColor(0xD9F4F4F6);
         chip.setOnFocusChangeListener((v, has) -> {
-            bg.setColor(has ? 0xF2FFFFFF : 0x14FFFFFF);
-            chip.setTextColor(has ? 0xFF111114 : 0xD9F4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            chip.setTextColor(has ? Look.ON_ACCENT : 0xD9F4F4F6);
             v.animate().scaleX(has ? 1.04f : 1f).scaleY(has ? 1.04f : 1f).setDuration(150).start();
         });
         chip.setOnClickListener(v -> onClick.run());

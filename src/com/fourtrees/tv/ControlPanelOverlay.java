@@ -440,7 +440,7 @@ public final class ControlPanelOverlay {
             int screenH) {
         MainActivity.LiquidGlass.Backdrop bgSrc = glassSource != null ? glassSource : () -> null;
         MainActivity.LiquidGlass glass = new MainActivity.LiquidGlass(
-                radius, 0x24FFFFFF, bgSrc, screenW, screenH, unit).adaptive().darker(0x59);
+                radius, Look.PANEL, bgSrc, screenW, screenH, unit);
         glass.lens = dp(unit, 7);
         return glass;
     }
@@ -735,7 +735,7 @@ public final class ControlPanelOverlay {
             isPlayingRef[0] = am.playing;
             titleTv.setText(am.title);
             subTv.setText(am.subtitle);
-            int iconColor = playPauseBtn.hasFocus() ? 0xFF111318 : Color.WHITE;
+            int iconColor = playPauseBtn.hasFocus() ? 0xFF1B1503 : Color.WHITE;
             playPauseBtn.setImageBitmap(Glyphs.get(am.playing ? "media_pause" : "media_play", dp(unit, 15), iconColor));
 
             android.graphics.Bitmap art = am.artwork;
@@ -815,7 +815,7 @@ public final class ControlPanelOverlay {
 
         final GradientDrawable infoFocusBg = new GradientDrawable();
         infoFocusBg.setCornerRadius(dp(unit, 12));
-        infoFocusBg.setColor(0xF7FFFFFF);
+        infoFocusBg.setColor(Look.ACCENT);
 
         ImageView coverIv = new ImageView(c);
         int coverSz = dp(unit, 42);
@@ -845,8 +845,8 @@ public final class ControlPanelOverlay {
         infoBtn.addView(textCol, tclp);
         infoBtn.setOnFocusChangeListener((v, has) -> {
             infoBtn.setBackground(has ? infoFocusBg : null);
-            titleTv.setTextColor(has ? 0xFF111318 : Color.WHITE);
-            subTv.setTextColor(has ? 0xB3111318 : 0xCCFFFFFF);
+            titleTv.setTextColor(has ? 0xFF1B1503 : Color.WHITE);
+            subTv.setTextColor(has ? 0xB31B1503 : 0xCCFFFFFF);
             v.animate().scaleX(has ? 1.025f : 1f).scaleY(has ? 1.025f : 1f)
                     .setDuration(150).setInterpolator(MainActivity.EASE).start();
         });
@@ -867,7 +867,7 @@ public final class ControlPanelOverlay {
             MediaWatchService.mediaPlayPause(c, cur);
             boolean nextPlaying = !isPlayingRef[0];
             isPlayingRef[0] = nextPlaying;
-            int colFg = playPauseBtn.hasFocus() ? 0xFF111318 : Color.WHITE;
+            int colFg = playPauseBtn.hasFocus() ? 0xFF1B1503 : Color.WHITE;
             playPauseBtn.setImageBitmap(Glyphs.get(nextPlaying ? "media_pause" : "media_play", dp(unit, 15), colFg));
         });
 
@@ -933,13 +933,13 @@ public final class ControlPanelOverlay {
         idleBg.setColor(idleColor);
         final GradientDrawable focusBg = new GradientDrawable();
         focusBg.setShape(GradientDrawable.OVAL);
-        focusBg.setColor(0xF7FFFFFF);
+        focusBg.setColor(Look.ACCENT);
         btn.setBackground(idleBg);
         btn.setImageBitmap(Glyphs.get(fixedGlyph, dp(unit, glyphDp), Color.WHITE));
         btn.setOnFocusChangeListener((v, has) -> {
             btn.setBackground(has ? focusBg : idleBg);
             String g = isPlayingRef != null ? (isPlayingRef[0] ? "media_pause" : "media_play") : fixedGlyph;
-            btn.setImageBitmap(Glyphs.get(g, dp(unit, glyphDp), has ? 0xFF111318 : Color.WHITE));
+            btn.setImageBitmap(Glyphs.get(g, dp(unit, glyphDp), has ? 0xFF1B1503 : Color.WHITE));
             v.animate().scaleX(has ? 1.12f : 1f).scaleY(has ? 1.12f : 1f)
                     .setDuration(150).setInterpolator(MainActivity.EASE).start();
         });
@@ -1077,15 +1077,15 @@ public final class ControlPanelOverlay {
 
         final GradientDrawable whiteFocus = new GradientDrawable();
         whiteFocus.setCornerRadius(radius);
-        whiteFocus.setColor(0xF7FFFFFF);
+        whiteFocus.setColor(Look.ACCENT);
 
         bar.setOnFocusChangeListener((v, has) -> {
             bar.setBackground(has ? whiteFocus : idleBg);
-            curTitleTv.setTextColor(has ? 0xFF111114 : Color.WHITE);
-            curSubTv.setTextColor(has ? 0xB3111114 : 0xD9FFFFFF);
-            tomTitleTv.setTextColor(has ? 0xFF111114 : Color.WHITE);
-            tomSubTv.setTextColor(has ? 0xB3111114 : 0xD9FFFFFF);
-            div.setBackgroundColor(has ? 0x26111114 : 0x2EFFFFFF);
+            curTitleTv.setTextColor(has ? Look.ON_ACCENT : Color.WHITE);
+            curSubTv.setTextColor(has ? 0xB31B1503 : 0xD9FFFFFF);
+            tomTitleTv.setTextColor(has ? Look.ON_ACCENT : Color.WHITE);
+            tomSubTv.setTextColor(has ? 0xB31B1503 : 0xD9FFFFFF);
+            div.setBackgroundColor(has ? 0x261B1503 : 0x2EFFFFFF);
             v.animate().scaleX(has ? 1.035f : 1f).scaleY(has ? 1.035f : 1f)
                     .setDuration(180).setInterpolator(MainActivity.LIFT).start();
         });
@@ -1174,8 +1174,8 @@ public final class ControlPanelOverlay {
         GradientDrawable glass = new GradientDrawable(
                 GradientDrawable.Orientation.TOP_BOTTOM,
                 isBlurryBgMode(hostCtx)
-                        ? new int[]{0xEA222634, 0xDE161924}
-                        : new int[]{0x9412141E, 0x800E1018});
+                        ? new int[]{Look.PANEL, Look.PANEL}
+                        : new int[]{Look.PANEL, Look.PANEL});
         glass.setCornerRadius(dp(u, 26));
         glass.setStroke(Math.max(1, dp(u, 1)), 0x38FFFFFF);
         panel.setBackground(glass);
@@ -1277,10 +1277,7 @@ public final class ControlPanelOverlay {
 
         int gs = iconOnly ? dp(unit, 26) : dp(unit, 25);
         ImageView gi = new ImageView(c);
-        int baseIconColor = ("wifi".equals(glyph) || "bluetooth".equals(glyph)) ? 0xFF0A84FF
-                : "ambient".equals(glyph) ? 0xFFFFD60A
-                : "power".equals(glyph) ? 0xFFFF453A
-                : Color.WHITE;
+        int baseIconColor = Color.WHITE;
         gi.setImageBitmap(Glyphs.get(glyph, gs, baseIconColor));
         t.addView(gi, new LinearLayout.LayoutParams(gs, gs));
 
@@ -1320,12 +1317,9 @@ public final class ControlPanelOverlay {
         final TextView subRef = sub;
         GradientDrawable white = new GradientDrawable();
         white.setCornerRadius(radius);
-        white.setColor(0xF7FFFFFF);
+        white.setColor(Look.ACCENT);
 
-        final int focusIconColor = ("wifi".equals(glyph) || "bluetooth".equals(glyph)) ? 0xFF0A84FF
-                : "ambient".equals(glyph) ? 0xFFD97706
-                : "power".equals(glyph) ? 0xFFD7372A
-                : 0xFF111114;
+        final int focusIconColor = Look.ON_ACCENT;
         final android.graphics.Bitmap baseBmp = Glyphs.get(glyph, gs, baseIconColor);
         final android.graphics.Bitmap focusBmp = Glyphs.get(glyph, gs, focusIconColor);
 
@@ -1334,10 +1328,10 @@ public final class ControlPanelOverlay {
             gi.setImageBitmap(has ? focusBmp : baseBmp);
             TextView tt = titleRef[0];
             if (tt != null) {
-                tt.setTextColor(has ? 0xFF111114 : Color.WHITE);
+                tt.setTextColor(has ? Look.ON_ACCENT : Color.WHITE);
             }
             if (subRef != null) {
-                subRef.setTextColor(has ? 0xB3111114 : 0xD9FFFFFF);
+                subRef.setTextColor(has ? 0xB31B1503 : 0xD9FFFFFF);
             }
             v.animate().scaleX(has ? 1.05f : 1f).scaleY(has ? 1.05f : 1f)
                     .setDuration(180).setInterpolator(MainActivity.LIFT).start();
@@ -1674,14 +1668,14 @@ public final class ControlPanelOverlay {
         }
 
         private void updateColors() {
-            trackPaint.setColor(focusedLightBg ? 0x26111114 : 0x35FFFFFF);
-            textPaint.setColor(focusedLightBg ? 0xFF111114 : Color.WHITE);
+            trackPaint.setColor(focusedLightBg ? 0x261B1503 : 0x35FFFFFF);
+            textPaint.setColor(focusedLightBg ? Look.ON_ACCENT : Color.WHITE);
             if (progress > 0.85f) {
-                arcPaint.setColor(focusedLightBg ? 0xFFDC2626 : 0xFFF87171);
+                arcPaint.setColor(focusedLightBg ? 0xFF8A1C12 : 0xFFF87171);
             } else if (progress > 0.70f) {
-                arcPaint.setColor(focusedLightBg ? 0xFFD97706 : 0xFFFBBF24);
+                arcPaint.setColor(focusedLightBg ? Look.ON_ACCENT : 0xFFFBBF24);
             } else {
-                arcPaint.setColor(focusedLightBg ? 0xFF059669 : 0xFF34D399);
+                arcPaint.setColor(focusedLightBg ? 0xFF0B4F2F : 0xFF34D399);
             }
         }
 
@@ -1765,7 +1759,7 @@ public final class ControlPanelOverlay {
 
         GradientDrawable white = new GradientDrawable();
         white.setCornerRadius(radius);
-        white.setColor(0xF7FFFFFF);
+        white.setColor(Look.ACCENT);
 
         final boolean[] isCleaning = { false };
         final long[] statusHighlightUntilMs = { 0L };
@@ -1774,9 +1768,9 @@ public final class ControlPanelOverlay {
             boolean focused = t.isFocused();
             boolean highlighted = isCleaning[0] || System.currentTimeMillis() < statusHighlightUntilMs[0];
             if (highlighted) {
-                subTv.setTextColor(focused ? 0xFF059669 : 0xFF34D399);
+                subTv.setTextColor(focused ? 0xFF0B4F2F : 0xFF34D399);
             } else {
-                subTv.setTextColor(focused ? 0xB3111114 : 0xD9FFFFFF);
+                subTv.setTextColor(focused ? 0xB31B1503 : 0xD9FFFFFF);
             }
         };
 
@@ -1831,7 +1825,7 @@ public final class ControlPanelOverlay {
         t.setOnFocusChangeListener((v, has) -> {
             t.setBackground(has ? white : idleBg);
             ring.setFocusedLightBg(has);
-            titleTv.setTextColor(has ? 0xFF111114 : Color.WHITE);
+            titleTv.setTextColor(has ? Look.ON_ACCENT : Color.WHITE);
             applySubColor.run();
             v.animate().scaleX(has ? 1.05f : 1f).scaleY(has ? 1.05f : 1f)
                     .setDuration(180).setInterpolator(MainActivity.LIFT).start();
@@ -2422,8 +2416,8 @@ public final class ControlPanelOverlay {
         GradientDrawable sbg = new GradientDrawable(
                 GradientDrawable.Orientation.TOP_BOTTOM,
                 isBlurryBgMode(svc)
-                        ? new int[]{0xED242028, 0xE61A171E}
-                        : new int[]{0xC81C181E, 0xB816141A});
+                        ? new int[]{Look.PANEL, Look.PANEL}
+                        : new int[]{Look.PANEL, Look.PANEL});
         sbg.setCornerRadius(dp(u, 18));
         sbg.setStroke(Math.max(1, dp(u, 1)), 0x38FFFFFF);
         card.setBackground(sbg);
@@ -2573,10 +2567,10 @@ public final class ControlPanelOverlay {
         row.addView(texts, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
 
         row.setOnFocusChangeListener((v, has) -> {
-            bg.setColor(has ? Color.WHITE : Color.TRANSPARENT);
+            bg.setColor(has ? Look.ACCENT : Color.TRANSPARENT);
             ibg.setColor(has ? 0x12000000 : 0x1FFFFFFF);
-            iconIv.setImageBitmap(Glyphs.get(glyphName, dp(u, 16), has ? 0xFF111114 : 0xEBF4F4F6));
-            t.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            iconIv.setImageBitmap(Glyphs.get(glyphName, dp(u, 16), has ? Look.ON_ACCENT : 0xEBF4F4F6));
+            t.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             s.setTextColor(has ? 0x99000000 : 0x9EF4F4F6);
         });
         row.setOnClickListener(v -> onClick.run());
@@ -2937,8 +2931,8 @@ public final class ControlPanelOverlay {
         rbg.setColor(0x00FFFFFF);
         tv.setBackground(rbg);
         tv.setOnFocusChangeListener((v, has) -> {
-            rbg.setColor(has ? 0xFFF4F4F6 : 0x00FFFFFF);
-            tv.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            rbg.setColor(has ? Look.ACCENT : 0x00FFFFFF);
+            tv.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
         });
         tv.setOnClickListener(v -> onClick.run());
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
@@ -3109,8 +3103,8 @@ public final class ControlPanelOverlay {
         GradientDrawable sbg = new GradientDrawable(
                 GradientDrawable.Orientation.TOP_BOTTOM,
                 isBlurryBgMode(hostCtx)
-                        ? new int[]{0xED242028, 0xE61A171E}
-                        : new int[]{0xC81C181E, 0xB816141A});
+                        ? new int[]{Look.PANEL, Look.PANEL}
+                        : new int[]{Look.PANEL, Look.PANEL});
         sbg.setCornerRadius(dp(u, 18));
         sbg.setStroke(Math.max(1, dp(u, 1)), 0x38FFFFFF);
         card.setBackground(sbg);

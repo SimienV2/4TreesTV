@@ -443,7 +443,7 @@ public final class AppUpdater {
         int padV = Math.round(24 * d);
         card.setPaddingRelative(padH, padV, padH, padV);
         android.graphics.drawable.GradientDrawable cardBg = new android.graphics.drawable.GradientDrawable();
-        cardBg.setColor(0xF2181A22);
+        cardBg.setColor(Look.DIALOG);
         cardBg.setCornerRadius(22f * d);
         cardBg.setStroke(Math.max(1, Math.round(1.2f * d)), 0x38FFFFFF);
         card.setBackground(cardBg);
@@ -543,7 +543,7 @@ public final class AppUpdater {
         int padV = Math.round(22 * d);
         card.setPaddingRelative(padH, padV, padH, padV);
         android.graphics.drawable.GradientDrawable cardBg = new android.graphics.drawable.GradientDrawable();
-        cardBg.setColor(0xF2181A22);
+        cardBg.setColor(Look.DIALOG);
         cardBg.setCornerRadius(22f * d);
         cardBg.setStroke(Math.max(1, Math.round(1.2f * d)), 0x38FFFFFF);
         card.setBackground(cardBg);
@@ -645,8 +645,8 @@ public final class AppUpdater {
             android.graphics.drawable.GradientDrawable bg = new android.graphics.drawable.GradientDrawable();
             bg.setCornerRadius(12f * d);
             if (f) {
-                bg.setColor(0xFFFFFFFF);
-                btn.setTextColor(0xFF11131A);
+                bg.setColor(Look.ACCENT);
+                btn.setTextColor(Look.ON_ACCENT);
             } else if (primary) {
                 bg.setColor(0x38FFFFFF);
                 bg.setStroke(Math.max(1, Math.round(1f * d)), 0x55FFFFFF);
@@ -774,7 +774,7 @@ public final class AppUpdater {
                     if (onUiRefresh != null) MAIN.post(onUiRefresh);
                     MAIN.post(() -> {
                         if (activity != null && !activity.isFinishing()) {
-                            new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                            new AlertDialog.Builder(activity, R.style.TreesDialog)
                                     .setTitle(I18n.resourceString(activity, R.string.text_update_signature_mismatch))
                                     .setMessage(I18n.resourceString(activity,
                                             R.string.message_update_signature_mismatch, version))
@@ -951,7 +951,7 @@ public final class AppUpdater {
         int padV = Math.round(24 * d);
         card.setPaddingRelative(padH, padV, padH, padV);
         android.graphics.drawable.GradientDrawable cardBg = new android.graphics.drawable.GradientDrawable();
-        cardBg.setColor(0xF2181A22);
+        cardBg.setColor(Look.DIALOG);
         cardBg.setCornerRadius(22f * d);
         cardBg.setStroke(Math.max(1, Math.round(1.2f * d)), 0x38FFFFFF);
         card.setBackground(cardBg);

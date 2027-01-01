@@ -494,7 +494,7 @@ final class NotesCalendarWidgets {
             EditText et = new EditText(host);
             et.setText(getNotesTitle(host));
             et.setSingleLine(true);
-            AlertDialog ad = new AlertDialog.Builder(host, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+            AlertDialog ad = new AlertDialog.Builder(host, R.style.TreesDialog)
                     .setTitle(I18n.resourceString(host, R.string.notes_widget_title_dialog))
                     .setView(et)
                     .setPositiveButton(I18n.resourceString(host, R.string.text_save), (dlg, w) -> {
@@ -1242,7 +1242,7 @@ final class NotesCalendarWidgets {
         timeEt.setSingleLine(true);
         box.addView(timeEt);
 
-        AlertDialog ad = new AlertDialog.Builder(c, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        AlertDialog ad = new AlertDialog.Builder(c, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(c, R.string.cal_add_event_dialog_title))
                 .setView(box)
                 .setPositiveButton(I18n.resourceString(c, R.string.text_add), (dlg, w) -> {
@@ -1281,7 +1281,7 @@ final class NotesCalendarWidgets {
         et.setHint("https://calendar.google.com/calendar/ical/.../basic.ics");
         et.setText(getIcalUrl(c));
         et.setSingleLine(true);
-        AlertDialog ad = new AlertDialog.Builder(c, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        AlertDialog ad = new AlertDialog.Builder(c, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(c, R.string.cal_ical_dialog_title))
                 .setMessage(I18n.resourceString(c, R.string.cal_ical_dialog_msg))
                 .setView(et)

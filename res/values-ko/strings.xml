@@ -30,7 +30,7 @@
     <string name="text_app_info_3cd62b" formatted="false">"앱 정보"</string>
     <string name="text_appearance_and_scenes" formatted="false">"외관 및 장면"</string>
     <string name="text_application" formatted="false">"애플리케이션"</string>
-    <string name="text_applications" formatted="false">"애플리케이션"</string>
+    <string name="text_applications" formatted="false">"앱"</string>
     <string name="text_apply" formatted="false">"적용"</string>
     <string name="text_apps_825c0a" formatted="false">"앱"</string>
     <string name="text_apps_ebb18e" formatted="false">"개 앱"</string>
@@ -148,7 +148,7 @@
     <string name="text_minutes" formatted="false">"분"</string>
     <string name="text_move" formatted="false">"이동"</string>
     <string name="text_move_icon" formatted="false">"아이콘 이동"</string>
-    <string name="text_move_to_other_apps" formatted="false">"기타 앱으로 이동"</string>
+    <string name="text_move_to_other_apps" formatted="false">"앱으로 이동"</string>
     <string name="text_news_country_auto" formatted="false">"자동 (UI 언어와 동기화)"</string>
     <string name="text_next_9f81b4" formatted="false">"다음"</string>
     <string name="text_night_scenes_6b95bc" formatted="false">"야간 장면"</string>
@@ -169,8 +169,8 @@
     <string name="text_open_4f0000" formatted="false">"열기"</string>
     <string name="text_open_55abf9" formatted="false">"열기"</string>
     <string name="text_orange" formatted="false">"주황"</string>
-    <string name="text_other_apps_5ccac2" formatted="false">"기타 앱"</string>
-    <string name="text_other_apps_bdcc9c" formatted="false">"기타 앱"</string>
+    <string name="text_other_apps_5ccac2" formatted="false">"앱"</string>
+    <string name="text_other_apps_bdcc9c" formatted="false">"앱"</string>
     <string name="text_packages" formatted="false">"개 패키지"</string>
     <string name="text_pair_now" formatted="false">"지금 페어링"</string>
     <string name="text_pair_repair_adb_connection" formatted="false">"ADB 연결 페어링 / 복구"</string>
@@ -311,7 +311,7 @@
     <string name="adb_status_wifi_paired_on">"ADB WiFi 페어링됨 · 무선 디버깅 켜짐"</string>
     <string name="adb_wifi_autopair_title">"ADB WiFi 자동 페어링"</string>
     <string name="adb_wifi_autopairing">"무선 디버깅과 자동 페어링 중…"</string>
-    <string name="adb_wifi_banner_click_start">"🔍 “자동 페어링 오버레이 시작”을 눌러 개발자 옵션 위에서 바로 페어링하세요"</string>
+    <string name="adb_wifi_banner_click_start">"“자동 페어링 오버레이 시작”을 눌러 개발자 옵션 위에서 바로 페어링하세요"</string>
     <string name="adb_wifi_banner_handsfree_ready">"✓ 핸즈프리 자동 페어링 준비됨 (화면의 포트와 6자리 코드 자동 인식)"</string>
     <string name="adb_wifi_banner_overlay_ready">"✓ 항상 위 오버레이 준비됨 (포트 자동 감지 + 화면 키패드 표시)"</string>
     <string name="adb_wifi_btn_display_over_apps">"다른 앱 위에 표시"</string>
@@ -337,7 +337,7 @@
     <string name="adb_wifi_instructions">"ADB WiFi 자동 페어링 방법 (Chromecast Google TV Android 14 / Android 11+):\n1. 개발자 옵션을 활성화합니다 (설정 → 시스템 → 정보 → OS 빌드를 7번 클릭).\n2. 아래의 “자동 페어링 오버레이 시작 →”을 클릭합니다 (개발자 옵션 위에 플로팅 도우미가 표시됩니다).\n3. 무선 디버깅 켜기 → “페어링 코드로 기기 페어링”을 엽니다.\n4. 그 화면에 머물러 주세요! 4TreesTV가 페어링 포트를 자동 감지하고 화면의 6자리 코드를 읽어 자동으로 페어링합니다."</string>
     <string name="adb_wifi_invalid_pair_port">"올바르지 않은 페어링 포트 번호입니다."</string>
     <string name="adb_wifi_keypad_prompt">"오른쪽에 표시된 6자리 코드를 입력하세요 (뒤로 버튼으로 키패드 숨기기):"</string>
-    <string name="adb_wifi_listening">"🔍 무선 디버깅 페어링 서비스를 검색하는 중…"</string>
+    <string name="adb_wifi_listening">"무선 디버깅 페어링 서비스를 검색하는 중…"</string>
     <string name="adb_wifi_overlay_failed">"오버레이를 표시할 수 없습니다. 접근성 또는 “다른 앱 위에 표시” 권한을 활성화하세요."</string>
     <string name="adb_wifi_overlay_instr_a11y">"무선 디버깅 → “페어링 코드로 기기 페어링”을 여세요. 포트와 코드가 자동으로 읽힙니다."</string>
     <string name="adb_wifi_overlay_instr_keypad">"무선 디버깅 → “페어링 코드로 기기 페어링”을 여세요. 포트가 자동 입력되고 키패드가 표시됩니다."</string>
@@ -355,7 +355,7 @@
     <string name="adb_wifi_port_code_detail">"포트: %1$d  ·  코드: %2$s"</string>
     <string name="adb_wifi_ready_all_granted">"✓ ADB WiFi 준비 완료! 모든 권한이 부여되었습니다."</string>
     <string name="adb_wifi_requires_android_11">"ADB WiFi는 Android 11 이상이 필요합니다."</string>
-    <string name="adb_wifi_requires_android_11_detail">"⚠️ ADB WiFi에는 Android 11+가 필요합니다 (현재 기기: Android %1$s)."</string>
+    <string name="adb_wifi_requires_android_11_detail">"ADB WiFi에는 Android 11+가 필요합니다 (현재 기기: Android %1$s)."</string>
     <string name="adb_wifi_returning_settings">"설정으로 돌아가는 중…"</string>
     <string name="adb_wifi_returning_setup">"초기 설정으로 돌아가는 중…"</string>
     <string name="adb_wifi_toast_paired_granted">"ADB WiFi 페어링 및 모든 권한 부여가 완료되었습니다!"</string>
@@ -479,7 +479,7 @@
     <string name="cyt_core_package_warning_hebrew_fallback">"%1$s (%2$s)은(는) 핵심 시스템 패키지입니다.\n\n사용 중지하면 시스템 설정이나 TV 외부입력이 작동하지 않거나 시스템이 불안정해질 수 있습니다. 그래도 사용 중지하시겠습니까?"</string>
     <string name="cyt_critical_service_warning">"%1$s (%2$s)은(는) TV 리모컨 및 Bluetooth 연결에 필요한 필수 시스템 서비스입니다.\n\n어떠한 경우에도 사용 중지할 수 없습니다."</string>
     <string name="cyt_critical_service_warning_hebrew_fallback">"%1$s (%2$s)은(는) TV 리모컨 및 Bluetooth 연결에 필요한 필수 시스템 서비스입니다.\n\n어떠한 경우에도 사용 중지할 수 없습니다."</string>
-    <string name="cyt_disable_selected_packages">"✅ 선택한 패키지 사용 중지 (%1$s)"</string>
+    <string name="cyt_disable_selected_packages">"선택한 패키지 사용 중지 (%1$s)"</string>
     <string name="cyt_disabled_apps">"사용 중지된 앱 (%1$s — 앱을 탭하여 다시 사용)"</string>
     <string name="cyt_disabled_for_model">"%2$s의 패키지 %1$s개를 사용 중지했습니다.\n\n• 원탭 복원을 위해 사용 중지된 앱 목록(%3$s개 앱)을 저장했습니다.\n• 패키지 상태를 디스크에 기록했습니다(sync)."</string>
     <string name="cyt_disabled_for_model_empty">"패키지 %1$s개를 사용 중지했습니다.\n\n• 원탭 복원을 위해 사용 중지된 앱 목록(%3$s개 앱)을 저장했습니다.\n• 패키지 상태를 디스크에 기록했습니다(sync)."</string>
@@ -552,11 +552,11 @@
     <string name="message_all_1_s_tv_models">"전체 %1$s개 TV 모델"</string>
     <string name="message_app_back_home">"%1$s이(가) 홈 화면으로 복귀했습니다"</string>
     <string name="message_app_hidden">"%1$s 숨김 처리됨 (설정 &gt; 앱 &gt; 숨겨진 앱)"</string>
-    <string name="message_app_moved_to_other_apps">"%1$s이(가) 기타 앱으로 이동됨"</string>
+    <string name="message_app_moved_to_other_apps">"%1$s이(가) 앱으로 이동됨"</string>
     <string name="message_app_not_installed">"%1$s은(는) 이 TV에 설치되어 있지 않습니다"</string>
     <string name="message_app_restored_home">"%1$s을(를) 홈 화면으로 복원했습니다."</string>
     <string name="message_board_device_1_s">"보드/기기: %1$s"</string>
-    <string name="message_browse_search_all_1_s_tv_models">"📋 전체 %1$s개 TV 모델 찾아보기 / 검색"</string>
+    <string name="message_browse_search_all_1_s_tv_models">"전체 %1$s개 TV 모델 찾아보기 / 검색"</string>
     <string name="message_cannot_open_app">"%1$s을(를) 열 수 없습니다"</string>
     <string name="message_cannot_switch_input">"%1$s(으)로 전환할 수 없습니다"</string>
     <string name="message_choose_closest_tv_model_1_s">"가장 가까운 TV 모델 선택 — %1$s"</string>
@@ -589,8 +589,8 @@
     <string name="message_refreshing">"새로고침 중"</string>
     <string name="message_removed">"%1$s 제거됨"</string>
     <string name="message_scanning_installed_system_packages_over_adb_and">"ADB를 통해 설치된 시스템 패키지를 스캔하고 %1$s개 TV 모델과 비교 중…"</string>
-    <string name="message_security_warning_keep_alive_monitors_and_restore">"⚠️ 보안 경고:\n\n연결 유지(Keep Alive)는 TV가 백그라운드에서 권한을 끄면 이를 모니터링하고 복원합니다.\n\nWRITE_SECURE_SETTINGS가 없으면 연결 유지 기능을 위해 홈 네트워크에서 네트워크 디버깅(포트 5555의 ADB)을 계속 켜 두어야 합니다. 더 안전한 사용을 위해 먼저 보안 모드에서 ADB 페어링/복구를 실행하여 WRITE_SECURE_SETTINGS 권한을 부여하고 포트 5555를 닫으세요.\n\n그래도 연결 유지를 사용하시겠습니까?"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"⚠️ 선택한 TV 파일 누락 (%1$s) — CleanYourTV 다시 다운로드"</string>
+    <string name="message_security_warning_keep_alive_monitors_and_restore">"보안 경고:\n\n연결 유지(Keep Alive)는 TV가 백그라운드에서 권한을 끄면 이를 모니터링하고 복원합니다.\n\nWRITE_SECURE_SETTINGS가 없으면 연결 유지 기능을 위해 홈 네트워크에서 네트워크 디버깅(포트 5555의 ADB)을 계속 켜 두어야 합니다. 더 안전한 사용을 위해 먼저 보안 모드에서 ADB 페어링/복구를 실행하여 WRITE_SECURE_SETTINGS 권한을 부여하고 포트 5555를 닫으세요.\n\n그래도 연결 유지를 사용하시겠습니까?"</string>
+    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"선택한 TV 파일 누락 (%1$s) — CleanYourTV 다시 다운로드"</string>
     <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"선택한 TV 모델:\n%1$s\n\n저장 공간을 확보하기 위해 불필요한 다른 CleanYourTV 모델 파일을 삭제하시겠습니까?"</string>
     <string name="message_sleep_off_in_minutes">"%1$s분 후 꺼짐"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over">"로컬 ADB를 통해 \'settings put global adb_enabled 0\'을 실행하고 홈 네트워크에서 포트 5555가 닫혔는지 확인합니다.\n\nWRITE_SECURE_SETTINGS가 이미 부여되어 있다면 4TreesTV는 ADB 없이도 프로세스 내에서 접근성을 계속 복구합니다.\n\n팁: 보안을 최대화하려면 개발자 옵션에서 \'USB 디버깅 권한 승인 취소\'를 선택할 수도 있습니다."</string>
@@ -919,7 +919,7 @@
     <string name="text_bluetooth">"블루투스"</string>
     <string name="text_bm_inputs_overlay">"TV 입력 패널 (오버레이)"</string>
     <string name="text_bookmark_favorite">"북마크 / 즐겨찾기"</string>
-    <string name="text_browse_all_341_tv_models">"📋 전체 341개 TV 모델 찾아보기"</string>
+    <string name="text_browse_all_341_tv_models">"전체 341개 TV 모델 찾아보기"</string>
     <string name="text_built_in_actions">"기본 제공 동작"</string>
     <string name="text_button_mapper_accessibility_service">"버튼 매퍼 접근성 서비스"</string>
     <string name="text_button_mapper_control_panel_accessibilit">"버튼 매퍼 및 제어판 (접근성)"</string>
@@ -964,7 +964,7 @@
     <string name="text_cleaning_up_files">"파일 정리 중…"</string>
     <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de">"CleanYourTV(베타)는 PC 없이 로컬 ADB를 통해 TV에서 직접 CleanYourTV 디블로트 프로필을 실행합니다. TV 모델을 선택하거나 설치된 시스템 앱 패키지로 스캔하여 기본 런처나 블로트웨어를 비활성화하고, 원할 때 언제든 한 번의 탭으로 복원할 수 있습니다."</string>
     <string name="text_cleanyourtv_downloaded_to_download_folde">"CleanYourTV가 Download 폴더에 다운로드되었습니다."</string>
-    <string name="text_cleanyourtv_files_missing">"⚠️ CleanYourTV 파일 누락"</string>
+    <string name="text_cleanyourtv_files_missing">"CleanYourTV 파일 누락"</string>
     <string name="text_clear_all_remapped_buttons">"다시 매핑된 모든 버튼 초기화"</string>
     <string name="text_clear_continue_watching_history">"이어보기 기록 지우기"</string>
     <string name="text_clear_filter">"필터 지우기"</string>
@@ -985,8 +985,8 @@
     <string name="text_control_center">"제어 센터"</string>
     <string name="text_control_panel_actions_and_items_reset_to">"제어판 동작 및 항목이 기본값으로 재설정되었습니다."</string>
     <string name="text_control_panel_items_show_hide">"제어판 항목 (표시 / 숨기기)"</string>
-    <string name="text_core_system_package">"⚠️ 핵심 시스템 패키지"</string>
-    <string name="text_core_system_package_disabling_may_affect">"⚠️ 핵심 시스템 패키지 — 사용 안 함으로 설정하면 시스템 안정성에 영향을 줄 수 있습니다"</string>
+    <string name="text_core_system_package">"핵심 시스템 패키지"</string>
+    <string name="text_core_system_package_disabling_may_affect">"핵심 시스템 패키지 — 사용 안 함으로 설정하면 시스템 안정성에 영향을 줄 수 있습니다"</string>
     <string name="text_could_not_check_for_updates">"업데이트를 확인할 수 없습니다."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw">"ADB에 연결할 수 없습니다 — USB/네트워크 디버깅을 켜거나 3단계 / 4단계를 사용하세요."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75">"포트 5555의 로컬 ADB에 연결할 수 없습니다.\\n\\n개발자 옵션에서 USB 디버깅 / 네트워크 디버깅이 켜져 있는지 확인한 후 다시 시도하거나 수동 설정을 선택하세요."</string>
@@ -1003,9 +1003,9 @@
     <string name="text_cp_bg_mode">"제어판 배경"</string>
     <string name="text_cp_bg_transparent">"투명"</string>
     <string name="text_create_your_profile">"프로필 만들기"</string>
-    <string name="text_critical_system_service">"🛑 중요 시스템 서비스"</string>
+    <string name="text_critical_system_service">"중요 시스템 서비스"</string>
     <string name="text_critical_system_service_protected">" [중요 시스템 서비스 — 보호됨]"</string>
-    <string name="text_critical_system_service_protected_cannot">"🛑 중요 시스템 서비스 — 보호됨 (사용 안 함 설정 불가)"</string>
+    <string name="text_critical_system_service_protected_cannot">"중요 시스템 서비스 — 보호됨 (사용 안 함 설정 불가)"</string>
     <string name="text_currently_synced_to_d6cd7b">"현재 동기화 대상: "</string>
     <string name="text_custom_folder_shuffle">"사용자 지정 및 폴더 무작위 재생"</string>
     <string name="text_custom_image">"사용자 지정 이미지"</string>
@@ -1039,7 +1039,7 @@
     <string name="text_depth_effect_foreground_png">"심도 효과 전경 (PNG) #"</string>
     <string name="text_depth_effect_foreground_removed">"심도 효과 전경이 제거되었습니다."</string>
     <string name="text_depth_effect_foreground_updated">"심도 효과 전경이 업데이트되었습니다."</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o">"⚠️ 감지됨: 현재 Wi-Fi 네트워크가 setupwraith 소유로 설정되어 있습니다(cname=com.google.android.tungsten.setupwraith).\\n\\n"</string>
+    <string name="text_detected_your_current_wi_fi_network_is_o">"감지됨: 현재 Wi-Fi 네트워크가 setupwraith 소유로 설정되어 있습니다(cname=com.google.android.tungsten.setupwraith).\\n\\n"</string>
     <string name="text_developer_options">"개발자 옵션…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a">"잘 알아듣지 못했습니다 — 마이크 버튼을 눌러 다시 시도하세요"</string>
     <string name="text_disable_all">"모두 사용 안 함 ›"</string>
@@ -1111,7 +1111,7 @@
     <string name="text_filter_b3bfd1">"필터"</string>
     <string name="text_filter_bf262c">"필터 ›"</string>
     <string name="text_filter_favorites">"필터: ★ 즐겨찾기"</string>
-    <string name="text_filter_system_apps_b26cf2">"🔍 시스템 앱 필터링…"</string>
+    <string name="text_filter_system_apps_b26cf2">"시스템 앱 필터링…"</string>
     <string name="text_filter_system_apps_f2c530">"시스템 앱 필터"</string>
     <string name="text_filter_tv_models">"TV 모델 필터"</string>
     <string name="text_fix_home_button_launch_tvos_launcher">"홈 버튼 수정 (4TreesTV 실행)"</string>
@@ -1210,7 +1210,7 @@
     <string name="text_manage_system_apps_in_tv_settings">"TV 설정에서 시스템 앱 관리…"</string>
     <string name="text_manual_debloat_all_system_apps_22aced">"수동 디블로트 (모든 시스템 앱)"</string>
     <string name="text_manual_debloat_all_system_apps_99b35c">"수동 디블로트 (모든 시스템 앱)…"</string>
-    <string name="text_manual_debloat_warning">"⚠️ 수동 디블로트 경고"</string>
+    <string name="text_manual_debloat_warning">"수동 디블로트 경고"</string>
     <string name="text_map_any_button_on_your_remote_with_singl">"리모컨의 모든 버튼에 한 번 누르기(1x), 두 번 누르기(2x), 세 번 누르기(3x) 동작을 매핑하세요 — 제어판, 최근 앱 전환기 또는 원하는 앱을 열 수 있습니다."</string>
     <string name="text_matching_models_for">"일치하는 모델: "</string>
     <string name="text_matching_places">"일치하는 장소"</string>
@@ -1305,7 +1305,7 @@
     <string name="text_open_system_file_picker">"시스템 파일 선택기 열기…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"시스템 선택기 열기 (TV 지원 시) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"TV 대기 모드 / 화면 보호기 열기 (또는 기본 대체 화면)"</string>
-    <string name="text_open_wi_fi_settings">"📶 Wi-Fi 설정 열기…"</string>
+    <string name="text_open_wi_fi_settings">"Wi-Fi 설정 열기…"</string>
     <string name="text_optional">" [선택 사항]"</string>
     <string name="text_options">"옵션"</string>
     <string name="text_or_open">"또는 열기: "</string>
@@ -1360,7 +1360,7 @@
     <string name="text_pulling_full_package_list_from_adb_and_c">"ADB에서 전체 패키지 목록을 가져와 341개 TV 모델의 시스템/OEM 패키지 이름을 비교하는 중…"</string>
     <string name="text_quick_brand_filters">"빠른 브랜드 필터"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s 사용 중 / %s"</string>
-    <string name="text_re_added_wi_fi_continue">"✅ Wi-Fi 다시 추가됨 (계속)"</string>
+    <string name="text_re_added_wi_fi_continue">"Wi-Fi 다시 추가됨 (계속)"</string>
     <string name="text_re_enable_all_packages_disabled_by_clean">"ADB를 통해 CleanYourTV로 비활성화된 모든 패키지 다시 활성화"</string>
     <string name="text_re_enable_all_stock_launchers">"모든 기본 런처 다시 활성화"</string>
     <string name="text_recent_apps_manager_cannot_clear_apps_wh">"보안 ADB 모드가 활성화된 상태에서는 최근 앱 관리자가 앱을 정리할 수 없습니다.\\n\\n최근 앱 기능을 사용하려면 설정 › 고급 › ADB 작동 모드에서 영구 ADB 모드를 활성화하세요."</string>
@@ -1428,16 +1428,16 @@
     <string name="text_say_a_movie_show_or_app">"영화, TV 프로그램 또는 앱을 말하세요"</string>
     <string name="text_scan_apps_adb">"앱 스캔 (ADB)"</string>
     <string name="text_scan_installed_apps">"설치된 앱 스캔"</string>
-    <string name="text_scan_installed_system_apps_to_find_match">"🔍 설치된 시스템 앱을 스캔하여 일치하는 모델 찾기"</string>
-    <string name="text_scan_installed_system_apps_via_adb">"🔍 ADB로 설치된 시스템 앱 스캔"</string>
+    <string name="text_scan_installed_system_apps_to_find_match">"설치된 시스템 앱을 스캔하여 일치하는 모델 찾기"</string>
+    <string name="text_scan_installed_system_apps_via_adb">"ADB로 설치된 시스템 앱 스캔"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a">"코드를 스캔하거나 같은 Wi-Fi에 연결된 휴대폰 또는 컴퓨터에서 이 주소를 여세요."</string>
     <string name="text_scan_with_your_phone_and_approve">"휴대폰으로 스캔하고 승인하세요."</string>
     <string name="text_scanning_tv_system_apps">"TV 시스템 앱 스캔 중…"</string>
     <string name="text_screen_off">"화면 끄기"</string>
     <string name="text_screen_saver">"화면 보호기"</string>
     <string name="text_search_button">"검색 버튼"</string>
-    <string name="text_search_def46e">"🔍 검색…"</string>
-    <string name="text_search_filter_by_brand_or_model">"🔍 브랜드 또는 모델명으로 검색 / 필터링…"</string>
+    <string name="text_search_def46e">"검색…"</string>
+    <string name="text_search_filter_by_brand_or_model">"브랜드 또는 모델명으로 검색 / 필터링…"</string>
     <string name="text_search_tv_model_or_brand">"TV 모델 또는 브랜드 검색"</string>
     <string name="text_searching">"검색 중…"</string>
     <string name="text_seconds_344f8a">"초"</string>
@@ -1495,7 +1495,7 @@
     <string name="text_single_multi_wallpapers">"단일 / 다중 배경화면"</string>
     <string name="text_skip_now">"지금 건너뛰기 ›"</string>
     <string name="text_skip_restore_continue">"복원 건너뛰고 계속하기"</string>
-    <string name="text_skip_setupwraith">"🛡️ setupwraith 건너뛰기"</string>
+    <string name="text_skip_setupwraith">"setupwraith 건너뛰기"</string>
     <string name="text_skip_this_step">"이 단계 건너뛰기"</string>
     <string name="text_skip_to_the_next_reddit_wallpaper">"다음 Reddit 배경화면으로 건너뛰기"</string>
     <string name="text_skipping_this_slide">"이 슬라이드 건너뛰기"</string>
@@ -1607,7 +1607,7 @@
     <string name="text_who_s_watching">"누가 시청하고 있나요?"</string>
     <string name="text_wi_fi">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location">"Wi-Fi 이름 (위치)"</string>
-    <string name="text_wi_fi_settings">"📶 Wi-Fi 설정…"</string>
+    <string name="text_wi_fi_settings">"Wi-Fi 설정…"</string>
     <string name="text_widget_settings">"위젯 설정"</string>
     <string name="text_wind">"바람 "</string>
     <string name="text_yellow_button">"노란색 버튼"</string>
@@ -1618,7 +1618,7 @@
     <string name="text_your_name">"이름"</string>
     <string name="text_your_name_and_an_avatar_each_profile_kee">"이름과 아바타를 설정하세요. 각 프로필은 별도의 앱, 배경화면 및 홈 화면을 유지합니다. 최대 3명까지 만들 수 있습니다."</string>
     <string name="text_your_selected_tv_model_s_files_in_the_do">"Download 폴더에 있는 선택한 TV 모델의 파일이 삭제되었습니다.\\n\\n계속하려면 CleanYourTV를 다시 다운로드하시겠습니까?"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by">"⚠️ 현재 Wi-Fi 네트워크를 setupwraith가 소유하고 있습니다. setupwraith를 비활성화하기 전에 Wi-Fi 설정을 열어 Wi-Fi 네트워크를 지운 후 다시 연결하면 Wi-Fi가 계속 저장됩니다."</string>
+    <string name="text_your_wi_fi_network_is_currently_owned_by">"현재 Wi-Fi 네트워크를 setupwraith가 소유하고 있습니다. setupwraith를 비활성화하기 전에 Wi-Fi 설정을 열어 Wi-Fi 네트워크를 지운 후 다시 연결하면 Wi-Fi가 계속 저장됩니다."</string>
     <string name="text_youtube_music_optional">"YouTube Music (선택 사항)"</string>
     <string name="uninstall_restore_permissions_explanation">"4TreesTV를 제거하기 전에:\\n\\n1. TV의 기본 홈 화면이 정상 작동하도록 정리된 앱과 비활성화된 시스템 런처를 다시 불러오거나 재활성화합니다.\\n2. Android가 깔끔하게 제거할 수 있도록 4TreesTV의 모든 특수 권한(접근성, 연결 유지, 기본 홈 역할)을 자동으로 해제합니다.\\n3. 4TreesTV의 Android 앱 제거 화면을 엽니다.\\n\\n어떻게 진행하시겠습니까?"</string>
     <string name="unit_hour_one">"시간"</string>

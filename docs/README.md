@@ -34,4 +34,4 @@ Interface Guidelines, then tuned to run at 60 fps on a low-end Mali-450 GPU.
 | Profiles | Up to 3, unique emoji avatars; separate layout, background and history; picker on wake |
 | Control Center | Sleep, Wi-Fi, Do Not Disturb, audio, sleep timer, Bluetooth, accessibility, settings, search |
 | Presentation | Browser upload of images/videos/webpages, looping full-screen playback, start on boot |
-| Settings | A page per section, opened from the gear in Control Center; first-time setup pages |
+| Settings | A page per section, opened from Home Settings in the Apps folder, or the gear in Control Center; first-time setup pages |

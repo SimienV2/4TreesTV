@@ -365,10 +365,8 @@ public final class AllAppsOverlay {
         });
 
         MainActivity.LiquidGlass cardBg = blurryMode
-                ? new MainActivity.LiquidGlass(cardRad, 0x26FFFFFF, glassBackdrop, screenW, screenH, u)
-                        .adaptive().darker(0x52)
-                : new MainActivity.LiquidGlass(cardRad, 0x16FFFFFF, () -> null, screenW, screenH, u)
-                        .adaptive().darker(0x3E);
+                ? new MainActivity.LiquidGlass(cardRad, Look.PANEL, glassBackdrop, screenW, screenH, u)
+                : new MainActivity.LiquidGlass(cardRad, Look.PANEL, () -> null, screenW, screenH, u);
         cardBg.lens = dp(u, 7);
         cardBg.rimStrength = 1.0f;
         card.setBackground(cardBg);

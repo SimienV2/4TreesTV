@@ -25,7 +25,7 @@
     <string name="message_sleep_off_in_minutes">"כיבוי בעוד %1$s דק׳"</string>
     <string name="message_cannot_open_app">"לא ניתן לפתוח את %1$s"</string>
     <string name="message_cannot_switch_input">"לא ניתן לעבור אל %1$s"</string>
-    <string name="message_app_moved_to_other_apps">"%1$s הועברה לאפליקציות נוספות"</string>
+    <string name="message_app_moved_to_other_apps">"%1$s הועברה לאפליקציות"</string>
     <string name="message_app_hidden">"%1$s הוסתרה (הגדרות &gt; אפליקציות &gt; אפליקציות מוסתרות)"</string>
     <string name="message_app_back_home">"%1$s חזרה למסך הבית"</string>
     <string name="message_app_restored_home">"%1$s הוחזרה למסך הבית."</string>
@@ -133,7 +133,7 @@
     <string name="text_appearance" formatted="false">"מראה"</string>
     <string name="text_appearance_and_scenes" formatted="false">"מראה וסצנות"</string>
     <string name="text_application" formatted="false">"אפליקציה"</string>
-    <string name="text_applications" formatted="false">"יישומים"</string>
+    <string name="text_applications" formatted="false">"אפליקציות"</string>
     <string name="text_apply" formatted="false">"החלה"</string>
     <string name="text_apps_825c0a" formatted="false">"אפליקציות"</string>
     <string name="text_apps_ebb18e" formatted="false">"אפליקציות"</string>
@@ -171,7 +171,7 @@
     <string name="text_blue_button" formatted="false">"לחצן כחול"</string>
     <string name="text_bm_inputs_overlay" formatted="false">"לוח מקורות הקלט (שכבת-על)"</string>
     <string name="text_bookmark_favorite" formatted="false">"סימנייה / מועדפים"</string>
-    <string name="text_browse_all_341_tv_models" formatted="false">"📋 עיון בכל 341 דגמי הטלוויזיה"</string>
+    <string name="text_browse_all_341_tv_models" formatted="false">"עיון בכל 341 דגמי הטלוויזיה"</string>
     <string name="text_built_in_actions" formatted="false">"פעולות מובנות"</string>
     <string name="text_button_mapper_7fa6e3" formatted="false">"מיפוי לחצנים"</string>
     <string name="text_button_mapper_accessibility_service" formatted="false">"שירות הנגישות של מיפוי הלחצנים"</string>
@@ -270,8 +270,8 @@
     <string name="text_control_panel_actions_and_items_reset_to" formatted="false">"הפעולות והפריטים של לוח הבקרה אופסו לברירת המחדל."</string>
     <string name="text_control_panel_items_show_hide" formatted="false">"פריטי לוח הבקרה (הצגה / הסתרה)"</string>
     <string name="text_control_panel_overlay" formatted="false">"לוח הבקרה (שכבת-על)"</string>
-    <string name="text_core_system_package" formatted="false">"⚠️ חבילת ליבה של המערכת"</string>
-    <string name="text_core_system_package_disabling_may_affect" formatted="false">"⚠️ חבילת ליבה של המערכת — השבתה עלולה לפגוע ביציבות המערכת"</string>
+    <string name="text_core_system_package" formatted="false">"חבילת ליבה של המערכת"</string>
+    <string name="text_core_system_package_disabling_may_affect" formatted="false">"חבילת ליבה של המערכת — השבתה עלולה לפגוע ביציבות המערכת"</string>
     <string name="text_could_not_check_for_updates" formatted="false">"לא ניתן היה לבדוק אם יש עדכונים."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw" formatted="false">"לא ניתן להתחבר ל-ADB — יש להפעיל ניפוי באגים ב-USB / ברשת, או להשתמש בשלב 3 / שלב 4."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75" formatted="false">"לא ניתן להתחבר ל-ADB המקומי בפורט 5555.\n\nיש לוודא שניפוי באגים ב-USB / ניפוי באגים ברשת מופעל באפשרויות למפתחים ולנסות שוב — או לבחור בהגדרה ידנית."</string>
@@ -288,8 +288,8 @@
     <string name="text_cp_bg_mode" formatted="false">"הרקע של לוח הבקרה"</string>
     <string name="text_cp_bg_transparent" formatted="false">"שקוף"</string>
     <string name="text_create_your_profile" formatted="false">"יצירת פרופיל"</string>
-    <string name="text_critical_system_service" formatted="false">"🛑 שירות מערכת קריטי"</string>
-    <string name="text_critical_system_service_protected_cannot" formatted="false">"🛑 שירות מערכת קריטי — מוגן (לא ניתן להשבית)"</string>
+    <string name="text_critical_system_service" formatted="false">"שירות מערכת קריטי"</string>
+    <string name="text_critical_system_service_protected_cannot" formatted="false">"שירות מערכת קריטי — מוגן (לא ניתן להשבית)"</string>
     <string name="text_critical_system_service_protected" formatted="false">" [שירות מערכת קריטי — מוגן]"</string>
     <string name="text_current_place" formatted="false">"המיקום הנוכחי"</string>
     <string name="text_current_version" formatted="false">"הגרסה הנוכחית"</string>
@@ -332,7 +332,7 @@
     <string name="text_default_wallpaper_clock_alignment" formatted="false">"יישור השעון בתמונת הרקע המובנית"</string>
     <string name="text_delete" formatted="false">"מחיקה"</string>
     <string name="text_detected_automatically" formatted="false">"זוהה אוטומטית"</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"⚠️ זוהה: רשת ה-Wi-Fi הנוכחית שלך שייכת ל-setupwraith (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
+    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"זוהה: רשת ה-Wi-Fi הנוכחית שלך שייכת ל-setupwraith (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
     <string name="text_developer" formatted="false">"מפתח"</string>
     <string name="text_developer_options" formatted="false">"אפשרויות למפתחים…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a" formatted="false">"הדיבור לא זוהה — יש ללחוץ על המיקרופון כדי לנסות שוב"</string>
@@ -407,7 +407,7 @@
     <string name="text_fetching_next_reddit_wallpaper" formatted="false">"הורדת תמונת הרקע הבאה מ-Reddit…"</string>
     <string name="text_filter_b3bfd1" formatted="false">"סינון"</string>
     <string name="text_filter_bf262c" formatted="false">"סינון ‹"</string>
-    <string name="text_filter_system_apps_b26cf2" formatted="false">"🔍 סינון אפליקציות מערכת…"</string>
+    <string name="text_filter_system_apps_b26cf2" formatted="false">"סינון אפליקציות מערכת…"</string>
     <string name="text_filter_system_apps_f2c530" formatted="false">"סינון אפליקציות מערכת"</string>
     <string name="text_filter_tv_models" formatted="false">"סינון דגמי טלוויזיה"</string>
     <string name="text_finish_setting_up" formatted="false">"השלמת ההגדרה"</string>
@@ -526,7 +526,7 @@
     <string name="text_manage_system_apps_in_tv_settings" formatted="false">"ניהול אפליקציות מערכת בהגדרות הטלוויזיה…"</string>
     <string name="text_manual_debloat_all_system_apps_22aced" formatted="false">"הסרה ידנית של אפליקציות מיותרות (כל אפליקציות המערכת)"</string>
     <string name="text_manual_debloat_all_system_apps_99b35c" formatted="false">"הסרה ידנית של אפליקציות מיותרות (כל אפליקציות המערכת)…"</string>
-    <string name="text_manual_debloat_warning" formatted="false">"⚠️ אזהרה: הסרה ידנית של אפליקציות מיותרות"</string>
+    <string name="text_manual_debloat_warning" formatted="false">"אזהרה: הסרה ידנית של אפליקציות מיותרות"</string>
     <string name="text_manual_setup" formatted="false">"הגדרה ידנית"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"מיפוי כל לחצן בשלט לפעולות של לחיצה אחת (1x), לחיצה כפולה (2x) ולחיצה משולשת (3x) — פתיחת לוח הבקרה, מעבר בין אפליקציות אחרונות או כל אפליקציה אחרת."</string>
     <string name="text_matching_models_for" formatted="false">"דגמים תואמים עבור "</string>
@@ -550,7 +550,7 @@
     <string name="text_models_by_system_app_similarity" formatted="false">"דגמים לפי דמיון באפליקציות המערכת"</string>
     <string name="text_move" formatted="false">"הזזה"</string>
     <string name="text_move_icon" formatted="false">"הזזת הסמל"</string>
-    <string name="text_move_to_other_apps" formatted="false">"העברה לאפליקציות נוספות"</string>
+    <string name="text_move_to_other_apps" formatted="false">"העברה לאפליקציות"</string>
     <string name="text_movie" formatted="false">"סרט"</string>
     <string name="text_movies_tv" formatted="false">"סרטים וטלוויזיה"</string>
     <string name="text_mute_unmute_164" formatted="false">"השתקה / ביטול השתקה (164)"</string>
@@ -639,13 +639,13 @@
     <string name="text_open_system_file_picker" formatted="false">"פתיחת בוחר הקבצים של המערכת…"</string>
     <string name="text_open_system_selector_if_supported_by_tv" formatted="false">"פתיחת הבורר של המערכת (אם הטלוויזיה תומכת) ‹"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil" formatted="false">"פתיחת מצב האווירה / שומר המסך של הטלוויזיה (או החלופה המובנית)"</string>
-    <string name="text_open_wi_fi_settings" formatted="false">"📶 פתיחת הגדרות ה-Wi-Fi…"</string>
+    <string name="text_open_wi_fi_settings" formatted="false">"פתיחת הגדרות ה-Wi-Fi…"</string>
     <string name="text_optional" formatted="false">" [אופציונלי]"</string>
     <string name="text_options" formatted="false">"אפשרויות"</string>
     <string name="text_or_open" formatted="false">"או לפתוח את "</string>
     <string name="text_orange" formatted="false">"כתום"</string>
-    <string name="text_other_apps_5ccac2" formatted="false">"אפליקציות נוספות"</string>
-    <string name="text_other_apps_bdcc9c" formatted="false">"אפליקציות נוספות"</string>
+    <string name="text_other_apps_5ccac2" formatted="false">"אפליקציות"</string>
+    <string name="text_other_apps_bdcc9c" formatted="false">"אפליקציות"</string>
     <string name="text_packages" formatted="false">"חבילות"</string>
     <string name="text_page_navigation" formatted="false">"ניווט בין דפים"</string>
     <string name="text_pair_now" formatted="false">"צימוד עכשיו"</string>
@@ -701,7 +701,7 @@
     <string name="text_quick_brand_filters" formatted="false">"סינון מהיר לפי יצרן"</string>
     <string name="text_quick_settings" formatted="false">"הגדרות מהירות"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM: %s בשימוש מתוך %s"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"✅ רשת ה-Wi-Fi נוספה מחדש (המשך)"</string>
+    <string name="text_re_added_wi_fi_continue" formatted="false">"רשת ה-Wi-Fi נוספה מחדש (המשך)"</string>
     <string name="text_re_enable_all_packages_disabled_by_clean" formatted="false">"הפעלה מחדש דרך ADB של כל החבילות שהושבתו על ידי CleanYourTV"</string>
     <string name="text_re_enable_all_stock_launchers" formatted="false">"הפעלה מחדש של כל מסכי הבית המקוריים"</string>
     <string name="text_recent_apps" formatted="false">"אפליקציות אחרונות"</string>
@@ -784,8 +784,8 @@
     <string name="text_say_a_movie_show_or_app" formatted="false">"אפשר לומר שם של סרט, סדרה או אפליקציה"</string>
     <string name="text_scan_apps_adb" formatted="false">"סריקת אפליקציות (ADB)"</string>
     <string name="text_scan_installed_apps" formatted="false">"סריקת האפליקציות המותקנות"</string>
-    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"🔍 סריקת אפליקציות המערכת המותקנות לאיתור דגם תואם"</string>
-    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"🔍 סריקת אפליקציות המערכת המותקנות דרך ADB"</string>
+    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"סריקת אפליקציות המערכת המותקנות לאיתור דגם תואם"</string>
+    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"סריקת אפליקציות המערכת המותקנות דרך ADB"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a" formatted="false">"יש לסרוק את הקוד או לפתוח את הכתובת הזו בטלפון או במחשב שמחוברים לאותה רשת Wi-Fi."</string>
     <string name="text_scan_with_your_phone_and_approve" formatted="false">"יש לסרוק בטלפון ולאשר."</string>
     <string name="text_scanning_tv_system_apps" formatted="false">"מתבצעת סריקה של אפליקציות המערכת בטלוויזיה…"</string>
@@ -796,8 +796,8 @@
     <string name="text_search_946f53" formatted="false">"חיפוש"</string>
     <string name="text_search_button" formatted="false">"לחצן חיפוש"</string>
     <string name="text_search_by_name" formatted="false">"חיפוש לפי שם"</string>
-    <string name="text_search_def46e" formatted="false">"🔍 חיפוש…"</string>
-    <string name="text_search_filter_by_brand_or_model" formatted="false">"🔍 חיפוש / סינון לפי יצרן או דגם…"</string>
+    <string name="text_search_def46e" formatted="false">"חיפוש…"</string>
+    <string name="text_search_filter_by_brand_or_model" formatted="false">"חיפוש / סינון לפי יצרן או דגם…"</string>
     <string name="text_search_for_a_city_or_town" formatted="false">"חיפוש עיר או יישוב…"</string>
     <string name="text_search_tv_model_or_brand" formatted="false">"חיפוש דגם טלוויזיה או יצרן"</string>
     <string name="text_searching" formatted="false">"מתבצע חיפוש…"</string>
@@ -857,7 +857,7 @@
     <string name="text_single_tap_1x" formatted="false">"לחיצה אחת (1x)"</string>
     <string name="text_skip_now" formatted="false">"דילוג עכשיו ‹"</string>
     <string name="text_skip_setup" formatted="false">"דילוג על ההגדרה"</string>
-    <string name="text_skip_setupwraith" formatted="false">"🛡️ דילוג על setupwraith"</string>
+    <string name="text_skip_setupwraith" formatted="false">"דילוג על setupwraith"</string>
     <string name="text_skip_this_step" formatted="false">"דילוג על השלב הזה"</string>
     <string name="text_skip_to_the_next_reddit_wallpaper" formatted="false">"מעבר לתמונת הרקע הבאה מ-Reddit"</string>
     <string name="text_skipping_this_slide" formatted="false">"דילוג על השקופית הזו"</string>
@@ -1001,7 +1001,7 @@
     <string name="text_who_s_watching" formatted="false">"מי צופה?"</string>
     <string name="text_wi_fi_name_location" formatted="false">"שם רשת ה-Wi-Fi (מיקום)"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"Wi-Fi, תמונה, שמע וכל שאר הגדרות הטלוויזיה"</string>
-    <string name="text_wi_fi_settings" formatted="false">"📶 הגדרות Wi-Fi…"</string>
+    <string name="text_wi_fi_settings" formatted="false">"הגדרות Wi-Fi…"</string>
     <string name="text_widget_settings" formatted="false">"הגדרות הווידג'טים"</string>
     <string name="text_wind" formatted="false">"רוח "</string>
     <string name="text_yellow" formatted="false">"צהוב"</string>
@@ -1012,7 +1012,7 @@
     <string name="text_your_home_screen" formatted="false">"מסך הבית שלך"</string>
     <string name="text_your_name" formatted="false">"השם שלך"</string>
     <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"שם ותמונת פרופיל. לכל פרופיל יש אפליקציות, רקע ומסך בית משלו. אפשר ליצור פרופילים לעד שלושה אנשים."</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"⚠️ רשת ה-Wi-Fi שלך משויכת כרגע ל-setupwraith. לפני השבתת setupwraith, יש לפתוח את הגדרות ה-Wi-Fi, לבחור \"שכחת הרשת\" ולהתחבר אליה מחדש, כדי שרשת ה-Wi-Fi תישאר שמורה."</string>
+    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"רשת ה-Wi-Fi שלך משויכת כרגע ל-setupwraith. לפני השבתת setupwraith, יש לפתוח את הגדרות ה-Wi-Fi, לבחור \"שכחת הרשת\" ולהתחבר אליה מחדש, כדי שרשת ה-Wi-Fi תישאר שמורה."</string>
     <string name="text_youtube_music_optional" formatted="false">"YouTube Music (אופציונלי)"</string>
     <string name="text_zoom" formatted="false">"זום"</string>
     <string name="text_zoom_in" formatted="false">"הגדלה"</string>
@@ -1042,7 +1042,7 @@
     <string name="message_your_current_tvos_launcher_settings_have_been_sa" formatted="false">"ההגדרות הנוכחיות של 4TreesTV נשמרו בנתיב:\n\n%1$s"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over" formatted="false">"פעולה זו מריצה את הפקודה 'settings put global adb_enabled 0' באמצעות ADB מקומי ומוודאת שפורט 5555 סגור ברשת הביתית.\n\nאם ההרשאה WRITE_SECURE_SETTINGS כבר ניתנה, 4TreesTV ימשיך לתקן את שירות הנגישות מתוך האפליקציה, ללא צורך ב-ADB!\n\nטיפ: לאבטחה מרבית, אפשר גם לפתוח את \"אפשרויות למפתחים\" ולבחור \"ביטול הרשאות לניפוי באגים ב-USB\"."</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an" formatted="false">"השמירה על פעילות עוקבת אחר שירות הנגישות ומשחזרת אותו אוטומטית אם הטלוויזיה מכבה אותו.\n\n✓ מכיוון שההרשאה WRITE_SECURE_SETTINGS הוענקה בטלוויזיה הזו, השמירה על פעילות מתקנת את שירות הנגישות ישירות מתוך האפליקציה, בלי צורך להשאיר את ADB ברשת (פורט 5555) פתוח."</string>
-    <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"⚠️ אזהרת אבטחה:\n\nהשמירה על פעילות עוקבת אחר ההרשאות ומשחזרת אותן אם הטלוויזיה מכבה אותן ברקע.\n\nללא ההרשאה WRITE_SECURE_SETTINGS, השמירה על פעילות מחייבת להשאיר את ניפוי הבאגים ברשת (ADB בפורט 5555) מופעל ברשת הביתית. לאבטחה טובה יותר, מומלץ להריץ קודם את \"צימוד / תיקון ADB\" במצב מאובטח, כדי שההרשאה WRITE_SECURE_SETTINGS תוענק ואפשר יהיה לסגור את פורט 5555.\n\nלהפעיל שמירה על פעילות בכל זאת?"</string>
+    <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"אזהרת אבטחה:\n\nהשמירה על פעילות עוקבת אחר ההרשאות ומשחזרת אותן אם הטלוויזיה מכבה אותן ברקע.\n\nללא ההרשאה WRITE_SECURE_SETTINGS, השמירה על פעילות מחייבת להשאיר את ניפוי הבאגים ברשת (ADB בפורט 5555) מופעל ברשת הביתית. לאבטחה טובה יותר, מומלץ להריץ קודם את \"צימוד / תיקון ADB\" במצב מאובטח, כדי שההרשאה WRITE_SECURE_SETTINGS תוענק ואפשר יהיה לסגור את פורט 5555.\n\nלהפעיל שמירה על פעילות בכל זאת?"</string>
     <string name="message_warning_manual_debloat_lists_all_system_apps_ins" formatted="false">"אזהרה: ההסרה הידנית של אפליקציות מיותרות מציגה את כל אפליקציות המערכת המותקנות בטלוויזיה.\n\n• יש להשבית חבילות רק אם ידוע בדיוק מה הן עושות.\n• השבתה של שירותי ליבה של מערכת Android, של שירותי מקורות הקלט/הטיונר או של חבילות ההגדרות עלולה לשבש את כניסות ה-HDMI, את ה-Wi-Fi ואת השלט, או לגרום ללולאת הפעלה מחדש.\n\nלהמשיך על אחריותך?"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio" formatted="false">"ההרשאה WRITE_SECURE_SETTINGS וכל ההרשאות של מסך הבית פעילות עכשיו, ו-ADB (פורט 5555) נסגר לשמירה על האבטחה.\n\nטיפ: לאבטחה מרבית, אפשר לבחור גם \"ביטול הרשאות ניפוי באגים ב-USB\" באפשרויות למפתחים."</string>
     <string name="search_offer_subscription">מנוי</string>
@@ -1111,7 +1111,7 @@
     <string name="profile_color_silver" formatted="false">"כסוף"</string>
     <string name="setup_adb_close_steps" formatted="false">"1. יש לפתוח את הגדרות הטלוויזיה ← מערכת ← מידע כללי וללחוץ 7 פעמים על \"מספר Build\" כדי להפעיל את האפשרויות למפתחים.\n2. יש לפתוח את הגדרות ← מערכת ← אפשרויות למפתחים ולהפעיל ניפוי באגים ב-USB או ניפוי באגים ברשת.\n3. יש לחזור לכאן ולבחור \"מתן הרשאות עכשיו\" (פורט 5555 של ADB ייסגר אוטומטית מיד בסיום ההגדרה)."</string>
     <string name="setup_adb_keep_steps" formatted="false">"1. יש לפתוח את הגדרות הטלוויזיה ← מערכת ← מידע כללי וללחוץ 7 פעמים על \"מספר Build\" כדי להפעיל את האפשרויות למפתחים.\n2. יש לפתוח את הגדרות ← מערכת ← אפשרויות למפתחים ולהפעיל ניפוי באגים ב-USB או ניפוי באגים ברשת.\n3. יש לחזור לכאן ולבחור \"מתן הרשאות עכשיו\" (ADB יישאר מופעל לשימוש ב-CleanYourTV)."</string>
-    <string name="cyt_disable_selected_packages" formatted="false">"✅ השבתת החבילות שנבחרו (%1$s)"</string>
+    <string name="cyt_disable_selected_packages" formatted="false">"השבתת החבילות שנבחרו (%1$s)"</string>
     <string name="cyt_restore_all_saved_packages" formatted="false">"שחזור כל החבילות השמורות (%1$s)"</string>
     <string name="cyt_all_tv_models" formatted="false">"כל דגמי הטלוויזיה (%1$s)"</string>
     <string name="cyt_disabled_apps" formatted="false">"אפליקציות מושבתות (%1$s — בחירה באפליקציה מפעילה אותה מחדש)"</string>
@@ -1380,7 +1380,7 @@
     <string name="adb_status_wifi_paired_on">"ADB WiFi מצומד · ניפוי באגים אלחוטי מופעל"</string>
     <string name="adb_wifi_autopair_title">"צימוד אוטומטי ל-ADB WiFi"</string>
     <string name="adb_wifi_autopairing">"מבצע צימוד אוטומטי עם ניפוי באגים אלחוטי…"</string>
-    <string name="adb_wifi_banner_click_start">"🔍 יש ללחוץ על “הפעלת שכבת-על לצימוד אוטומטי” כדי לצמד ישירות מעל אפשרויות למפתחים"</string>
+    <string name="adb_wifi_banner_click_start">"יש ללחוץ על “הפעלת שכבת-על לצימוד אוטומטי” כדי לצמד ישירות מעל אפשרויות למפתחים"</string>
     <string name="adb_wifi_banner_handsfree_ready">"✓ צימוד אוטומטי ללא מגע מוכן (קורא אוטומטית את הפורט והקוד בן 6 הספרות מהמסך)"</string>
     <string name="adb_wifi_banner_overlay_ready">"✓ שכבת-על עליונה מוכנה (מזהה את הפורט אוטומטית + מציגה לוח מקשים על המסך)"</string>
     <string name="adb_wifi_btn_display_over_apps">"תצוגה מעל אפליקציות אחרות"</string>
@@ -1406,7 +1406,7 @@
     <string name="adb_wifi_instructions">"איך עובד הצימוד האוטומטי של ADB WiFi (Chromecast Google TV Android 14 / Android 11+):\n1. יש להפעיל אפשרויות למפתחים (הגדרות → מערכת → מידע כללי → ללחוץ 7 פעמים על מספר Build).\n2. יש ללחוץ למטה על “הפעלת שכבת-על לצימוד אוטומטי →” (פותח את אפשרויות למפתחים עם עזר צף מעליהן).\n3. יש להפעיל ניפוי באגים אלחוטי → לפתוח “צימוד מכשיר עם קוד צימוד”.\n4. יש להישאר במסך הזה! 4TreesTV מזהה אוטומטית את פורט הצימוד, קורא את הקוד בן 6 הספרות ישירות מהמסך ומצמד אוטומטית."</string>
     <string name="adb_wifi_invalid_pair_port">"מספר פורט הצימוד אינו תקין."</string>
     <string name="adb_wifi_keypad_prompt">"יש להזין את הקוד בן 6 הספרות המוצג מימין (חזרה להסתרת לוח המקשים):"</string>
-    <string name="adb_wifi_listening">"🔍 מאזין לשירות הצימוד של ניפוי באגים אלחוטי…"</string>
+    <string name="adb_wifi_listening">"מאזין לשירות הצימוד של ניפוי באגים אלחוטי…"</string>
     <string name="adb_wifi_overlay_failed">"לא ניתן להציג את שכבת-העל. יש להפעיל נגישות או תצוגה מעל אפליקציות אחרות."</string>
     <string name="adb_wifi_overlay_instr_a11y">"יש לפתוח ניפוי באגים אלחוטי → “צימוד מכשיר עם קוד צימוד”. הפורט והקוד ייקראו אוטומטית."</string>
     <string name="adb_wifi_overlay_instr_keypad">"יש לפתוח ניפוי באגים אלחוטי → “צימוד מכשיר עם קוד צימוד”. הפורט יתמלא אוטומטית ולוח המקשים יופיע."</string>
@@ -1424,7 +1424,7 @@
     <string name="adb_wifi_port_code_detail">"פורט: %1$d  ·  קוד: %2$s"</string>
     <string name="adb_wifi_ready_all_granted">"✓ ADB WiFi מוכן! כל ההרשאות הוענקו."</string>
     <string name="adb_wifi_requires_android_11">"ADB WiFi דורש Android 11 ומעלה."</string>
-    <string name="adb_wifi_requires_android_11_detail">"⚠️ נדרשת גרסת Android 11+ עבור ADB WiFi (מכשיר זה מריץ Android %1$s)."</string>
+    <string name="adb_wifi_requires_android_11_detail">"נדרשת גרסת Android 11+ עבור ADB WiFi (מכשיר זה מריץ Android %1$s)."</string>
     <string name="adb_wifi_returning_settings">"חוזר להגדרות…"</string>
     <string name="adb_wifi_returning_setup">"חוזר להגדרה…"</string>
     <string name="adb_wifi_toast_paired_granted">"ADB WiFi צומד וכל ההרשאות הוענקו!"</string>
@@ -1542,7 +1542,7 @@
     <string name="launcher_desc_amlogic_oem_tv_box_home_caution_disabling_may_bootloop_some">"מסך הבית של ממיר Amlogic OEM — זהירות: השבתה עלולה לגרום ללולאת אתחול (bootloop) בחלק מהמכשירים; נסה קודם \'הגדר כברירת מחדל + הפעלה באתחול\'"</string>
     <string name="lock_folder_shuffle_enabled_empty">"ערבוב תיקיית מסך הנעילה הופעל: "</string>
     <string name="message_all_1_s_tv_models">"כל %1$s דגמי הטלוויזיה"</string>
-    <string name="message_browse_search_all_1_s_tv_models">"📋 עיון / חיפוש בכל %1$s דגמי הטלוויזיה"</string>
+    <string name="message_browse_search_all_1_s_tv_models">"עיון / חיפוש בכל %1$s דגמי הטלוויזיה"</string>
     <string name="message_connected_paired_port_1_s_open">"מחובר ומותאם (פורט %1$s פתוח)"</string>
     <string name="message_could_not_download_cleanyourtv_from_github_1_s">"לא ניתן להוריד את CleanYourTV מ-GitHub.\\n\\n%1$s"</string>
     <string name="message_deleting_unnecessary_model_files_1_s_2_s">"מוחק קובצי דגמים מיותרים… (%1$s / %2$s)"</string>
@@ -1551,7 +1551,7 @@
     <string name="message_persistent_adb_mode_keep_port_1_s_open">"מצב ADB קבוע (שמור פורט %1$s פתוח)"</string>
     <string name="message_port_1_s_open_ready_to_pair">"פורט %1$s פתוח · מוכן להתאמה"</string>
     <string name="message_scanning_installed_system_packages_over_adb_and">"סורק חבילות מערכת מותקנות דרך ADB ומשווה מול %1$s דגמי טלוויזיה…"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"⚠️ קובצי הטלוויזיה שנבחרו חסרים (%1$s) — הורד שוב את CleanYourTV"</string>
+    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"קובצי הטלוויזיה שנבחרו חסרים (%1$s) — הורד שוב את CleanYourTV"</string>
     <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"דגם הטלוויזיה שנבחר:\\n%1$s\\n\\nהאם למחוק את שאר קובצי הדגמים המיותרים של CleanYourTV כדי לפנות שטח אחסון?"</string>
     <string name="message_unzipping_tv_models_in_download_folder_1_s_files">"מחלץ דגמי טלוויזיה בתיקיית ההורדות… (%1$s קבצים)"</string>
     <string name="message_update_signature_mismatch">"העדכון שהורד (v%1$s) חתום במפתח שונה מהאפליקציה המותקנת אצלך.\\n\\nמערכת Android מחייבת הסרת התקנה לפני החלפת חתימה. להתקנה, גבה את ההגדרות שלך תחת הגדרות -&gt; גיבוי ושחזור, ולאחר מכן התקן מחדש."</string>
@@ -1573,7 +1573,7 @@
     <string name="text_clean_up_space">"לפנות מקום?"</string>
     <string name="text_cleaning_up_files">"מנקה קבצים…"</string>
     <string name="text_cleanyourtv_downloaded_to_download_folde">"CleanYourTV הורד לתיקיית ההורדות."</string>
-    <string name="text_cleanyourtv_files_missing">"⚠️ קובצי CleanYourTV חסרים"</string>
+    <string name="text_cleanyourtv_files_missing">"קובצי CleanYourTV חסרים"</string>
     <string name="text_country">"מדינה"</string>
     <string name="text_dashboard_widgets">"ווידג׳טים בלוח המחוונים"</string>
     <string name="text_default_screen_off">"ברירת מחדל (כיבוי מסך)"</string>

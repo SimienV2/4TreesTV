@@ -99,8 +99,6 @@ public class SettingsActivity extends Activity {
     private static final Map<String, Bitmap> SCENE_THUMB_CACHE = new java.util.concurrent.ConcurrentHashMap<>();
     private static final java.util.concurrent.ExecutorService THUMB_EXEC =
             Ui.newIdlePool(2, 15L, "settings-thumb");
-    private static volatile Bitmap sCachedBackdropBmp = null;
-    private static volatile String sCachedBackdropKey = null;
     private static volatile Bitmap sPlaceholderThumb = null;
     private final Map<String, View> sideRowViews = new HashMap<>();
     private final Map<String, ImageView> sideIcons = new HashMap<>();
@@ -276,14 +274,7 @@ public class SettingsActivity extends Activity {
     private void buildUi() {
         getWindow().setBackgroundDrawable(null);
         FrameLayout root = new FrameLayout(this);
-        root.setBackgroundColor(0xFF0A080C);
-
-        // Blurred scene backdrop with baked dark scrim (single full-screen pass instead of 4 layers)
-        ImageView bgView = new ImageView(this);
-        bgView.setScaleType(ImageView.ScaleType.CENTER_CROP);
-        bindSettingsBackdropAsync(bgView);
-        root.addView(bgView, new FrameLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        root.setBackgroundColor(Look.GREEN);
 
         // Two-column grid: left sidebar (276dp) + gap (34dp) + right content (1f)
         LinearLayout columns = new LinearLayout(this);
@@ -365,15 +356,15 @@ public class SettingsActivity extends Activity {
                 ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
 
         msgView = new TextView(this);
-        msgView.setTextColor(0xFF8FD3FF);
+        msgView.setTextColor(Color.WHITE);
         msgView.setTypeface(Ui.font(this, "medium"));
         Ui.textSize(msgView, 11.5f);
         msgView.setSingleLine(true);
         msgView.setVisibility(View.GONE);
         GradientDrawable msgBg = new GradientDrawable();
         msgBg.setCornerRadius(u(11));
-        msgBg.setColor(0xD8181A24);
-        msgBg.setStroke(Math.max(1, u(1)), 0x338FD3FF);
+        msgBg.setColor(Look.DIALOG);
+        msgBg.setStroke(Math.max(1, u(1)), Look.LINE);
         msgView.setBackground(msgBg);
         msgView.setPaddingRelative(u(14), u(6), u(14), u(6));
         LinearLayout.LayoutParams msgLp = new LinearLayout.LayoutParams(
@@ -389,7 +380,7 @@ public class SettingsActivity extends Activity {
         hintView.setSingleLine(true);
         GradientDrawable hintBg = new GradientDrawable();
         hintBg.setCornerRadius(u(12));
-        hintBg.setColor(0xD916161F);
+        hintBg.setColor(Look.DIALOG);
         hintBg.setStroke(Math.max(1, u(1)), 0x26FFFFFF);
         hintView.setBackground(hintBg);
         hintView.setPaddingRelative(u(14), u(7), u(14), u(7));
@@ -404,82 +395,11 @@ public class SettingsActivity extends Activity {
     }
 
     /** Creates or reuses the soft blurred scene + dock glow backdrop behind Home settings without stalling the UI thread. */
-    private void bindSettingsBackdropAsync(final ImageView bgView) {
-        List<String> enabled = Scenes.getEnabledSceneIds(this);
-        final String sceneId = enabled.isEmpty() ? "night" : enabled.get(0);
-        final String key = sceneId + ":" + (Scenes.isCustomId(sceneId) ? "custom" : "asset");
-        Bitmap cached = sCachedBackdropBmp;
-        if (cached != null && !cached.isRecycled() && key.equals(sCachedBackdropKey)) {
-            bgView.setImageDrawable(new BitmapDrawable(getResources(), cached));
-            return;
-        }
-        if (cached != null && !cached.isRecycled()) {
-            bgView.setImageDrawable(new BitmapDrawable(getResources(), cached));
-        }
-        THUMB_EXEC.execute(() -> {
-            Bitmap blurred = buildSettingsBackdrop(sceneId);
-            if (blurred != null) {
-                sCachedBackdropBmp = blurred;
-                sCachedBackdropKey = key;
-                runOnUiThread(() -> {
-                    if (!isFinishing()) {
-                        bgView.setImageDrawable(new BitmapDrawable(getResources(), blurred));
-                    }
-                });
-            }
-        });
-    }
-
-    private static Bitmap buildSettingsBackdropStatic(android.content.Context ctx, String sceneId) {
-        try {
-            Scenes.Spec spec = Scenes.byId(sceneId);
-            Bitmap src = Scenes.CUSTOM_ID.equals(sceneId)
-                    ? CustomMedia.getCustomSceneWallpaper(ctx, 480, 270)
-                    : Scenes.loadAssetBitmap(ctx, spec.bgAsset, 480, 270);
-            if (src == null) return null;
-            int w = 240, h = 135;
-            Bitmap base = Bitmap.createScaledBitmap(src, w, h, true);
-            if (base != src) src.recycle();
-            Canvas c = new Canvas(base);
-            Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
-            // Subtle dock-like color dots along the bottom before blurring, as seen in home-settings.jpg
-            int[] dockCols = {0xFFE50914, 0xFF00C2B8, 0xFF0066E5, 0xFF8E3CF7, 0xFF00A8E1, 0xFFF5C518};
-            for (int i = 0; i < dockCols.length; i++) {
-                p.setColor(dockCols[i]);
-                p.setAlpha(110);
-                float cx = w * (0.20f + i * 0.11f);
-                c.drawCircle(cx, h * 0.88f, w * 0.035f, p);
-            }
-            Bitmap blurred = Ui.blur(base, w, h, 8, 3);
-            if (blurred != base) base.recycle();
-            if (blurred != null) {
-                new Canvas(blurred).drawColor(0xCC0A080C);
-            }
-            return blurred;
-        } catch (Exception e) {
-            return null;
-        }
-    }
-
-    private Bitmap buildSettingsBackdrop(String sceneId) {
-        return buildSettingsBackdropStatic(this, sceneId);
-    }
-
-    /** Pre-warms the Settings backdrop and scene/background thumbnails in the background so Settings opens in <16ms. */
+    /** Pre-warms the scene/background thumbnails in the background so Settings opens in <16ms. */
     public static void prewarmCache(final android.content.Context ctx) {
         if (ctx == null) return;
         THUMB_EXEC.execute(() -> {
             try {
-                List<String> enabled = Scenes.getEnabledSceneIds(ctx);
-                String sceneId = enabled.isEmpty() ? "night" : enabled.get(0);
-                String key = sceneId + ":" + (Scenes.isCustomId(sceneId) ? "custom" : "asset");
-                if (sCachedBackdropBmp == null || sCachedBackdropBmp.isRecycled() || !key.equals(sCachedBackdropKey)) {
-                    Bitmap blurred = buildSettingsBackdropStatic(ctx, sceneId);
-                    if (blurred != null) {
-                        sCachedBackdropBmp = blurred;
-                        sCachedBackdropKey = key;
-                    }
-                }
                 int reqW = Ui.px(ctx, 46) * 2;
                 int reqH = Ui.px(ctx, 26) * 2;
                 for (Scenes.Spec spec : Scenes.ALL) {
@@ -512,12 +432,6 @@ public class SettingsActivity extends Activity {
     }
 
     public static void clearPrewarmCache() {
-        Bitmap backdrop = sCachedBackdropBmp;
-        sCachedBackdropBmp = null;
-        sCachedBackdropKey = null;
-        if (backdrop != null && !backdrop.isRecycled()) {
-            backdrop.recycle();
-        }
         for (Bitmap b : SCENE_THUMB_CACHE.values()) {
             if (b != null && !b.isRecycled()) b.recycle();
         }
@@ -671,10 +585,10 @@ public class SettingsActivity extends Activity {
             TextView label = sideLabels.get(key);
 
             if (focused) {
-                pillBg.setColor(Color.WHITE);
+                pillBg.setColor(Look.ACCENT);
                 iconBg.setColor(0x14000000);
-                iconIv.setImageBitmap(Glyphs.get(glyph, iconGlyphSz, 0xFF111114));
-                label.setTextColor(0xFF111114);
+                iconIv.setImageBitmap(Glyphs.get(glyph, iconGlyphSz, Look.ON_ACCENT));
+                label.setTextColor(Look.ON_ACCENT);
             } else if (active) {
                 pillBg.setColor(0x22FFFFFF); // .ssec.on: rgba(255,255,255,0.13)
                 iconBg.setColor(0x1AFFFFFF);
@@ -1557,8 +1471,8 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             v.setTextColor(has ? 0x99000000 : 0x9EFFFFFF);
         });
 
@@ -2145,7 +2059,7 @@ public class SettingsActivity extends Activity {
                     + I18n.resourceString(SettingsActivity.this, R.string.text_mode_3_onn_tv_box_fast_release_stop_0_ex)
         };
         dialog(I18n.resourceString(SettingsActivity.this, R.string.text_volume_button_fix_mode_87cb31))
-                .setItems(opts, (d, which) -> {
+                .setItems(Look.icons(opts), (d, which) -> {
                     int nextMode;
                     if (which == 2) {
                         nextMode = ButtonMapper.VOLUME_FIX_MODE_3;
@@ -2171,7 +2085,8 @@ public class SettingsActivity extends Activity {
     void pageAbout() {
         section(I18n.resourceString(SettingsActivity.this, R.string.text_application));
         infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_home_screen), "4TreesTV", null);
-        infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_developer), "Based on tvOS Launcher by techgenius", null);
+        infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_developer), "SimienV2", null);
+        infoRow("Original project", "tvOS Launcher by techgenius", null);
         infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_version), version(), null);
         infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_settings_kept), I18n.resourceString(SettingsActivity.this, R.string.text_on_this_tv), null);
 
@@ -2186,7 +2101,7 @@ public class SettingsActivity extends Activity {
         section(I18n.resourceString(SettingsActivity.this, R.string.text_reset_043c3c));
         row(I18n.resourceString(SettingsActivity.this, R.string.text_reset_settings_to_defaults),
                 () -> "",
-                () -> new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                () -> new AlertDialog.Builder(this, R.style.TreesDialog)
                         .setTitle(I18n.resourceString(SettingsActivity.this, R.string.text_reset_settings))
                         .setMessage(I18n.resourceString(SettingsActivity.this, R.string.text_this_resets_look_scenes_clock_and_langua))
                         .setPositiveButton(I18n.resourceString(SettingsActivity.this, R.string.text_reset_a1f27d), (d, w) -> resetAllAppDataAndReturnToSetup())
@@ -2203,7 +2118,7 @@ public class SettingsActivity extends Activity {
             showStatusMsg(I18n.resourceString(this, R.string.message_cloud_sign_in_instructions, cloud.name()));
             return;
         }
-        new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        new AlertDialog.Builder(this, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(this, R.string.message_cloud_sign_out_question, cloud.name()))
                 .setMessage(I18n.resourceString(this, R.string.message_cloud_sign_out_details, cloud.name()))
                 .setPositiveButton(I18n.resourceString(SettingsActivity.this, R.string.text_sign_out), (d, w) -> new Thread(() -> {
@@ -2284,7 +2199,7 @@ public class SettingsActivity extends Activity {
         }
         String[] opts = optList.toArray(new String[0]);
         dialog(I18n.resourceString(SettingsActivity.this, R.string.text_adb_operating_mode_1c02d4))
-                .setItems(opts, (d, which) -> {
+                .setItems(Look.icons(opts), (d, which) -> {
                     if (wifiSupported && which == 2) {
                         LocalAdb.setAdbMode(this, LocalAdb.ADB_MODE_WIFI);
                         refreshAll();
@@ -3098,7 +3013,6 @@ public class SettingsActivity extends Activity {
                     boolean next = !CustomMedia.isMaxResolutionWallpaperEnabled(this);
                     CustomMedia.setMaxResolutionWallpaperEnabled(this, next);
                     SCENE_THUMB_CACHE.clear();
-                    sCachedBackdropKey = null;
                     if (next) {
                         if (CustomMedia.isCustomWallpaperEnabled(this, CustomMedia.SCOPE_SCENE)
                                 && CustomMedia.getCustomWallpaperSubMode(this, CustomMedia.SCOPE_SCENE) == CustomMedia.CUSTOM_MODE_REDDIT) {
@@ -4697,7 +4611,7 @@ public class SettingsActivity extends Activity {
         LinearLayout texts = new LinearLayout(this);
         texts.setOrientation(LinearLayout.VERTICAL);
         TextView t = new TextView(this);
-        t.setText(titleText);
+        t.setText(Look.icons(titleText));
         t.setTextColor(0xEBF4F4F6);
         t.setTypeface(Ui.font(this, "semibold"));
         Ui.textSize(t, 14.5f);
@@ -4722,7 +4636,7 @@ public class SettingsActivity extends Activity {
             cachedCheckWhite = Glyphs.get("check", cs, Color.WHITE);
         }
         if (cachedCheckDark == null) {
-            cachedCheckDark = Glyphs.get("check", cs, 0xFF111114);
+            cachedCheckDark = Glyphs.get("check", cs, Look.ON_ACCENT);
         }
         ImageView mark = new ImageView(this);
         if (checked) {
@@ -4737,8 +4651,8 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            t.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            t.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             if (sRef != null) sRef.setTextColor(has ? 0x99000000 : 0x99FFFFFF);
             if (checked) {
                 mark.setImageBitmap(has ? cachedCheckDark : cachedCheckWhite);
@@ -4803,7 +4717,7 @@ public class SettingsActivity extends Activity {
         ImageView check = new ImageView(this);
         Runnable updateCheck = () -> {
             if (spec.id.equals(liftedSceneId)) {
-                check.setImageBitmap(Glyphs.get("updown", cs, r.isFocused() ? 0xFF111114 : Color.WHITE));
+                check.setImageBitmap(Glyphs.get("updown", cs, r.isFocused() ? Look.ON_ACCENT : Color.WHITE));
             } else {
                 boolean on = Scenes.isSceneEnabled(this, spec.id);
                 if (on) {
@@ -4823,8 +4737,8 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(true);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             updateCheck.run();
             if (isLifted) {
                 float scale = has ? 1.04f : 1f;
@@ -4917,7 +4831,6 @@ public class SettingsActivity extends Activity {
                 bmp -> {
                     if (CustomMedia.setCustomSceneWallpaper(this, slot, bmp)) {
                         SCENE_THUMB_CACHE.remove("custom_scene:" + slot);
-                        sCachedBackdropKey = null;
                         Scenes.enableCustomScene(this, slot, true);
                         rebuildMainRows();
                         showStatusMsg(I18n.resourceString(SettingsActivity.this, R.string.text_custom_scene_wallpaper_updated));
@@ -4997,8 +4910,8 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             updateCheck.run();
         });
 
@@ -5014,7 +4927,7 @@ public class SettingsActivity extends Activity {
                     I18n.resourceString(SettingsActivity.this, R.string.text_choose_image_44c803)
                 };
                 dialog(labelText)
-                        .setItems(opts, (d, which) -> {
+                        .setItems(Look.icons(opts), (d, which) -> {
                             if (which == 0) {
                                 Scenes.enableCustomScene(this, slot, true);
                                 rebuildMainRows();
@@ -5029,7 +4942,7 @@ public class SettingsActivity extends Activity {
                     I18n.resourceString(SettingsActivity.this, R.string.text_turn_off_custom_scene)
                 };
                 dialog(labelText)
-                        .setItems(opts, (d, which) -> {
+                        .setItems(Look.icons(opts), (d, which) -> {
                             if (which == 0) {
                                 pickCustomSceneWallpaper(slot);
                             } else {
@@ -5141,10 +5054,10 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             if (checked) {
-                mark.setImageBitmap(Glyphs.get("check", cs, has ? 0xFF111114 : Color.WHITE));
+                mark.setImageBitmap(Glyphs.get("check", cs, has ? Look.ON_ACCENT : Color.WHITE));
             }
         });
 
@@ -5159,7 +5072,7 @@ public class SettingsActivity extends Activity {
                     I18n.resourceString(SettingsActivity.this, R.string.text_choose_image_44c803)
                 };
                 dialog(I18n.resourceString(SettingsActivity.this, R.string.text_custom))
-                        .setItems(opts, (d, which) -> {
+                        .setItems(Look.icons(opts), (d, which) -> {
                             if (which == 0) {
                                 Profiles.homePrefs(this).edit().putString("wallpaper", MainActivity.CUSTOM_WALL_KEY).apply();
                                 rebuildMainRows();
@@ -5278,8 +5191,8 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             updateCheck.run();
         });
 
@@ -5295,7 +5208,7 @@ public class SettingsActivity extends Activity {
                     I18n.resourceString(SettingsActivity.this, R.string.text_choose_folder_768e16)
                 };
                 dialog(I18n.resourceString(SettingsActivity.this, R.string.text_folder_shuffle))
-                        .setItems(opts, (d, which) -> {
+                        .setItems(Look.icons(opts), (d, which) -> {
                             if (which == 0) {
                                 Scenes.enableFolderShuffleScene(this, true);
                                 rebuildMainRows();
@@ -5310,7 +5223,7 @@ public class SettingsActivity extends Activity {
                     I18n.resourceString(SettingsActivity.this, R.string.text_turn_off_folder_shuffle)
                 };
                 dialog(I18n.resourceString(SettingsActivity.this, R.string.text_folder_shuffle))
-                        .setItems(opts, (d, which) -> {
+                        .setItems(Look.icons(opts), (d, which) -> {
                             if (which == 0) {
                                 pickFolderForSceneShuffle();
                             } else {
@@ -5421,10 +5334,10 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             if (checked) {
-                mark.setImageBitmap(Glyphs.get("check", cs, has ? 0xFF111114 : Color.WHITE));
+                mark.setImageBitmap(Glyphs.get("check", cs, has ? Look.ON_ACCENT : Color.WHITE));
             }
         });
 
@@ -5439,7 +5352,7 @@ public class SettingsActivity extends Activity {
                     I18n.resourceString(SettingsActivity.this, R.string.text_choose_folder_768e16)
                 };
                 dialog(I18n.resourceString(SettingsActivity.this, R.string.text_folder_shuffle))
-                        .setItems(opts, (d, which) -> {
+                        .setItems(Look.icons(opts), (d, which) -> {
                             if (which == 0) {
                                 Profiles.homePrefs(this).edit().putString("wallpaper", MainActivity.FOLDER_SHUFFLE_WALL_KEY).apply();
                                 rebuildMainRows();
@@ -5562,7 +5475,7 @@ public class SettingsActivity extends Activity {
         r.addView(thumb, thlp);
 
         TextView l = new TextView(this);
-        l.setText(titleText);
+        l.setText(Look.icons(titleText));
         l.setTextColor(0xEBF4F4F6);
         l.setTypeface(Ui.font(this, "semibold"));
         Ui.textSize(l, 14.5f);
@@ -5589,8 +5502,8 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             updateCheck.run();
         });
 
@@ -5694,8 +5607,8 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             updateCheck.run();
         });
 
@@ -5709,7 +5622,7 @@ public class SettingsActivity extends Activity {
                     ? new String[]{I18n.resourceString(SettingsActivity.this, R.string.text_choose_image_44c803), I18n.resourceString(SettingsActivity.this, R.string.text_turn_off_custom_image)}
                     : new String[]{I18n.resourceString(SettingsActivity.this, R.string.text_turn_on_custom_image), I18n.resourceString(SettingsActivity.this, R.string.text_choose_image_44c803)};
             dialog(I18n.resourceString(SettingsActivity.this, R.string.text_custom_image))
-                    .setItems(opts, (d, which) -> {
+                    .setItems(Look.icons(opts), (d, which) -> {
                         if (enabled) {
                             if (which == 0) pickCustomLockWallpaper();
                             else {
@@ -5831,8 +5744,8 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             updateCheck.run();
         });
 
@@ -5846,7 +5759,7 @@ public class SettingsActivity extends Activity {
                     ? new String[]{I18n.resourceString(SettingsActivity.this, R.string.text_choose_folder_768e16), I18n.resourceString(SettingsActivity.this, R.string.text_turn_off_folder_shuffle)}
                     : new String[]{I18n.resourceString(SettingsActivity.this, R.string.text_turn_on_folder_shuffle), I18n.resourceString(SettingsActivity.this, R.string.text_choose_folder_768e16)};
             dialog(I18n.resourceString(SettingsActivity.this, R.string.text_folder_shuffle))
-                    .setItems(opts, (d, which) -> {
+                    .setItems(Look.icons(opts), (d, which) -> {
                         if (enabled) {
                             if (which == 0) pickLockFolderShuffle();
                             else {
@@ -5905,7 +5818,7 @@ public class SettingsActivity extends Activity {
         r.addView(thumb, thlp);
 
         TextView l = new TextView(this);
-        l.setText(label);
+        l.setText(Look.icons(label));
         l.setTextColor(0xEBF4F4F6);
         l.setTypeface(Ui.font(this, "semibold"));
         Ui.textSize(l, 14.5f);
@@ -5925,10 +5838,10 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             if (checked) {
-                mark.setImageBitmap(Glyphs.get("check", cs, has ? 0xFF111114 : Color.WHITE));
+                mark.setImageBitmap(Glyphs.get("check", cs, has ? Look.ON_ACCENT : Color.WHITE));
             }
         });
         r.setOnClickListener(view -> onClick.run());
@@ -5958,7 +5871,7 @@ public class SettingsActivity extends Activity {
         r.setBackground(bg);
 
         TextView l = new TextView(this);
-        l.setText(label);
+        l.setText(Look.icons(label));
         l.setTextColor(0xEBF4F4F6);
         l.setTypeface(Ui.font(this, "semibold"));
         Ui.textSize(l, 14.5f);
@@ -5978,7 +5891,7 @@ public class SettingsActivity extends Activity {
 
         Runnable refresh = () -> {
             try {
-                v.setText(value.get());
+                v.setText(Look.icons(value.get()));
             } catch (Throwable ignored) {
                 v.setText("");
             }
@@ -5992,8 +5905,8 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             v.setTextColor(has ? 0x99000000 : 0x9EFFFFFF);
         });
         r.setOnClickListener(view -> {
@@ -6026,7 +5939,7 @@ public class SettingsActivity extends Activity {
         texts.setOrientation(LinearLayout.VERTICAL);
 
         TextView l = new TextView(this);
-        l.setText(label);
+        l.setText(Look.icons(label));
         l.setTextColor(0xEBF4F4F6);
         l.setTypeface(Ui.font(this, "semibold"));
         Ui.textSize(l, 14.5f);
@@ -6059,7 +5972,7 @@ public class SettingsActivity extends Activity {
 
         Runnable refresh = () -> {
             try {
-                v.setText(subValue.get());
+                v.setText(Look.icons(subValue.get()));
             } catch (Throwable ignored) {
                 v.setText("");
             }
@@ -6073,8 +5986,8 @@ public class SettingsActivity extends Activity {
                 updateSidebarStyles();
                 updateHintText(false);
             }
-            bg.setColor(has ? Color.WHITE : 0x14FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : 0xEBF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : 0xEBF4F4F6);
             v.setTextColor(has ? 0x99000000 : 0x9EFFFFFF);
             chev.setTextColor(has ? 0x99000000 : 0x9EFFFFFF);
         });
@@ -6100,7 +6013,7 @@ public class SettingsActivity extends Activity {
         LinearLayout texts = new LinearLayout(this);
         texts.setOrientation(LinearLayout.VERTICAL);
         TextView l = new TextView(this);
-        l.setText(label);
+        l.setText(Look.icons(label));
         l.setTextColor(0xB3FFFFFF);
         l.setTypeface(Ui.font(this, "medium"));
         Ui.textSize(l, 12.5f);
@@ -6118,7 +6031,7 @@ public class SettingsActivity extends Activity {
 
         if (val != null && !val.isEmpty()) {
             TextView v = new TextView(this);
-            v.setText(val);
+            v.setText(Look.icons(val));
             v.setTextColor(0x9EFFFFFF);
             v.setTypeface(Ui.font(this, "medium"));
             Ui.textSize(v, 12.5f);
@@ -6140,7 +6053,7 @@ public class SettingsActivity extends Activity {
         LinearLayout texts = new LinearLayout(this);
         texts.setOrientation(LinearLayout.VERTICAL);
         TextView l = new TextView(this);
-        l.setText(label);
+        l.setText(Look.icons(label));
         l.setTextColor(0xB3FFFFFF);
         l.setTypeface(Ui.font(this, "medium"));
         Ui.textSize(l, 12.5f);
@@ -6164,7 +6077,7 @@ public class SettingsActivity extends Activity {
 
         Runnable refresh = () -> {
             try {
-                v.setText(val.get());
+                v.setText(Look.icons(val.get()));
             } catch (Throwable ignored) {
                 v.setText("");
             }
@@ -6180,7 +6093,7 @@ public class SettingsActivity extends Activity {
 
     private void infoNote(String note) {
         TextView t = new TextView(this);
-        t.setText(note);
+        t.setText(Look.icons(note));
         t.setTextColor(0x88FFFFFF);
         t.setTypeface(Ui.font(this, "regular"));
         Ui.textSize(t, 11.5f);
@@ -6382,7 +6295,7 @@ public class SettingsActivity extends Activity {
     }
 
     AlertDialog.Builder dialog(String title) {
-        return new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert).setTitle(title);
+        return new AlertDialog.Builder(this, R.style.TreesDialog).setTitle(title);
     }
 
     String version() {
@@ -6443,7 +6356,7 @@ public class SettingsActivity extends Activity {
             Weather.Place pl = res.get(i);
             names[i] = pl.detail.isEmpty() ? pl.name : pl.name + "  ·  " + pl.detail;
         }
-        dialog(I18n.resourceString(SettingsActivity.this, R.string.text_matching_places)).setItems(names, (d, w) -> {
+        dialog(I18n.resourceString(SettingsActivity.this, R.string.text_matching_places)).setItems(Look.icons(names), (d, w) -> {
             Weather.Place picked = res.get(w);
             Weather.setPlace(this, picked);
             rebuildMainRows();

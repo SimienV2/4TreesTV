@@ -2,7 +2,7 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 2 |
+| [Features](#features) | 3 |
 | [Wish List](#wish-list) | 0 |
 | [Parked Items](#parked-items) | 1 |
 
@@ -12,8 +12,9 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 
 | # | Feature | Status |
 |---|---|---|
-| F1 | Move the settings app to a better place | Needs an answer: which settings icon, and where should it go? |
+| F1 | Remove Settings from the Dock. Launcher Settings and TV Settings both go in the Apps Folder | Needs an answer: the names to use. [Spec](DECISIONS.md#settings-access) |
 | F2 | Simpler menus and navigation, so nothing is confusing | Needs an answer: agree the new layout first |
+| F3 | User interface matches Plex Manager in style and iconography, in green and white with yellow-orange highlights | Needs an answer: the open questions in the [spec](DECISIONS.md#look-and-style) |
 
 ## Wish List
 

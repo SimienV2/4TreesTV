@@ -14,6 +14,26 @@ What the owner decided, and why. Read the entry before changing something, and u
 - Decided: the interface and menu navigation must not be confusing.
 - Agree the layout with the owner before writing code.
 
+## Settings access
+Feature F1. Planned.
+- Decided: Settings access is removed from the Dock.
+- Decided: Launcher Settings can be found in the Apps Folder, currently called Other Apps.
+- Decided: Device Settings (TV Settings) can also be found in the Apps Folder.
+- Decided: keep the small settings icon on the notifications page for now. It shows both options, Home Settings and TV Settings. Keep that for now too.
+- Watch for: the Apps Folder hides itself when it is empty. It must always show, or there is no way to Settings from Home.
+- Code: `SceneHome` adds the gear to the dock (`GEAR_KEY`) and skips Settings when it fills Other Apps. `MainActivity.isSettings()` covers the Classic look.
+
+## Look and style
+Feature F3. Planned.
+- Decided: the interface matches Plex Manager in style and iconography.
+- Decided: the color scheme is green and white, matching the app icon.
+- Decided: buttons, highlights and callouts are the yellow-orange color, exactly like Plex Manager.
+- Decided: input is by TV remote for now.
+- Colors. From the icon: dark green `#12352B`, light green `#7FC8A0`, white. From Plex Manager: yellow-orange `#F0B429` with dark text `#1B1503`, good `#4CD471`, problem `#FF7A6B`.
+- Plex Manager's shapes: flat panels, thin borders, 8 to 12 px corners. Only the main button and the selected item are yellow-orange. Other buttons are dark.
+- Open: background, how much yellow-orange, which Home look, wallpapers, icons.
+- Code: colors are written directly in about 1,100 places, so put them in one file first.
+
 ## Builds
 - Decided: ideas are queued, and a build starts only on "build it". One build takes every Ready Feature.
 - How: GitHub builds only when `version.txt` changes on `main`, or when started by hand.

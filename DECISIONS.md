@@ -116,44 +116,52 @@ Feature F9, was P1. Planned. The owner's words:
 - "the next major update is the auto deploy feature"
 - "after the current build has been created and you have an APK the next deploy needs to be able to auto deploy straight to the TV"
 - "this can be done via ADB as I can push an APK to it today from atvtools"
+- "later we will have an auto update feature that you can enable/disable in settings"
+
+The owner's workflow, called Active Build Mode:
+1. "I send you ideas for features"
+2. "you build these features when I say 'build it'"
+3. "you ask me all your clarifying questions before a build can be made"
+4. "I send you the answers"
+5. "you incorporate them into the features"
+6. "you build the current set of features"
+7. "you tell github to make an aplk"
+8. "when the apk is done" Claude tells the home server "to push to the respective TV"
 
 Settled:
 - Decided: F9 is the next build after 1.0.001 has an APK.
-- Decided: it installs over ADB, to one TV. ADB already works on that TV from another device on the home network.
-- Decided: **for now, a home server pushes each build to the TV.** The TV does not fetch builds itself.
-- Decided: the push is temporary. The owner's words: "later we will have an auto update feature that you can enable/disable in settings". The TV would then fetch each version from GitHub itself, with no server needed. It is not a list item yet.
-- For that later feature: the app already has an Automatic updates switch in Settings, Updates, but it only controls the popup. Someone still has to press Install.
+- Decided: **nothing is unattended.** Claude starts each push, in the same conversation, once the APK is done. No timer, nothing that watches GitHub, and no waiting for the TV to be idle.
+- Decided: the home server pushes over ADB. There can be more than one TV, and each build goes to the one the owner means. The first is the TV where ADB already works from another device.
+- Decided: this is temporary. Later, an auto update feature with an on/off switch in Settings replaces it. That is not a list item yet. The app already has an Automatic updates switch in Settings, Updates, but it only controls a popup, and someone still has to press Install.
 
-Recommended design, not decided: a small script on the home server.
-- It checks GitHub for a new release on a timer, downloads the APK, checks that it has the permanent key's fingerprint (see Signing), and installs it over ADB. It skips a version the TV already has.
-- The server only makes outgoing requests. Don't use a self-hosted GitHub runner: this repo is public, and a pull request from a stranger could run code on the server.
-- The script can live in this repo. The server and TV addresses and the server's ADB key can't. They stay in a local settings file on the server.
-- After an install it opens Home again if Home was on screen.
+Recommended design, not decided. It copies how Plex Manager is deployed:
+- One on-demand job per TV on the home server. It is switched off in the schedule, so it runs only when Claude starts it.
+- The job downloads the APK of the newest release, checks the file against the SHA-256 that GitHub lists for it, installs it over ADB, opens Home, and prints the version now on the TV. Claude compares that with the version just built and reports it.
+- The permanent key is checked twice: the GitHub build checks the fingerprint (see Signing) before it publishes, and Android refuses an update signed with a different key. So the server needs no Java or signing tools.
+- Don't use a self-hosted GitHub runner: this repo is public, and a pull request from a stranger could run code on the server.
+- Claude can only start the job while the owner's computer, which has the connection to the home server, is on and connected.
 
-What 1.0.001 does already, from the code:
-- It looks for a newer GitHub release when Home opens, at most once every 15 minutes, if Automatic Updates is on (the default).
-- It shows a popup with Install already selected. One press installs the update over ADB and reopens Home. It never installs without that press.
-- It refuses an update that is signed with a different key.
+One-time setup on the home server:
+- The `adb` package.
+- One folder, not shared on the network, with the script, a settings file with each TV's address, the server's ADB key, and the last APK and log.
+- One on-demand job for each TV.
+- It adds no service that keeps running, no open port and no GitHub key.
+- The script can live in this repo. Names, addresses and keys can't.
 
-The popup and the push:
-- They can compete. Both use the same release, so the popup appears if Home opens before the push has finished, or while a push waits for the TV to be idle. Pressing Install then does no harm, because it installs the same APK, but the popup is in the way.
-- Recommended, not decided: turn off Automatic Updates on the TV while the server does the pushing. Checking by hand in Settings, Updates still works as a fallback. Restoring a settings backup can turn it on again.
+One-time setup on each TV:
+- 1.0.0 was signed with a one-time key, so 1.0.001 can't install over it. Uninstall 1.0.0 first. Every later build installs in place.
+- The settings backup goes to the TV's Download folder and survives the uninstall. It doesn't include custom icon and wallpaper files, or the app's own ADB key. After restoring it, use Pair / Repair, because the backup says paired when the new install is not.
+- ADB operating mode must be Persistent. The default, Secure, closes ADB after setup, which also cuts off the home server. Persistent leaves the ADB port open on the home network.
+- Approve "Allow USB debugging?" once for the home server, with "Always allow".
+- Recommended, not decided: turn off Automatic updates in Settings, Updates. Otherwise the app's own popup can appear for the same release before the push. Pressing Install there does no harm. Restoring a settings backup can turn it on again.
 
 To build:
 - The GitHub build publishes a release with the signed APK. It doesn't today. The repo is public, so each APK will be a public download.
-- The script, its timer, and setup steps in docs/.
-- No change to the app is needed for the push itself.
-
-One-time setup on the TV:
-- 1.0.0 was signed with a one-time key, so 1.0.001 can't install over it. Uninstall 1.0.0 first. Every later build installs in place.
-- The settings backup goes to the TV's Download folder and survives the uninstall. It doesn't include custom icon and wallpaper files, or the app's ADB key.
-- ADB operating mode must be Persistent. The default, Secure, closes ADB after setup, which also cuts off other ADB tools. Persistent leaves the ADB port open on the home network.
-- Approve "Allow USB debugging?" once for the server, with "Always allow". The app has its own ADB key, so it needs its own approval, and again after an uninstall. Use Pair / Repair, because a restored backup says paired when the new install is not.
-
-Without ADB, Android's own installer asks for confirmation. Android 12 or newer can let an app update itself silently, but it is not needed while ADB is used.
+- The script, and setup steps in docs/.
+- No change to the app is needed.
 
 Open:
-- Whether a push waits until the TV is idle. Home closes and reopens during an install. Recommended, not decided: yes, and never while something is playing.
+- The owner's OK for the one-time setup on the home server.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.
@@ -161,6 +169,7 @@ Open:
 
 ## Builds
 - Decided: ideas are queued, and a build starts only on "build it". One build takes every Ready Feature.
+- Decided: builds follow Active Build Mode, where the owner is present and Claude does each step in turn. See Live deploy for the owner's words.
 - How: GitHub builds only when `version.txt` changes on `main`, or when started by hand.
 - Decided: live deploy is the next major update. See Live deploy.
 

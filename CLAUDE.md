@@ -22,16 +22,18 @@ Only the owner moves an item between lists.
 | "build it" | Build every Ready Feature, using the steps below. |
 | "version 1.1" (major.minor) | Set that number. The build part restarts at 001 on the next build. |
 
-## "Build it"
-1. Ask any blocking question first, all together. Leave out Features that are not Ready and say which.
-2. Work on a branch. Read the item's entry in DECISIONS.md first.
-3. Update the documents in the same change: FEATURES.md (move it to Built, with the version), CHANGELOG.md, DECISIONS.md, and docs/ if behaviour changed.
-4. Add 1 to the build number in `version.txt` (major.minor.build, build is 3 digits). Never reuse a number.
-5. Merge to `main` and push. **Only a change to `version.txt` starts the GitHub build**, so pushes that change only documents never build.
-6. Check that the **Build APK** run passed and says "permanent key". If it failed, fix it before reporting.
-7. Report the version, what changed, the link to the run, and what to check on the TV. Nothing else.
-
-Installing on the TV is by hand for now. Live deploy is Feature F9, the next major update.
+## "Build it": Active Build Mode
+The owner is present during a build. Do each step in turn, in the same conversation. Nothing runs unattended: no timers, no watchers, no waiting for the TV to be idle.
+1. The owner sends ideas. Record them, and don't build.
+2. The owner says "build it". Ask every clarifying question first, all together. Don't start until they are answered.
+3. Put the answers into FEATURES.md and DECISIONS.md. Leave out Features that are still not Ready and say which.
+4. Build the current set on a branch. Read each item's entry in DECISIONS.md first.
+5. Update the documents in the same change: FEATURES.md (move it to Built, with the version), CHANGELOG.md, DECISIONS.md, and docs/ if behaviour changed.
+6. Add 1 to the build number in `version.txt` (major.minor.build, build is 3 digits). Never reuse a number.
+7. Merge to `main` and push. **Only a change to `version.txt` starts the GitHub build**, so pushes that change only documents never build.
+8. Check that the **Build APK** run passed and says "permanent key". If it failed, fix it before reporting.
+9. Tell the home server to push the APK to the TV the owner means, and check the version it reports. **Not set up yet (Feature F9).** Until then, the owner installs by hand.
+10. Report the version, what changed, the link to the run, and what to check on the TV. Nothing else.
 
 ## Coding standards
 **Keep the documents and instructions up to date automatically. The owner should never have to remind you.** This applies to every chat and every device.

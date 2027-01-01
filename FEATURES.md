@@ -18,7 +18,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F6 | Account Links: link a Plex Manager user to a 4TreesTV user. Related to F4 and F5 | Needs an answer: how the TV reaches Plex Manager, and how the link is made with a remote. [Spec](DECISIONS.md#account-links) |
 | F7 | Widget connections: connect to a Google or Apple Calendar, and choose from popular news and sports resources that are free to use. Related to F4 and F5 | Needs an answer: how to sign in to a calendar with a TV remote, and which resources to offer. [Spec](DECISIONS.md#widget-connections) |
 | F8 | Lists in the app: Features, Wish List and Parked Items appear under Settings, About, and stay current as the project develops | Needs an answer: whether the TV only shows the lists or can also add and edit them, and the layout (mockup first). [Spec](DECISIONS.md#lists-in-the-app) |
-| F9 | **Next major update, and the next build after 1.0.001 has an APK.** Live deploy (auto deploy): for now, the owner's home server pushes each new build to the TV over ADB, with no press on the TV. Temporary: later, an auto update feature with an on/off switch in Settings replaces it. Was P1 | Needs an answer: whether a push waits until the TV is idle. [Spec](DECISIONS.md#live-deploy) |
+| F9 | **Next major update, and the next build after 1.0.001 has an APK.** Live deploy in Active Build Mode: when the APK is done, Claude tells the owner's home server to push it to the chosen TV over ADB. Nothing runs unattended. Temporary: later, an auto update feature with an on/off switch in Settings replaces it. Was P1 | Needs an answer: the OK for the one-time setup on the home server. [Spec](DECISIONS.md#live-deploy) |
 
 ## Wish List
 
@@ -52,6 +52,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 18:52 | P1 | Moved from Parked Items to Features as F9, the next major update |
 | 2027-01-01 18:53 | F9 | Spec added: the next build after 1.0.001, over ADB to one TV |
 | 2027-01-01 18:54 | F9 | Decided: for now, a home server pushes each build to the TV |
+| 2027-01-01 18:58 | F9 | Changed: Claude starts each push in Active Build Mode, nothing runs unattended |
 
 ## Built
 

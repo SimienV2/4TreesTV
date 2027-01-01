@@ -91,6 +91,26 @@ Feature F7. Planned. Related to F4 and F5. The owner's words:
 - Open: how to sign in to a calendar with a TV remote.
 - Open: which news and sports resources to offer, and whether "input" means the owner can also type in their own source. W1 (custom RSS feed) is related.
 
+## Lists in the app
+Feature F8. Planned. The owner's words:
+- "the Features, Wish List and Parked Item appear in the about menu option in settings"
+- "keep this as a standard concept in all projects"
+- "I want this constantly updated as the project is developed"
+- "this is constantly fed into GitHub"
+
+Reference: the Features & Ideas page in Plex Manager, from the owner's screenshots.
+- Three lists side by side, each with its count.
+- Unfinished items come first, each with its status beside it. Finished items are grouped by area, with a count for each area.
+- Everything is closed to one line at first. Opening an item shows its full text, its status, and a dated history: when it was added, moved or changed status, and which version it was built in.
+- Plex Manager can also add, edit, move and delete items on that page.
+- The list names here stay Features, Wish List and Parked Items.
+
+Open and recommended:
+- Open: whether the TV only shows the lists, or can also add and edit them.
+- Recommended, not decided: the TV only shows them, and reads them from this public GitHub repo. Editing from the TV would need a GitHub key stored on it.
+- Open: the layout. Agree a mockup before coding.
+- For the build: the History table in FEATURES.md holds the dates. The Built table has no areas yet, so finished items need one before they can be grouped.
+
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.
 - Keep: LICENSE, his copyright in NOTICE, the line in README, and Original project on the About screen. The license requires the first two.

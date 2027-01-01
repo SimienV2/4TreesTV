@@ -2,7 +2,7 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 5 |
+| [Features](#features) | 6 |
 | [Wish List](#wish-list) | 1 |
 | [Parked Items](#parked-items) | 1 |
 
@@ -17,6 +17,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F5 | Home Screen Widgets: 20% transparency that can be changed in Settings, and nine widget sources: US News Headlines, US Sports Headlines, Entertainment News, Weather, Calendar, and from Plex Manager Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages. Related to F4 | Needs an answer: what 20% means, where the widgets go on the screen, and how the TV reaches Plex Manager. [Spec](DECISIONS.md#home-screen-widgets) |
 | F6 | Account Links: link a Plex Manager user to a 4TreesTV user. Related to F4 and F5 | Needs an answer: how the TV reaches Plex Manager, and how the link is made with a remote. [Spec](DECISIONS.md#account-links) |
 | F7 | Widget connections: connect to a Google or Apple Calendar, and choose from popular news and sports resources that are free to use. Related to F4 and F5 | Needs an answer: how to sign in to a calendar with a TV remote, and which resources to offer. [Spec](DECISIONS.md#widget-connections) |
+| F8 | Lists in the app: Features, Wish List and Parked Items appear under Settings, About, and stay current as the project develops | Needs an answer: whether the TV only shows the lists or can also add and edit them, and the layout (mockup first). [Spec](DECISIONS.md#lists-in-the-app) |
 
 ## Wish List
 
@@ -29,6 +30,26 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | # | Item | Waiting for |
 |---|---|---|
 | P1 | Live deploy: a new build reaches the TV without copying a file by hand | The owner's go-ahead. The app can already install updates from this repo's GitHub releases, but builds don't publish releases yet |
+
+## History
+
+Oldest first. Add a line whenever an item is added, moved, changes status or is built. Times are UTC. The lines before F8 come from the Git history, so they show when GitHub got the change.
+
+| When | # | What happened |
+|---|---|---|
+| 2027-01-01 16:56 | F1 | Added to Features |
+| 2027-01-01 16:56 | F2 | Added to Features |
+| 2027-01-01 16:56 | P1 | Added to Parked Items |
+| 2027-01-01 17:55 | F3 | Added to Features |
+| 2027-01-01 17:57 | F1 | Changed from Needs an answer to Ready |
+| 2027-01-01 18:34 | F1 | Built in version 1.0.001 |
+| 2027-01-01 18:34 | F3 | Built in version 1.0.001 |
+| 2027-01-01 18:34 | F4 | Added to Features |
+| 2027-01-01 18:34 | W1 | Added to Wish List |
+| 2027-01-01 18:44 | F5 | Added to Features |
+| 2027-01-01 18:44 | F6 | Added to Features |
+| 2027-01-01 18:44 | F7 | Added to Features |
+| 2027-01-01 18:47 | F8 | Added to Features |
 
 ## Built
 

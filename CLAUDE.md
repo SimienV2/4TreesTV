@@ -38,6 +38,8 @@ Installing on the TV is by hand for now. Live deploy is a Parked Item.
 - A change isn't finished until the documents match it. Update them in the same change, test branches included.
 - When the owner decides or agrees something in chat, such as a name, color or layout, record it right away, and remove the open question it answers.
 - Where it goes: list items and their status in FEATURES.md, decisions in DECISIONS.md, what a build changed in CHANGELOG.md, behaviour and code structure in docs/ and README.md, and how we work in this file.
+- Features, Wish List and Parked Items are a standard part of the project, and the owner wants to see them in the app under Settings, About (Feature F8). Keep them current in FEATURES.md on GitHub as work happens, not only at a build.
+- Whenever an item is added, moved, changes status or is built, add a dated line to History in FEATURES.md and correct the counts at the top.
 - Before you report that work is done, check these files against what changed, and check that the update is pushed.
 
 ## Working with the owner

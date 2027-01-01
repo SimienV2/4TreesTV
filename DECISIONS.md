@@ -114,23 +114,38 @@ Open and recommended:
 ## Live deploy
 Feature F9, was P1. Planned. The owner's words:
 - "the next major update is the auto deploy feature"
+- "after the current build has been created and you have an APK the next deploy needs to be able to auto deploy straight to the TV"
+- "this can be done via ADB as I can push an APK to it today from atvtools"
 
-What the app does today, from the code:
+Settled:
+- Decided: F9 is the next build after 1.0.001 has an APK.
+- Decided: it installs over ADB, to one TV. ADB already works on that TV from another device on the home network.
+
+How the build gets there. GitHub's servers can't reach a TV on a home network, so something at home has to do the last step:
+- Recommended, not decided: **the app on the TV fetches the new version from GitHub and installs it over its own ADB connection.** No computer is needed.
+- Alternative: a computer at home pushes each build to the TV. It has to be on. Running it as a self-hosted GitHub runner is a security risk, because this repo is public and a pull request from a stranger could run code on that computer.
+
+What 1.0.001 does already, from the code:
 - It looks for a newer GitHub release when Home opens, at most once every 15 minutes, if Automatic Updates is on (the default).
-- It never installs by itself. It always shows a popup, and someone has to press Install.
-- After that press, with ADB on and paired, it installs with no further question. With ADB off, Android's own installer asks for confirmation too.
+- It shows a popup with Install already selected. One press installs the update over ADB and reopens Home. It never installs without that press.
 - It refuses an update that is signed with a different key.
 
-What is missing:
-- GitHub builds don't publish releases, so the app never finds an update. The build needs to publish one with the signed APK. The repo is public, so each APK will be a public download.
-- To install with no press at all, over ADB: skip the popup.
-- To install with no press and without ADB: possible on Android 12 or newer, where an app may update itself if it declares `UPDATE_PACKAGES_WITHOUT_USER_ACTION` and asks for no user action. The app does neither yet. Android can still decide to ask, so this needs a test on the TV. On Android 11 or older, it takes ADB.
-- The TV first needs a version signed with the permanent key, installed by hand once.
+To build:
+- The GitHub build publishes a release with the signed APK. It doesn't today, so the app never finds an update. The repo is public, so each APK will be a public download.
+- To install with no press, the app skips the popup when ADB is ready. This only works from a version that already has the change, so the build that adds it still takes one press.
+
+One-time setup on the TV:
+- 1.0.0 was signed with a one-time key, so 1.0.001 can't install over it. Uninstall 1.0.0 first. Every later build installs in place.
+- The settings backup goes to the TV's Download folder and survives the uninstall. It doesn't include custom icon and wallpaper files, or the app's ADB key.
+- ADB operating mode must be Persistent. The default, Secure, closes ADB after setup, which also cuts off other ADB tools. Persistent leaves the ADB port open on the home network.
+- Pair once: approve "Allow USB debugging?" with "Always allow". Pair again after restoring a backup, because the backup says paired but the new install has a new ADB key.
+
+Without ADB, Android's own installer asks for confirmation. Android 12 or newer can let an app update itself silently, but it is not needed while ADB is used.
 
 Open:
-- Whether updates install by themselves, or after one press of Install.
-- If by themselves, when. Home closes and reopens during an install. Recommended, not decided: only while the TV is idle, never while something is playing.
-- Which Android version the TV has, and whether ADB is on in the app's settings.
+- Which of the two ways above.
+- Whether updates install with no press at all, or after one press of Install.
+- If with no press, when. Home closes and reopens during an install. Recommended, not decided: only while the TV is idle, never while something is playing.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.

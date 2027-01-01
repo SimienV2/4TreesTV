@@ -58,7 +58,38 @@ Feature F4. Planned. The owner's words:
 - "As the clock moves around the screen based on its rotation and layout, this will feel like its live and in constant updates."
 - A custom RSS feed may come later. It is on the Wish List.
 - Keep: the Home Screen's open landscape and large clock, as decided in Look and style.
-- Open: where the information goes, which Plex Manager information to show, how the TV signs in to Plex Manager, and which teams, leagues, news sources and zip codes.
+- Open: where the information goes, which Plex Manager information to show beyond the widget sources in F5, how the TV signs in to Plex Manager, and which teams, leagues, news sources and zip codes.
+
+## Home Screen Widgets
+Feature F5. Planned. Related to F4 (Live Home Screen), F6 and F7. The owner's words:
+- "Updates to Widgets on the Home Screen"
+- "transparency should be 20% and configurable as part of settings"
+- "Widget Sources are going to include":
+  - US News Headlines
+  - US Sports Headlines
+  - Entertainment News
+  - Weather
+  - Calendar
+  - Plex Manager - Most Watched TV Shows
+  - Plex Manager - Most Popular Movies
+  - Plex Manager - Watching Now
+  - Plex Manager - Unread Messages
+- Open: whether 20% transparency means 20% see-through (80% solid) or 20% solid. Menus and panels are 30% see-through.
+- Open: where the widgets go on the screen. Agree a mockup before coding.
+- Open: how the TV reaches Plex Manager (same question as F4).
+
+## Account Links
+Feature F6. Planned. Related to F4 and F5. The owner's words:
+- "need to be able to link a Plex Manager User to a 4TreesTV user"
+- Open: how the TV reaches Plex Manager (same question as F4).
+- Open: how the link is made with a TV remote, and whether a 4TreesTV user is one of the app's existing profiles (up to 3).
+
+## Widget connections
+Feature F7. Planned. Related to F4 and F5. The owner's words:
+- "Widgets need to connect to a Google or Apple Calendar"
+- "Need to be able to select from popular news and sports resources that are free to use and input"
+- Open: how to sign in to a calendar with a TV remote.
+- Open: which news and sports resources to offer, and whether "input" means the owner can also type in their own source. W1 (custom RSS feed) is related.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.

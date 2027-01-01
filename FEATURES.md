@@ -2,7 +2,7 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 2 |
+| [Features](#features) | 5 |
 | [Wish List](#wish-list) | 1 |
 | [Parked Items](#parked-items) | 1 |
 
@@ -14,6 +14,9 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 |---|---|---|
 | F2 | Simpler menus and navigation, so nothing is confusing | Needs an answer: agree the new layout first |
 | F4 | Live Home Screen: always pulling in new information from Plex Manager, news, sports and weather for several zip codes, with visible updates and transitions | Needs an answer: where the information goes on the screen, and how to reach Plex Manager. [Spec](DECISIONS.md#live-home-screen) |
+| F5 | Home Screen Widgets: 20% transparency that can be changed in Settings, and nine widget sources: US News Headlines, US Sports Headlines, Entertainment News, Weather, Calendar, and from Plex Manager Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages. Related to F4 | Needs an answer: what 20% means, where the widgets go on the screen, and how the TV reaches Plex Manager. [Spec](DECISIONS.md#home-screen-widgets) |
+| F6 | Account Links: link a Plex Manager user to a 4TreesTV user. Related to F4 and F5 | Needs an answer: how the TV reaches Plex Manager, and how the link is made with a remote. [Spec](DECISIONS.md#account-links) |
+| F7 | Widget connections: connect to a Google or Apple Calendar, and choose from popular news and sports resources that are free to use. Related to F4 and F5 | Needs an answer: how to sign in to a calendar with a TV remote, and which resources to offer. [Spec](DECISIONS.md#widget-connections) |
 
 ## Wish List
 

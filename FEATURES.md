@@ -2,7 +2,7 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 12 |
+| [Features](#features) | 14 |
 | [Wish List](#wish-list) | 1 |
 | [Parked Items](#parked-items) | 0 |
 
@@ -24,6 +24,8 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F12 | Backup before an update: save the TV's settings (JSON) to one central place on the owner's home server before a new version is pushed, and push them back to the TV when required. Related to F9 | Needs an answer: back up before every push, or only when the owner asks. [Spec](DECISIONS.md#backup-before-an-update) |
 | F13 | Allow 4 profiles on each TV, up from 3. Related to F6 | Ready. [Spec](DECISIONS.md#four-profiles) |
 | F14 | Remove CleanYourTV from Settings, Advanced. Keep Disable system launchers and Ad-blocking Private DNS. Related to F2 | Needs an answer: the new layout in Advanced, and whether a TV with apps already turned off keeps a way to turn them back on. [Spec](DECISIONS.md#remove-cleanyourtv) |
+| F15 | Network backup: save a settings backup to an SMB location (a network share), and restore from one. Related to F12 | Needs an answer: whether to add an SMB library to the app, and the menu layout. [Spec](DECISIONS.md#network-backup) |
+| F16 | About screen: update the Original project text | Needs an answer: the wording, because the code comes from tvOS Launcher by techgenius and not from Apple. [Spec](DECISIONS.md#about-text) |
 
 ## Wish List
 
@@ -68,6 +70,8 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 22:15 | F6 | Starting point added: one Admin user with many TVs |
 | 2027-01-01 22:39 | F13 | Added to Features |
 | 2027-01-01 22:50 | F14 | Added to Features |
+| 2027-01-01 22:52 | F15 | Added to Features |
+| 2027-01-01 22:52 | F16 | Added to Features |
 
 ## Built
 

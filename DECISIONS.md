@@ -303,6 +303,53 @@ SYSTEM LAUNCHERS & AD BLOCKING
 - Build note: keep the preference names, so older backups still restore. Keep the CleanYourTV credit in NOTICE.
 - Open: the layout above, and the "Turn apps back on" row.
 
+## Network backup
+Feature F15. Planned. Related to F12. The owner's words:
+- "Backup Settings - add an option to save to an SMB location"
+- "Restore Settings - add an option to save to an SMB location". Read as: restore from an SMB location.
+
+What the app does today: backup saves to the TV's Download folder, and restore picks a file from a folder on the TV. Both rows appear in two places in Settings, including About. The app has no SMB support.
+
+How it relates to F12: F12 is started by the home server over ADB, before an update. F15 is started by the owner on the TV. Both can use the same file format and the same share.
+
+Proposed layout, not decided. The same rows in both places:
+
+```
+BACKUP & RESTORE
+  Back up settings to Download
+  Back up settings to network share
+  Restore settings from folder…
+  Restore settings from network share…
+  Network share                          Not set up
+```
+
+Recommended, not decided:
+- Enter the share once (address, folder, user name, password) and use it for both. If it isn't set up, either row opens that screen first.
+- Put the room name (F11) and the date in the file name, so TVs don't overwrite each other.
+- Store the password encrypted on the TV. Never write it into a backup. Today's backup copies every stored setting, so it has to be left out on purpose, and a restore must not clear the share that is set up.
+- A backup holds sign-ins as readable text (see F12), so use a share that only the owner can open.
+
+Open:
+- Whether to add an SMB library. Android has no built-in way to save to an SMB share, and this project uses no libraries today. Recommended: add one well-known library with a license that fits Apache 2.0, and credit it in NOTICE. Writing SMB from scratch is slower and riskier.
+- The layout above.
+
+## About text
+Feature F16. Planned. The owner's words:
+- "under About menu option update the Original Project text to tvOS by Apple, INC."
+
+Today the line reads: Original project, "tvOS Launcher by techgenius".
+
+What the license (Apache 2.0, section 4) requires when the app is shared:
+- A copy of the license.
+- The original copyright and credits from NOTICE: "tvOS Launcher, Copyright 2026 techgenius", and the projects listed there.
+- A notice that the files were changed.
+- It doesn't require a line on the About screen, as long as NOTICE goes with the app. It also gives no right to use the original project's names or trademarks, beyond saying where the work comes from.
+
+Why this needs an answer: the code comes from tvOS Launcher by techgenius. Apple didn't make it, and NOTICE says this project isn't affiliated with Apple.
+- Recommended, not decided: keep the Original project line, and add a separate line, Inspired by, "tvOS by Apple Inc."
+- Build note: the APK doesn't contain LICENSE or NOTICE today. Add both to it before F9 publishes APKs as public downloads.
+- Open: the wording.
+
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.
 - Keep: LICENSE, his copyright in NOTICE, the line in README, and Original project on the About screen. The license requires the first two.

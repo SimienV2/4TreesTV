@@ -221,7 +221,7 @@
     <string name="text_check_permissions" formatted="false">"Перевірити дозволи"</string>
     <string name="text_checked_items_are_currently_disabled_dis" formatted="false">"Позначені пункти зараз ВИМКНЕНО. Вимкнення стандартного системного лаунчера (наприклад, Google TV Home / LauncherX + setupwraith, Android TV Home або TCL/Philips OEM Home) змушує Android використовувати 4TreesTV після натискання кнопки «Додому»."</string>
     <string name="text_checking" formatted="false">"Перевірка…"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Перевіряє GitHub Releases (SimienV2/tvOS-Launcher) на наявність найновішого APK та встановлює оновлення безпосередньо на ваш ТВ."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Перевіряє GitHub Releases (SimienV2/4TreesTV) на наявність найновішого APK та встановлює оновлення безпосередньо на ваш ТВ."</string>
     <string name="text_choose_a_background" formatted="false">"Виберіть фон"</string>
     <string name="text_choose_a_city" formatted="false">"Вибрати місто…"</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"Виберіть фото або фонову колірну тему позаду ваших застосунків."</string>

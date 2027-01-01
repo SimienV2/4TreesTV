@@ -57,7 +57,7 @@
     <string name="text_check_now" formatted="false">"Sök nu ›"</string>
     <string name="text_check_permissions" formatted="false">"Kontrollera behörigheter"</string>
     <string name="text_checking" formatted="false">"Söker…"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Söker på GitHub Releases (SimienV2/tvOS-Launcher) efter den senaste APK-filen och installerar uppdateringar direkt på din TV."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Söker på GitHub Releases (SimienV2/4TreesTV) efter den senaste APK-filen och installerar uppdateringar direkt på din TV."</string>
     <string name="text_choose_a_background" formatted="false">"Välj en bakgrund"</string>
     <string name="text_choose_a_city" formatted="false">"Välj en stad…"</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"Välj ett foto eller ett färgtema bakom dina appar."</string>

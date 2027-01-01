@@ -52,8 +52,8 @@ Put `ANDROID_HOME` (and `JAVA_HOME` if `javac` isn't on your `PATH`) in your she
 ## 3. Get the code and build
 
 ```sh
-git clone https://github.com/SimienV2/tvOS-Launcher.git
-cd tvOS-Launcher
+git clone https://github.com/SimienV2/4TreesTV.git
+cd 4TreesTV
 ./build.sh                                                 # → build/4TreesTV.apk
 VERSION_CODE=88 VERSION_NAME=7.5 ./build.sh                 # release builds set a version
 ```

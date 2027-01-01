@@ -393,7 +393,7 @@
     <string name="text_check_permissions" formatted="false">"Kiểm tra quyền"</string>
     <string name="text_checked_items_are_currently_disabled_dis" formatted="false">"Các mục được đánh dấu hiện đã bị VÔ HIỆU HÓA. Vô hiệu hóa launcher gốc của hệ thống (ví dụ: Google TV Home / LauncherX + setupwraith, Android TV Home hoặc TCL/Philips OEM Home) buộc Android dùng 4TreesTV khi nhấn phím Home."</string>
     <string name="text_checking" formatted="false">"Đang kiểm tra…"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Kiểm tra GitHub Releases (SimienV2/tvOS-Launcher) để tìm APK mới nhất và cài đặt bản cập nhật trực tiếp trên TV."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Kiểm tra GitHub Releases (SimienV2/4TreesTV) để tìm APK mới nhất và cài đặt bản cập nhật trực tiếp trên TV."</string>
     <string name="text_choose_a_background" formatted="false">"Chọn nền"</string>
     <string name="text_choose_a_city" formatted="false">"Chọn thành phố…"</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"Chọn ảnh hoặc chủ đề màu không gian làm nền sau các ứng dụng."</string>

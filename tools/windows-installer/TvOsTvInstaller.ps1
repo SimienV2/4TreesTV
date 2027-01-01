@@ -13,7 +13,7 @@ $AppDataDir = Join-Path $env:LOCALAPPDATA "4TreesTV-Installer"
 New-Item -ItemType Directory -Force -Path $AppDataDir | Out-Null
 
 $PkgName = "com.fourtrees.tv"
-$GitHubReleaseApi = "https://api.github.com/repos/SimienV2/tvOS-Launcher/releases/latest"
+$GitHubReleaseApi = "https://api.github.com/repos/SimienV2/4TreesTV/releases/latest"
 $PlatformToolsUrl = "https://dl.google.com/android/repository/platform-tools-latest-windows.zip"
 
 $StockLaunchers = @(
@@ -87,7 +87,7 @@ $localApk = Find-LocalApk $ScriptDir
 $State.ApkLabel = if ($localApk) {
     "APK source: Local build (" + (Split-Path -Leaf $localApk) + ")"
 } else {
-    "APK source: Auto-download latest release from GitHub (SimienV2/tvOS-Launcher)"
+    "APK source: Auto-download latest release from GitHub (SimienV2/4TreesTV)"
 }
 
 # Build WinForms UI

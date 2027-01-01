@@ -210,7 +210,7 @@
     <string name="text_check_permissions" formatted="false">"İzinleri kontrol et"</string>
     <string name="text_checked_items_are_currently_disabled_dis" formatted="false">"İşaretli öğeler şu anda DEVRE DIŞI bırakılmıştır. Stok sistem başlatıcısını devre dışı bırakmak, Home tuşuna basıldığında Android'in her zaman 4TreesTV'ı kullanmasını sağlar."</string>
     <string name="text_checking" formatted="false">"Kontrol ediliyor…"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"En güncel APK için GitHub Sürümlerini (SimienV2/tvOS-Launcher) kontrol eder ve güncellemeleri doğrudan TV'nize kurar."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"En güncel APK için GitHub Sürümlerini (SimienV2/4TreesTV) kontrol eder ve güncellemeleri doğrudan TV'nize kurar."</string>
     <string name="text_choose_a_background" formatted="false">"Bir Arka Plan Seçin"</string>
     <string name="text_choose_a_city" formatted="false">"Şehir Seçin…"</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"Uygulamalarınızın arkasında bir fotoğraf veya ortam renk teması seçin."</string>

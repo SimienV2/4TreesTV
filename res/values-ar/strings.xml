@@ -955,7 +955,7 @@
     <string name="text_channel_up">"القناة التالية"</string>
     <string name="text_channels">"القنوات"</string>
     <string name="text_checked_items_are_currently_disabled_dis">"العناصر المحددة معطّلة حاليًا. يؤدي تعطيل مشغّل النظام الافتراضي (مثل Google TV Home / LauncherX + setupwraith، أو Android TV Home، أو مشغّل TCL/Philips الأصلي) إلى إجبار Android على استخدام 4TreesTV عند الضغط على زر الشاشة الرئيسية."</string>
-    <string name="text_checks_github_releases_techgenius1_tvos">"يتحقق من GitHub Releases (SimienV2/tvOS-Launcher) للحصول على أحدث ملف APK وتثبيت التحديثات مباشرة على التلفاز."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos">"يتحقق من GitHub Releases (SimienV2/4TreesTV) للحصول على أحدث ملف APK وتثبيت التحديثات مباشرة على التلفاز."</string>
     <string name="text_choose_action">"اختر إجراءً"</string>
     <string name="text_choose_activity">"اختر نشاطًا"</string>
     <string name="text_choose_background_folder_to_shuffle">"اختر مجلد الخلفيات للتبديل العشوائي"</string>

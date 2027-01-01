@@ -955,7 +955,7 @@
     <string name="text_channel_up">"चैनल ऊपर"</string>
     <string name="text_channels">"चैनल"</string>
     <string name="text_checked_items_are_currently_disabled_dis">"चयनित आइटम वर्तमान में अक्षम (DISABLED) हैं। स्टॉक सिस्टम लॉन्चर (जैसे Google TV Home / LauncherX + setupwraith, Android TV Home, या TCL/Philips OEM Home) को अक्षम करने पर होम कुंजी दबाने से Android, 4TreesTV का उपयोग करने के लिए बाध्य होता है।"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos">"नवीनतम APK के लिए GitHub रिलीज़ (SimienV2/tvOS-Launcher) की जाँच करता है और सीधे आपके टीवी पर अपडेट इंस्टॉल करता है।"</string>
+    <string name="text_checks_github_releases_techgenius1_tvos">"नवीनतम APK के लिए GitHub रिलीज़ (SimienV2/4TreesTV) की जाँच करता है और सीधे आपके टीवी पर अपडेट इंस्टॉल करता है।"</string>
     <string name="text_choose_action">"क्रिया चुनें"</string>
     <string name="text_choose_activity">"गतिविधि चुनें"</string>
     <string name="text_choose_background_folder_to_shuffle">"शफ़ल करने के लिए पृष्ठभूमि फ़ोल्डर चुनें"</string>

@@ -202,7 +202,7 @@
     <string name="text_check_permissions" formatted="false">"בדיקת הרשאות"</string>
     <string name="text_checked_items_are_currently_disabled_dis" formatted="false">"הפריטים המסומנים מושבתים כעת. השבתת מסך הבית המקורי של המערכת (למשל Google TV Home / LauncherX + setupwraith, ‏Android TV Home או מסך הבית של TCL/Philips) מאלצת את Android להשתמש ב-4TreesTV בלחיצה על לחצן הבית."</string>
     <string name="text_checking" formatted="false">"מתבצעת בדיקה…"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"בדיקה ב-GitHub Releases (SimienV2/tvOS-Launcher) אם יש APK חדש יותר, והתקנת העדכונים ישירות בטלוויזיה."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"בדיקה ב-GitHub Releases (SimienV2/4TreesTV) אם יש APK חדש יותר, והתקנת העדכונים ישירות בטלוויזיה."</string>
     <string name="text_choose_a_background" formatted="false">"בחירת רקע"</string>
     <string name="text_choose_a_city" formatted="false">"בחירת עיר…"</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"אפשר לבחור תמונה או ערכת צבעי אווירה שתוצג מאחורי האפליקציות."</string>

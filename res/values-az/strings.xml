@@ -841,7 +841,7 @@
     <string name="text_check_permissions">"İcazələri yoxla"</string>
     <string name="text_checked_items_are_currently_disabled_dis">"İşarələnmiş elementlər hazırda DEAKTİVDİR. Standart sistem başlatıcısını (məsələn, Google TV Home / LauncherX + setupwraith, Android TV Home və ya TCL/Philips OEM Home) deaktiv etmək Ana səhifə düyməsinə basıldıqda Android-i 4TreesTV-dən istifadə etməyə məcbur edir."</string>
     <string name="text_checking">"Yoxlanılır…"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos">"Ən son APK üçün GitHub Releases (SimienV2/tvOS-Launcher) bölməsini yoxlayır və yeniləmələri birbaşa TV-nizdə quraşdırır."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos">"Ən son APK üçün GitHub Releases (SimienV2/4TreesTV) bölməsini yoxlayır və yeniləmələri birbaşa TV-nizdə quraşdırır."</string>
     <string name="text_choose_a_background">"Arxa Plan Seçin"</string>
     <string name="text_choose_a_city">"Şəhər Seçin…"</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b">"Tətbiqlərinizin arxası üçün şəkil və ya mühit rəng mövzusu seçin."</string>

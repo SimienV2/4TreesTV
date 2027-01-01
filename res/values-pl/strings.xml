@@ -141,7 +141,7 @@
     <string name="text_check_permissions" formatted="false">"Sprawdź uprawnienia"</string>
     <string name="text_checked_items_are_currently_disabled_dis" formatted="false">"Zaznaczone elementy są obecnie WYŁĄCZONE. Wyłączenie stockowego launchera systemowego (np. Google TV Home / LauncherX + setupwraith, Android TV Home lub TCL/Philips OEM Home) wymusza użycie 4TreesTVa po naciśnięciu klawisza Home."</string>
     <string name="text_checking" formatted="false">"Sprawdzanie…"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Sprawdza wydania GitHub (SimienV2/tvOS-Launcher) pod kątem najnowszego APK i instaluje aktualizacje bezpośrednio na Twoim TV."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Sprawdza wydania GitHub (SimienV2/4TreesTV) pod kątem najnowszego APK i instaluje aktualizacje bezpośrednio na Twoim TV."</string>
     <string name="text_choose_a_city" formatted="false">"Wybierz miasto…"</string>
     <string name="text_choose_city" formatted="false">"Wybierz miasto"</string>
     <string name="text_choose_folder_840d4f" formatted="false">"Wybierz folder ›"</string>

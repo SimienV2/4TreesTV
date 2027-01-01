@@ -951,7 +951,7 @@
     <string name="text_channel_up">"Chaîne suivante"</string>
     <string name="text_channels">"Chaînes"</string>
     <string name="text_checked_items_are_currently_disabled_dis">"Les éléments cochés sont actuellement DÉSACTIVÉS. Désactiver le lanceur système d’origine (ex. Google TV Home / LauncherX + setupwraith, Android TV Home ou l’accueil TCL/Philips) force Android à utiliser 4TreesTV lors de l’appui sur Accueil."</string>
-    <string name="text_checks_github_releases_techgenius1_tvos">"Vérifie GitHub Releases (SimienV2/tvOS-Launcher) pour obtenir le dernier APK et installe les mises à jour directement sur votre TV."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos">"Vérifie GitHub Releases (SimienV2/4TreesTV) pour obtenir le dernier APK et installe les mises à jour directement sur votre TV."</string>
     <string name="text_choose_action">"Choisir une action"</string>
     <string name="text_choose_activity">"Choisir une activité"</string>
     <string name="text_choose_background_folder_to_shuffle">"Choisir un dossier d’arrière-plan aléatoire"</string>

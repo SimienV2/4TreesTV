@@ -221,7 +221,7 @@
     <string name="text_check_permissions" formatted="false">"Проверить разрешения"</string>
     <string name="text_checked_items_are_currently_disabled_dis" formatted="false">"Отмеченные пункты сейчас ОТКЛЮЧЕНЫ. Отключение штатного системного лаунчера (например, Google TV Home / LauncherX + setupwraith, Android TV Home или лаунчера TCL/Philips) заставляет Android открывать 4TreesTV по нажатию кнопки «Домой»."</string>
     <string name="text_checking" formatted="false">"Проверка…"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Проверяет GitHub Releases (SimienV2/tvOS-Launcher) на наличие нового APK и устанавливает обновления прямо на TV."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Проверяет GitHub Releases (SimienV2/4TreesTV) на наличие нового APK и устанавливает обновления прямо на TV."</string>
     <string name="text_choose_a_background" formatted="false">"Выберите фон"</string>
     <string name="text_choose_a_city" formatted="false">"Выбрать город…"</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"Выберите фото или цветовую тему позади приложений."</string>

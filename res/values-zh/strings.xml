@@ -955,7 +955,7 @@
     <string name="text_channel_up">"频道加"</string>
     <string name="text_channels">"频道"</string>
     <string name="text_checked_items_are_currently_disabled_dis">"勾选的项目当前处于“已停用”状态。停用系统原厂启动器（例如 Google TV Home / LauncherX + setupwraith、Android TV Home 或 TCL/Philips OEM Home）后，按下主屏幕键时将强制系统使用 4TreesTV。"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos">"检查 GitHub Releases (SimienV2/tvOS-Launcher) 中的最新 APK，并直接在电视上安装更新。"</string>
+    <string name="text_checks_github_releases_techgenius1_tvos">"检查 GitHub Releases (SimienV2/4TreesTV) 中的最新 APK，并直接在电视上安装更新。"</string>
     <string name="text_choose_action">"选择操作"</string>
     <string name="text_choose_activity">"选择活动 (Activity)"</string>
     <string name="text_choose_background_folder_to_shuffle">"选择要随机轮换的背景文件夹"</string>

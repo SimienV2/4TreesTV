@@ -5,7 +5,7 @@ What the owner decided, and why. Read the entry before changing something, and u
 ## Name
 - Decided: the app is called 4TreesTV.
 - Why: tvOS is Apple's trademark.
-- The GitHub repo still has the original name. If it is renamed, update the address in `AppUpdater.java`, `tools/` and the documents.
+- The GitHub repo is called 4TreesTV too. The app checks it for updates, so if it is ever renamed again, update `AppUpdater.java`, `tools/`, the text in `res/values*` and the documents.
 
 ## Religious widgets
 - Decided: Prayer Times and Bible Verse are removed completely, not just turned off.

@@ -59,7 +59,7 @@
     <string name="text_check_now" formatted="false">"지금 확인 ›"</string>
     <string name="text_check_permissions" formatted="false">"권한 확인"</string>
     <string name="text_checking" formatted="false">"확인 중…"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"GitHub Releases(SimienV2/tvOS-Launcher)에서 최신 APK를 확인하고 TV에 직접 업데이트를 설치합니다."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"GitHub Releases(SimienV2/4TreesTV)에서 최신 APK를 확인하고 TV에 직접 업데이트를 설치합니다."</string>
     <string name="text_choose_a_background" formatted="false">"배경 선택"</string>
     <string name="text_choose_a_city" formatted="false">"도시 선택…"</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"앱 뒤에 표시할 사진이나 컬러 테마를 선택하세요."</string>

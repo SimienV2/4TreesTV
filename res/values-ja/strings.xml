@@ -955,7 +955,7 @@
     <string name="text_channel_up">"チャンネル +"</string>
     <string name="text_channels">"チャンネル"</string>
     <string name="text_checked_items_are_currently_disabled_dis">"チェックされた項目は現在「無効」です。標準のシステムランチャー（Google TV Home / LauncherX + setupwraith、Android TV Home、TCL/Philips OEM ホームなど）を無効にすると、ホームキーを押したときに Android が強制的に 4TreesTV を使用するようになります。"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos">"GitHub Releases (SimienV2/tvOS-Launcher) で最新の APK を確認し、TV に直接アップデートをインストールします。"</string>
+    <string name="text_checks_github_releases_techgenius1_tvos">"GitHub Releases (SimienV2/4TreesTV) で最新の APK を確認し、TV に直接アップデートをインストールします。"</string>
     <string name="text_choose_action">"アクションを選択"</string>
     <string name="text_choose_activity">"アクティビティを選択"</string>
     <string name="text_choose_background_folder_to_shuffle">"シャッフルする背景フォルダーを選択"</string>

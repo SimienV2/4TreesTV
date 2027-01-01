@@ -40,7 +40,7 @@ $print = -join ($sha.ComputeHash($check.RawData) | ForEach-Object { $_.ToString(
 Write-Host "Public fingerprint: $print"
 if ($Test) { return }
 
-$page = 'https://github.com/SimienV2/tvOS-Launcher/settings/secrets/actions/new'
+$page = 'https://github.com/SimienV2/4TreesTV/settings/secrets/actions/new'
 Set-Clipboard -Value ([Convert]::ToBase64String([IO.File]::ReadAllBytes($keyFile)))
 Start-Process $page
 Write-Host ''

@@ -1,0 +1,6 @@
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Generating 2,048 bit RSA key pair and self-signed certificate (SHA256withRSA) with a validity of 10,000 days
+	for: CN=4TreesTV debug
+Signed with the local debug key (development build)
+Built build/4TreesTV.apk

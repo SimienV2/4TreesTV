@@ -1,7 +1,7 @@
 name: Build APK
 on:
   push:
-    branches: [main, 4treestv-rebrand]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,13 +23,27 @@ jobs:
           RELEASE_KEYSTORE_PASS: ${{ secrets.RELEASE_KEYSTORE_PASS }}
         run: |
           export VERSION_CODE="$GITHUB_RUN_NUMBER"
-          if [ -n "$KEYSTORE_B64" ]; then
-            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.keystore"
-            export RELEASE_KEYSTORE="$RUNNER_TEMP/release.keystore"
+          if [ -n "$KEYSTORE_B64" ] && [ -n "$RELEASE_KEYSTORE_PASS" ]; then
+            export RELEASE_KEYSTORE="$RUNNER_TEMP/release.p12"
+            printf '%s' "$KEYSTORE_B64" | base64 -di > "$RELEASE_KEYSTORE"
+            # The key's alias depends on the tool that made the file, so read it from the file.
+            RELEASE_KEY_ALIAS="$(bash tools/signing/key-alias.sh "$RELEASE_KEYSTORE")"
+            export RELEASE_KEY_ALIAS
+            KIND="permanent key"
+          elif [ -n "$KEYSTORE_B64$RELEASE_KEYSTORE_PASS" ]; then
+            echo "::error::Only one signing secret is set. Add both RELEASE_KEYSTORE_B64 and RELEASE_KEYSTORE_PASS."
+            exit 1
           else
-            echo "::warning::No RELEASE_KEYSTORE_B64 secret: this APK has a one-time key, so a later build cannot update it in place."
+            KIND="one-time key"
+            echo "::warning::No signing secrets: this APK has a one-time key, so a later build cannot update it in place."
           fi
           bash build.sh
+          PRINT="$("$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --print-certs build/4TreesTV.apk | sed -n 's/.*certificate SHA-256 digest: //p' | head -1)"
+          test -n "$PRINT"
+          echo "::notice::Signed with the $KIND. Fingerprint: $PRINT"
+      - name: Delete the key file
+        if: always()
+        run: rm -f "$RUNNER_TEMP/release.p12"
       - uses: actions/upload-artifact@v7
         with:
           name: 4TreesTV-apk

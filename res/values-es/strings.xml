@@ -25,10 +25,8 @@
     <string name="text_align_center" formatted="false">"Centro"</string>
     <string name="text_align_left" formatted="false">"Izquierda"</string>
     <string name="text_align_right" formatted="false">"Derecha"</string>
-    <string name="text_all_341_models" formatted="false">"Los 341 modelos"</string>
     <string name="text_allow" formatted="false">"Permitir…"</string>
     <string name="text_allowed" formatted="false">"Permitido"</string>
-    <string name="text_already_disabled" formatted="false">" [Ya desactivado]"</string>
     <string name="text_always_on" formatted="false">"Siempre activado"</string>
     <string name="text_ambient_colour_themes_028289" formatted="false">"Temas de color ambiental…"</string>
     <string name="text_ambient_mode" formatted="false">"Modo ambiente"</string>
@@ -37,7 +35,6 @@
     <string name="text_application" formatted="false">"APLICACIÓN"</string>
     <string name="text_applications" formatted="false">"Aplicaciones"</string>
     <string name="text_apps_825c0a" formatted="false">"Aplicaciones"</string>
-    <string name="text_apps_ebb18e" formatted="false">"aplicaciones"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Apps que usan Nuvio"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"Asigna acciones de un toque (1x), doble (2x) y triple (3x) para cada botón del mando, como abrir el Panel de control, el Selector de apps recientes o cualquier aplicación."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"Asignar acciones de un toque (1x), doble (2x) y triple (3x)"</string>
@@ -61,7 +58,6 @@
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"Elige una foto o un tema de color ambiental detrás de tus aplicaciones."</string>
     <string name="text_choose_how_you_want_your_home_screen_to" formatted="false">"Elige cómo quieres que se vea tu pantalla de inicio."</string>
     <string name="text_choose_image_44c803" formatted="false">"Elegir imagen…"</string>
-    <string name="text_choose_tv_model_eb4b40" formatted="false">"Elegir modelo de TV"</string>
     <string name="text_choose_which_scenes_take_turns_behind_th" formatted="false">"Elige qué escenas se turnan detrás del reloj de cristal."</string>
     <string name="text_choose_your_scenes" formatted="false">"Elige tus escenas"</string>
     <string name="text_classic" formatted="false">"Clásico"</string>
@@ -86,27 +82,19 @@
     <string name="text_dash_news" formatted="false">"Noticias en Vivo"</string>
     <string name="text_dash_top_media" formatted="false">"Mejores Películas y Series"</string>
     <string name="text_debloat_complete" formatted="false">"Limpieza completada"</string>
-    <string name="text_debloat_status" formatted="false">"Estado de limpieza (Debloat)"</string>
-    <string name="text_debloat_tv_3ec289" formatted="false">"Limpiar TV (Debloat)…"</string>
     <string name="text_default_home_screen_57e442" formatted="false">"Pantalla de inicio predeterminada"</string>
     <string name="text_detected_automatically" formatted="false">"Detectado automáticamente"</string>
     <string name="text_developer" formatted="false">"Desarrollador"</string>
     <string name="text_disable" formatted="false">"Desactivar"</string>
-    <string name="text_disable_selected" formatted="false">"Desactivar seleccionados"</string>
-    <string name="text_disabled_31f3e7" formatted="false">" [Desactivado]"</string>
-    <string name="text_disabled_a89c2a" formatted="false">" [Desactivado]"</string>
-    <string name="text_disabled_apps_backup" formatted="false">"Copia de apps desactivadas"</string>
     <string name="text_do_not_disturb" formatted="false">"No molestar"</string>
     <string name="text_dock_rows" formatted="false">"Filas del dock"</string>
     <string name="text_don_t_show_weather" formatted="false">"No mostrar el clima"</string>
     <string name="text_done" formatted="false">"Listo"</string>
     <string name="text_double_tap_2x" formatted="false">"Doble toque (2x)"</string>
-    <string name="text_download_cleanyourtv" formatted="false">"Descargar CleanYourTV"</string>
     <string name="text_each_scene_stays" formatted="false">"Duración de cada escena"</string>
     <string name="text_enable_adb_debugging" formatted="false">"Activar depuración ADB"</string>
     <string name="text_enable_in_accessibility" formatted="false">"Activar en Accesibilidad…"</string>
     <string name="text_enable_in_accessibility_so_remapped_butt" formatted="false">"Activar en Accesibilidad para que los botones funcionen en todas las apps"</string>
-    <string name="text_enabled" formatted="false">" [Activado]"</string>
     <string name="text_finish_setting_up" formatted="false">"Finalizar configuración"</string>
     <string name="text_get_started" formatted="false">"Empezar"</string>
     <string name="text_github_release_latest_version" formatted="false">"Última versión en GitHub"</string>
@@ -115,7 +103,6 @@
     <string name="text_good_evening" formatted="false">"Buenas noches"</string>
     <string name="text_good_morning" formatted="false">"Buenos días"</string>
     <string name="text_good_night" formatted="false">"Buenas noches"</string>
-    <string name="text_google_tv_wi_fi_warning" formatted="false">"Advertencia de Wi-Fi en Google TV"</string>
     <string name="text_hidden_apps" formatted="false">"Aplicaciones ocultas"</string>
     <string name="text_hide_input" formatted="false">"Ocultar entrada"</string>
     <string name="text_home_permissions" formatted="false">"INICIO Y PERMISOS"</string>
@@ -130,7 +117,6 @@
     <string name="text_left" formatted="false">"Izquierda"</string>
     <string name="text_let_s_set_up_tvos_launcher" formatted="false">"Configuremos 4TreesTV."</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"Vincula versiones de Nuvio (como Nuvio Native Legacy) que inician sesión con la misma cuenta de Nuvio. Su icono del dock mostrará Seguir viendo de Nuvio y la Búsqueda abrirá los títulos en ellas."</string>
-    <string name="text_live_cricket_scores" formatted="false">"Resultados de Críquet en Vivo"</string>
     <string name="text_location_873ca7" formatted="false">"UBICACIÓN"</string>
     <string name="text_long_press_volume_button_fix" formatted="false">"Corrección de mantener pulsado el volumen"</string>
     <string name="text_look" formatted="false">"APARIENCIA"</string>
@@ -154,9 +140,6 @@
     <string name="text_no_recent_apps_yet" formatted="false">"Aún no hay aplicaciones recientes"</string>
     <string name="text_none" formatted="false">"Ninguno"</string>
     <string name="text_none_clear_action" formatted="false">"Ninguno (borrar acción)"</string>
-    <string name="text_none_saved" formatted="false">"Ninguna guardada"</string>
-    <string name="text_not_done" formatted="false">"No realizado"</string>
-    <string name="text_not_done_select_tv_model_first" formatted="false">"No realizado (elige primero el modelo de TV)"</string>
     <string name="text_not_installed" formatted="false">"No instalada"</string>
     <string name="text_not_on_this_tv" formatted="false">"No disponible en este TV"</string>
     <string name="status_off" formatted="false">"Desactivado"</string>
@@ -172,10 +155,8 @@
     <string name="text_open_4f0000" formatted="false">"Abrir"</string>
     <string name="text_open_55abf9" formatted="false">"Abrir"</string>
     <string name="text_open_android_tv_settings" formatted="false">"Abrir ajustes de Android TV…"</string>
-    <string name="text_optional" formatted="false">" [Opcional]"</string>
     <string name="text_other_apps_5ccac2" formatted="false">"Aplicaciones"</string>
     <string name="text_other_apps_bdcc9c" formatted="false">"Aplicaciones"</string>
-    <string name="text_packages" formatted="false">"paquetes"</string>
     <string name="text_pair_now" formatted="false">"Vincular ahora"</string>
     <string name="text_pair_repair_adb_connection" formatted="false">"Vincular / Reparar conexión ADB"</string>
     <string name="text_people_3a2eb8" formatted="false">"Personas"</string>
@@ -186,7 +167,6 @@
     <string name="text_press_on_an_app_to_close_it" formatted="false">"Pulsa ▲ en una aplicación para cerrarla"</string>
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"Pulsa el botón del mando que quieras reasignar…\n\n(La cruceta, OK y Atrás se mantienen para la navegación normal.)"</string>
     <string name="text_quick_settings" formatted="false">"Ajustes rápidos"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"Wi-Fi reconectado (Continuar)"</string>
     <string name="text_recent_apps" formatted="false">"Aplicaciones recientes"</string>
     <string name="text_recent_apps_switcher" formatted="false">"Selector de apps recientes"</string>
     <string name="text_recent_apps_switcher_overlay" formatted="false">"Selector de apps recientes (superposición)"</string>
@@ -209,22 +189,16 @@
     <string name="text_reset_settings_to_defaults" formatted="false">"Restablecer ajustes predeterminados"</string>
     <string name="text_reset_to_default" formatted="false">"Restablecer predeterminado"</string>
     <string name="text_reset_to_default_icon" formatted="false">"Restablecer icono predeterminado"</string>
-    <string name="text_restore" formatted="false">"Restaurar ›"</string>
-    <string name="text_restore_all_9e718c" formatted="false">"Restaurar todo"</string>
     <string name="text_restore_complete" formatted="false">"Restauración completada"</string>
-    <string name="text_restore_debloated_apps_3d05c1" formatted="false">"Restaurar aplicaciones desactivadas…"</string>
     <string name="text_right" formatted="false">"Derecha"</string>
     <string name="text_run_first_time_setup_again" formatted="false">"Ejecutar configuración inicial de nuevo…"</string>
     <string name="text_save" formatted="false">"Guardar"</string>
-    <string name="text_scan_apps_adb" formatted="false">"Escanear apps (ADB)"</string>
     <string name="text_scenes" formatted="false">"ESCENAS"</string>
     <string name="text_screensaver" formatted="false">"Salvapantallas"</string>
     <string name="text_scroll_for_more" formatted="false">"Desplaza para ver más ›"</string>
     <string name="text_search_946f53" formatted="false">"Buscar"</string>
     <string name="text_search_by_name" formatted="false">"Buscar por nombre"</string>
-    <string name="text_search_def46e" formatted="false">"Buscar…"</string>
     <string name="text_search_for_a_city_or_town" formatted="false">"Buscar una ciudad o localidad…"</string>
-    <string name="text_select_all_none" formatted="false">"Seleccionar todo / nada"</string>
     <string name="text_set_as_default" formatted="false">"Establecer como predeterminado…"</string>
     <string name="text_set_manually" formatted="false">"Configurado manualmente"</string>
     <string name="text_settings" formatted="false">"Ajustes"</string>
@@ -233,14 +207,11 @@
     <string name="text_show_on_home_screen" formatted="false">"Mostrar en pantalla de inicio"</string>
     <string name="text_single_tap_1x" formatted="false">"Un toque (1x)"</string>
     <string name="text_skip_setup" formatted="false">"Omitir configuración"</string>
-    <string name="text_skip_setupwraith" formatted="false">"Omitir setupwraith"</string>
     <string name="text_sleep_timer_3ba051" formatted="false">"Temporizador de apagado"</string>
     <string name="text_sleep_timer_e034d8" formatted="false">"Temporizador de apagado"</string>
     <string name="text_small_clock" formatted="false">"Reloj pequeño"</string>
     <string name="text_sound" formatted="false">"Sonido"</string>
-    <string name="text_start" formatted="false">"Iniciar ›"</string>
     <string name="text_suggested" formatted="false">"Sugerida"</string>
-    <string name="text_tap_to_detect_select" formatted="false">"Toca para detectar / seleccionar…"</string>
     <string name="text_temperature" formatted="false">"Temperatura"</string>
     <string name="text_this_resets_look_scenes_clock_and_langua" formatted="false">"Esto restablecerá la apariencia, las escenas, el reloj y el idioma a los valores predeterminados."</string>
     <string name="text_triple_tap_3x" formatted="false">"Triple toque (3x)"</string>
@@ -275,7 +246,6 @@
     <string name="text_weather_updating" formatted="false">"Actualizando…"</string>
     <string name="text_welcome" formatted="false">"Bienvenido"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"Wi-Fi, imagen, sonido y el resto del televisor"</string>
-    <string name="text_wi_fi_settings" formatted="false">"Ajustes de Wi-Fi…"</string>
     <string name="text_you_re_all_set" formatted="false">"Todo listo"</string>
     <string name="weather_condition_sunny">"Soleado"</string>
     <string name="weather_condition_clear">"Despejado"</string>
@@ -300,8 +270,6 @@
     <string name="scene_night" formatted="false">"Noche"</string>
     <string name="scene_rainforest_dawn" formatted="false">"Amanecer en la selva"</string>
     <string name="scene_waterline" formatted="false">"Línea de agua"</string>
-    <string name="cyt_summary_done" formatted="false">"Listo (%1$s aplicaciones)"</string>
-    <string name="cyt_summary_not_done" formatted="false">"No realizado (%1$s/%2$s)"</string>
     <string name="dock_move_tooltip" formatted="false">"Mover %1$s  ·  Left/Right, OK when done"</string>
     <string name="dock_move_tooltip_empty" formatted="false">"Mover   ·  Left/Right, OK when done"</string>
     <string name="profile_switch_to" formatted="false">"Cambiar: %1$s"</string>
@@ -476,65 +444,17 @@
     <string name="control_item_search">"Acceso directo a búsqueda / Asistente"</string>
     <string name="control_item_settings">"Acceso directo a Ajustes"</string>
     <string name="control_item_weather_panel">"Panel del clima (Actual y mañana)"</string>
-    <string name="cyt_all_count">"Todos (%1$s)"</string>
-    <string name="cyt_all_system_apps">"TODAS LAS APPS DEL SISTEMA (%1$s — TOCA PARA DESACTIVAR / ACTIVAR)"</string>
-    <string name="cyt_all_tv_models">"Todos los modelos de TV (%1$s)"</string>
-    <string name="cyt_brand_oem">"Marca/OEM: %1$s"</string>
-    <string name="cyt_checking_model">"Comprobando paquetes instalados por ADB para %1$s…"</string>
-    <string name="cyt_checking_model_empty">"Comprobando paquetes instalados por ADB para …"</string>
-    <string name="cyt_checking_model_wifi">"Comprobando paquetes instalados y estado de Wi-Fi por ADB para %1$s…"</string>
-    <string name="cyt_checking_model_wifi_empty">"Comprobando paquetes instalados y estado de Wi-Fi por ADB para …"</string>
-    <string name="cyt_closest_matches_scanned">"COINCIDENCIAS MÁS CERCANAS (%1$s APPS ESCANEADAS)"</string>
-    <string name="cyt_core_package_warning">"%1$s (%2$s) es un paquete principal del sistema.\n\nDesactivarlo puede dañar los ajustes del sistema, las entradas de TV o causar inestabilidad. ¿Desactivar de todos modos?"</string>
-    <string name="cyt_core_package_warning_hebrew_fallback">"%1$s (%2$s) es un paquete principal del sistema.\n\nDesactivarlo puede dañar los ajustes del sistema, las entradas de TV o causar inestabilidad. ¿Desactivar de todos modos?"</string>
     <string name="cyt_critical_service_warning">"%1$s (%2$s) es un servicio crítico del sistema necesario para el control remoto de tu TV y la conectividad Bluetooth.\n\nNo se puede desactivar bajo ninguna circunstancia."</string>
-    <string name="cyt_critical_service_warning_hebrew_fallback">"%1$s (%2$s) es un servicio crítico del sistema necesario para el control remoto de tu TV y la conectividad Bluetooth.\n\nNo se puede desactivar bajo ninguna circunstancia."</string>
-    <string name="cyt_disable_selected_packages">"Desactivar paquetes seleccionados (%1$s)"</string>
-    <string name="cyt_disabled_apps">"Apps desactivadas (%1$s — Toca una app para volver a activarla)"</string>
-    <string name="cyt_disabled_for_model">"Se desactivaron %1$s paquetes correctamente para %2$s.\n\n• Se guardó la lista de apps desactivadas (%3$s apps) para restaurar con un toque.\n• Estado de paquetes guardado en disco (sync)."</string>
-    <string name="cyt_disabled_for_model_empty">"Se desactivaron %1$s paquetes correctamente para .\n\n• Se guardó la lista de apps desactivadas (%3$s apps) para restaurar con un toque.\n• Estado de paquetes guardado en disco (sync)."</string>
     <string name="cyt_disabling_progress">"Desactivando (%1$s/%2$s):\n%3$s"</string>
     <string name="cyt_enabling_progress">"Activando (%1$s/%2$s):\n%3$s"</string>
-    <string name="cyt_model_search">"Buscar: \"%1$s\" (%2$s)"</string>
-    <string name="cyt_models_count">"MODELOS (%1$s)"</string>
-    <string name="cyt_no_direct_model">"No hay coincidencia directa de modelo para %1$s. Usa Escanear apps del sistema instaladas por ADB arriba para encontrar el perfil de TV más cercano."</string>
-    <string name="cyt_no_direct_model_empty">"No hay coincidencia directa de modelo para . Usa Escanear apps del sistema instaladas por ADB arriba para encontrar el perfil de TV más cercano."</string>
-    <string name="cyt_no_model_packages">"Ninguno de los paquetes incluidos en %1$s está instalado en este TV."</string>
-    <string name="cyt_no_model_packages_empty">"Ninguno de los paquetes incluidos en  está instalado en este TV."</string>
-    <string name="cyt_no_model_packages_scan">"Ninguno de los paquetes incluidos en %1$s (%2$s) está instalado en este TV.\n\n¿Deseas escanear las apps instaladas en tu TV por ADB para encontrar el modelo de TV más similar?"</string>
-    <string name="cyt_no_model_packages_scan_hebrew_fallback">"Ninguno de los paquetes incluidos en %1$s (%2$s) está instalado en este TV.\n\n¿Deseas escanear las apps instaladas en tu TV por ADB para encontrar el modelo de TV más similar?"</string>
-    <string name="cyt_oem_package_match">"%1$s/%2$s paq. OEM: %3$s"</string>
-    <string name="cyt_one_model_kept">"1 modelo conservado (%1$s) · Toca para descargar todos"</string>
-    <string name="cyt_package_match_reason">"%1$s/%2$s apps (%3$s)"</string>
-    <string name="cyt_packages_on_tv">"PAQUETES EN ESTE TV (%1$s)"</string>
-    <string name="cyt_page_number">"Página %1$s de %2$s"</string>
-    <string name="cyt_page_range">"PÁGINA %1$s DE %2$s (%3$s–%4$s DE %5$s)"</string>
     <string name="cyt_protected_package">"%1$s es un paquete principal del sistema protegido y no se puede desactivar automáticamente."</string>
-    <string name="cyt_reenable_model_packages">"Volver a activar todos los paquetes de %1$s"</string>
-    <string name="cyt_reenable_model_packages_empty">"Volver a activar todos los paquetes de "</string>
-    <string name="cyt_restore_all_saved_packages">"Restaurar todos los paquetes guardados (%1$s)"</string>
-    <string name="cyt_restore_model_confirmation">"No se encontró ninguna lista guardada de apps desactivadas.\n\nLa restauración usará tu modelo de TV seleccionado (%1$s) y volverá a activar sus %2$s paquetes por ADB."</string>
-    <string name="cyt_restore_model_confirmation_empty">"No se encontró ninguna lista guardada de apps desactivadas.\n\nLa restauración usará tu modelo de TV seleccionado () y volverá a activar sus %2$s paquetes por ADB."</string>
-    <string name="cyt_restore_model_list">"Restaurar lista del modelo (%1$s)"</string>
-    <string name="cyt_restore_package_count">"Restaurar (%1$s paq.)"</string>
-    <string name="cyt_restore_saved">"Restaurar guardados (%1$s)"</string>
-    <string name="cyt_restore_saved_confirmation">"Se encontraron datos guardados de apps desactivadas (%1$s paquetes).\n\n¿Volver a activar los %1$s paquetes guardados por ADB?"</string>
-    <string name="cyt_restore_saved_disabled_apps">"Restaurar apps desactivadas guardadas (%1$s paquetes)"</string>
-    <string name="cyt_restore_selected_model">"Restaurar perfil del modelo seleccionado (%1$s — %2$s paquetes)"</string>
-    <string name="cyt_restore_selected_model_empty">"Restaurar perfil del modelo seleccionado ( — %2$s paquetes)"</string>
     <string name="cyt_restore_success">"Se volvieron a activar %1$s paquetes en este TV y se guardó el estado en disco (sync)."</string>
-    <string name="cyt_select_apps_for_model">"Seleccionar apps para desactivar — %1$s (%2$s encontradas)"</string>
-    <string name="cyt_select_apps_for_model_empty">"Seleccionar apps para desactivar —  (%2$s encontradas)"</string>
-    <string name="cyt_selected_model">"Modelo seleccionado: %1$s"</string>
-    <string name="cyt_selected_model_empty">"Modelo seleccionado: "</string>
-    <string name="cyt_similar_apps_scanned">"Modelos con apps del sistema similares (%1$s apps escaneadas)"</string>
     <string name="cyt_starting_disable">"Iniciando limpieza por ADB para %1$s paquetes…"</string>
     <string name="cyt_starting_restore">"Volviendo a activar %1$s paquetes por ADB…"</string>
     <string name="folder_no_image_files">"No hay archivos de imagen (%1$s) en esta carpeta"</string>
     <string name="folder_select_shuffle_count">"Seleccionar esta carpeta y mezclar (%1$s imágenes)"</string>
     <string name="folder_shuffle_enabled">"Reproducción aleatoria de carpeta activada: %1$s"</string>
     <string name="folder_shuffle_enabled_empty">"Reproducción aleatoria de carpeta activada: "</string>
-    <string name="football_favorite_team_added">"Equipo favorito añadido: %1$s"</string>
     <string name="launcher_desc_amazon_fire_os_home_button_interceptor">"Interceptor del botón Inicio de Amazon Fire OS"</string>
     <string name="launcher_desc_amazon_oem_tv_home_screen">"Pantalla de inicio OEM de Amazon TV"</string>
     <string name="launcher_desc_amlogic_oem_tv_box_home_caution_disabling_may_bootloop_some">"Inicio OEM de TV Box Amlogic — Precaución: desactivarlo puede causar bucles de reinicio en algunos equipos; prueba primero Establecer predeterminado + Iniciar al arrancar"</string>
@@ -559,17 +479,13 @@
     <string name="launcher_desc_zeasn_oem_tv_home_screen">"Pantalla de inicio OEM de Zeasn TV"</string>
     <string name="lock_folder_shuffle_enabled">"Reproducción aleatoria de carpeta de pantalla de bloqueo activada: %1$s"</string>
     <string name="lock_folder_shuffle_enabled_empty">"Reproducción aleatoria de carpeta de pantalla de bloqueo activada: "</string>
-    <string name="message_all_1_s_tv_models">"Todos los %1$s modelos de TV"</string>
     <string name="message_app_back_home">"%1$s volvió a Inicio"</string>
     <string name="message_app_hidden">"%1$s oculta (Ajustes &gt; Apps &gt; Apps ocultas)"</string>
     <string name="message_app_moved_to_other_apps">"%1$s movida a Otras apps"</string>
     <string name="message_app_not_installed">"%1$s no está instalada en este TV"</string>
     <string name="message_app_restored_home">"%1$s restaurada en la pantalla de inicio."</string>
-    <string name="message_board_device_1_s">"Placa/Dispositivo: %1$s"</string>
-    <string name="message_browse_search_all_1_s_tv_models">"Explorar / Buscar entre los %1$s modelos de TV"</string>
     <string name="message_cannot_open_app">"No se puede abrir %1$s"</string>
     <string name="message_cannot_switch_input">"No se puede cambiar a %1$s"</string>
-    <string name="message_choose_closest_tv_model_1_s">"Elegir modelo de TV más cercano — %1$s"</string>
     <string name="message_cloud_sign_in">"Iniciar sesión en %1$s"</string>
     <string name="message_cloud_sign_in_instructions">"Para iniciar sesión, selecciona el mosaico de %1$s en la pantalla de inicio y escanea el código QR."</string>
     <string name="message_cloud_sign_out_details">"Seguir viendo en el dock dejará de mostrar tus títulos de %1$s. La app de %1$s seguirá con la sesión iniciada."</string>
@@ -578,33 +494,18 @@
     <string name="message_cloud_unreachable">"No se pudo conectar con %1$s"</string>
     <string name="message_cloud_unreachable_retry">"No se pudo conectar con %1$s. Vuelve a seleccionar el mosaico para reintentar."</string>
     <string name="message_connected_paired_port_1_s_open">"Conectado y emparejado (Puerto %1$s abierto)"</string>
-    <string name="message_could_not_download_cleanyourtv_from_github_1_s">"No se pudo descargar CleanYourTV desde GitHub.\n\n%1$s"</string>
     <string name="message_delete_profile">"¿Eliminar “%1$s”?"</string>
-    <string name="message_deleting_unnecessary_model_files_1_s_2_s">"Eliminando archivos de modelos innecesarios… (%1$s / %2$s)"</string>
-    <string name="message_downloaded_1_s_tv_models_ready">"Descargado (%1$s modelos de TV listos)"</string>
-    <string name="message_downloading_to_download_folder_1_s">"Descargando en la carpeta Download… (%1$s)"</string>
-    <string name="message_exact_tv_model_found_and_selected_automatically">"Modelo de TV exacto encontrado y seleccionado automáticamente:\n\n• %1$s (%2$s)\n%3$s"</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an">"Keep Alive supervisa el servicio de accesibilidad y lo restaura automáticamente si tu TV lo desactiva.\n\n✓ Como WRITE_SECURE_SETTINGS está concedido en este TV, Keep Alive repara la accesibilidad directamente en el proceso sin necesidad de mantener abierto ADB de red (puerto 5555)."</string>
     <string name="message_location_set">"Ubicación establecida en %1$s."</string>
-    <string name="message_model_1_s">"Modelo: %1$s"</string>
-    <string name="message_no_disabled_app_list_has_been_saved_by_cleanyour">"CleanYourTV aún no ha guardado ninguna lista de apps desactivadas.\n\nCuando ejecutes Iniciar limpieza, cada paquete desactivado se registrará aquí para que puedas revisar o volver a activar apps individuales, o restaurarlas todas."</string>
     <string name="message_no_place_found">"No se encontró ningún lugar para “%1$s”."</string>
-    <string name="message_no_saved_disabled_app_backup_was_found_and_no_tv">"No se encontró ninguna copia de seguridad de apps desactivadas y no hay ningún modelo de TV seleccionado.\n\nSelecciona primero tu modelo de TV para que Restaurar sepa qué paquetes volver a activar."</string>
     <string name="message_not_available_on_tv">"No disponible en este TV"</string>
-    <string name="message_oem_family_1_s">"Familia OEM: %1$s"</string>
-    <string name="message_on_google_tv_sets_wi_fi_networks_saved_during_in">"En dispositivos Google TV, las redes Wi-Fi guardadas durante la configuración inicial pertenecen a com.google.android.tungsten.setupwraith. Desactivar setupwraith para que el launcher estándar de Google TV permanezca inactivo eliminará cualquier red Wi-Fi asociada a setupwraith.\n\nAntes de desactivar setupwraith:\n1. Abre Ajustes de Wi-Fi → selecciona tu red Wi-Fi → Olvidar red.\n2. Vuelve a conectarte a tu red Wi-Fi (ahora pertenecerá a com.android.tv.settings).\n3. Regresa aquí y toca \"Olvidé y volví a añadir el Wi-Fi — Continuar\"."</string>
     <string name="message_persistent_adb_mode_keep_port_1_s_open">"Modo ADB persistente (mantener puerto %1$s abierto)"</string>
     <string name="message_port_1_s_open_ready_to_pair">"Puerto %1$s abierto · Listo para emparejar"</string>
-    <string name="message_product_1_s">"Producto: %1$s"</string>
     <string name="message_refreshing">"Actualizando"</string>
     <string name="message_removed">"Se quitó %1$s"</string>
-    <string name="message_scanning_installed_system_packages_over_adb_and">"Escaneando paquetes del sistema instalados por ADB y comparando entre %1$s modelos de TV…"</string>
     <string name="message_security_warning_keep_alive_monitors_and_restore">"Advertencia de seguridad:\n\nKeep Alive supervisa y restaura permisos si tu TV los desactiva en segundo plano.\n\nSin WRITE_SECURE_SETTINGS, Keep Alive requiere que la depuración por red (ADB en el puerto 5555) permanezca activada en tu red doméstica. Para mayor seguridad, ejecuta primero Emparejar / Reparar ADB en modo seguro para conceder WRITE_SECURE_SETTINGS y poder cerrar el puerto 5555.\n\n¿Activar Keep Alive de todos modos?"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"Faltan los archivos del TV seleccionado (%1$s) — Descarga CleanYourTV de nuevo"</string>
-    <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"Modelo de TV seleccionado:\n%1$s\n\n¿Deseas eliminar los demás archivos de modelos innecesarios de CleanYourTV para liberar espacio de almacenamiento?"</string>
     <string name="message_sleep_off_in_minutes">"Se apaga en %1$s min"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over">"Esto ejecuta \'settings put global adb_enabled 0\' mediante ADB local y verifica que el puerto 5555 esté cerrado en tu red doméstica.\n\nSi WRITE_SECURE_SETTINGS ya está concedido, 4TreesTV seguirá reparando la accesibilidad en el proceso sin necesidad de ADB.\n\nConsejo: Para máxima seguridad, también puedes abrir Opciones de desarrollador y pulsar \'Revocar autorizaciones de depuración USB\'."</string>
-    <string name="message_unzipping_tv_models_in_download_folder_1_s_files">"Descomprimiendo modelos de TV en la carpeta Download… (%1$s archivos)"</string>
     <string name="message_update_available_details">"Hay una nueva versión de 4TreesTV disponible en GitHub.\nVersión actual: v%1$s  →  Nueva versión: v%2$s\n\n%3$s"</string>
     <string name="message_update_changelog">"Registro de cambios — v%1$s"</string>
     <string name="message_update_current">"Tienes la última versión (v%1$s)"</string>
@@ -612,7 +513,6 @@
     <string name="message_update_installing_adb">"Instalando actualización v%1$s automáticamente por ADB…"</string>
     <string name="message_update_signature_mismatch">"La actualización descargada (v%1$s) está firmada con una clave distinta a la de la app instalada.\n\nAndroid requiere desinstalar la versión actual antes de cambiar de firma. Para instalarla, haz una copia de seguridad en Ajustes -&gt; Copia de seguridad y restauración y luego vuelve a instalar."</string>
     <string name="message_use_arrows_to_move">"Usa las flechas para mover · OK al terminar"</string>
-    <string name="message_warning_manual_debloat_lists_all_system_apps_ins">"ADVERTENCIA: La limpieza manual muestra TODAS las apps del sistema instaladas en tu TV.\n\n• Desactiva paquetes solo si sabes exactamente lo que estás haciendo.\n• Desactivar servicios principales del sistema Android, servicios de entrada/sintonizador de TV o paquetes de Ajustes puede dañar las entradas HDMI, el Wi-Fi, el control remoto o causar un bucle de reinicio.\n\n¿Continuar bajo tu propia responsabilidad?"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio">"WRITE_SECURE_SETTINGS y todos los permisos del launcher ya están activos, y ADB (puerto 5555) se ha cerrado por tu seguridad.\n\nConsejo: Para máxima seguridad, también puedes seleccionar “Revocar autorizaciones de depuración USB” en Opciones de desarrollador."</string>
     <string name="message_your_current_tvos_launcher_settings_have_been_sa">"Tus ajustes actuales de 4TreesTV se han guardado en:\n\n%1$s"</string>
     <string name="network_no_internet">"Sin internet"</string>
@@ -841,7 +741,7 @@
     <string name="settings_restore_from_folder">"Restaurar desde esta carpeta (%1$s)"</string>
     <string name="settings_restored_from_path">"Los ajustes se restauraron correctamente desde:\\n%1$s"</string>
     <string name="setup_adb_close_steps">"1. Abre Ajustes de la TV → Sistema → Acerca de y pulsa Compilación 7 veces para desbloquear Opciones de desarrollador.\\n2. Abre Ajustes → Sistema → Opciones de desarrollador y activa Depuración USB / Depuración de red.\\n3. Vuelve aquí y selecciona Conceder permisos ahora (el puerto ADB 5555 se cerrará automáticamente al finalizar)."</string>
-    <string name="setup_adb_keep_steps">"1. Abre Ajustes de la TV → Sistema → Acerca de y pulsa Compilación 7 veces para desbloquear Opciones de desarrollador.\\n2. Abre Ajustes → Sistema → Opciones de desarrollador y activa Depuración USB / Depuración de red.\\n3. Vuelve aquí y selecciona Conceder permisos ahora (ADB permanecerá activado para CleanYourTV)."</string>
+    <string name="setup_adb_keep_steps">"1. Abre Ajustes de la TV → Sistema → Acerca de y pulsa Compilación 7 veces para desbloquear Opciones de desarrollador.\\n2. Abre Ajustes → Sistema → Opciones de desarrollador y activa Depuración USB / Depuración de red.\\n3. Vuelve aquí y selecciona Conceder permisos ahora (ADB permanecerá activado para 4TreesTV)."</string>
     <string name="text_1_set_tvos_launcher_as_default_via_local">"1. Establecer 4TreesTV como predeterminado vía ADB local"</string>
     <string name="text_2_disable_system_launchers_google_tv_and">"2. Desactivar lanzadores del sistema (Google TV / Android TV / OEM)"</string>
     <string name="text_3_days">"3 días"</string>
@@ -852,7 +752,6 @@
     <string name="text_accessibility">"Accesibilidad"</string>
     <string name="text_accessibility_service_bb9182">"Servicio de accesibilidad"</string>
     <string name="text_account">"Cuenta"</string>
-    <string name="text_actions">"ACCIONES"</string>
     <string name="text_active_set_as_default_home_launcher">"Activo — Establecido como lanzador de inicio predeterminado"</string>
     <string name="text_active_works_in_all_apps">"Activo (funciona en todas las apps)"</string>
     <string name="text_activities_in">"ACTIVIDADES EN "</string>
@@ -873,34 +772,27 @@
     <string name="text_add_a_person_ef7edb">"Añadir persona…"</string>
     <string name="text_add_as_many_custom_wallpapers_as_you_wan">"Añade tantos fondos personalizados como quieras, sin límite"</string>
     <string name="text_add_custom_subreddit">"Añadir subreddit personalizado…"</string>
-    <string name="text_add_favorite_football_team_0ba5b6">"Añadir equipo de fútbol favorito…"</string>
-    <string name="text_add_favorite_football_team_56b172">"Añadir equipo de fútbol favorito"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho">"Añade imágenes, videos o páginas web desde un teléfono o computadora en el mismo Wi-Fi."</string>
     <string name="text_add_new_wallpaper">"Añadir nuevo fondo…"</string>
     <string name="text_add_subreddit">"Añadir subreddit"</string>
     <string name="text_add_user">"Añadir usuario"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"Fondo personalizado #%s añadido."</string>
     <string name="text_adds_a_presentation_card_to_home">"Añade una tarjeta de presentación a Inicio"</string>
-    <string name="text_advanced_981d59">"Avanzado ›"</string>
     <string name="text_align_dynamic">"Dinámico"</string>
     <string name="text_all_button_mappings_cleared">"Se borraron todas las asignaciones de botones."</string>
     <string name="text_all_disabled_s" formatted="false">"Todo desactivado (%s)"</string>
     <string name="text_all_permissions_granted_automatically">"¡Todos los permisos se concedieron automáticamente!"</string>
-    <string name="text_all_s" formatted="false">"Todo (%s)"</string>
     <string name="text_ambient_colour_themes_930057">"Temas de color ambiental"</string>
     <string name="text_ambient_mode_standby">"Modo ambiente / StandBy"</string>
     <string name="text_ambient_themes">"TEMAS AMBIENTALES"</string>
     <string name="text_and_enter">" e introduce:"</string>
-    <string name="text_android_accessibility_suite_talkback_opt">"Suite de Accesibilidad de Android / TalkBack (opcional)"</string>
     <string name="text_android_power_menu">"Menú de energía de Android"</string>
     <string name="text_android_power_menu_shutdown_reboot_stand">"Menú de energía de Android (Apagar / Reiniciar / Reposo)"</string>
-    <string name="text_android_tv_remote_service_optional_keep">"Servicio remoto de Android TV (opcional: consérvalo si usas el control remoto en tu teléfono con Google TV)"</string>
     <string name="text_app_icon_editor">"Editor de íconos de apps"</string>
     <string name="text_app_icon_reset_to_default">"Ícono de app restablecido al predeterminado"</string>
     <string name="text_app_icon_updated">"Ícono de app actualizado"</string>
     <string name="text_app_info_c575c9">"Información de la app"</string>
     <string name="text_app_layout_reset_to_default">"Diseño de apps restablecido al predeterminado."</string>
-    <string name="text_app_name_or_package_name">"Nombre de la app o del paquete…"</string>
     <string name="text_app_switch_recents_187">"Cambiar de app / Recientes (187)"</string>
     <string name="text_appearance">"Apariencia"</string>
     <string name="text_apply">"Aplicar"</string>
@@ -928,13 +820,11 @@
     <string name="text_backup_settings_to_download">"Guardar copia de ajustes en Download"</string>
     <string name="text_big_clock_night_scene_style">"Reloj grande (estilo escena nocturna)"</string>
     <string name="text_black">"Negro"</string>
-    <string name="text_bloatware_background_service">"Bloatware / servicio en segundo plano"</string>
     <string name="text_blue">"Azul"</string>
     <string name="text_blue_button">"Botón azul"</string>
     <string name="text_bluetooth">"Bluetooth"</string>
     <string name="text_bm_inputs_overlay">"Panel de entradas de TV (superpuesto)"</string>
     <string name="text_bookmark_favorite">"Marcador / Favorito"</string>
-    <string name="text_browse_all_341_tv_models">"Explorar los 341 modelos de TV"</string>
     <string name="text_built_in_actions">"ACCIONES INTEGRADAS"</string>
     <string name="text_button_mapper_accessibility_service">"Servicio de accesibilidad del asignador de botones"</string>
     <string name="text_button_mapper_control_panel_accessibilit">"Asignador de botones y Panel de control (Accesibilidad)"</string>
@@ -949,7 +839,6 @@
     <string name="text_change_any_of_this_later_in_settings_fro">"Puedes cambiar esto más tarde en Ajustes, desde el ícono de engranaje en el Centro de control."</string>
     <string name="text_change_colour">"Cambiar color"</string>
     <string name="text_change_emoji">"Cambiar emoji"</string>
-    <string name="text_change_model">"Cambiar modelo…"</string>
     <string name="text_channel_down">"Bajar canal"</string>
     <string name="text_channel_up">"Subir canal"</string>
     <string name="text_channels">"Canales"</string>
@@ -967,11 +856,8 @@
     <string name="text_choose_image_d3f17f">"Elegir imagen ›"</string>
     <string name="text_choose_lock_screen_folder_to_shuffle">"Elegir carpeta de pantalla de bloqueo para alternar"</string>
     <string name="text_choose_lock_screen_image">"Elegir imagen de pantalla de bloqueo"</string>
-    <string name="text_choose_tv_model_6fead7">"Elegir modelo de TV…"</string>
-    <string name="text_choose_tv_model_fcb2e7">"Elegir modelo de TV…"</string>
     <string name="text_choose_tvos_launcher_when_asked">"Elige 4TreesTV cuando se te solicite"</string>
     <string name="text_choose_wallpaper_folder_to_shuffle">"Elegir carpeta de fondos de pantalla para alternar"</string>
-    <string name="text_chromecast_built_in_google_cast_receiver">"Chromecast integrado / receptor Google Cast (opcional: consérvalo si envías contenido desde el teléfono)"</string>
     <string name="text_city_name_e_g_istanbul">"Nombre de ciudad, p. ej., Estambul"</string>
     <string name="text_classic_clock_weather">"RELOJ Y CLIMA CLÁSICOS"</string>
     <string name="text_classic_custom_wallpaper">"Fondo personalizado clásico"</string>
@@ -979,16 +865,8 @@
     <string name="text_classic_photo">"Foto clásica"</string>
     <string name="text_classic_top_shelf">"Barra superior clásica"</string>
     <string name="text_classic_wallpapers">"FONDOS CLÁSICOS"</string>
-    <string name="text_clean_up_space">"¿Liberar espacio?"</string>
-    <string name="text_cleaning_up_files">"Limpiando archivos…"</string>
-    <string name="text_cleanyourtv_beta">"CLEANYOURTV (BETA)"</string>
-    <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de">"CleanYourTV (Beta) ejecuta los perfiles de limpieza de CleanYourTV directamente en tu TV mediante ADB local sin necesitar una PC. Elige tu modelo de TV (o escanea por paquetes del sistema instalados), desactiva launchers originales o bloatware y restáuralos cuando quieras con un toque."</string>
-    <string name="text_cleanyourtv_downloaded_to_download_folde">"CleanYourTV descargado en la carpeta Download."</string>
-    <string name="text_cleanyourtv_files_missing">"Faltan archivos de CleanYourTV"</string>
     <string name="text_clear_all_remapped_buttons">"Borrar todos los botones reasignados"</string>
     <string name="text_clear_continue_watching_history">"Borrar historial de Seguir viendo"</string>
-    <string name="text_clear_filter">"Limpiar filtro"</string>
-    <string name="text_clear_filter_show_all">"Limpiar filtro (Mostrar todo)"</string>
     <string name="text_clock_alignment">"Alineación del reloj"</string>
     <string name="text_close_adb_disable_port_5555">"Cerrar ADB (desactivar puerto 5555)"</string>
     <string name="text_close_adb_now">"Cerrar ADB ahora"</string>
@@ -1004,8 +882,6 @@
     <string name="text_control_center">"Centro de control"</string>
     <string name="text_control_panel_actions_and_items_reset_to">"Acciones y elementos del Panel de control restablecidos a los predeterminados."</string>
     <string name="text_control_panel_items_show_hide">"ELEMENTOS DEL PANEL DE CONTROL (MOSTRAR / OCULTAR)"</string>
-    <string name="text_core_system_package">"Paquete principal del sistema"</string>
-    <string name="text_core_system_package_disabling_may_affect">"Paquete principal del sistema: desactivarlo puede afectar la estabilidad del sistema"</string>
     <string name="text_could_not_check_for_updates">"No se pudo buscar actualizaciones."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw">"No se pudo conectar a ADB: activa la depuración USB/por red o usa el Paso 3 / Paso 4."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75">"No se pudo conectar al ADB local en el puerto 5555.\\n\\nAsegúrate de que la Depuración USB / Depuración por red esté ACTIVADA en Opciones para desarrolladores e inténtalo de nuevo, o elige Configuración manual."</string>
@@ -1024,8 +900,6 @@
     <string name="text_cp_bg_transparent">"Transparente"</string>
     <string name="text_create_your_profile">"Crea tu perfil"</string>
     <string name="text_critical_system_service">"Servicio crítico del sistema"</string>
-    <string name="text_critical_system_service_protected">" [Servicio crítico del sistema — Protegido]"</string>
-    <string name="text_critical_system_service_protected_cannot">"Servicio crítico del sistema — protegido (no se puede desactivar)"</string>
     <string name="text_currently_synced_to_d6cd7b">"Sincronizado actualmente con: "</string>
     <string name="text_custom_background_updated">"Fondo personalizado actualizado."</string>
     <string name="text_custom_folder_shuffle">"PERSONALIZADO Y CARPETA ALEATORIA"</string>
@@ -1041,10 +915,8 @@
     <string name="text_custom_wallpaper_settings">"Ajustes de fondo personalizado…"</string>
     <string name="text_custom_wallpapers_unlimited">"FONDOS PERSONALIZADOS (ILIMITADOS)"</string>
     <string name="text_dark">"Oscuro"</string>
-    <string name="text_dash_football">"Partidos de fútbol"</string>
     <string name="text_dashboard_widgets">"WIDGETS DEL PANEL"</string>
     <string name="text_date_time">"Fecha y hora"</string>
-    <string name="text_debloat_tv_af7d50">"Limpiar TV — "</string>
     <string name="text_debloating_tv">"Limpiando TV…"</string>
     <string name="text_default">"Predeterminado"</string>
     <string name="text_default_ambient_mode">"Predeterminado (Modo ambiente)"</string>
@@ -1060,20 +932,17 @@
     <string name="text_depth_effect_foreground_png">"Primer plano de efecto de profundidad (PNG) #"</string>
     <string name="text_depth_effect_foreground_removed">"Primer plano de efecto de profundidad eliminado."</string>
     <string name="text_depth_effect_foreground_updated">"Primer plano de efecto de profundidad actualizado."</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o">"Detectado: Tu red Wi-Fi actual SÍ pertenece a setupwraith (cname=com.google.android.tungsten.setupwraith).\\n\\n"</string>
     <string name="text_developer_options">"Opciones de desarrollador…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a">"No se entendió — pulsa el micrófono para reintentar"</string>
     <string name="text_disable_all">"Desactivar todo ›"</string>
     <string name="text_disable_all_stock_launchers">"Desactivar todos los launchers de fábrica"</string>
     <string name="text_disable_all_stock_launchers_set_tvos_lau">"Desactivar launchers de fábrica y fijar 4TreesTV como inicio"</string>
-    <string name="text_disable_anyway">"Desactivar de todos modos"</string>
     <string name="text_disable_stock_tv_launchers_tcl_philips_g">"Desactivar launchers de TV de fábrica (TCL / Philips / Google TV)"</string>
     <string name="text_disable_system_launchers_072c87">"Desactivar launchers del sistema"</string>
     <string name="text_disable_system_launchers_13dcb9">"Desactivar launchers del sistema"</string>
     <string name="text_disable_system_launchers_e1810e">"Desactivar launchers del sistema…"</string>
     <string name="text_disabled_62ff42">"Desactivado"</string>
     <string name="text_disabled_ae652f">"Desactivado"</string>
-    <string name="text_disabled_apps_record">"Registro de apps desactivadas"</string>
     <string name="text_disabled_tap_to_enable_85233e">" [Desactivado — Pulsa para activar]"</string>
     <string name="text_disabled_tap_to_enable_ad587c">" [Desactivado — Pulsa para activar]"</string>
     <string name="text_disabling_package">"Desactivando paquete…"</string>
@@ -1085,16 +954,7 @@
     <string name="text_dock_size">"Tamaño del dock"</string>
     <string name="text_down">"Abajo"</string>
     <string name="text_download">"Descargar"</string>
-    <string name="text_download_all_tv_models_again">"¿Descargar todos los modelos de TV de nuevo?"</string>
-    <string name="text_download_cleanyourtv_first">"Descarga CleanYourTV primero"</string>
-    <string name="text_download_cleanyourtv_now">"Descargar CleanYourTV ahora"</string>
-    <string name="text_download_cleanyourtv_required">"Es necesario descargar CleanYourTV"</string>
-    <string name="text_download_failed">"Error al descargar"</string>
-    <string name="text_downloading_cleanyourtv">"Descargando CleanYourTV…"</string>
-    <string name="text_downloading_to_download_folder">"Descargando en la carpeta Descargas…"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input">"p. ej., 85 (Reproducir/Pausa), 164 (Silenciar), 178 (Entrada de TV)"</string>
-    <string name="text_e_g_tcl_philips_sony_hisense_xiaomi">"p. ej., tcl, philips, sony, hisense, xiaomi…"</string>
-    <string name="text_e_g_tcl_sony_hisense_xiaomi_philips_skyw">"p. ej., tcl, sony, hisense, xiaomi, philips, skyworth…"</string>
     <string name="text_each_person_keeps_their_own_keep_watchin">"Cada persona conserva su propia fila de Seguir viendo y su orden de apps."</string>
     <string name="text_each_tv_brand_uses_different_package_and">"Cada marca de TV usa distintos nombres de paquete y actividad para Wi-Fi, Bluetooth, Sonido, Entradas y Modo ambiente. También puedes elegir Pantalla de bloqueo para el Modo ambiente (en TVs sin Modo ambiente integrado) y activar o desactivar elementos del Panel de control."</string>
     <string name="text_each_wallpaper_stays">"Cada fondo permanece"</string>
@@ -1120,36 +980,16 @@
     <string name="text_enabling_package">"Activando paquete…"</string>
     <string name="text_endpoint_not_found">"Endpoint no encontrado"</string>
     <string name="text_enter_android_key_code">"Introduce el código de tecla de Android"</string>
-    <string name="text_enter_any_club_or_national_team">"Escribe cualquier club o selección nacional…"</string>
-    <string name="text_exact_model_code_match">"Coincidencia exacta de código de modelo"</string>
-    <string name="text_exact_model_match">"Coincidencia exacta de modelo"</string>
     <string name="text_fast_forward">"Avance rápido"</string>
     <string name="text_fetching_next_reddit_wallpaper">"Obteniendo siguiente fondo de Reddit…"</string>
-    <string name="text_filter_all_matches">"Filtro: Todos los partidos"</string>
     <string name="text_filter_b3bfd1">"Filtrar"</string>
-    <string name="text_filter_bf262c">"Filtrar ›"</string>
-    <string name="text_filter_favorites">"Filtro: ★ Favoritos"</string>
-    <string name="text_filter_system_apps_b26cf2">"Filtrar apps del sistema…"</string>
-    <string name="text_filter_system_apps_f2c530">"Filtrar apps del sistema"</string>
-    <string name="text_filter_tv_models">"Filtrar modelos de TV"</string>
     <string name="text_fix_home_button_launch_tvos_launcher">"Corregir botón Inicio (abrir 4TreesTV)"</string>
     <string name="text_folder_shuffle">"Carpeta en aleatorio"</string>
-    <string name="text_football_fav_teams">"Equipos favoritos"</string>
-    <string name="text_football_loading">"Cargando partidos…"</string>
-    <string name="text_football_no_matches">"No hay partidos programados ahora"</string>
     <string name="text_forecast_provider">"PROVEEDOR DEL PRONÓSTICO"</string>
     <string name="text_found_from_your_internet_connection">"Detectado desde tu conexión a internet"</string>
     <string name="text_free_forecast_service_no_account_needed">"Servicio de pronóstico gratuito, sin cuenta"</string>
-    <string name="text_generic_android_tv_google_tv_profile">"Perfil genérico de Android TV / Google TV"</string>
     <string name="text_get">"Obtener"</string>
     <string name="text_getting_the_weather">"Obteniendo el clima…"</string>
-    <string name="text_google_assistant_voice_search_optional">"Asistente de Google / Búsqueda por voz (opcional)"</string>
-    <string name="text_google_play_games_optional">"Google Play Juegos (opcional)"</string>
-    <string name="text_google_telemetry_diagnostics">"Telemetría y diagnósticos de Google"</string>
-    <string name="text_google_tv_notice_setupwraith_wi_fi_check">"ℹ️ Aviso de Google TV (comprobación Wi-Fi de setupwraith):\\n\\n"</string>
-    <string name="text_google_tv_setup_wizard_launcher_watchdog">"Asistente de configuración y supervisor de launcher de Google TV"</string>
-    <string name="text_google_tv_store_movies_tv">"Tienda de Google TV / Películas y TV"</string>
-    <string name="text_google_tv_wi_fi_notice">"AVISO DE WI-FI EN GOOGLE TV"</string>
     <string name="text_grant_all">"Conceder todos ›"</string>
     <string name="text_grant_all_files_access">"Conceder acceso a todos los archivos…"</string>
     <string name="text_grant_all_permissions_via_local_adb">"Conceder todos los permisos vía ADB local"</string>
@@ -1182,7 +1022,6 @@
     <string name="text_hourly_forecast">"PRONÓSTICO POR HORAS"</string>
     <string name="text_how_to_watch">"CÓMO VER"</string>
     <string name="text_humidity">"Humedad "</string>
-    <string name="text_i_understand_open_manual_debloat">"Entendido — Abrir limpieza manual"</string>
     <string name="text_images">"imágenes"</string>
     <string name="text_images_videos_and_webpages_sent_from_any">"Imágenes, vídeos y páginas web enviados desde cualquier teléfono o PC en la misma red Wi-Fi. Para todos en este TV."</string>
     <string name="text_in_control_center_needs_location_access">"En el Centro de control (requiere acceso a ubicación)"</string>
@@ -1202,18 +1041,16 @@
     <string name="text_keep_alive_disabled">"«Mantener activo» desactivado."</string>
     <string name="text_keep_alive_enabled">"«Mantener activo» activado."</string>
     <string name="text_keep_screen_awake">"Mantener pantalla encendida"</string>
-    <string name="text_keeps_network_adb_enabled_for_cleanyourt">"Mantiene ADB por red activado para la limpieza con CleanYourTV (Nota: deja abierto el puerto 5555 en la red local)"</string>
+    <string name="text_keeps_network_adb_enabled_for_cleanyourt">"Mantiene ADB por red activado para la limpieza con 4TreesTV (Nota: deja abierto el puerto 5555 en la red local)"</string>
     <string name="text_key">"Tecla: "</string>
     <string name="text_l">"Mín:"</string>
     <string name="text_last_channel">"Último canal"</string>
     <string name="text_launch_automatically_on_system_boot">"Iniciar automáticamente al arrancar el sistema"</string>
     <string name="text_listening">"Escuchando…"</string>
     <string name="text_live_news_headlines">"Titulares de noticias en vivo"</string>
-    <string name="text_loading_cricket_scores">"Cargando marcadores de críquet…"</string>
     <string name="text_loading_imdb_top">"Cargando IMDb Top…"</string>
     <string name="text_loading_next_reddit_wallpaper">"Cargando siguiente fondo de Reddit…"</string>
     <string name="text_loading_top_headlines">"Cargando titulares principales…"</string>
-    <string name="text_loading_tv_models">"Cargando modelos de TV…"</string>
     <string name="text_lock_now">"Bloquear ahora"</string>
     <string name="text_lock_screen">"Pantalla de bloqueo"</string>
     <string name="text_lock_screen_options">"OPCIONES DE PANTALLA DE BLOQUEO"</string>
@@ -1227,10 +1064,6 @@
     <string name="text_make_tvos_launcher_default_home">"Fijar 4TreesTV como inicio predeterminado"</string>
     <string name="text_make_tvos_launcher_your_home_screen">"¿Fijar 4TreesTV como tu pantalla de inicio?"</string>
     <string name="text_manage_system_apps_in_tv_settings">"Gestionar apps del sistema en ajustes del TV…"</string>
-    <string name="text_manual_debloat_all_system_apps_22aced">"Limpieza manual (todas las apps del sistema)"</string>
-    <string name="text_manual_debloat_all_system_apps_99b35c">"Limpieza manual (todas las apps del sistema)…"</string>
-    <string name="text_manual_debloat_warning">"Aviso de limpieza manual"</string>
-    <string name="text_matching_models_for">"MODELOS COINCIDENTES PARA "</string>
     <string name="text_matching_places">"Lugares coincidentes"</string>
     <string name="text_media_file_is_missing_for_slide">"Falta el archivo multimedia de la diapositiva"</string>
     <string name="text_media_item_not_found">"Elemento multimedia no encontrado"</string>
@@ -1245,14 +1078,12 @@
     <string name="text_mode_manual_setup_without_adb">"Modo: Configuración manual (sin ADB)"</string>
     <string name="text_mode_persistent_adb_setup_keep_adb_open">"Modo: Configuración ADB persistente (mantener ADB abierto)"</string>
     <string name="text_mode_secure_auto_setup_close_adb_recomme">"Modo: Configuración automática segura y cerrar ADB (recomendado)"</string>
-    <string name="text_models_by_system_app_similarity">"Modelos por similitud de apps del sistema"</string>
     <string name="text_movie">"Película"</string>
     <string name="text_movies_tv">"Películas y TV"</string>
     <string name="text_mute_unmute_164">"Silenciar / Activar sonido (164)"</string>
     <string name="text_my_location">"Mi ubicación"</string>
     <string name="text_new_profile">"Nuevo perfil"</string>
     <string name="text_next_b8f003">"Siguiente: "</string>
-    <string name="text_next_page">"Página siguiente"</string>
     <string name="text_next_track">"Pista siguiente"</string>
     <string name="text_next_wallpaper_b7a1c2">"Siguiente fondo"</string>
     <string name="text_next_wallpaper_f38b4f">"Siguiente fondo"</string>
@@ -1261,27 +1092,21 @@
     <string name="text_night_scenes_custom_wallpaper">"Fondo personalizado de Escenas nocturnas"</string>
     <string name="text_no_apps_to_close">"No hay apps para cerrar"</string>
     <string name="text_no_changelog_text_provided_for_this_rele">"No se proporcionaron notas de cambios para esta versión."</string>
-    <string name="text_no_disabled_packages_have_been_recorded">"CleanYourTV aún no ha registrado paquetes desactivados."</string>
     <string name="text_no_enabled_slides_in_the_active_playlist">"No hay diapositivas activadas en la lista de reproducción activa"</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde">"No hay imágenes en esta carpeta (abre una subcarpeta abajo)"</string>
-    <string name="text_no_keep_all">"No, conservar todo"</string>
-    <string name="text_no_matching_apps_found">"No se encontraron apps coincidentes"</string>
     <string name="text_no_movies_or_shows_found">"No se encontraron películas ni series"</string>
     <string name="text_no_results">"Sin resultados"</string>
-    <string name="text_no_saved_disabled_app_backup_was_found_a">"No se encontró ninguna copia de seguridad de apps desactivadas y aún no hay ningún modelo de TV seleccionado. Elige primero un modelo de TV si deseas restaurar por perfil de modelo."</string>
     <string name="text_no_screensaver_or_sleep_while_presenting">"Sin protector de pantalla ni reposo durante la presentación"</string>
     <string name="text_no_settings_backup_json_found_in_this_fo">"No se encontró ninguna copia de ajustes (.json) en esta carpeta"</string>
     <string name="text_no_stock_android_tv_google_tv_launcher_p">"No se detectaron paquetes de lanzador de fábrica de Android TV / Google TV en este TV."</string>
     <string name="text_no_stock_android_tv_google_tv_oem_launch">"No se detectaron paquetes de lanzador de fábrica de Android TV / Google TV / OEM en este TV."</string>
     <string name="text_no_system_file_picker_available_on_this">"No hay un selector de archivos del sistema disponible en este TV."</string>
-    <string name="text_no_upcoming_or_live_matches_found_for_yo">"No se encontraron partidos próximos ni en directo para tus equipos favoritos."</string>
     <string name="text_none_choose_png">"Ninguno — Elegir PNG ›"</string>
     <string name="text_none_found">"No se encontró ninguno"</string>
     <string name="text_none_no_action">"Ninguno (Sin acción)"</string>
     <string name="text_not_allowed">"No permitido"</string>
     <string name="text_not_connected_85d0dd">"No conectado"</string>
     <string name="text_not_connected_ebd8d2">"No conectado"</string>
-    <string name="text_not_downloaded_tap_to_download">"No descargado · Pulsa para descargar ›"</string>
     <string name="text_not_now">"Ahora no"</string>
     <string name="text_not_selected">"Sin seleccionar"</string>
     <string name="text_not_set">"Sin configurar"</string>
@@ -1295,14 +1120,12 @@
     <string name="text_ok">"OK"</string>
     <string name="text_ok_to_switch_or_edit">"OK para cambiar o editar"</string>
     <string name="text_on_default">"Activado (predeterminado)"</string>
-    <string name="text_on_google_tv_if_you_disable_setupwraith">"En Google TV, si desactivas setupwraith, asegúrate de volver a añadir tu red Wi-Fi en Ajustes de Wi-Fi."</string>
     <string name="text_on_pressing_home_launches_tvos_launcher">"Activado — Pulsar Inicio abre 4TreesTV"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"En televisores TCL y Philips con Android 11/12, el firmware OEM suele ocultar la interfaz de inicio predeterminada de Android y fuerza el lanzador de fábrica al pulsar Inicio. Desactivar el lanzador de fábrica (Opción 2) o activar la corrección del botón Inicio (Opción 3) garantiza que pulsar Inicio siempre abra 4TreesTV."</string>
     <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa">"En televisores TCL, Philips y Google TV, el firmware OEM suele forzar el lanzador de fábrica al pulsar Inicio. Sigue estos pasos para que pulsar Inicio siempre abra 4TreesTV y luego pulsa Continuar."</string>
     <string name="text_on_the_lock_screen_only_clock_date_and_g">"En la pantalla de bloqueo solo se muestran el reloj, la fecha y el saludo sobre tus fondos seleccionados. Pulsar cualquier botón del mando te devuelve a donde estabas."</string>
     <string name="text_one_tap_actions">"ACCIONES DE UN TOQUE"</string>
     <string name="text_one_wallpaper_has_to_stay_on">"Debe quedar al menos un fondo activado."</string>
-    <string name="text_only_your_currently_selected_tv_model_is">"Solo el modelo de TV seleccionado actualmente se conserva en la carpeta Download.\\n\\n¿Quieres volver a descargar todos los modelos de CleanYourTV para elegir otro modelo de TV?"</string>
     <string name="text_open_android_default_home_settings">"Abrir ajustes de inicio predeterminado de Android"</string>
     <string name="text_open_developer_options">"Abrir opciones para desarrolladores…"</string>
     <string name="text_open_developer_options_and_turn_on_usb_d_9d4f5e">"Abre las Opciones para desarrolladores y activa Depuración por USB / Depuración de red."</string>
@@ -1313,11 +1136,9 @@
     <string name="text_open_system_file_picker">"Abrir selector de archivos del sistema…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"Abrir selector del sistema (si el TV lo admite) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"Abrir modo ambiente / protector de pantalla del TV (o respaldo integrado)"</string>
-    <string name="text_open_wi_fi_settings">"Abrir Ajustes de Wi-Fi…"</string>
     <string name="text_options">"OPCIONES"</string>
     <string name="text_or_open">"O abre "</string>
     <string name="text_orange">"Naranja"</string>
-    <string name="text_page_navigation">"NAVEGACIÓN DE PÁGINAS"</string>
     <string name="text_pair_repair_adb">"Vincular / Reparar ADB"</string>
     <string name="text_pair_with_the_tv_pin_first">"Vincular primero con el PIN del TV"</string>
     <string name="text_paired">" vinculado"</string>
@@ -1330,7 +1151,7 @@
     <string name="text_permission_status">"ESTADO DE PERMISOS"</string>
     <string name="text_permissions_granted_adb_closed">"Permisos concedidos y ADB cerrado"</string>
     <string name="text_persistent_adb_mode_required">"Se requiere Modo ADB persistente"</string>
-    <string name="text_persistent_adb_mode_selected_port_5555_s">"Modo ADB persistente seleccionado — El puerto 5555 permanece abierto para CleanYourTV y herramientas ADB."</string>
+    <string name="text_persistent_adb_mode_selected_port_5555_s">"Modo ADB persistente seleccionado — El puerto 5555 permanece abierto para 4TreesTV y herramientas ADB."</string>
     <string name="text_persistent_adb_setup">"Configuración de ADB persistente"</string>
     <string name="text_pictures">"Imágenes"</string>
     <string name="text_pink">"Rosa"</string>
@@ -1339,15 +1160,11 @@
     <string name="text_play_pause">"Reproducir / Pausar"</string>
     <string name="text_playing">"Reproduciendo"</string>
     <string name="text_please_allow_install_unknown_apps_for_tv">"Permite \'Instalar apps desconocidas\' para 4TreesTV."</string>
-    <string name="text_please_download_cleanyourtv_first_it_wil">"Descarga CleanYourTV primero. Descargará la última versión en tu carpeta Download y extraerá los perfiles de TV."</string>
     <string name="text_please_enable_usb_debugging_network_debu">"Activa Depuración por USB / Depuración de red en las Opciones para desarrolladores y vuelve aquí para ejecutar este paso."</string>
     <string name="text_popular_movies_and_series_on_your_stream">"Películas y series populares en tus servicios de streaming"</string>
     <string name="text_power_menu">"Menú de energía"</string>
     <string name="text_power_off_screen_off">"Apagar (pantalla apagada)"</string>
-    <string name="text_preparing_cleanyourtv">"Preparando CleanYourTV…"</string>
-    <string name="text_preparing_download_folder">"Preparando carpeta Download…"</string>
     <string name="text_preparing_qr_code">"Preparando código QR…"</string>
-    <string name="text_preparing_to_clean_up_unnecessary_files">"Preparando limpieza de archivos innecesarios…"</string>
     <string name="text_preparing_uninstall">"Preparando desinstalación…"</string>
     <string name="text_presentation_isn_t_on_screen">"La presentación no está en pantalla"</string>
     <string name="text_presentation_isn_t_on_screen_start_it_fr">"La presentación no está en pantalla. Iníciala desde el TV o activa “Iniciar al arrancar”."</string>
@@ -1357,18 +1174,12 @@
     <string name="text_press_ok_to_select_this_country">"Pulsa OK para seleccionar este país"</string>
     <string name="text_preview">"Vista previa"</string>
     <string name="text_preview_lock_screen_now">"Previsualizar pantalla de bloqueo ahora"</string>
-    <string name="text_previous_page">"Página anterior"</string>
     <string name="text_previous_track">"Pista anterior"</string>
     <string name="text_proceed_to_the_next_setup_step_when_you">"Pasa al siguiente paso de configuración cuando termines aquí"</string>
     <string name="text_profile">"Perfil "</string>
     <string name="text_protected_core_package">"Paquete principal protegido"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_17de20">"Obtener lista completa de apps por ADB y buscar modelos por nombres de paquetes del sistema/OEM"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_795599">"Obtener lista completa de apps por ADB y buscar modelos por paquetes OEM/del sistema"</string>
-    <string name="text_pulling_full_package_list_from_adb_and_c">"Obteniendo lista completa de paquetes por ADB y comparando nombres de paquetes del sistema/OEM en 341 modelos de TV…"</string>
     <string name="text_purple">"Morado"</string>
-    <string name="text_quick_brand_filters">"FILTROS RÁPIDOS DE MARCA"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s usada de %s"</string>
-    <string name="text_re_enable_all_packages_disabled_by_clean">"Reactivar todos los paquetes desactivados por CleanYourTV mediante ADB"</string>
     <string name="text_re_enable_all_stock_launchers">"Reactivar todos los lanzadores de fábrica"</string>
     <string name="text_recent_apps_manager_cannot_clear_apps_wh">"El gestor de apps recientes no puede cerrar apps mientras el Modo ADB seguro esté activo.\\n\\nActiva el Modo ADB persistente en Ajustes › Avanzado › Modo de funcionamiento ADB para usar la función de apps recientes."</string>
     <string name="text_recent_searches">"Búsquedas recientes"</string>
@@ -1379,8 +1190,6 @@
     <string name="text_reddit_wallpaper_updated">"Fondo de Reddit actualizado."</string>
     <string name="text_reddit_wallpapers">"Fondos de Reddit"</string>
     <string name="text_refresh_carousel">"Actualizar carrusel"</string>
-    <string name="text_refresh_scores">"Actualizar marcadores"</string>
-    <string name="text_refresh_system_app_list">"↻ Actualizar lista de apps del sistema"</string>
     <string name="text_region_mode">"MODO DE REGIÓN"</string>
     <string name="text_remapped_buttons_1x_2x_3x_tap">"BOTONES REASIGNADOS (1X / 2X / 3X PULSACIÓN)"</string>
     <string name="text_remember_what_you_play_in_each_app">"Recordar lo que reproduces en cada app"</string>
@@ -1399,20 +1208,14 @@
     <string name="text_required_so_mapped_buttons_work_over_eve">"Necesario para que los botones asignados funcionen sobre cualquier app"</string>
     <string name="text_reset_app_order_unhide_all">"Restablecer orden de apps y mostrar todas"</string>
     <string name="text_reset_layout">"Restablecer diseño"</string>
-    <string name="text_restore_all_0aeae4">"Restaurar todo ›"</string>
     <string name="text_restore_apps_launchers_first">"Restaurar apps y lanzadores primero"</string>
-    <string name="text_restore_by_selected_tv_model">"Restaurar según modelo de TV seleccionado"</string>
-    <string name="text_restore_debloated_apps_2f2301">"Restaurar apps eliminadas"</string>
-    <string name="text_restore_debloated_apps_43153c">"Restaurar apps eliminadas"</string>
     <string name="text_restore_debloated_apps_disabled_launcher">"Restaurar apps eliminadas y lanzadores desactivados, revocar permisos y desinstalar ›"</string>
     <string name="text_restore_failed">"Error al restaurar"</string>
-    <string name="text_restore_options">"OPCIONES DE RESTAURACIÓN"</string>
     <string name="text_restore_settings_from_folder">"Restaurar ajustes desde carpeta…"</string>
     <string name="text_restoring_apps">"Restaurando apps…"</string>
     <string name="text_resume_06852b">"Reanudar"</string>
     <string name="text_resume_45e750">"Reanudar"</string>
     <string name="text_resume_playback">"Reanudar reproducción"</string>
-    <string name="text_retry">"Reintentar"</string>
     <string name="text_revoke">"Revocar ›"</string>
     <string name="text_revoke_all_permissions">"Revocar todos los permisos"</string>
     <string name="text_revoking_all_permissions">"Revocando todos los permisos…"</string>
@@ -1422,22 +1225,14 @@
     <string name="text_rotating_nature_scenes_with_a_glass_cloc">"Escenas de naturaleza rotativas con reloj de cristal y dock inferior"</string>
     <string name="text_run_role_home_set_home_activity">"Ejecutar ROLE_HOME y set-home-activity ›"</string>
     <string name="text_run_role_home_set_home_activity_over_loc">"Ejecutar ROLE_HOME y set-home-activity por ADB local ›"</string>
-    <string name="text_run_via_adb">"Ejecutar por ADB ›"</string>
     <string name="text_running_settings_put_global_adb_enabled">"Ejecutando settings put global adb_enabled 0 y verificando el puerto 5555…"</string>
     <string name="text_s_active_s_found" formatted="false">"%s activos / %s encontrados ›"</string>
-    <string name="text_saved_disabled_packages_tap_to_re_enable">"PAQUETES DESACTIVADOS GUARDADOS (PULSA PARA REACTIVAR)"</string>
     <string name="text_say_a_movie_show_or_app">"Di una película, serie o app"</string>
-    <string name="text_scan_installed_apps">"Escanear apps instaladas"</string>
-    <string name="text_scan_installed_system_apps_to_find_match">"Escanear apps del sistema instaladas para buscar modelo compatible"</string>
-    <string name="text_scan_installed_system_apps_via_adb">"Escanear apps del sistema instaladas por ADB"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a">"Escanea el código o abre esta dirección en un teléfono o computadora en el mismo Wi-Fi."</string>
     <string name="text_scan_with_your_phone_and_approve">"Escanea con tu teléfono y aprueba."</string>
-    <string name="text_scanning_tv_system_apps">"Escaneando apps del sistema del TV…"</string>
     <string name="text_screen_off">"Apagar pantalla"</string>
     <string name="text_screen_saver">"Protector de pantalla"</string>
     <string name="text_search_button">"Botón Buscar"</string>
-    <string name="text_search_filter_by_brand_or_model">"Buscar / Filtrar por marca o modelo…"</string>
-    <string name="text_search_tv_model_or_brand">"Buscar modelo o marca de TV"</string>
     <string name="text_searching">"Buscando…"</string>
     <string name="text_seconds_344f8a">"segundos"</string>
     <string name="text_seconds_ee379b">" segundos"</string>
@@ -1450,11 +1245,8 @@
     <string name="text_security_note_keep_alive_is_enabled_by_d">"Nota de seguridad: Mantener activo está habilitado de forma predeterminada. En Modo seguro, 4TreesTV usa WRITE_SECURE_SETTINGS para restaurar la Accesibilidad directamente en el proceso sin tocar ADB (incluso si ADB está activado en el TV). En Modo ADB persistente, Mantener activo también puede usar ADB local en el puerto 5555."</string>
     <string name="text_select_a_folder_and_enable_or_disable_in">"Selecciona una carpeta y activa o desactiva fondos individuales dentro de ella"</string>
     <string name="text_select_a_usage_mode_for_permissions_butt">"Selecciona un modo de uso para los permisos (Accesibilidad del asignador de botones, Seguir viendo y Wi-Fi). Elige UN modo de uso abajo:"</string>
-    <string name="text_select_all_select_none">"Seleccionar todo / Ninguno"</string>
-    <string name="text_select_at_least_one_package_first">"Selecciona al menos un paquete primero."</string>
     <string name="text_select_home_app">"Seleccionar app de inicio"</string>
     <string name="text_select_transparent_png_foreground">"Seleccionar PNG transparente de primer plano"</string>
-    <string name="text_select_tv_model_first">"Selecciona primero el modelo de TV"</string>
     <string name="text_select_wallpaper_folder_0c14ac">"Seleccionar carpeta de fondos"</string>
     <string name="text_select_wallpaper_folder_9bea6b">"Seleccionar carpeta de fondos…"</string>
     <string name="text_select_wallpaper_image">"Seleccionar imagen de fondo"</string>
@@ -1488,7 +1280,6 @@
     <string name="text_shuffle_folder_dc8ec3">"Carpeta aleatoria"</string>
     <string name="text_sign_out">"Cerrar sesión"</string>
     <string name="text_signed_in_sign_out">"Sesión iniciada · Cerrar sesión"</string>
-    <string name="text_similar_model_name">"Nombre de modelo similar"</string>
     <string name="text_single_multi_wallpapers">"Fondos únicos / múltiples"</string>
     <string name="text_skip_now">"Omitir ahora ›"</string>
     <string name="text_skip_restore_continue">"Omitir restauración y continuar"</string>
@@ -1506,8 +1297,6 @@
     <string name="text_step_2_disable_system_launchers_google_t">"Paso 2: Desactivar launchers del sistema (Google TV / Android TV / OEM)"</string>
     <string name="text_step_3_fix_home_button_via_accessibility">"Paso 3: Corregir botón Inicio vía Accesibilidad (Button Mapper)"</string>
     <string name="text_step_4_open_android_system_home_settings">"Paso 4: Abrir ajustes de inicio del sistema Android"</string>
-    <string name="text_stock_android_tv_home_sponsored_rows">"Inicio original de Android TV y filas patrocinadas"</string>
-    <string name="text_stock_google_tv_home_banner_ads">"Inicio original de Google TV y banners publicitarios"</string>
     <string name="text_stop">"Detener"</string>
     <string name="text_storage">"Almacenamiento"</string>
     <string name="text_subreddits_select_single_or_multiple">"SUBREDDITS (SELECCIONA UNO O VARIOS)"</string>
@@ -1517,7 +1306,6 @@
     <string name="text_switch_profile">"Cambiar perfil"</string>
     <string name="text_switch_tv_hdmi_inputs_on_screen_even_if">"Cambia entradas de TV / HDMI en pantalla aunque el launcher de Google TV esté desactivado"</string>
     <string name="text_system_home_launcher_detected_on_this_tv">"Launcher de inicio del sistema detectado en este TV"</string>
-    <string name="text_system_launchers_83a49b">"Launchers del sistema"</string>
     <string name="text_system_launchers_d659b5">"Launchers del sistema"</string>
     <string name="text_tall_glass">"Cristal alto"</string>
     <string name="text_tap_actions">"ACCIONES AL PULSAR"</string>
@@ -1557,7 +1345,6 @@
     <string name="text_turning_on_adb">"Activando ADB…"</string>
     <string name="text_turning_on_adb_debugging_for_this_troubl">"Activando depuración ADB para este paso de solución de problemas…"</string>
     <string name="text_tv_input_source">"Entrada / Fuente del TV"</string>
-    <string name="text_tv_model_matched">"Modelo de TV detectado"</string>
     <string name="text_tv_speakers">"Altavoces del TV"</string>
     <string name="text_tvos_launcher_will_launch_immediately_on">"4TreesTV se iniciará inmediatamente al arrancar el sistema."</string>
     <string name="text_tvos_launcher_works_best_as_the_home_scr">"4TreesTV funciona mejor como pantalla de inicio. Permite esto una vez; lo que este TV no admita se omitirá."</string>
@@ -1579,7 +1366,6 @@
     <string name="text_uses_local_adb_to_grant_permissions_and">"Usa ADB local para conceder permisos y mantiene ADB abierto"</string>
     <string name="text_video_failed_1_s_2_s">"Error de vídeo: %1$s\n%2$s"</string>
     <string name="text_video_failed_1_s_media_error_2_d_3_d">"Error de vídeo: %1$s\nError multimedia %2$d (%3$d)"</string>
-    <string name="text_view_or_filter_the_complete_list_of_supp">"Ver o filtrar la lista completa de modelos de TV compatibles"</string>
     <string name="text_voice_input_isn_t_available_on_this_tv">"La entrada por voz no está disponible en este TV"</string>
     <string name="text_voice_needs_the_internet">"La función de voz requiere conexión a internet"</string>
     <string name="text_volume_button_fix_mode_28c643">"Modo de corrección de botones de volumen"</string>
@@ -1608,15 +1394,11 @@
     <string name="text_wind">"Viento "</string>
     <string name="text_yellow">"Amarillo"</string>
     <string name="text_yellow_button">"Botón amarillo"</string>
-    <string name="text_yes_delete_unnecessary_files">"Sí, eliminar archivos innecesarios"</string>
     <string name="text_you_can_also_configure_buttons_later_in">"También puedes configurar los botones más tarde en Ajustes"</string>
     <string name="text_you_need_the_adb_mode_enabled_for_this_t">"Necesitas tener el modo ADB activado para este paso de solución de problemas. Siempre puedes cambiar el modo ADB en Ajustes más adelante.\n\n¿Deseas activar ADB ahora u omitir este paso?"</string>
     <string name="text_your_home_screen">"Tu pantalla de inicio"</string>
     <string name="text_your_name">"Tu nombre"</string>
     <string name="text_your_name_and_an_avatar_each_profile_kee">"Tu nombre y un avatar. Cada perfil conserva sus propias apps, fondo y pantalla de inicio. Pueden tener uno hasta tres personas."</string>
-    <string name="text_your_selected_tv_model_s_files_in_the_do">"Se eliminaron los archivos del modelo de TV seleccionado en la carpeta Download.\n\n¿Deseas descargar CleanYourTV de nuevo para continuar?"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by">"Tu red Wi-Fi pertenece actualmente a setupwraith. Antes de desactivar setupwraith, abre Ajustes de Wi-Fi, olvida tu red Wi-Fi y vuelve a conectarte para que el Wi-Fi quede guardado."</string>
-    <string name="text_youtube_music_optional">"YouTube Music (opcional)"</string>
     <string name="text_zoom">"Zoom"</string>
     <string name="text_zoom_in">"Acercar"</string>
     <string name="text_zoom_out">"Alejar"</string>

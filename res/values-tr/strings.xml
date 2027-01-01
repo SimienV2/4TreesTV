@@ -66,7 +66,6 @@
     <string name="text_accessibility_service_a268b7" formatted="false">"ERİŞİLEBİLİRLİK SERVİSİ"</string>
     <string name="text_accessibility_service_bb9182" formatted="false">"Erişilebilirlik Servisi"</string>
     <string name="text_account" formatted="false">"Hesap"</string>
-    <string name="text_actions" formatted="false">"İŞLEMLER"</string>
     <string name="text_active_42209d" formatted="false">"etkin"</string>
     <string name="text_active_60b543" formatted="false">"Etkin"</string>
     <string name="text_active_in_accessibility" formatted="false">"Erişilebilirlik'te etkin"</string>
@@ -94,8 +93,6 @@
     <string name="text_add_as_many_custom_wallpapers_as_you_wan" formatted="false">"Herhangi bir sınır olmadan istediğiniz kadar özel duvar kağıdı ekleyin"</string>
     <string name="text_add" formatted="false">"Ekle"</string>
     <string name="text_add_custom_subreddit" formatted="false">"Özel subreddit ekle…"</string>
-    <string name="text_add_favorite_football_team_0ba5b6" formatted="false">"Favori futbol takımı ekle…"</string>
-    <string name="text_add_favorite_football_team_56b172" formatted="false">"Favori Futbol Takımı Ekle"</string>
     <string name="text_add_new_button_to_remap_7d8e68" formatted="false">"+ Yeniden Eşlemek İçin Yeni Düğme Ekle…"</string>
     <string name="text_add_new_button_to_remap_e322f7" formatted="false">"Yeniden eşlemek için yeni düğme ekle"</string>
     <string name="text_add_new_wallpaper" formatted="false">"Yeni duvar kağıdı ekle…"</string>
@@ -103,20 +100,16 @@
     <string name="text_add_user" formatted="false">"Kullanıcı Ekle"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"Özel duvar kağıdı #%s eklendi."</string>
     <string name="text_adds_a_presentation_card_to_home" formatted="false">"Ana Ekrana bir Sunum kartı ekler"</string>
-    <string name="text_advanced_981d59" formatted="false">"Gelişmiş ›"</string>
     <string name="text_advanced_e7d42a" formatted="false">"Gelişmiş"</string>
     <string name="text_align_center" formatted="false">"Orta"</string>
     <string name="text_align_dynamic" formatted="false">"Dinamik"</string>
     <string name="text_align_left" formatted="false">"Sol"</string>
     <string name="text_align_right" formatted="false">"Sağ"</string>
-    <string name="text_all_341_models" formatted="false">"Tüm 341 Model"</string>
     <string name="text_all_button_mappings_cleared" formatted="false">"Tüm düğme eşlemeleri temizlendi."</string>
     <string name="text_all_disabled_s" formatted="false">"Tümü devre dışı (%s)"</string>
     <string name="text_all_permissions_granted_automatically" formatted="false">"Tüm izinler otomatik olarak verildi!"</string>
-    <string name="text_all_s" formatted="false">"Tümü (%s)"</string>
     <string name="text_allow" formatted="false">"İzin ver…"</string>
     <string name="text_allowed" formatted="false">"İzin verildi"</string>
-    <string name="text_already_disabled" formatted="false">" [Zaten devre dışı]"</string>
     <string name="text_always_on" formatted="false">"Her zaman açık"</string>
     <string name="text_ambient_colour_themes_028289" formatted="false">"Ortam renk temaları…"</string>
     <string name="text_ambient_colour_themes_930057" formatted="false">"Ortam renk temaları"</string>
@@ -124,17 +117,14 @@
     <string name="text_ambient_mode_standby" formatted="false">"Ortam Modu / StandBy"</string>
     <string name="text_ambient_themes" formatted="false">"ORTAM TEMALARI"</string>
     <string name="text_and_enter" formatted="false">" ve kodu gir:"</string>
-    <string name="text_android_accessibility_suite_talkback_opt" formatted="false">"Erişilebilirlik Paketi / TalkBack (isteğe bağlı)"</string>
     <string name="text_android_power_menu" formatted="false">"Android Güç Menüsü"</string>
     <string name="text_android_power_menu_shutdown_reboot_stand" formatted="false">"Android Güç Menüsü (Kapat / Yeniden Başlat / Bekleme)"</string>
-    <string name="text_android_tv_remote_service_optional_keep" formatted="false">"Android TV Uzaktan Kumanda Servisi (telefon kumandası kullanıyorsanız koruyun)"</string>
     <string name="text_app_icon_editor" formatted="false">"Uygulama Simgesi Düzenleyici"</string>
     <string name="text_app_icon_reset_to_default" formatted="false">"Uygulama simgesi varsayılana sıfırlandı"</string>
     <string name="text_app_icon_updated" formatted="false">"Uygulama simgesi güncellendi"</string>
     <string name="text_app_info_3cd62b" formatted="false">"Uygulama bilgisi"</string>
     <string name="text_app_info_c575c9" formatted="false">"Uygulama Bilgileri"</string>
     <string name="text_app_layout_reset_to_default" formatted="false">"Uygulama düzeni varsayılana sıfırlandı."</string>
-    <string name="text_app_name_or_package_name" formatted="false">"Uygulama adı veya paket adı…"</string>
     <string name="text_app_switch_recents_187" formatted="false">"Son Uygulamalar (187)"</string>
     <string name="text_appearance" formatted="false">"Görünüm"</string>
     <string name="text_appearance_and_scenes" formatted="false">"Görünüm ve sahneler"</string>
@@ -142,7 +132,6 @@
     <string name="text_applications" formatted="false">"Uygulamalar"</string>
     <string name="text_apply" formatted="false">"Uygula"</string>
     <string name="text_apps_825c0a" formatted="false">"Uygulamalar"</string>
-    <string name="text_apps_ebb18e" formatted="false">"uygulama"</string>
     <string name="text_apps_settings" formatted="false">"Uygulamalar ve Ayarlar"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Nuvio kullanan uygulamalar"</string>
     <string name="text_ask_who_is_watching_on_wake" formatted="false">"TV açıldığında kimin izlediğini sor"</string>
@@ -173,12 +162,10 @@
     <string name="text_backup_settings_to_download" formatted="false">"Ayarları Download klasörüne yedekle"</string>
     <string name="text_big_clock_night_scene_style" formatted="false">"Büyük Saat (Gece Sahnesi stili)"</string>
     <string name="text_black" formatted="false">"Siyah"</string>
-    <string name="text_bloatware_background_service" formatted="false">"Gereksiz sistem uygulaması / arka plan servisi"</string>
     <string name="text_blue" formatted="false">"Mavi"</string>
     <string name="text_blue_button" formatted="false">"Mavi Tuş"</string>
     <string name="text_bm_inputs_overlay" formatted="false">"TV Girişleri Paneli (Ekran Üstü)"</string>
     <string name="text_bookmark_favorite" formatted="false">"Favori Tuşu"</string>
-    <string name="text_browse_all_341_tv_models" formatted="false">"Tüm 341 TV Modeline Göz At"</string>
     <string name="text_built_in_actions" formatted="false">"YERLEŞİK EYLEMLER"</string>
     <string name="text_button_mapper_7fa6e3" formatted="false">"Düğme Eşleyici"</string>
     <string name="text_button_mapper_accessibility_service" formatted="false">"Düğme Eşleyici erişilebilirlik servisi"</string>
@@ -199,7 +186,6 @@
     <string name="text_change_app_icon" formatted="false">"Uygulama simgesini değiştir"</string>
     <string name="text_change_colour" formatted="false">"Rengi Değiştir"</string>
     <string name="text_change_emoji" formatted="false">"Emojiyi Değiştir"</string>
-    <string name="text_change_model" formatted="false">"Modeli Değiştir…"</string>
     <string name="text_change_name_of_input" formatted="false">"Girişin adını değiştirin"</string>
     <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Ana ekrandaki, tarihteki, hava durumundaki ve ayarlardaki dili değiştirir."</string>
     <string name="text_channel_down" formatted="false">"Kanal Aşağı"</string>
@@ -228,14 +214,10 @@
     <string name="text_choose_image_d3f17f" formatted="false">"Görsel seç ›"</string>
     <string name="text_choose_lock_screen_folder_to_shuffle" formatted="false">"Karıştırılacak Kilit Ekranı klasörünü seçin"</string>
     <string name="text_choose_lock_screen_image" formatted="false">"Kilit Ekranı görseli seçin"</string>
-    <string name="text_choose_tv_model_6fead7" formatted="false">"TV modelini seçin…"</string>
-    <string name="text_choose_tv_model_eb4b40" formatted="false">"TV modelini seçin"</string>
-    <string name="text_choose_tv_model_fcb2e7" formatted="false">"TV Modeli Seç…"</string>
     <string name="text_choose_tvos_launcher_when_asked" formatted="false">"Sorulduğunda 4TreesTV'ı seçin"</string>
     <string name="text_choose_wallpaper_folder_to_shuffle" formatted="false">"Karıştırılacak duvar kağıdı klasörünü seçin"</string>
     <string name="text_choose_which_scenes_take_turns_behind_th" formatted="false">"Cam saatin arkasında hangi sahnelerin sırayla görüneceğini seçin."</string>
     <string name="text_choose_your_scenes" formatted="false">"Sahnelerinizi Seçin"</string>
-    <string name="text_chromecast_built_in_google_cast_receiver" formatted="false">"Chromecast built-in / Google Cast alıcısı (telefondan ekran yansıtıyorsanız koruyun)"</string>
     <string name="text_city_name_e_g_istanbul" formatted="false">"Şehir adı, örn. İstanbul"</string>
     <string name="text_classic" formatted="false">"Klasik"</string>
     <string name="text_classic_background" formatted="false">"KLASİK ARKA PLAN"</string>
@@ -245,16 +227,9 @@
     <string name="text_classic_photo" formatted="false">"Klasik fotoğraf"</string>
     <string name="text_classic_top_shelf" formatted="false">"Klasik Üst Raf"</string>
     <string name="text_classic_wallpapers" formatted="false">"KLASİK DUVAR KAĞITLARI"</string>
-    <string name="text_clean_up_space" formatted="false">"Alan Temizlensin mi?"</string>
-    <string name="text_cleaning_up_files" formatted="false">"Dosyalar Temizleniyor…"</string>
-    <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de" formatted="false">"CleanYourTV (Beta), bilgisayara ihtiyaç duymadan CleanYourTV debloat profillerini Yerel ADB üzerinden doğrudan TV'nizde çalıştırır. TV modelinizi seçin (veya yüklü sistem uygulaması paketlerine göre tarayın), stok başlatıcıları veya gereksiz uygulamaları devre dışı bırakın ve istediğiniz zaman tek dokunuşla geri yükleyin."</string>
-    <string name="text_cleanyourtv_downloaded_to_download_folde" formatted="false">"CleanYourTV Download klasörüne indirildi."</string>
-    <string name="text_cleanyourtv_files_missing" formatted="false">"CleanYourTV Dosyaları Bulunamadı"</string>
     <string name="text_clear_aeec76" formatted="false">"Temizle"</string>
     <string name="text_clear_all_remapped_buttons" formatted="false">"Tüm eşlenmiş düğmeleri temizle"</string>
     <string name="text_clear_continue_watching_history" formatted="false">"İzlemeye Devam Et geçmişini temizle"</string>
-    <string name="text_clear_filter" formatted="false">"Filtreyi temizle"</string>
-    <string name="text_clear_filter_show_all" formatted="false">"Filtreyi temizle (Tümünü göster)"</string>
     <string name="text_clock_alignment" formatted="false">"Saat hizalaması"</string>
     <string name="text_clock" formatted="false">"Saat"</string>
     <string name="text_clock_font" formatted="false">"Saat yazı tipi"</string>
@@ -280,8 +255,6 @@
     <string name="text_control_panel_actions_and_items_reset_to" formatted="false">"Denetim Paneli eylemleri ve öğeleri varsayılana sıfırlandı."</string>
     <string name="text_control_panel_items_show_hide" formatted="false">"DENETİM PANELİ ÖĞELERİ (GÖSTER / GİZLE)"</string>
     <string name="text_control_panel_overlay" formatted="false">"Denetim Paneli (Ekran Üstü)"</string>
-    <string name="text_core_system_package" formatted="false">"Temel Sistem Paketi"</string>
-    <string name="text_core_system_package_disabling_may_affect" formatted="false">"Temel sistem paketi — devre dışı bırakmak sistemi etkileyebilir"</string>
     <string name="text_could_not_check_for_updates" formatted="false">"Güncellemeler kontrol edilemedi."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw" formatted="false">"ADB'ye bağlanılamadı — USB/Ağ Hata Ayıklamayı açın veya 3. / 4. Adımı kullanın."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75" formatted="false">"Port 5555 üzerinden yerel ADB'ye bağlanılamadı.\n\nLütfen Geliştirici Seçenekleri'nde USB / Ağ Hata Ayıklamanın AÇIK olduğundan emin olup tekrar deneyin veya Manuel Kurulum'u seçin."</string>
@@ -300,8 +273,6 @@
     <string name="text_cp_bg_transparent" formatted="false">"Şeffaf"</string>
     <string name="text_create_your_profile" formatted="false">"Profilinizi Oluşturun"</string>
     <string name="text_critical_system_service" formatted="false">"Kritik Sistem Servisi"</string>
-    <string name="text_critical_system_service_protected_cannot" formatted="false">"Kritik sistem servisi — korumalı (devre dışı bırakılamaz)"</string>
-    <string name="text_critical_system_service_protected" formatted="false">" [Kritik Sistem Servisi — Korumalı]"</string>
     <string name="text_current_place" formatted="false">"Geçerli konum"</string>
     <string name="text_current_version" formatted="false">"Mevcut sürüm"</string>
     <string name="text_currently_synced_to_d6cd7b" formatted="false">"Şu anda eşitlenen ülke: "</string>
@@ -321,16 +292,12 @@
     <string name="text_custom_wallpaper_settings" formatted="false">"Özel duvar kağıdı ayarları…"</string>
     <string name="text_custom_wallpapers_unlimited" formatted="false">"ÖZEL DUVAR KAĞITLARI (SINIRSIZ)"</string>
     <string name="text_dark" formatted="false">"Koyu"</string>
-    <string name="text_dash_football" formatted="false">"Futbol Maçları"</string>
     <string name="text_dash_latest_releases" formatted="false">"Çok İzlenenler"</string>
     <string name="text_dash_news" formatted="false">"Canlı Haberler"</string>
     <string name="text_dash_top_media" formatted="false">"En İyi Film ve Diziler"</string>
     <string name="text_dashboard_widgets" formatted="false">"PANEL WIDGET'LARI"</string>
     <string name="text_date_time" formatted="false">"Tarih ve Saat"</string>
     <string name="text_debloat_complete" formatted="false">"Debloat Tamamlandı"</string>
-    <string name="text_debloat_status" formatted="false">"Debloat durumu"</string>
-    <string name="text_debloat_tv_3ec289" formatted="false">"TV Debloat Başlat…"</string>
-    <string name="text_debloat_tv_af7d50" formatted="false">"TV Debloat — "</string>
     <string name="text_debloating_tv" formatted="false">"TV Temizleniyor (Debloat)…"</string>
     <string name="text_default" formatted="false">"Varsayılan"</string>
     <string name="text_default_ambient_mode" formatted="false">"Varsayılan (Ortam Modu)"</string>
@@ -347,26 +314,19 @@
     <string name="text_depth_effect_foreground_removed" formatted="false">"Derinlik efekti ön planı kaldırıldı."</string>
     <string name="text_depth_effect_foreground_updated" formatted="false">"Derinlik efekti ön planı güncellendi."</string>
     <string name="text_detected_automatically" formatted="false">"Otomatik algılandı"</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"Tespit edildi: Mevcut Wi-Fi ağınız setupwraith tarafından kaydedilmiş (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
     <string name="text_developer" formatted="false">"Geliştirici"</string>
     <string name="text_developer_options" formatted="false">"Geliştirici Seçenekleri…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a" formatted="false">"Anlaşılamadı — tekrar denemek için mikrofona basın"</string>
     <string name="text_disable_all" formatted="false">"Tümünü kapat ›"</string>
     <string name="text_disable_all_stock_launchers" formatted="false">"Tüm Stok Başlatıcıları Devre Dışı Bırak"</string>
     <string name="text_disable_all_stock_launchers_set_tvos_lau" formatted="false">"Tüm Stok Başlatıcıları Devre Dışı Bırak ve tvOS'u Ana Ekran Yap"</string>
-    <string name="text_disable_anyway" formatted="false">"Yine de Devre Dışı Bırak"</string>
     <string name="text_disable" formatted="false">"Kapat"</string>
-    <string name="text_disable_selected" formatted="false">"Seçilenleri Devre Dışı Bırak"</string>
     <string name="text_disable_stock_tv_launchers_tcl_philips_g" formatted="false">"Stok TV Başlatıcılarını Devre Dışı Bırak (TCL / Philips / Google TV)"</string>
     <string name="text_disable_system_launchers_072c87" formatted="false">"Sistem Başlatıcılarını Devre Dışı Bırak"</string>
     <string name="text_disable_system_launchers_13dcb9" formatted="false">"Sistem başlatıcılarını devre dışı bırak"</string>
     <string name="text_disable_system_launchers_e1810e" formatted="false">"Sistem başlatıcılarını devre dışı bırak…"</string>
-    <string name="text_disabled_31f3e7" formatted="false">" [Devre Dışı]"</string>
     <string name="text_disabled_62ff42" formatted="false">"Kapalı"</string>
-    <string name="text_disabled_a89c2a" formatted="false">" [Devre dışı]"</string>
     <string name="text_disabled_ae652f" formatted="false">"Devre dışı"</string>
-    <string name="text_disabled_apps_backup" formatted="false">"Devre dışı bırakılan uygulamalar kaydı"</string>
-    <string name="text_disabled_apps_record" formatted="false">"Devre Dışı Bırakılan Uygulamalar Kaydı"</string>
     <string name="text_disabled_tap_to_enable_85233e" formatted="false">" [Devre Dışı — Etkinleştirmek İçin OK]"</string>
     <string name="text_disabled_tap_to_enable_ad587c" formatted="false">" [Devre Dışı — Etkinleştir]"</string>
     <string name="text_disabling_package" formatted="false">"Paket Devre Dışı Bırakılıyor…"</string>
@@ -381,17 +341,7 @@
     <string name="text_done" formatted="false">"Tamam"</string>
     <string name="text_double_tap_2x" formatted="false">"Çift Basış (2x)"</string>
     <string name="text_down" formatted="false">"Aşağı"</string>
-    <string name="text_download_all_tv_models_again" formatted="false">"Tüm TV Modelleri Tekrar İndirilsin mi?"</string>
-    <string name="text_download_cleanyourtv" formatted="false">"CleanYourTV'yi İndir"</string>
-    <string name="text_download_cleanyourtv_first" formatted="false">"Önce CleanYourTV'yi indirin"</string>
-    <string name="text_download_cleanyourtv_now" formatted="false">"CleanYourTV'yi Şimdi İndir"</string>
-    <string name="text_download_cleanyourtv_required" formatted="false">"CleanYourTV İndirilmesi Gerekli"</string>
-    <string name="text_download_failed" formatted="false">"İndirme Başarısız"</string>
-    <string name="text_downloading_cleanyourtv" formatted="false">"CleanYourTV İndiriliyor…"</string>
-    <string name="text_downloading_to_download_folder" formatted="false">"Download klasörüne indiriliyor…"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input" formatted="false">"örn. 85 (Oynat/Duraklat), 164 (Sessiz), 178 (TV Girişi)"</string>
-    <string name="text_e_g_tcl_philips_sony_hisense_xiaomi" formatted="false">"örn. tcl, philips, sony, hisense, xiaomi…"</string>
-    <string name="text_e_g_tcl_sony_hisense_xiaomi_philips_skyw" formatted="false">"örn. tcl, sony, hisense, xiaomi, philips, skyworth…"</string>
     <string name="text_each_person_keeps_their_own_keep_watchin" formatted="false">"Her kişi kendi İzlemeye Devam Et satırını ve uygulama düzenini korur."</string>
     <string name="text_each_scene_stays" formatted="false">"Her sahne süresi"</string>
     <string name="text_each_tv_brand_uses_different_package_and" formatted="false">"Her TV markası Wi-Fi, Bluetooth, Ses, Girişler ve Ortam Modu için farklı paket ve etkinlik adları kullanır. Ayrıca Ortam Modu için Kilit Ekranı'nı seçebilir (yerleşik Ortam Modu olmayan TV'ler için) ve Denetim Paneli öğelerini tek tek açıp kapatabilirsiniz."</string>
@@ -411,7 +361,6 @@
     <string name="text_enable_keep_alive_5ae818" formatted="false">"Keep Alive Etkinleştirilsin mi?"</string>
     <string name="text_enable_usb_network_debugging_in_develope" formatted="false">"Geliştirici Seçeneklerinde USB / Ağ Hata Ayıklamayı açın"</string>
     <string name="text_enable_via_adb" formatted="false">"ADB ile Etkinleştir"</string>
-    <string name="text_enabled" formatted="false">" [Etkin]"</string>
     <string name="text_enabled_in_shuffle" formatted="false">"Karıştırmada etkin"</string>
     <string name="text_enabled_tap_to_disable_046b6f" formatted="false">" [Etkin — Devre Dışı Bırak]"</string>
     <string name="text_enabled_tap_to_disable_fff589" formatted="false">" [Etkin — Devre Dışı Bırakmak İçin OK]"</string>
@@ -420,28 +369,15 @@
     <string name="text_enabling_adb_debugging_and_switching_to" formatted="false">"ADB hata ayıklama açılıyor ve Kalıcı ADB Moduna geçiliyor…"</string>
     <string name="text_enabling_package" formatted="false">"Paket Etkinleştiriliyor…"</string>
     <string name="text_enter_android_key_code" formatted="false">"Android Tuş Kodunu Girin"</string>
-    <string name="text_enter_any_club_or_national_team" formatted="false">"Herhangi bir kulüp veya milli takım yazın…"</string>
-    <string name="text_exact_model_code_match" formatted="false">"Tam model kodu eşleşmesi"</string>
-    <string name="text_exact_model_match" formatted="false">"Tam model eşleşmesi"</string>
     <string name="text_fast_forward" formatted="false">"İleri Sar"</string>
     <string name="text_fetching_next_reddit_wallpaper" formatted="false">"Sonraki Reddit duvar kağıdı indiriliyor…"</string>
-    <string name="text_filter_all_matches" formatted="false">"Filtre: Tüm Maçlar"</string>
     <string name="text_filter_b3bfd1" formatted="false">"Filtrele"</string>
-    <string name="text_filter_bf262c" formatted="false">"Filtrele ›"</string>
-    <string name="text_filter_favorites" formatted="false">"Filtre: ★ Favoriler"</string>
-    <string name="text_filter_system_apps_b26cf2" formatted="false">"Sistem uygulamalarını filtrele…"</string>
-    <string name="text_filter_system_apps_f2c530" formatted="false">"Sistem Uygulamalarını Filtrele"</string>
-    <string name="text_filter_tv_models" formatted="false">"TV Modellerini Filtrele"</string>
     <string name="text_finish_setting_up" formatted="false">"Kurulumu Tamamla"</string>
     <string name="text_fix_home_button_launch_tvos_launcher" formatted="false">"Ana Ekran tuşu düzeltmesi (4TreesTV'ı aç)"</string>
     <string name="text_folder_shuffle" formatted="false">"Klasör karıştırma"</string>
-    <string name="text_football_fav_teams" formatted="false">"Favori Takımlar"</string>
-    <string name="text_football_loading" formatted="false">"Maçlar yükleniyor…"</string>
-    <string name="text_football_no_matches" formatted="false">"Şu anda planlanmış maç yok"</string>
     <string name="text_forecast_provider" formatted="false">"HAVA TAHMİNİ SAĞLAYICISI"</string>
     <string name="text_found_from_your_internet_connection" formatted="false">"İnternet bağlantınızdan bulunur"</string>
     <string name="text_free_forecast_service_no_account_needed" formatted="false">"Ücretsiz hava tahmini servisi, hesap gerekmez"</string>
-    <string name="text_generic_android_tv_google_tv_profile" formatted="false">"Genel Android TV / Google TV profili"</string>
     <string name="text_get_started" formatted="false">"Başla"</string>
     <string name="text_getting_the_weather" formatted="false">"Hava durumu alınıyor…"</string>
     <string name="text_github_release_latest_version" formatted="false">"GitHub son sürüm"</string>
@@ -450,14 +386,6 @@
     <string name="text_good_evening" formatted="false">"İyi akşamlar"</string>
     <string name="text_good_morning" formatted="false">"Günaydın"</string>
     <string name="text_good_night" formatted="false">"İyi geceler"</string>
-    <string name="text_google_assistant_voice_search_optional" formatted="false">"Google Asistan / Sesli Arama (isteğe bağlı)"</string>
-    <string name="text_google_play_games_optional" formatted="false">"Google Play Oyunlar (isteğe bağlı)"</string>
-    <string name="text_google_telemetry_diagnostics" formatted="false">"Google telemetri ve hata raporlama"</string>
-    <string name="text_google_tv_notice_setupwraith_wi_fi_check" formatted="false">"ℹ️ Google TV Uyarısı (setupwraith Wi-Fi kontrolü):\n\n"</string>
-    <string name="text_google_tv_setup_wizard_launcher_watchdog" formatted="false">"Google TV kurulum sihirbazı ve başlatıcı bekçisi"</string>
-    <string name="text_google_tv_store_movies_tv" formatted="false">"Google TV mağazası / Filmler ve TV"</string>
-    <string name="text_google_tv_wi_fi_notice" formatted="false">"GOOGLE TV WI-FI UYARISI"</string>
-    <string name="text_google_tv_wi_fi_warning" formatted="false">"Google TV Wi-Fi Uyarısı"</string>
     <string name="text_grant_all" formatted="false">"Tümünü Ver ›"</string>
     <string name="text_grant_all_files_access" formatted="false">"Tüm Dosyalara Erişim İzni Ver…"</string>
     <string name="text_grant_all_permissions_via_local_adb" formatted="false">"Tüm İzinleri Yerel ADB ile Ver"</string>
@@ -496,7 +424,6 @@
     <string name="text_hourly_forecast" formatted="false">"SAATLİK TAHMİN"</string>
     <string name="text_how_to_watch" formatted="false">"NASIL İZLENİR"</string>
     <string name="text_humidity" formatted="false">"Nem %"</string>
-    <string name="text_i_understand_open_manual_debloat" formatted="false">"Anladım — Manuel Debloat'u Aç"</string>
     <string name="text_images" formatted="false">"görsel"</string>
     <string name="text_images_videos_and_webpages_sent_from_any" formatted="false">"Aynı Wi-Fi ağındaki herhangi bir telefon veya bilgisayardan gönderilen görseller, videolar ve web sayfaları."</string>
     <string name="text_in_control_center_needs_location_access" formatted="false">"Denetim Merkezi'nde (konum izni gerekir)"</string>
@@ -516,7 +443,7 @@
     <string name="text_keep_alive_disabled" formatted="false">"Keep Alive devre dışı bırakıldı."</string>
     <string name="text_keep_alive_enabled" formatted="false">"Keep Alive etkinleştirildi."</string>
     <string name="text_keep_screen_awake" formatted="false">"Ekranı Açık Tut"</string>
-    <string name="text_keeps_network_adb_enabled_for_cleanyourt" formatted="false">"CleanYourTV debloat özellikleri için ağ ADB'sini açık tutar (Not: yerel ağda port 5555 açık kalır)"</string>
+    <string name="text_keeps_network_adb_enabled_for_cleanyourt" formatted="false">"4TreesTV debloat özellikleri için ağ ADB'sini açık tutar (Not: yerel ağda port 5555 açık kalır)"</string>
     <string name="text_key" formatted="false">"Tuş: "</string>
     <string name="text_l" formatted="false">"D:"</string>
     <string name="text_language" formatted="false">"Dil"</string>
@@ -527,13 +454,10 @@
     <string name="text_let_s_set_up_tvos_launcher" formatted="false">"4TreesTV’ı kuralım."</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"Aynı Nuvio hesabıyla giriş yapan Nuvio sürümlerini (Nuvio Native Legacy gibi) bağlayın. Dock'taki kutucukları Nuvio'nun İzlemeye Devam Et listesini gösterir ve Arama içerikleri onlarda açar."</string>
     <string name="text_listening" formatted="false">"Dinleniyor…"</string>
-    <string name="text_live_cricket_scores" formatted="false">"Canlı Kriket Skorları"</string>
     <string name="text_live_news_headlines" formatted="false">"Canlı Haber Başlıkları"</string>
-    <string name="text_loading_cricket_scores" formatted="false">"Kriket skorları yükleniyor…"</string>
     <string name="text_loading_imdb_top" formatted="false">"IMDb En İyiler yükleniyor…"</string>
     <string name="text_loading_next_reddit_wallpaper" formatted="false">"Sonraki Reddit duvar kağıdı yükleniyor…"</string>
     <string name="text_loading_top_headlines" formatted="false">"Gündem haberleri yükleniyor…"</string>
-    <string name="text_loading_tv_models" formatted="false">"TV modelleri yükleniyor…"</string>
     <string name="text_location_873ca7" formatted="false">"KONUM"</string>
     <string name="text_lock_now" formatted="false">"Şimdi Kilitle"</string>
     <string name="text_lock_screen" formatted="false">"Kilit Ekranı"</string>
@@ -551,12 +475,8 @@
     <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"4TreesTV'ı Ana Ekran Yap"</string>
     <string name="text_make_tvos_launcher_your_home_screen" formatted="false">"4TreesTV ana ekranınız yapılsın mı?"</string>
     <string name="text_manage_system_apps_in_tv_settings" formatted="false">"TV ayarlarında uygulamaları yönet…"</string>
-    <string name="text_manual_debloat_all_system_apps_22aced" formatted="false">"Manuel debloat (Tüm sistem uygulamaları)"</string>
-    <string name="text_manual_debloat_all_system_apps_99b35c" formatted="false">"Manuel debloat (Tüm sistem uygulamaları)…"</string>
-    <string name="text_manual_debloat_warning" formatted="false">"Manuel Debloat Uyarısı"</string>
     <string name="text_manual_setup" formatted="false">"Manuel Kurulum"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"Kumandanızdaki herhangi bir düğmeye Tek Basış (1x), Çift Basış (2x) ve Üçlü Basış (3x) eylemleri atayın — Denetim Paneli'ni, Son Uygulamalar Değiştiricisi'ni veya herhangi bir uygulamayı açın."</string>
-    <string name="text_matching_models_for" formatted="false">"EŞLEŞEN MODELLER: "</string>
     <string name="text_matching_places" formatted="false">"Eşleşen konumlar"</string>
     <string name="text_memory" formatted="false">"Bellek"</string>
     <string name="text_menu_button" formatted="false">"Menü Tuşu"</string>
@@ -572,7 +492,6 @@
     <string name="text_mode_manual_setup_without_adb" formatted="false">"Mod: Manuel Kurulum (ADB Olmadan)"</string>
     <string name="text_mode_persistent_adb_setup_keep_adb_open" formatted="false">"Mod: Kalıcı ADB Kurulumu (ADB'yi Açık Tut)"</string>
     <string name="text_mode_secure_auto_setup_close_adb_recomme" formatted="false">"Mod: Güvenli Otomatik Kurulum ve ADB'yi Kapat (Önerilen)"</string>
-    <string name="text_models_by_system_app_similarity" formatted="false">"Sistem Uygulaması Benzerliğine Göre Modeller"</string>
     <string name="text_move" formatted="false">"Taşı"</string>
     <string name="text_move_icon" formatted="false">"Simgeyi taşı"</string>
     <string name="text_move_to_other_apps" formatted="false">"Uygulamalara Taşı"</string>
@@ -588,7 +507,6 @@
     <string name="text_news_country_setting" formatted="false">"Canlı Haberler ülkesi"</string>
     <string name="text_next_9f81b4" formatted="false">"İleri"</string>
     <string name="text_next_b8f003" formatted="false">"Sonraki: "</string>
-    <string name="text_next_page" formatted="false">"Sonraki Sayfa"</string>
     <string name="text_next_track" formatted="false">"Sonraki Parça"</string>
     <string name="text_next_wallpaper_b7a1c2" formatted="false">"Sonraki duvar kağıdı"</string>
     <string name="text_next_wallpaper_f38b4f" formatted="false">"Sonraki Duvar Kağıdı"</string>
@@ -598,33 +516,24 @@
     <string name="text_night_scenes_custom_wallpaper" formatted="false">"Gece Sahneleri Özel Duvar Kağıdı"</string>
     <string name="text_no_apps_to_close" formatted="false">"Kapatılacak uygulama yok"</string>
     <string name="text_no_changelog_text_provided_for_this_rele" formatted="false">"Bu sürüm için değişiklik günlüğü metni bulunamadı."</string>
-    <string name="text_no_disabled_packages_have_been_recorded" formatted="false">"CleanYourTV tarafından henüz kaydedilmiş devre dışı paket yok."</string>
     <string name="text_no_hidden_apps_hold_ok_on_any_app_on_the" formatted="false">"Gizlenen uygulama yok. Ana ekran dock'undaki herhangi bir uygulamada OK tuşuna basılı tutup Gizle'yi seçin."</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde" formatted="false">"Bu klasörde görsel yok (aşağıdan bir alt klasör açın)"</string>
-    <string name="text_no_keep_all" formatted="false">"Hayır, Tümünü Tut"</string>
-    <string name="text_no_matching_apps_found" formatted="false">"Eşleşen Uygulama Bulunamadı"</string>
     <string name="text_no_movies_or_shows_found" formatted="false">"Film veya dizi bulunamadı"</string>
     <string name="text_no_recent_apps_yet" formatted="false">"Henüz son kullanılan uygulama yok"</string>
     <string name="text_no_results" formatted="false">"Sonuç bulunamadı"</string>
-    <string name="text_no_saved_disabled_app_backup_was_found_a" formatted="false">"Kaydedilmiş devre dışı uygulama yedeği bulunamadı ve henüz bir TV modeli seçilmedi."</string>
     <string name="text_no_screensaver_or_sleep_while_presenting" formatted="false">"Sunum sırasında ekran koruyucu veya uyku yok"</string>
     <string name="text_no_settings_backup_json_found_in_this_fo" formatted="false">"Bu klasörde ayar yedeği (.json) bulunamadı"</string>
     <string name="text_no_stock_android_tv_google_tv_launcher_p" formatted="false">"Bu TV'de stok Android TV / Google TV başlatıcı paketi tespit edilmedi."</string>
     <string name="text_no_stock_android_tv_google_tv_oem_launch" formatted="false">"Bu TV'de stok Android TV / Google TV / üretici başlatıcı paketi tespit edilmedi."</string>
     <string name="text_no_system_file_picker_available_on_this" formatted="false">"Bu TV'de sistem dosya seçicisi bulunmuyor."</string>
-    <string name="text_no_upcoming_or_live_matches_found_for_yo" formatted="false">"Favori takımlarınız için yaklaşan veya canlı maç bulunamadı."</string>
     <string name="text_none" formatted="false">"Yok"</string>
     <string name="text_none_choose_png" formatted="false">"Yok — PNG seç ›"</string>
     <string name="text_none_clear_action" formatted="false">"Yok (Eylemi temizle)"</string>
     <string name="text_none_found" formatted="false">"Bulunamadı"</string>
     <string name="text_none_no_action" formatted="false">"Yok (Eylem yok)"</string>
-    <string name="text_none_saved" formatted="false">"Kayıt yok"</string>
     <string name="text_not_allowed" formatted="false">"İzin verilmedi"</string>
     <string name="text_not_connected_85d0dd" formatted="false">"Bağlı Değil"</string>
     <string name="text_not_connected_ebd8d2" formatted="false">"Bağlı değil"</string>
-    <string name="text_not_done" formatted="false">"Yapılmadı"</string>
-    <string name="text_not_done_select_tv_model_first" formatted="false">"Yapılmadı (Önce TV modelini seçin)"</string>
-    <string name="text_not_downloaded_tap_to_download" formatted="false">"İndirilmedi · İndirmek için dokunun ›"</string>
     <string name="text_not_installed" formatted="false">"Yüklü değil"</string>
     <string name="text_not_now" formatted="false">"Şimdi Değil"</string>
     <string name="text_not_on_this_tv" formatted="false">"Bu TV'de yok"</string>
@@ -646,7 +555,6 @@
     <string name="text_ok_to_switch_or_edit" formatted="false">"Geçiş yapmak veya düzenlemek için OK"</string>
     <string name="text_on_default" formatted="false">"Açık (Varsayılan)"</string>
     <string name="status_on" formatted="false">"Açık"</string>
-    <string name="text_on_google_tv_if_you_disable_setupwraith" formatted="false">"Google TV'de setupwraith'i devre dışı bırakacaksanız Wi-Fi ağınızı Wi-Fi Ayarları'ndan yeniden eklediğinizden emin olun."</string>
     <string name="text_on_pressing_home_launches_tvos_launcher" formatted="false">"Açık — Ana Ekran tuşu 4TreesTV'ı açar"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the" formatted="false">"TCL ve Philips Android 11/12 TV'lerde üretici yazılımı genellikle Android Varsayılan Ana Ekran seçicisini gizler ve Home tuşuna basıldığında stok başlatıcıyı zorlar. Stok başlatıcıyı devre dışı bırakmak (2. Seçenek) veya Ana Ekran Tuşu Düzeltmesini açmak (3. Seçenek) Home tuşunun her zaman 4TreesTV'ı açmasını sağlar."</string>
     <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa" formatted="false">"TCL, Philips ve Google TV'lerde üretici yazılımı genellikle Home tuşuna basıldığında stok başlatıcıyı zorlar. Home tuşunun her zaman 4TreesTV'ı açması için aşağıdaki adımları uygulayın ve ardından Devam Et'e basın."</string>
@@ -656,7 +564,6 @@
     <string name="text_one_scene_has_to_stay_on" formatted="false">"En az bir sahne açık kalmalıdır."</string>
     <string name="text_one_tap_actions" formatted="false">"TEK DOKUNUŞ İŞLEMLERİ"</string>
     <string name="text_one_wallpaper_has_to_stay_on" formatted="false">"En az bir duvar kağıdı açık kalmalıdır."</string>
-    <string name="text_only_your_currently_selected_tv_model_is" formatted="false">"Download klasöründe yalnızca seçili TV modeliniz tutuluyor.\n\nFarklı bir TV modeli seçmek için tüm CleanYourTV modellerini tekrar indirmek ister misiniz?"</string>
     <string name="text_open_4f0000" formatted="false">"Aç"</string>
     <string name="text_open_android_default_home_settings" formatted="false">"Android Varsayılan Ana Ekran Ayarlarını Aç"</string>
     <string name="text_open_android_tv_settings" formatted="false">"Android TV Ayarlarını Aç…"</string>
@@ -669,15 +576,11 @@
     <string name="text_open_system_file_picker" formatted="false">"Sistem Dosya Seçicisini Aç…"</string>
     <string name="text_open_system_selector_if_supported_by_tv" formatted="false">"Sistem seçicisini aç (TV destekliyorsa) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil" formatted="false">"TV Ortam Modunu / Ekran Koruyucuyu aç (veya yerleşik görünüm)"</string>
-    <string name="text_open_wi_fi_settings" formatted="false">"Wi-Fi Ayarlarını Aç…"</string>
-    <string name="text_optional" formatted="false">" [İsteğe bağlı]"</string>
     <string name="text_options" formatted="false">"SEÇENEKLER"</string>
     <string name="text_or_open" formatted="false">"Veya şu adrese git: "</string>
     <string name="text_orange" formatted="false">"Turuncu"</string>
     <string name="text_other_apps_5ccac2" formatted="false">"Uygulamalar"</string>
     <string name="text_other_apps_bdcc9c" formatted="false">"Uygulamalar"</string>
-    <string name="text_packages" formatted="false">"paket"</string>
-    <string name="text_page_navigation" formatted="false">"SAYFA GEÇİŞİ"</string>
     <string name="text_pair_now" formatted="false">"Şimdi eşleştir"</string>
     <string name="text_pair_repair_adb_connection" formatted="false">"ADB bağlantısını eşleştir / onar"</string>
     <string name="text_pair_repair_adb" formatted="false">"ADB Eşleştir / Onar"</string>
@@ -690,23 +593,19 @@
     <string name="text_permission_status" formatted="false">"İZİN DURUMU"</string>
     <string name="text_permissions_granted_adb_closed" formatted="false">"İzinler Verildi ve ADB Kapatıldı"</string>
     <string name="text_persistent_adb_mode_required" formatted="false">"Kalıcı ADB Modu Gerekli"</string>
-    <string name="text_persistent_adb_mode_selected_port_5555_s" formatted="false">"Kalıcı ADB Modu seçildi — Port 5555 CleanYourTV ve ADB araçları için açık kalır."</string>
+    <string name="text_persistent_adb_mode_selected_port_5555_s" formatted="false">"Kalıcı ADB Modu seçildi — Port 5555 4TreesTV ve ADB araçları için açık kalır."</string>
     <string name="text_persistent_adb_setup" formatted="false">"Kalıcı ADB Kurulumu"</string>
     <string name="text_pink" formatted="false">"Pembe"</string>
     <string name="text_play_as_soon_as_the_tv_turns_on_signage" formatted="false">"TV açılır açılmaz oynatmaya başla (tabela modu)"</string>
     <string name="text_play" formatted="false">"Oynat"</string>
     <string name="text_play_pause" formatted="false">"Oynat / Duraklat"</string>
     <string name="text_please_allow_install_unknown_apps_for_tv" formatted="false">"Lütfen 4TreesTV için 'Bilinmeyen uygulamaları yükle' iznini verin."</string>
-    <string name="text_please_download_cleanyourtv_first_it_wil" formatted="false">"Lütfen önce CleanYourTV'yi indirin. En güncel sürüm Download klasörünüze indirilecek ve TV profilleri çıkartılacaktır."</string>
     <string name="text_please_enable_usb_debugging_network_debu" formatted="false">"Lütfen Geliştirici Seçenekleri'nde USB / Ağ Hata Ayıklamayı açın ve ardından bu adımı çalıştırmak için buraya dönün."</string>
     <string name="text_popular_movies_and_series_on_your_stream" formatted="false">"Yayın servislerinizdeki popüler filmler ve diziler"</string>
     <string name="text_power_menu" formatted="false">"Güç Menüsü"</string>
     <string name="text_power_off" formatted="false">"Kapat"</string>
     <string name="text_power_off_screen_off" formatted="false">"Kapat (Ekranı Kapat)"</string>
-    <string name="text_preparing_cleanyourtv" formatted="false">"CleanYourTV Hazırlanıyor…"</string>
-    <string name="text_preparing_download_folder" formatted="false">"Download klasörü hazırlanıyor…"</string>
     <string name="text_preparing_qr_code" formatted="false">"QR kodu hazırlanıyor…"</string>
-    <string name="text_preparing_to_clean_up_unnecessary_files" formatted="false">"Gereksiz dosyalar silinmeye hazırlanıyor…"</string>
     <string name="text_preparing_uninstall" formatted="false">"Kaldırma Hazırlanıyor…"</string>
     <string name="text_presentation" formatted="false">"Sunum"</string>
     <string name="text_presentation_address_qr_code" formatted="false">"Sunum adresi ve QR kodu"</string>
@@ -718,20 +617,13 @@
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"Yeniden eşlemek istediğiniz kumanda düğmesine basın…\n\n(Yön tuşları, OK ve Geri tuşu normal gezinme için korunur.)"</string>
     <string name="text_preview" formatted="false">"Önizleme"</string>
     <string name="text_preview_lock_screen_now" formatted="false">"Kilit Ekranını şimdi önizle"</string>
-    <string name="text_previous_page" formatted="false">"Önceki Sayfa"</string>
     <string name="text_previous_track" formatted="false">"Önceki Parça"</string>
     <string name="text_proceed_to_the_next_setup_step_when_you" formatted="false">"Buradaki adımlarla işiniz bittiğinde sonraki kurulum adımına geçin"</string>
     <string name="text_profile" formatted="false">"Profil "</string>
     <string name="text_protected_core_package" formatted="false">"Korunan Temel Paket"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_17de20" formatted="false">"ADB'den tam uygulama listesini çek ve sistem/üretici paket adlarına göre eşleştir"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_795599" formatted="false">"ADB'den tam uygulama listesini çek ve sistem/üretici paketlerine göre eşleştir"</string>
-    <string name="text_pulling_full_package_list_from_adb_and_c" formatted="false">"ADB üzerinden tam uygulama listesi çekiliyor ve 341 TV modelinin sistem/üretici paket adlarıyla karşılaştırılıyor…"</string>
     <string name="text_purple" formatted="false">"Mor"</string>
-    <string name="text_quick_brand_filters" formatted="false">"HIZLI MARKA FİLTRELERİ"</string>
     <string name="text_quick_settings" formatted="false">"Hızlı ayarlar"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s içinde %s kullanımda"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"Wi-Fi Yenilendi (Devam)"</string>
-    <string name="text_re_enable_all_packages_disabled_by_clean" formatted="false">"CleanYourTV ile devre dışı bırakılan tüm paketleri ADB üzerinden yeniden etkinleştir"</string>
     <string name="text_re_enable_all_stock_launchers" formatted="false">"Tüm Stok Başlatıcıları Yeniden Etkinleştir"</string>
     <string name="text_recent_apps" formatted="false">"Son Uygulamalar"</string>
     <string name="text_recent_apps_manager_cannot_clear_apps_wh" formatted="false">"Güvenli ADB Modu etkinken Son Uygulamalar Yöneticisi uygulamaları kapatamaz.\n\nSon Uygulamalar özelliğini kullanmak için Ayarlar › Gelişmiş › ADB çalışma modu bölümünden Kalıcı ADB Modunu etkinleştirin."</string>
@@ -748,8 +640,6 @@
     <string name="text_reddit_wallpapers" formatted="false">"Reddit Duvar Kağıtları"</string>
     <string name="text_refresh" formatted="false">"Yenile"</string>
     <string name="text_refresh_carousel" formatted="false">"Vitrin Yenile"</string>
-    <string name="text_refresh_scores" formatted="false">"Skorları Yenile"</string>
-    <string name="text_refresh_system_app_list" formatted="false">"↻ Sistem uygulama listesini yenile"</string>
     <string name="text_region_mode" formatted="false">"BÖLGE MODU"</string>
     <string name="text_releases_country_auto" formatted="false">"Otomatik (Arayüz diliyle eşitle)"</string>
     <string name="text_releases_country_setting" formatted="false">"Çok İzlenenler ülkeleri"</string>
@@ -782,23 +672,14 @@
     <string name="text_reset_settings_to_defaults" formatted="false">"Ayarları varsayılana sıfırla"</string>
     <string name="text_reset_to_default" formatted="false">"Varsayılana sıfırla"</string>
     <string name="text_reset_to_default_icon" formatted="false">"Varsayılan simgeye sıfırla"</string>
-    <string name="text_restore" formatted="false">"Geri Yükle ›"</string>
-    <string name="text_restore_all_0aeae4" formatted="false">"Tümünü yükle ›"</string>
-    <string name="text_restore_all_9e718c" formatted="false">"Tümünü Geri Yükle"</string>
     <string name="text_restore_apps_launchers_first" formatted="false">"Önce Uygulamaları ve Başlatıcıları Yükle"</string>
-    <string name="text_restore_by_selected_tv_model" formatted="false">"Seçili TV Modeline Göre Geri Yükle"</string>
     <string name="text_restore_complete" formatted="false">"Geri Yükleme Tamamlandı"</string>
-    <string name="text_restore_debloated_apps_2f2301" formatted="false">"Debloat edilen uygulamaları geri yükle"</string>
-    <string name="text_restore_debloated_apps_3d05c1" formatted="false">"Debloat edilen uygulamaları geri yükle…"</string>
-    <string name="text_restore_debloated_apps_43153c" formatted="false">"Uygulamaları Geri Yükle"</string>
     <string name="text_restore_debloated_apps_disabled_launcher" formatted="false">"Debloat edilen uygulamaları ve başlatıcıları geri yükle, izinleri kaldır ve sil ›"</string>
     <string name="text_restore_failed" formatted="false">"Geri Yükleme Başarısız"</string>
-    <string name="text_restore_options" formatted="false">"GERİ YÜKLEME SEÇENEKLERİ"</string>
     <string name="text_restore_settings_from_folder" formatted="false">"Klasörden ayarları geri yükle…"</string>
     <string name="text_restoring_apps" formatted="false">"Uygulamalar Geri Yükleniyor…"</string>
     <string name="text_resume_45e750" formatted="false">"Devam Et"</string>
     <string name="text_resume_playback" formatted="false">"Oynatmaya devam et"</string>
-    <string name="text_retry" formatted="false">"Tekrar Dene"</string>
     <string name="text_revoke_all_permissions" formatted="false">"Tüm İzinleri Kaldır"</string>
     <string name="text_revoke" formatted="false">"Kaldır ›"</string>
     <string name="text_revoking_all_permissions" formatted="false">"Tüm izinler kaldırılıyor…"</string>
@@ -810,18 +691,11 @@
     <string name="text_run_first_time_setup_again" formatted="false">"İlk kurulumu tekrar çalıştır…"</string>
     <string name="text_run_role_home_set_home_activity" formatted="false">"ROLE_HOME ve set-home-activity çalıştır ›"</string>
     <string name="text_run_role_home_set_home_activity_over_loc" formatted="false">"Yerel ADB üzerinden ROLE_HOME ve set-home-activity çalıştır ›"</string>
-    <string name="text_run_via_adb" formatted="false">"ADB ile Çalıştır ›"</string>
     <string name="text_running_settings_put_global_adb_enabled" formatted="false">"settings put global adb_enabled 0 çalıştırılıyor ve port 5555 kontrol ediliyor…"</string>
     <string name="text_s_active_s_found" formatted="false">"%s etkin / %s bulundu ›"</string>
     <string name="text_save" formatted="false">"Kaydet"</string>
-    <string name="text_saved_disabled_packages_tap_to_re_enable" formatted="false">"KAYITLI DEVRE DIŞI PAKETLER (ETKİNLEŞTİRMEK İÇİN OK)"</string>
     <string name="text_say_a_movie_show_or_app" formatted="false">"Bir film, dizi veya uygulama söyleyin"</string>
-    <string name="text_scan_apps_adb" formatted="false">"Uygulamaları Tara"</string>
-    <string name="text_scan_installed_apps" formatted="false">"Yüklü Uygulamaları Tara"</string>
-    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"Eşleşen Modeli Bulmak İçin Yüklü Uygulamaları Tara"</string>
-    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"ADB ile Yüklü Sistem Uygulamalarını Tara"</string>
     <string name="text_scan_with_your_phone_and_approve" formatted="false">"Telefonunla tara ve onayla."</string>
-    <string name="text_scanning_tv_system_apps" formatted="false">"TV Sistem Uygulamaları Taranıyor…"</string>
     <string name="text_scenes" formatted="false">"SAHNELER"</string>
     <string name="text_screen_off" formatted="false">"Ekranı Kapat"</string>
     <string name="text_screen_saver" formatted="false">"Ekran Koruyucu"</string>
@@ -830,10 +704,7 @@
     <string name="text_search_946f53" formatted="false">"Ara"</string>
     <string name="text_search_button" formatted="false">"Arama Tuşu"</string>
     <string name="text_search_by_name" formatted="false">"İsme göre ara"</string>
-    <string name="text_search_def46e" formatted="false">"Model Ara…"</string>
-    <string name="text_search_filter_by_brand_or_model" formatted="false">"Marka veya modele göre ara / filtrele…"</string>
     <string name="text_search_for_a_city_or_town" formatted="false">"Şehir veya ilçe ara…"</string>
-    <string name="text_search_tv_model_or_brand" formatted="false">"TV Modeli veya Markası Ara"</string>
     <string name="text_searching" formatted="false">"Aranıyor…"</string>
     <string name="text_seconds_344f8a" formatted="false">"saniye"</string>
     <string name="text_seconds_ee379b" formatted="false">" saniye"</string>
@@ -846,12 +717,8 @@
     <string name="text_security_note_keep_alive_is_enabled_by_d" formatted="false">"Güvenlik Notu: Keep Alive varsayılan olarak açıktır. Güvenli Mod'da 4TreesTV, ADB'yi hiç kullanmadan (TV'de ADB açık olsa bile) Erişilebilirliği doğrudan WRITE_SECURE_SETTINGS ile onarır. Kalıcı ADB Modu'nda ise port 5555 üzerinden yerel ADB'yi de kullanabilir."</string>
     <string name="text_select_a_folder_and_enable_or_disable_in" formatted="false">"Bir klasör seçin ve içindeki duvar kağıtlarını tek tek açıp kapatın"</string>
     <string name="text_select_a_usage_mode_for_permissions_butt" formatted="false">"İzinler için bir kullanım modu seçin (Düğme Eşleyici Erişilebilirliği, İzlemeye Devam Et ve Wi-Fi). Aşağıdan BİR kullanım modu seçin:"</string>
-    <string name="text_select_all_none" formatted="false">"Tümünü Seç / Kaldır"</string>
-    <string name="text_select_all_select_none" formatted="false">"Tümünü Seç / Seçimi Kaldır"</string>
-    <string name="text_select_at_least_one_package_first" formatted="false">"Önce en az bir paket seçin."</string>
     <string name="text_select_home_app" formatted="false">"Ana Ekran Uygulamasını Seçin"</string>
     <string name="text_select_transparent_png_foreground" formatted="false">"Şeffaf PNG Ön Plan Seçin"</string>
-    <string name="text_select_tv_model_first" formatted="false">"Önce TV Modelini Seçin"</string>
     <string name="text_select_wallpaper_folder_0c14ac" formatted="false">"Duvar Kağıdı Klasörü Seçin"</string>
     <string name="text_select_wallpaper_folder_9bea6b" formatted="false">"Duvar kağıdı klasörü seçin…"</string>
     <string name="text_select_wallpaper_image" formatted="false">"Duvar Kağıdı Görseli Seçin"</string>
@@ -889,13 +756,11 @@
     <string name="text_shuffle_folder_dc8ec3" formatted="false">"Klasörü Karıştır"</string>
     <string name="text_sign_out" formatted="false">"Çıkış yap"</string>
     <string name="text_signed_in_sign_out" formatted="false">"Giriş yapıldı · Çıkış yap"</string>
-    <string name="text_similar_model_name" formatted="false">"Benzer model adı"</string>
     <string name="text_single_multi_wallpapers" formatted="false">"Tekli / Çoklu Duvar Kağıdı"</string>
     <string name="text_single_tap_1x" formatted="false">"Tek Basış (1x)"</string>
     <string name="text_skip_now" formatted="false">"Şimdi geç ›"</string>
     <string name="text_skip_restore_continue" formatted="false">"Atla ve Devam Et"</string>
     <string name="text_skip_setup" formatted="false">"Kurulumu Atla"</string>
-    <string name="text_skip_setupwraith" formatted="false">"setupwraith'i Atla"</string>
     <string name="text_skip_this_step" formatted="false">"Bu Adımı Atla"</string>
     <string name="text_skip_to_the_next_reddit_wallpaper" formatted="false">"Sonraki Reddit duvar kağıdına geç"</string>
     <string name="text_sleep_standby_223" formatted="false">"Uyku / Bekleme (223)"</string>
@@ -906,7 +771,6 @@
     <string name="text_sound" formatted="false">"Ses"</string>
     <string name="text_sources_input_602_scan_757" formatted="false">"Kaynaklar / Giriş (#602 · Scan 757)"</string>
     <string name="text_standard_apple_tvos_dock_size" formatted="false">"Standart Apple tvOS dock boyutu"</string>
-    <string name="text_start" formatted="false">"Başlat ›"</string>
     <string name="text_start_with_the_tv" formatted="false">"TV ile Başlat"</string>
     <string name="text_startup_keep_alive" formatted="false">"BAŞLANGIÇ VE KEEP ALIVE"</string>
     <string name="text_step_1_complete_default_home_launcher_se" formatted="false">"1. Adım tamamlandı: Varsayılan ana ekran ADB ile ayarlandı!"</string>
@@ -914,8 +778,6 @@
     <string name="text_step_2_disable_system_launchers_google_t" formatted="false">"2. Adım: Sistem Başlatıcılarını Devre Dışı Bırak (Google TV / Android TV / OEM)"</string>
     <string name="text_step_3_fix_home_button_via_accessibility" formatted="false">"3. Adım: Erişilebilirlik ile Ana Ekran Tuşu Düzeltmesi"</string>
     <string name="text_step_4_open_android_system_home_settings" formatted="false">"4. Adım: Android Sistem Ana Ekran Ayarlarını Aç"</string>
-    <string name="text_stock_android_tv_home_sponsored_rows" formatted="false">"Stok Android TV Ana Ekranı ve sponsorlu satırlar"</string>
-    <string name="text_stock_google_tv_home_banner_ads" formatted="false">"Stok Google TV Ana Ekranı ve reklamlar"</string>
     <string name="text_stop" formatted="false">"Durdur"</string>
     <string name="text_storage" formatted="false">"Depolama"</string>
     <string name="text_subreddits_select_single_or_multiple" formatted="false">"SUBREDDIT'LER (TEKLİ VEYA ÇOKLU SEÇİM)"</string>
@@ -929,7 +791,6 @@
     <string name="text_tall_glass" formatted="false">"Uzun Cam"</string>
     <string name="text_tap_actions" formatted="false">"BASIŞ EYLEMLERİ"</string>
     <string name="text_tap_check_for_updates" formatted="false">"Güncellemeleri kontrol et'e basın"</string>
-    <string name="text_tap_to_detect_select" formatted="false">"Algılamak / seçmek için dokunun…"</string>
     <string name="text_tap_to_include" formatted="false">"Dahil etmek için dokunun"</string>
     <string name="text_tap_to_set_as_active_wallpaper" formatted="false">"Etkin duvar kağıdı yapmak için dokunun"</string>
     <string name="text_tap_to_toggle_in_scene_rotation_long_pre" formatted="false">"Sahne döngüsünde açıp kapatmak için dokunun"</string>
@@ -970,7 +831,6 @@
     <string name="text_turning_on_adb" formatted="false">"ADB Açılıyor…"</string>
     <string name="text_turning_on_adb_debugging_for_this_troubl" formatted="false">"Bu sorun giderme adımı için ADB hata ayıklama açılıyor…"</string>
     <string name="text_tv_input_source" formatted="false">"Giriş / Kaynak Tuşu"</string>
-    <string name="text_tv_model_matched" formatted="false">"TV Modeli Eşleşti"</string>
     <string name="text_tv_settings_32ce87" formatted="false">"TV Ayarları"</string>
     <string name="text_tv_settings_95b137" formatted="false">"TV ayarları"</string>
     <string name="text_tv_speakers" formatted="false">"TV Hoparlörü"</string>
@@ -1005,7 +865,6 @@
     <string name="text_uses_local_adb_to_grant_permissions_and" formatted="false">"İzinleri vermek için yerel ADB'yi kullanır ve ADB'yi açık tutar"</string>
     <string name="text_version" formatted="false">"Sürüm"</string>
     <string name="text_version_info" formatted="false">"SÜRÜM BİLGİSİ"</string>
-    <string name="text_view_or_filter_the_complete_list_of_supp" formatted="false">"Desteklenen tüm TV modellerinin tam listesini görüntüle veya filtrele"</string>
     <string name="text_voice_input_isn_t_available_on_this_tv" formatted="false">"Bu TV'de sesli arama kullanılamıyor"</string>
     <string name="text_voice_needs_the_internet" formatted="false">"Sesli arama için internet gerekli"</string>
     <string name="text_volume_button_fix_mode_28c643" formatted="false">"Ses tuşu düzeltme modu"</string>
@@ -1035,21 +894,16 @@
     <string name="text_who_s_watching" formatted="false">"Kim İzliyor?"</string>
     <string name="text_wi_fi_name_location" formatted="false">"Wi-Fi Adı (Konum)"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"Wi-Fi, görüntü, ses ve diğer TV ayarları"</string>
-    <string name="text_wi_fi_settings" formatted="false">"Wi-Fi Ayarları…"</string>
     <string name="text_widget_settings" formatted="false">"WIDGET AYARLARI"</string>
     <string name="text_wind" formatted="false">"Rüzgar "</string>
     <string name="text_yellow" formatted="false">"Sarı"</string>
     <string name="text_yellow_button" formatted="false">"Sarı Tuş"</string>
-    <string name="text_yes_delete_unnecessary_files" formatted="false">"Evet, Gereksiz Dosyaları Sil"</string>
     <string name="text_you_can_also_configure_buttons_later_in" formatted="false">"Düğmeleri daha sonra Ayarlar'dan da yapılandırabilirsiniz"</string>
     <string name="text_you_need_the_adb_mode_enabled_for_this_t" formatted="false">"Bu sorun giderme adımı için ADB moduna ihtiyacınız vardır. ADB modunu daha sonra istediğiniz zaman Ayarlar'dan değiştirebilirsiniz.\n\nADB'yi şimdi etkinleştirmek mi yoksa bu adımı atlamak mı istersiniz?"</string>
     <string name="text_you_re_all_set" formatted="false">"Her Şey Hazır"</string>
     <string name="text_your_home_screen" formatted="false">"Ana Ekranınız"</string>
     <string name="text_your_name" formatted="false">"Adınız"</string>
     <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Adınız ve bir avatar. Her profil kendi uygulamalarını, arka planını ve Ana Ekranını saklar. En fazla üç kişi kullanabilir."</string>
-    <string name="text_your_selected_tv_model_s_files_in_the_do" formatted="false">"Download klasöründeki seçili TV modelinizin dosyaları silinmiş.\n\nDevam etmek için CleanYourTV'yi tekrar indirmek ister misiniz?"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"Mevcut Wi-Fi ağınız setupwraith tarafından kaydedilmiş. setupwraith'i devre dışı bırakmadan önce Wi-Fi Ayarları'ndan ağınızı unutup yeniden bağlanın."</string>
-    <string name="text_youtube_music_optional" formatted="false">"YouTube Music (isteğe bağlı)"</string>
     <string name="text_zoom" formatted="false">"Yakınlaştırma"</string>
     <string name="text_zoom_in" formatted="false">"Yakınlaştır"</string>
     <string name="text_zoom_out" formatted="false">"Uzaklaştır"</string>
@@ -1066,21 +920,6 @@
     <string name="weather_condition_sleet">"Karla Karışık Yağmur"</string>
     <string name="weather_condition_snow">"Karlı"</string>
     <string name="weather_condition_thunderstorms">"Fırtına"</string>
-    <string name="message_downloaded_1_s_tv_models_ready" formatted="false">"İndirildi (%1$s TV modeli hazır)"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour" formatted="false">"Seçili TV dosyaları eksik (%1$s) — CleanYourTV'yi tekrar indirin"</string>
-    <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t" formatted="false">"Seçilen TV modeli:\n%1$s\n\nDepolama alanından yer açmak için diğer gereksiz CleanYourTV dosyalarını silmek ister misiniz?"</string>
-    <string name="message_deleting_unnecessary_model_files_1_s_2_s" formatted="false">"Gereksiz model dosyaları siliniyor… (%1$s / %2$s)"</string>
-    <string name="message_downloading_to_download_folder_1_s" formatted="false">"Download klasörüne indiriliyor… (%1$s)"</string>
-    <string name="message_unzipping_tv_models_in_download_folder_1_s_files" formatted="false">"Download klasöründe TV modelleri çıkartılıyor… (%1$s dosya)"</string>
-    <string name="message_could_not_download_cleanyourtv_from_github_1_s" formatted="false">"CleanYourTV GitHub üzerinden indirilemedi.\n\n%1$s"</string>
-    <string name="message_product_1_s" formatted="false">"Ürün kodu: %1$s"</string>
-    <string name="message_board_device_1_s" formatted="false">"Anakart/Cihaz: %1$s"</string>
-    <string name="message_oem_family_1_s" formatted="false">"Üretici ailesi: %1$s"</string>
-    <string name="message_exact_tv_model_found_and_selected_automatically" formatted="false">"Tam TV modeli bulundu ve otomatik olarak seçildi:\n\n• %1$s (%2$s)\n%3$s"</string>
-    <string name="message_choose_closest_tv_model_1_s" formatted="false">"En Yakın TV Modelini Seçin — %1$s"</string>
-    <string name="message_on_google_tv_sets_wi_fi_networks_saved_during_in" formatted="false">"Google TV cihazlarda ilk kurulum sırasında kaydedilen Wi-Fi ağı com.google.android.tungsten.setupwraith paketine aittir. Stok Google TV başlatıcısının kapanması için setupwraith devre dışı bırakıldığında bu Wi-Fi ağı silinir.\n\nDevam etmeden önce:\n1. Wi-Fi Ayarları'nı açın → Wi-Fi ağınızı seçip Ağı Unut deyin.\n2. Wi-Fi ağınıza yeniden bağlanın (artık com.android.tv.settings adına kaydedilir).\n3. Buraya dönüp \"Wi-Fi'yi Unutup Yeniden Ekledim — Devam Et\"e basın."</string>
-    <string name="message_no_disabled_app_list_has_been_saved_by_cleanyour" formatted="false">"CleanYourTV tarafından henüz kaydedilmiş devre dışı uygulama listesi yok.\n\nDebloat Başlat'ı çalıştırdığınızda devre dışı bırakılan her paket buraya kaydedilir; böylece uygulamaları tek tek veya topluca geri yükleyebilirsiniz."</string>
-    <string name="message_no_saved_disabled_app_backup_was_found_and_no_tv" formatted="false">"Kaydedilmiş devre dışı uygulama yedeği bulunamadı ve henüz bir TV modeli seçilmedi.\n\nHangi paketlerin yeniden etkinleştirileceğini belirlemek için lütfen önce TV modelinizi seçin."</string>
     <string name="message_your_current_tvos_launcher_settings_have_been_sa" formatted="false">"Mevcut 4TreesTV ayarlarınız şu konuma kaydedildi:\n\n%1$s"</string>
     <string name="message_persistent_adb_mode_keep_port_1_s_open" formatted="false">"Kalıcı ADB Modu (Port %1$s açık kalır)"</string>
     <string name="message_connected_paired_port_1_s_open" formatted="false">"Bağlı ve Eşleşti (Port %1$s Açık)"</string>
@@ -1088,10 +927,6 @@
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over" formatted="false">"Bu işlem Yerel ADB üzerinden 'settings put global adb_enabled 0' komutunu çalıştırır ve ev ağınızda port 5555'in kapandığını doğrular.\n\nWRITE_SECURE_SETTINGS izni zaten verilmişse 4TreesTV, ADB'ye ihtiyaç duymadan Erişilebilirliği doğrudan uygulama içinden onarmaya devam eder!\n\nİpucu: Maksimum güvenlik için Geliştirici Seçenekleri'nden 'USB hata ayıklama yetkilerini geri al' seçeneğine de tıklayabilirsiniz."</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an" formatted="false">"Keep Alive, Erişilebilirlik Servisini izler ve TV'niz kapatırsa otomatik olarak yeniden açar.\n\n✓ Bu TV'de WRITE_SECURE_SETTINGS izni verildiği için Keep Alive, Ağ ADB'sinin (port 5555) açık kalmasına gerek duymadan Erişilebilirliği doğrudan uygulama içinden onarır."</string>
     <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"Güvenlik Uyarısı:\n\nKeep Alive, TV'niz arka planda izinleri kapatırsa otomatik olarak yeniden açar.\n\nWRITE_SECURE_SETTINGS izni olmadan Keep Alive'ın çalışması için Ağ Hata Ayıklamanın (port 5555) açık kalması gerekir. Daha yüksek güvenlik için önce Güvenli Mod'da ADB Eşleştir / Onar çalıştırarak WRITE_SECURE_SETTINGS iznini verin.\n\nKeep Alive yine de etkinleştirilsin mi?"</string>
-    <string name="message_warning_manual_debloat_lists_all_system_apps_ins" formatted="false">"UYARI: Manuel Debloat, TV'nizde yüklü olan TÜM sistem uygulamalarını listeler.\n\n• Yalnızca ne yaptığınızı tam olarak biliyorsanız paketleri devre dışı bırakın.\n• Temel Android sistem servislerini, TV giriş/tuner servislerini veya Ayarlar paketlerini devre dışı bırakmak HDMI girişlerini, Wi-Fi'yi, kumandayı bozabilir veya cihazın açılmamasına neden olabilir.\n\nSorumluluk size ait olmak üzere devam edilsin mi?"</string>
-    <string name="message_browse_search_all_1_s_tv_models" formatted="false">"Tüm %1$s TV Modeline Göz At / Ara"</string>
-    <string name="message_scanning_installed_system_packages_over_adb_and" formatted="false">"ADB üzerinden yüklü sistem paketleri taranıyor ve %1$s TV modeliyle karşılaştırılıyor…"</string>
-    <string name="message_all_1_s_tv_models" formatted="false">"Tüm %1$s TV Modeli"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio" formatted="false">"WRITE_SECURE_SETTINGS ve tüm başlatıcı izinleri artık etkinleştirildi ve güvenliğiniz için ADB (port 5555) kapatıldı.\n\nİpucu: Maksimum güvenlik için Geliştirici Seçenekleri'nden “USB hata ayıklama yetkilerini kaldır” seçeneğini de kullanabilirsiniz."</string>
     <string name="control_item_memory" formatted="false">"Bellek / Son Uygulamalar"</string>
     <string name="control_item_audio" formatted="false">"Ses Çıkışı"</string>
@@ -1102,13 +937,6 @@
     <string name="control_item_settings" formatted="false">"Ayarlar Kısayolu"</string>
     <string name="control_item_search" formatted="false">"Arama / Asistan Kısayolu"</string>
     <string name="control_item_weather_panel" formatted="false">"Hava Durumu Paneli (Şimdi ve Yarın)"</string>
-    <string name="cyt_all_count">Tümü (%1$s)</string>
-    <string name="cyt_page_range">SAYFA %1$s / %2$s (%3$s–%4$s / %5$s)</string>
-    <string name="cyt_models_count">MODELLER (%1$s)</string>
-    <string name="cyt_page_number">Sayfa %1$s / %2$s</string>
-    <string name="cyt_packages_on_tv">"BU TV'DEKİ PAKETLER (%1$s)"</string>
-    <string name="cyt_all_system_apps">TÜM SİSTEM UYGULAMALARI (%1$s — DEVRE DIŞI BIRAK / ETKİNLEŞTİR)</string>
-    <string name="football_favorite_team_added">Favori takım eklendi: %1$s</string>
     <string name="wallpaper_grose_valley" formatted="false">"Grose Vadisi"</string>
     <string name="wallpaper_albury_storm" formatted="false">"Albury Fırtınası"</string>
     <string name="wallpaper_aresquiers_beach" formatted="false">"Aresquiers Plajı"</string>
@@ -1119,13 +947,7 @@
     <string name="wallpaper_ocean" formatted="false">"Okyanus"</string>
     <string name="wallpaper_graphite" formatted="false">"Grafit"</string>
     <string name="setup_adb_close_steps" formatted="false">"1. TV Ayarları → Sistem → Hakkında menüsüne gidin ve Geliştirici Seçeneklerini açmak için Yapı Numarası'na 7 kez basın.\n2. Ayarlar → Sistem → Geliştirici Seçenekleri'nden USB / Ağ Hata Ayıklamayı açın.\n3. Buraya dönüp İzinleri Şimdi Ver'i seçin (Kurulumdan hemen sonra ADB port 5555 otomatik olarak kapatılacaktır)."</string>
-    <string name="setup_adb_keep_steps" formatted="false">"1. TV Ayarları → Sistem → Hakkında menüsüne gidin ve Geliştirici Seçeneklerini açmak için Yapı Numarası'na 7 kez basın.\n2. Ayarlar → Sistem → Geliştirici Seçenekleri'nden USB / Ağ Hata Ayıklamayı açın.\n3. Buraya dönüp İzinleri Şimdi Ver'i seçin (CleanYourTV için ADB açık kalacaktır)."</string>
-    <string name="cyt_disable_selected_packages" formatted="false">"Seçilen Paketleri Devre Dışı Bırak (%1$s)"</string>
-    <string name="cyt_restore_all_saved_packages" formatted="false">"Kaydedilen Tüm Paketleri Geri Yükle (%1$s)"</string>
-    <string name="cyt_all_tv_models" formatted="false">"Tüm TV Modelleri (%1$s)"</string>
-    <string name="cyt_disabled_apps" formatted="false">"Devre Dışı Uygulamalar (%1$s — Etkinleştirmek için dokunun)"</string>
-    <string name="cyt_restore_saved" formatted="false">"Kaydedilenleri Yükle (%1$s)"</string>
-    <string name="cyt_restore_model_list" formatted="false">"Model Listesini Yükle (%1$s)"</string>
+    <string name="setup_adb_keep_steps" formatted="false">"1. TV Ayarları → Sistem → Hakkında menüsüne gidin ve Geliştirici Seçeneklerini açmak için Yapı Numarası'na 7 kez basın.\n2. Ayarlar → Sistem → Geliştirici Seçenekleri'nden USB / Ağ Hata Ayıklamayı açın.\n3. Buraya dönüp İzinleri Şimdi Ver'i seçin (4TreesTV için ADB açık kalacaktır)."</string>
     <string name="unit_row_one" formatted="false">"satır"</string>
     <string name="unit_row_other" formatted="false">"satır"</string>
     <string name="unit_minute_one" formatted="false">"dakika"</string>
@@ -1143,12 +965,6 @@
     <string name="scene_waterline" formatted="false">"Su çizgisi"</string>
     <string name="scene_gradient_aurora" formatted="false">"Kuzey Işığı"</string>
     <string name="scene_photo_tessellated" formatted="false">"Mozaik Kıyı"</string>
-    <string name="cyt_summary_done" formatted="false">"Tamamlandı (%1$s uygulama devre dışı)"</string>
-    <string name="cyt_summary_not_done" formatted="false">"Yapılmadı (%1$s/%2$s devre dışı)"</string>
-    <string name="cyt_similar_apps_scanned" formatted="false">"Benzer Sistem Uygulamalarına Sahip Modeller (%1$s uygulama tarandı)"</string>
-    <string name="cyt_closest_matches_scanned" formatted="false">"EN YAKIN EŞLEŞMELER (%1$s UYGULAMA TARANDI)"</string>
-    <string name="cyt_restore_saved_disabled_apps" formatted="false">"Kaydedilen Devre Dışı Uygulamaları Geri Yükle (%1$s paket)"</string>
-    <string name="cyt_restore_package_count" formatted="false">"Geri Yükle (%1$s paket)"</string>
     <string name="cyt_starting_disable" formatted="false">"%1$s paket için ADB debloat işlemi başlatılıyor…"</string>
     <string name="cyt_starting_restore" formatted="false">"%1$s paket ADB üzerinden yeniden etkinleştiriliyor…"</string>
     <string name="cyt_restore_success" formatted="false">"Bu TV'de %1$s paket yeniden etkinleştirildi ve durum diske yazıldı (sync)."</string>
@@ -1157,49 +973,21 @@
     <string name="settings_restore_from_download" formatted="false">"Download/%1$s dosyasından geri yükle"</string>
     <string name="settings_restore_from_folder" formatted="false">"Bu klasörden geri yükle (%1$s)"</string>
     <string name="uninstall_restore_permissions_explanation" formatted="false">"4TreesTV'ı kaldırmadan önce:\n\n1. TV'nizde çalışan bir stok ana ekran kalması için debloat edilen uygulamaları ve devre dışı bırakılan sistem başlatıcılarını geri yükleyin.\n2. Kaldırma sırasında sorun yaşanmaması için 4TreesTV'ın tüm özel izinlerini (Erişilebilirlik, Keep Alive, Varsayılan Ana Ekran) otomatik olarak geri alın.\n3. Android uygulama kaldırma ekranına yönlendirilin.\n\nNasıl devam etmekistersiniz?"</string>
-    <string name="cyt_restore_saved_confirmation" formatted="false">"Kaydedilmiş devre dışı uygulama verisi bulundu (%1$s paket).\n\nKaydedilen %1$s paketin tamamı ADB üzerinden yeniden etkinleştirilsin mi?"</string>
     <string name="folder_shuffle_enabled" formatted="false">"Klasör karıştırma etkinleştirildi: %1$s"</string>
     <string name="folder_shuffle_enabled_empty" formatted="false">"Klasör karıştırma etkinleştirildi: "</string>
     <string name="lock_folder_shuffle_enabled" formatted="false">"Kilit Ekranı klasör karıştırma etkinleştirildi: %1$s"</string>
     <string name="lock_folder_shuffle_enabled_empty" formatted="false">"Kilit Ekranı klasör karıştırma etkinleştirildi: "</string>
-    <string name="cyt_no_direct_model" formatted="false">"%1$s için doğrudan model adı eşleşmesi bulunamadı. En yakın TV profilini bulmak için yukarıdaki ADB ile Yüklü Sistem Uygulamalarını Tara seçeneğini kullanın."</string>
-    <string name="cyt_no_direct_model_empty" formatted="false">" için doğrudan model adı eşleşmesi bulunamadı. En yakın TV profilini bulmak için yukarıdaki ADB ile Yüklü Sistem Uygulamalarını Tara seçeneğini kullanın."</string>
-    <string name="cyt_selected_model" formatted="false">"Seçilen model: %1$s"</string>
-    <string name="cyt_selected_model_empty" formatted="false">"Seçilen model: "</string>
-    <string name="cyt_checking_model" formatted="false">"%1$s için ADB üzerinden yüklü paketler kontrol ediliyor…"</string>
-    <string name="cyt_checking_model_empty" formatted="false">" için ADB üzerinden yüklü paketler kontrol ediliyor…"</string>
-    <string name="cyt_checking_model_wifi" formatted="false">"%1$s için ADB üzerinden yüklü paketler ve Wi-Fi durumu kontrol ediliyor…"</string>
-    <string name="cyt_checking_model_wifi_empty" formatted="false">" için ADB üzerinden yüklü paketler ve Wi-Fi durumu kontrol ediliyor…"</string>
-    <string name="cyt_no_model_packages" formatted="false">"%1$s profilindeki paketlerin hiçbiri bu TV'de yüklü değil."</string>
-    <string name="cyt_no_model_packages_empty" formatted="false">" profilindeki paketlerin hiçbiri bu TV'de yüklü değil."</string>
-    <string name="cyt_restore_selected_model" formatted="false">"Seçili Model Profilini Geri Yükle (%1$s — %2$s paket)"</string>
-    <string name="cyt_restore_selected_model_empty" formatted="false">"Seçili Model Profilini Geri Yükle ( — %2$s paket)"</string>
-    <string name="cyt_reenable_model_packages" formatted="false">"%1$s profilindeki tüm paketleri yeniden etkinleştir"</string>
-    <string name="cyt_reenable_model_packages_empty" formatted="false">" profilindeki tüm paketleri yeniden etkinleştir"</string>
-    <string name="cyt_brand_oem" formatted="false">"Marka/Üretici: %1$s"</string>
-    <string name="cyt_model_search" formatted="false">"Arama: \"%1$s\" (%2$s)"</string>
     <string name="cyt_disabling_progress" formatted="false">"Devre dışı bırakılıyor (%1$s/%2$s):\n%3$s"</string>
     <string name="cyt_enabling_progress" formatted="false">"Etkinleştiriliyor (%1$s/%2$s):\n%3$s"</string>
     <string name="settings_restored_from_path" formatted="false">"Ayarlar şu dosyadan başarıyla geri yüklendi:\n%1$s"</string>
     <string name="settings_restore_failed_from_path" formatted="false">"Ayarlar şu dosyadan geri yüklenemedi:\n%1$s"</string>
     <string name="settings_backup_write_failed" formatted="false">"Download/%2$s dosyasına yazılamadı%1$s\n\nLütfen depolama erişimine izin verip tekrar deneyin."</string>
-    <string name="cyt_one_model_kept" formatted="false">"1 model korundu (%1$s) · Tümünü indirmek için dokunun"</string>
-    <string name="cyt_oem_package_match" formatted="false">"%1$s/%2$s üretici paketi: %3$s"</string>
     <string name="cyt_protected_package" formatted="false">"%1$s korunan bir temel sistem paketidir."</string>
-    <string name="cyt_select_apps_for_model" formatted="false">"Devre Dışı Bırakılacak Uygulamaları Seçin — %1$s (%2$s bulundu)"</string>
-    <string name="cyt_select_apps_for_model_empty" formatted="false">"Devre Dışı Bırakılacak Uygulamaları Seçin —  (%2$s bulundu)"</string>
-    <string name="cyt_disabled_for_model" formatted="false">"%2$s için %1$s paket başarıyla devre dışı bırakıldı.\n\n• Tek dokunuşla Geri Yükleme için devre dışı bırakılan uygulama listesi (%3$s uygulama) kaydedildi.\n• Paket durumu diske yazıldı (sync)."</string>
-    <string name="cyt_disabled_for_model_empty" formatted="false">" için %1$s paket başarıyla devre dışı bırakıldı.\n\n• Tek dokunuşla Geri Yükleme için devre dışı bırakılan uygulama listesi (%3$s uygulama) kaydedildi.\n• Paket durumu diske yazıldı (sync)."</string>
-    <string name="cyt_restore_model_confirmation" formatted="false">"Kaydedilmiş devre dışı uygulama listesi bulunamadı.\n\nGeri yükleme işlemi seçili TV modelinizi (%1$s) kullanacak ve %2$s paketi ADB üzerinden yeniden etkinleştirecek."</string>
-    <string name="cyt_restore_model_confirmation_empty" formatted="false">"Kaydedilmiş devre dışı uygulama listesi bulunamadı.\n\nGeri yükleme işlemi seçili TV modelinizi () kullanacak ve %2$s paketi ADB üzerinden yeniden etkinleştirecek."</string>
     <string name="cyt_critical_service_warning" formatted="false">"%1$s (%2$s) TV kumandanız ve Bluetooth bağlantısı için gerekli kritik bir sistem servisidir.\n\nHiçbir koşulda devre dışı bırakılamaz."</string>
-    <string name="cyt_core_package_warning" formatted="false">"%1$s (%2$s) temel bir sistem paketidir.\n\nDevre dışı bırakmak sistem ayarlarını veya TV girişlerini bozabilir. Yine de devre dışı bırakılsın mı?"</string>
-    <string name="cyt_no_model_packages_scan" formatted="false">"%1$s (%2$s) listesindeki paketlerin hiçbiri bu TV'de yüklü değil.\n\nEn yakın TV modelini bulmak için ADB üzerinden yüklü uygulamaları taramak ister misiniz?"</string>
     <string name="button_remap_removed" formatted="false">"%1$s eşlemesi kaldırıldı."</string>
     <string name="button_remap_removed_empty" formatted="false">" eşlemesi kaldırıldı."</string>
     <string name="dock_move_tooltip" formatted="false">"%1$s taşınıyor  ·  Sol/Sağ, bitince OK"</string>
     <string name="dock_move_tooltip_empty" formatted="false">" taşınıyor  ·  Sol/Sağ, bitince OK"</string>
-    <string name="cyt_package_match_reason" formatted="false">"%1$s/%2$s uygulama (%3$s)"</string>
     <string name="profile_switch_to" formatted="false">"%1$s profiline geç"</string>
     <string name="profile_switch_to_empty" formatted="false">" profiline geç"</string>
     <string name="profile_switch_to_manual_setup" formatted="false">"Manual Setup profiline geç"</string>
@@ -1379,9 +1167,6 @@
     <string name="update_manual_title">"Manuel Kurulum — v%1$s"</string>
 
     <!-- Full 100% locale coverage strings -->
-    <string name="cyt_core_package_warning_hebrew_fallback">"%1$s (%2$s) temel bir sistem paketidir.\n\nDevre dışı bırakılması sistem ayarlarını, TV girişlerini bozabilir veya kararsızlığa yol açabilir. Yine de devre dışı bırakılsın mı?"</string>
-    <string name="cyt_critical_service_warning_hebrew_fallback">"%1$s (%2$s), TV kumandanız ve Bluetooth bağlantınız için gerekli kritik bir sistem hizmetidir.\n\nHiçbir koşulda devre dışı bırakılamaz."</string>
-    <string name="cyt_no_model_packages_scan_hebrew_fallback">"%1$s (%2$s) içinde listelenen paketlerin hiçbiri bu TV\'de yüklü değil.\n\nEn yakın eşleşen TV modelini bulmak için TV\'nizde yüklü uygulamalar ADB üzerinden taransın mı?"</string>
     <string name="launcher_desc_amazon_fire_os_home_button_interceptor">"Amazon Fire OS Ana Ekran tuşu yakalayıcısı"</string>
     <string name="launcher_desc_amazon_oem_tv_home_screen">"Amazon OEM TV Ana ekranı"</string>
     <string name="launcher_desc_amlogic_oem_tv_box_home_caution_disabling_may_bootloop_some">"Amlogic OEM TV Box Ana Ekranı — Dikkat: devre dışı bırakmak bazı cihazlarda açılış döngüsüne neden olabilir; önce Varsayılan Yap + Açılışta Başlat\'ı deneyin"</string>
@@ -1405,7 +1190,6 @@
     <string name="launcher_desc_xiaomi_oem_tv_home_screen">"Xiaomi OEM TV Ana ekranı"</string>
     <string name="launcher_desc_zeasn_oem_tv_home_screen">"Zeasn OEM TV Ana ekranı"</string>
     <string name="legacy_error_remove_from_dock_b27d77465c">"Dock\'tan kaldır"</string>
-    <string name="message_model_1_s">"Model: %1$s"</string>
     <string name="network_no_internet">"İnternet yok"</string>
     <string name="network_offline">"Çevrimdışı"</string>
     <string name="network_online">"Çevrimiçi"</string>
@@ -1598,7 +1382,6 @@
     <string name="search_offer_subscription">"Abonelik"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho">"Aynı Wi-Fi ağındaki bir telefon veya bilgisayardan resim, video ya da web sayfası ekleyin."</string>
     <string name="text_bluetooth">"Bluetooth"</string>
-    <string name="text_cleanyourtv_beta">"CLEANYOURTV (BETA)"</string>
     <string name="text_continue_watching_isn_t_available_on_thi">"İzlemeye Devam Et bu TV\'de kullanılamıyor (Android, düşük bellekli TV\'lerde bunu sınırlar)."</string>
     <string name="text_default_playlist_cannot_be_deleted">"Varsayılan oynatma listesi silinemez"</string>
     <string name="text_dock">"DOCK"</string>
@@ -1630,7 +1413,6 @@
     <string name="text_shows_and_movies_you_play_will_appear_he">"Oynattığınız dizi ve filmler burada görünür."</string>
     <string name="text_skipping_this_slide">"Bu slayt atlanıyor"</string>
     <string name="text_suggestions">"Öneriler"</string>
-    <string name="text_system_launchers_83a49b">"Sistem Başlatıcıları"</string>
     <string name="text_that_pin_doesn_t_match_the_one_on_the_tv">"Bu PIN, TV\'dekiyle eşleşmiyor."</string>
     <string name="text_to_see_what_you_watch_here_allow_it_in_s">"İzlediklerinizi burada görmek için Ayarlar → İzinler bölümünden izin verin."</string>
     <string name="text_unexpected_server_error">"Beklenmeyen sunucu hatası"</string>

@@ -75,7 +75,6 @@
     <string name="text_accessibility_service_a268b7" formatted="false">"СЛУЖБА СПЕЦИАЛЬНЫХ ВОЗМОЖНОСТЕЙ"</string>
     <string name="text_accessibility_service_bb9182" formatted="false">"Служба специальных возможностей"</string>
     <string name="text_account" formatted="false">"Аккаунт"</string>
-    <string name="text_actions" formatted="false">"ДЕЙСТВИЯ"</string>
     <string name="text_active_42209d" formatted="false">"активно"</string>
     <string name="text_active_60b543" formatted="false">"Активен"</string>
     <string name="text_active_in_accessibility" formatted="false">"Включено в Спец. возможностях"</string>
@@ -103,8 +102,6 @@
     <string name="text_add_as_many_custom_wallpapers_as_you_wan" formatted="false">"Добавляйте сколько угодно собственных обоев без ограничений"</string>
     <string name="text_add" formatted="false">"Добавить"</string>
     <string name="text_add_custom_subreddit" formatted="false">"Добавить свой сабреддит…"</string>
-    <string name="text_add_favorite_football_team_0ba5b6" formatted="false">"Добавить любимую команду…"</string>
-    <string name="text_add_favorite_football_team_56b172" formatted="false">"Добавить любимую футбольную команду"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho" formatted="false">"Добавляйте изображения, видео и веб-страницы с телефона или компьютера в той же сети Wi-Fi."</string>
     <string name="text_add_new_button_to_remap_7d8e68" formatted="false">"+ Добавить кнопку для переназначения…"</string>
     <string name="text_add_new_button_to_remap_e322f7" formatted="false">"Добавить кнопку"</string>
@@ -113,20 +110,16 @@
     <string name="text_add_user" formatted="false">"Добавить пользователя"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"Добавлены пользовательские обои №%s."</string>
     <string name="text_adds_a_presentation_card_to_home" formatted="false">"Добавляет карточку «Презентация» на главный экран"</string>
-    <string name="text_advanced_981d59" formatted="false">"Расширенные ›"</string>
     <string name="text_advanced_e7d42a" formatted="false">"Дополнительно"</string>
     <string name="text_align_center" formatted="false">"По центру"</string>
     <string name="text_align_dynamic" formatted="false">"Динамическое"</string>
     <string name="text_align_left" formatted="false">"Слева"</string>
     <string name="text_align_right" formatted="false">"Справа"</string>
-    <string name="text_all_341_models" formatted="false">"Все модели (341)"</string>
     <string name="text_all_button_mappings_cleared" formatted="false">"Все назначения кнопок сброшены."</string>
     <string name="text_all_disabled_s" formatted="false">"Все отключены (%s)"</string>
     <string name="text_all_permissions_granted_automatically" formatted="false">"Все разрешения предоставлены автоматически!"</string>
-    <string name="text_all_s" formatted="false">"Все (%s)"</string>
     <string name="text_allow" formatted="false">"Разрешить…"</string>
     <string name="text_allowed" formatted="false">"Разрешено"</string>
-    <string name="text_already_disabled" formatted="false">" [Уже отключено]"</string>
     <string name="text_always_on" formatted="false">"Всегда включено"</string>
     <string name="text_ambient_colour_themes_028289" formatted="false">"Цветовые темы…"</string>
     <string name="text_ambient_colour_themes_930057" formatted="false">"Цветовые фоновые темы"</string>
@@ -134,17 +127,14 @@
     <string name="text_ambient_mode_standby" formatted="false">"Фоновый режим / Ожидание"</string>
     <string name="text_ambient_themes" formatted="false">"ФОНОВЫЕ ТЕМЫ"</string>
     <string name="text_and_enter" formatted="false">" и введите:"</string>
-    <string name="text_android_accessibility_suite_talkback_opt" formatted="false">"Android Accessibility Suite / TalkBack (необязательно)"</string>
     <string name="text_android_power_menu" formatted="false">"Меню питания Android"</string>
     <string name="text_android_power_menu_shutdown_reboot_stand" formatted="false">"Меню питания Android (Выключение / Перезагрузка / Сон)"</string>
-    <string name="text_android_tv_remote_service_optional_keep" formatted="false">"Android TV Remote Service (необязательно — оставьте, если управляете TV с телефона через Google TV)"</string>
     <string name="text_app_icon_editor" formatted="false">"Редактор значков приложений"</string>
     <string name="text_app_icon_reset_to_default" formatted="false">"Восстановлен стандартный значок приложения"</string>
     <string name="text_app_icon_updated" formatted="false">"Значок приложения обновлён"</string>
     <string name="text_app_info_3cd62b" formatted="false">"О приложении"</string>
     <string name="text_app_info_c575c9" formatted="false">"О приложении"</string>
     <string name="text_app_layout_reset_to_default" formatted="false">"Расположение приложений сброшено к стандартному."</string>
-    <string name="text_app_name_or_package_name" formatted="false">"Название приложения или имя пакета…"</string>
     <string name="text_app_switch_recents_187" formatted="false">"Переключение приложений / Недавние (187)"</string>
     <string name="text_appearance" formatted="false">"Внешний вид"</string>
     <string name="text_appearance_and_scenes" formatted="false">"Вид и сцены"</string>
@@ -152,7 +142,6 @@
     <string name="text_applications" formatted="false">"Приложения"</string>
     <string name="text_apply" formatted="false">"Применить"</string>
     <string name="text_apps_825c0a" formatted="false">"Приложения"</string>
-    <string name="text_apps_ebb18e" formatted="false">"приложений"</string>
     <string name="text_apps_settings" formatted="false">"Приложения и настройки"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Приложения с Nuvio"</string>
     <string name="text_ask_who_is_watching_on_wake" formatted="false">"Спрашивать, кто смотрит, при пробуждении"</string>
@@ -183,13 +172,11 @@
     <string name="text_backup_settings_to_download" formatted="false">"Сохранить настройки в папку Download"</string>
     <string name="text_big_clock_night_scene_style" formatted="false">"Крупные часы (в стиле «Ночные сцены»)"</string>
     <string name="text_black" formatted="false">"Чёрный"</string>
-    <string name="text_bloatware_background_service" formatted="false">"Предустановленное ПО / фоновая служба"</string>
     <string name="text_blue" formatted="false">"Синий"</string>
     <string name="text_blue_button" formatted="false">"Синяя кнопка"</string>
     <string name="text_bluetooth" formatted="false">"Bluetooth"</string>
     <string name="text_bm_inputs_overlay" formatted="false">"Панель входов TV (поверх окон)"</string>
     <string name="text_bookmark_favorite" formatted="false">"Закладка / Избранное"</string>
-    <string name="text_browse_all_341_tv_models" formatted="false">"Просмотреть все 341 модель ТВ"</string>
     <string name="text_built_in_actions" formatted="false">"ВСТРОЕННЫЕ ДЕЙСТВИЯ"</string>
     <string name="text_button_mapper_7fa6e3" formatted="false">"Кнопки пульта"</string>
     <string name="text_button_mapper_accessibility_service" formatted="false">"Служба спец. возможностей «Назначение кнопок»"</string>
@@ -210,7 +197,6 @@
     <string name="text_change_app_icon" formatted="false">"Изменить значок приложения"</string>
     <string name="text_change_colour" formatted="false">"Изменить цвет"</string>
     <string name="text_change_emoji" formatted="false">"Изменить эмодзи"</string>
-    <string name="text_change_model" formatted="false">"Сменить модель…"</string>
     <string name="text_change_name_of_input" formatted="false">"Изменить название входа"</string>
     <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Изменяет язык главного экрана, даты, погоды и настроек."</string>
     <string name="text_channel_down" formatted="false">"Предыдущий канал"</string>
@@ -239,14 +225,10 @@
     <string name="text_choose_image_d3f17f" formatted="false">"Выбрать изображение ›"</string>
     <string name="text_choose_lock_screen_folder_to_shuffle" formatted="false">"Выберите папку для слайд-шоу экрана блокировки"</string>
     <string name="text_choose_lock_screen_image" formatted="false">"Выберите изображение для экрана блокировки"</string>
-    <string name="text_choose_tv_model_6fead7" formatted="false">"Выберите модель TV…"</string>
-    <string name="text_choose_tv_model_eb4b40" formatted="false">"Выбрать модель ТВ"</string>
-    <string name="text_choose_tv_model_fcb2e7" formatted="false">"Выберите модель TV…"</string>
     <string name="text_choose_tvos_launcher_when_asked" formatted="false">"Выберите 4TreesTV при запросе"</string>
     <string name="text_choose_wallpaper_folder_to_shuffle" formatted="false">"Выберите папку с обоями для смены"</string>
     <string name="text_choose_which_scenes_take_turns_behind_th" formatted="false">"Выберите сцены, которые будут сменять друг друга за часами."</string>
     <string name="text_choose_your_scenes" formatted="false">"Выберите сцены"</string>
-    <string name="text_chromecast_built_in_google_cast_receiver" formatted="false">"Chromecast built-in / приёмник Google Cast (необязательно — оставьте, если транслируете с телефона)"</string>
     <string name="text_city_name_e_g_istanbul" formatted="false">"Название города, напр. Москва"</string>
     <string name="text_classic" formatted="false">"Классический"</string>
     <string name="text_classic_background" formatted="false">"КЛАССИЧЕСКИЙ ФОН"</string>
@@ -256,17 +238,9 @@
     <string name="text_classic_photo" formatted="false">"Классическое фото"</string>
     <string name="text_classic_top_shelf" formatted="false">"Классическая верхняя полка"</string>
     <string name="text_classic_wallpapers" formatted="false">"КЛАССИЧЕСКИЕ ОБОИ"</string>
-    <string name="text_clean_up_space" formatted="false">"Освободить место?"</string>
-    <string name="text_cleaning_up_files" formatted="false">"Очистка файлов…"</string>
-    <string name="text_cleanyourtv_beta" formatted="false">"CLEANYOURTV (БЕТА)"</string>
-    <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de" formatted="false">"CleanYourTV (Бета) применяет профили очистки CleanYourTV прямо на телевизоре через локальный ADB без ПК. Выберите модель TV (или выполните сканирование установленных системных пакетов), отключите штатные лаунчеры или лишнее ПО и при желании восстановите всё в одно нажатие."</string>
-    <string name="text_cleanyourtv_downloaded_to_download_folde" formatted="false">"CleanYourTV загружен в папку Download."</string>
-    <string name="text_cleanyourtv_files_missing" formatted="false">"Файлы CleanYourTV отсутствуют"</string>
     <string name="text_clear_aeec76" formatted="false">"Ясно"</string>
     <string name="text_clear_all_remapped_buttons" formatted="false">"Сбросить все переназначенные кнопки"</string>
     <string name="text_clear_continue_watching_history" formatted="false">"Очистить историю «Продолжить просмотр»"</string>
-    <string name="text_clear_filter" formatted="false">"Сбросить фильтр"</string>
-    <string name="text_clear_filter_show_all" formatted="false">"Сбросить фильтр (показать все)"</string>
     <string name="text_clock_alignment" formatted="false">"Выравнивание часов"</string>
     <string name="text_clock" formatted="false">"Часы"</string>
     <string name="text_clock_font" formatted="false">"Шрифт часов"</string>
@@ -293,8 +267,6 @@
     <string name="text_control_panel_actions_and_items_reset_to" formatted="false">"Действия и элементы Панели управления сброшены по умолчанию."</string>
     <string name="text_control_panel_items_show_hide" formatted="false">"ЭЛЕМЕНТЫ ПАНЕЛИ УПРАВЛЕНИЯ (ПОКАЗАТЬ / СКРЫТЬ)"</string>
     <string name="text_control_panel_overlay" formatted="false">"Панель управления (поверх окон)"</string>
-    <string name="text_core_system_package" formatted="false">"Базовый системный пакет"</string>
-    <string name="text_core_system_package_disabling_may_affect" formatted="false">"Базовый системный пакет — отключение может нарушить стабильность системы"</string>
     <string name="text_could_not_check_for_updates" formatted="false">"Не удалось проверить обновления."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw" formatted="false">"Не удалось подключиться к ADB — включите отладку по USB/сети или используйте Шаг 3 / Шаг 4."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75" formatted="false">"Не удалось подключиться к локальному ADB на порту 5555.\n\nУбедитесь, что «Отладка по USB» / «Отладка по сети» включена в разделе «Для разработчиков», затем повторите попытку — или выберите «Ручная настройка»."</string>
@@ -313,8 +285,6 @@
     <string name="text_cp_bg_transparent" formatted="false">"Прозрачный"</string>
     <string name="text_create_your_profile" formatted="false">"Создайте свой профиль"</string>
     <string name="text_critical_system_service" formatted="false">"Критическая системная служба"</string>
-    <string name="text_critical_system_service_protected_cannot" formatted="false">"Критическая системная служба — защищена (нельзя отключить)"</string>
-    <string name="text_critical_system_service_protected" formatted="false">" [Критическая системная служба — защищена]"</string>
     <string name="text_current_place" formatted="false">"Текущее место"</string>
     <string name="text_current_version" formatted="false">"Текущая версия"</string>
     <string name="text_currently_synced_to_d6cd7b" formatted="false">"Синхронизировано с: "</string>
@@ -334,16 +304,12 @@
     <string name="text_custom_wallpaper_settings" formatted="false">"Настройки своих обоев…"</string>
     <string name="text_custom_wallpapers_unlimited" formatted="false">"СВОИ ОБОИ (БЕЗ ОГРАНИЧЕНИЙ)"</string>
     <string name="text_dark" formatted="false">"Тёмный"</string>
-    <string name="text_dash_football" formatted="false">"Футбольные матчи"</string>
     <string name="text_dash_latest_releases" formatted="false">"Самое популярное"</string>
     <string name="text_dash_news" formatted="false">"Новости в прямом эфире"</string>
     <string name="text_dash_top_media" formatted="false">"Лучшие фильмы и сериалы"</string>
     <string name="text_dashboard_widgets" formatted="false">"ВИДЖЕТЫ ГЛАВНОЙ ПАНЕЛИ"</string>
     <string name="text_date_time" formatted="false">"Дата и время"</string>
     <string name="text_debloat_complete" formatted="false">"Очистка завершена"</string>
-    <string name="text_debloat_status" formatted="false">"Статус очистки системы"</string>
-    <string name="text_debloat_tv_3ec289" formatted="false">"Очистить ТВ от лишнего ПО…"</string>
-    <string name="text_debloat_tv_af7d50" formatted="false">"Очистка TV — "</string>
     <string name="text_debloating_tv" formatted="false">"Выполняется очистка TV…"</string>
     <string name="text_default" formatted="false">"По умолчанию"</string>
     <string name="text_default_ambient_mode" formatted="false">"По умолчанию (Фоновый режим)"</string>
@@ -361,26 +327,19 @@
     <string name="text_depth_effect_foreground_removed" formatted="false">"Передний план эффекта глубины удалён."</string>
     <string name="text_depth_effect_foreground_updated" formatted="false">"Передний план эффекта глубины обновлён."</string>
     <string name="text_detected_automatically" formatted="false">"Определено автоматически"</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"Обнаружено: ваша текущая сеть Wi-Fi ПРИНАДЛЕЖИТ setupwraith (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
     <string name="text_developer" formatted="false">"Разработчик"</string>
     <string name="text_developer_options" formatted="false">"Для разработчиков…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a" formatted="false">"Не удалось распознать — нажмите на микрофон, чтобы повторить"</string>
     <string name="text_disable_all" formatted="false">"Отключить все ›"</string>
     <string name="text_disable_all_stock_launchers" formatted="false">"Отключить все штатные лаунчеры"</string>
     <string name="text_disable_all_stock_launchers_set_tvos_lau" formatted="false">"Отключить все штатные лаунчеры и сделать 4TreesTV главным экраном"</string>
-    <string name="text_disable_anyway" formatted="false">"Всё равно отключить"</string>
     <string name="text_disable" formatted="false">"Отключить"</string>
-    <string name="text_disable_selected" formatted="false">"Отключить выбранные"</string>
     <string name="text_disable_stock_tv_launchers_tcl_philips_g" formatted="false">"Отключить штатные лаунчеры TV (TCL / Philips / Google TV)"</string>
     <string name="text_disable_system_launchers_072c87" formatted="false">"Отключить системные лаунчеры"</string>
     <string name="text_disable_system_launchers_13dcb9" formatted="false">"Отключить системные лаунчеры"</string>
     <string name="text_disable_system_launchers_e1810e" formatted="false">"Отключить системные лаунчеры…"</string>
-    <string name="text_disabled_31f3e7" formatted="false">" [Отключено]"</string>
     <string name="text_disabled_62ff42" formatted="false">"Отключено"</string>
-    <string name="text_disabled_a89c2a" formatted="false">" [Отключено]"</string>
     <string name="text_disabled_ae652f" formatted="false">"Отключено"</string>
-    <string name="text_disabled_apps_backup" formatted="false">"Резервная копия отключенных приложений"</string>
-    <string name="text_disabled_apps_record" formatted="false">"Список отключённых приложений"</string>
     <string name="text_disabled_tap_to_enable_85233e" formatted="false">" [Отключено — нажмите, чтобы включить]"</string>
     <string name="text_disabled_tap_to_enable_ad587c" formatted="false">" [Отключено — нажмите, чтобы включить]"</string>
     <string name="text_disabling_package" formatted="false">"Отключение пакета…"</string>
@@ -396,18 +355,8 @@
     <string name="text_done" formatted="false">"Готово"</string>
     <string name="text_double_tap_2x" formatted="false">"Двойное нажатие (2x)"</string>
     <string name="text_down" formatted="false">"Вниз"</string>
-    <string name="text_download_all_tv_models_again" formatted="false">"Загрузить все модели ТВ снова?"</string>
-    <string name="text_download_cleanyourtv" formatted="false">"Скачать CleanYourTV"</string>
-    <string name="text_download_cleanyourtv_first" formatted="false">"Сначала загрузите CleanYourTV"</string>
-    <string name="text_download_cleanyourtv_now" formatted="false">"Загрузить CleanYourTV сейчас"</string>
-    <string name="text_download_cleanyourtv_required" formatted="false">"Требуется загрузка CleanYourTV"</string>
     <string name="text_download" formatted="false">"Скачать"</string>
-    <string name="text_download_failed" formatted="false">"Ошибка загрузки"</string>
-    <string name="text_downloading_cleanyourtv" formatted="false">"Загрузка CleanYourTV…"</string>
-    <string name="text_downloading_to_download_folder" formatted="false">"Загрузка в папку Download…"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input" formatted="false">"напр., 85 (Воспр./Пауза), 164 (Без звука), 178 (Вход TV)"</string>
-    <string name="text_e_g_tcl_philips_sony_hisense_xiaomi" formatted="false">"напр., tcl, philips, sony, hisense, xiaomi…"</string>
-    <string name="text_e_g_tcl_sony_hisense_xiaomi_philips_skyw" formatted="false">"напр., tcl, sony, hisense, xiaomi, philips, skyworth…"</string>
     <string name="text_each_person_keeps_their_own_keep_watchin" formatted="false">"У каждого пользователя своя строка «Продолжить просмотр» и порядок приложений."</string>
     <string name="text_each_scene_stays" formatted="false">"Длительность сцены"</string>
     <string name="text_each_tv_brand_uses_different_package_and" formatted="false">"Разные производители TV используют разные имена пакетов и активностей для Wi-Fi, Bluetooth, звука, входов и фонового режима. Вы также можете выбрать «Экран блокировки» вместо фонового режима (для TV без встроенного фонового режима) и включать или скрывать отдельные пункты Панели управления."</string>
@@ -428,7 +377,6 @@
     <string name="text_enable_keep_alive_5ae818" formatted="false">"Включить поддержание работы?"</string>
     <string name="text_enable_usb_network_debugging_in_develope" formatted="false">"Включите отладку по USB / сети в разделе «Для разработчиков»"</string>
     <string name="text_enable_via_adb" formatted="false">"Включить через ADB"</string>
-    <string name="text_enabled" formatted="false">" [Включено]"</string>
     <string name="text_enabled_in_shuffle" formatted="false">"Включено в подборку"</string>
     <string name="text_enabled_tap_to_disable_046b6f" formatted="false">" [Включено — нажмите, чтобы отключить]"</string>
     <string name="text_enabled_tap_to_disable_fff589" formatted="false">" [Включено — нажмите, чтобы отключить]"</string>
@@ -438,28 +386,15 @@
     <string name="text_enabling_package" formatted="false">"Включение пакета…"</string>
     <string name="text_endpoint_not_found" formatted="false">"Конечная точка не найдена"</string>
     <string name="text_enter_android_key_code" formatted="false">"Введите код клавиши Android"</string>
-    <string name="text_enter_any_club_or_national_team" formatted="false">"Введите клуб или сборную…"</string>
-    <string name="text_exact_model_code_match" formatted="false">"Точное совпадение кода модели"</string>
-    <string name="text_exact_model_match" formatted="false">"Точное совпадение модели"</string>
     <string name="text_fast_forward" formatted="false">"Перемотка вперёд"</string>
     <string name="text_fetching_next_reddit_wallpaper" formatted="false">"Загрузка следующих обоев с Reddit…"</string>
-    <string name="text_filter_all_matches" formatted="false">"Фильтр: все матчи"</string>
     <string name="text_filter_b3bfd1" formatted="false">"Фильтр"</string>
-    <string name="text_filter_bf262c" formatted="false">"Фильтр ›"</string>
-    <string name="text_filter_favorites" formatted="false">"Фильтр: ★ Избранное"</string>
-    <string name="text_filter_system_apps_b26cf2" formatted="false">"Фильтр системных приложений…"</string>
-    <string name="text_filter_system_apps_f2c530" formatted="false">"Фильтр системных приложений"</string>
-    <string name="text_filter_tv_models" formatted="false">"Фильтр моделей TV"</string>
     <string name="text_finish_setting_up" formatted="false">"Завершение настройки"</string>
     <string name="text_fix_home_button_launch_tvos_launcher" formatted="false">"Исправить кнопку «Домой» (запуск 4TreesTV)"</string>
     <string name="text_folder_shuffle" formatted="false">"Случайные фото из папки"</string>
-    <string name="text_football_fav_teams" formatted="false">"Любимые команды"</string>
-    <string name="text_football_loading" formatted="false">"Загрузка матчей…"</string>
-    <string name="text_football_no_matches" formatted="false">"Сейчас нет запланированных матчей"</string>
     <string name="text_forecast_provider" formatted="false">"ПОСТАВЩИК ПРОГНОЗА"</string>
     <string name="text_found_from_your_internet_connection" formatted="false">"Определено по интернет-подключению"</string>
     <string name="text_free_forecast_service_no_account_needed" formatted="false">"Бесплатный прогноз погоды без регистрации"</string>
-    <string name="text_generic_android_tv_google_tv_profile" formatted="false">"Универсальный профиль Android TV / Google TV"</string>
     <string name="text_get" formatted="false">"Установить"</string>
     <string name="text_get_started" formatted="false">"Начать"</string>
     <string name="text_getting_the_weather" formatted="false">"Загрузка погоды…"</string>
@@ -469,14 +404,6 @@
     <string name="text_good_evening" formatted="false">"Добрый вечер"</string>
     <string name="text_good_morning" formatted="false">"Доброе утро"</string>
     <string name="text_good_night" formatted="false">"Спокойной ночи"</string>
-    <string name="text_google_assistant_voice_search_optional" formatted="false">"Google Ассистент / Голосовой поиск (необязательно)"</string>
-    <string name="text_google_play_games_optional" formatted="false">"Google Play Игры (необязательно)"</string>
-    <string name="text_google_telemetry_diagnostics" formatted="false">"Телеметрия и диагностика Google"</string>
-    <string name="text_google_tv_notice_setupwraith_wi_fi_check" formatted="false">"ℹ️ Уведомление Google TV (проверка Wi-Fi setupwraith):\n\n"</string>
-    <string name="text_google_tv_setup_wizard_launcher_watchdog" formatted="false">"Мастер настройки Google TV и контроль лаунчера"</string>
-    <string name="text_google_tv_store_movies_tv" formatted="false">"Магазин Google TV / Фильмы и ТВ"</string>
-    <string name="text_google_tv_wi_fi_notice" formatted="false">"УВЕДОМЛЕНИЕ О WI-FI НА GOOGLE TV"</string>
-    <string name="text_google_tv_wi_fi_warning" formatted="false">"Предупреждение Wi-Fi для Google TV"</string>
     <string name="text_grant_all" formatted="false">"Выдать все ›"</string>
     <string name="text_grant_all_files_access" formatted="false">"Выдать доступ ко всем файлам…"</string>
     <string name="text_grant_all_permissions_via_local_adb" formatted="false">"Выдать все разрешения через локальный ADB"</string>
@@ -515,7 +442,6 @@
     <string name="text_hourly_forecast" formatted="false">"ПОЧАСОВОЙ ПРОГНОЗ"</string>
     <string name="text_how_to_watch" formatted="false">"ГДЕ СМОТРЕТЬ"</string>
     <string name="text_humidity" formatted="false">"Влажность "</string>
-    <string name="text_i_understand_open_manual_debloat" formatted="false">"Я понимаю — открыть ручную очистку"</string>
     <string name="text_images" formatted="false">"изобр."</string>
     <string name="text_images_videos_and_webpages_sent_from_any" formatted="false">"Изображения, видео и веб-страницы с любого телефона или компьютера в той же сети Wi-Fi. Доступно всем пользователям этого TV."</string>
     <string name="text_in_control_center_needs_location_access" formatted="false">"В Пункте управления (требуется доступ к геолокации)"</string>
@@ -538,7 +464,7 @@
     <string name="text_keep_alive_disabled" formatted="false">"Поддержание работы отключено."</string>
     <string name="text_keep_alive_enabled" formatted="false">"Поддержание работы включено."</string>
     <string name="text_keep_screen_awake" formatted="false">"Не выключать экран"</string>
-    <string name="text_keeps_network_adb_enabled_for_cleanyourt" formatted="false">"Оставляет сетевой ADB включённым для очистки CleanYourTV (примечание: порт 5555 остаётся открытым в локальной сети)"</string>
+    <string name="text_keeps_network_adb_enabled_for_cleanyourt" formatted="false">"Оставляет сетевой ADB включённым для очистки 4TreesTV (примечание: порт 5555 остаётся открытым в локальной сети)"</string>
     <string name="text_key" formatted="false">"Клавиша: "</string>
     <string name="text_l" formatted="false">"Мин:"</string>
     <string name="text_language" formatted="false">"Язык"</string>
@@ -549,13 +475,10 @@
     <string name="text_let_s_set_up_tvos_launcher" formatted="false">"Давайте настроим 4TreesTV."</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"Привяжите форки Nuvio (например, Nuvio Native Legacy), вошедшие в тот же аккаунт Nuvio. Их плитка в доке покажет «Продолжить просмотр» Nuvio, а Поиск будет открывать в них фильмы и сериалы."</string>
     <string name="text_listening" formatted="false">"Слушаю…"</string>
-    <string name="text_live_cricket_scores" formatted="false">"Крикет (онлайн-счёт)"</string>
     <string name="text_live_news_headlines" formatted="false">"Главные новости"</string>
-    <string name="text_loading_cricket_scores" formatted="false">"Загрузка счёта крикета…"</string>
     <string name="text_loading_imdb_top" formatted="false">"Загрузка топа IMDb…"</string>
     <string name="text_loading_next_reddit_wallpaper" formatted="false">"Загрузка следующих обоев с Reddit…"</string>
     <string name="text_loading_top_headlines" formatted="false">"Загрузка главных новостей…"</string>
-    <string name="text_loading_tv_models" formatted="false">"Загрузка моделей ТВ…"</string>
     <string name="text_location_873ca7" formatted="false">"МЕСТОПОЛОЖЕНИЕ"</string>
     <string name="text_lock_now" formatted="false">"Заблокировать сейчас"</string>
     <string name="text_lock_screen" formatted="false">"Экран блокировки"</string>
@@ -573,12 +496,8 @@
     <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"Сделать 4TreesTV главным экраном"</string>
     <string name="text_make_tvos_launcher_your_home_screen" formatted="false">"Сделать 4TreesTV вашим главным экраном?"</string>
     <string name="text_manage_system_apps_in_tv_settings" formatted="false">"Управление системными приложениями в настройках TV…"</string>
-    <string name="text_manual_debloat_all_system_apps_22aced" formatted="false">"Ручная очистка (все системные приложения)"</string>
-    <string name="text_manual_debloat_all_system_apps_99b35c" formatted="false">"Ручная очистка (все системные приложения)…"</string>
-    <string name="text_manual_debloat_warning" formatted="false">"Предупреждение о ручной очистке"</string>
     <string name="text_manual_setup" formatted="false">"Ручная настройка"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"Назначьте на любую кнопку пульта одиночное (1x), двойное (2x) и тройное (3x) нажатие — открывайте Панель управления, Недавние приложения или любое приложение."</string>
-    <string name="text_matching_models_for" formatted="false">"ПОДХОДЯЩИЕ МОДЕЛИ ДЛЯ "</string>
     <string name="text_matching_places" formatted="false">"Подходящие места"</string>
     <string name="text_media_file_is_missing_for_slide" formatted="false">"Для слайда отсутствует медиафайл"</string>
     <string name="text_media_item_not_found" formatted="false">"Медиафайл не найден"</string>
@@ -596,7 +515,6 @@
     <string name="text_mode_manual_setup_without_adb" formatted="false">"Режим: Ручная настройка (без ADB)"</string>
     <string name="text_mode_persistent_adb_setup_keep_adb_open" formatted="false">"Режим: Постоянный ADB (держать ADB открытым)"</string>
     <string name="text_mode_secure_auto_setup_close_adb_recomme" formatted="false">"Режим: Безопасная автонастройка и закрытие ADB (рекомендуется)"</string>
-    <string name="text_models_by_system_app_similarity" formatted="false">"Модели по сходству системных приложений"</string>
     <string name="text_move" formatted="false">"Переместить"</string>
     <string name="text_move_icon" formatted="false">"Переместить значок"</string>
     <string name="text_move_to_other_apps" formatted="false">"Переместить в Приложения"</string>
@@ -612,7 +530,6 @@
     <string name="text_news_country_setting" formatted="false">"Страна новостей в прямом эфире"</string>
     <string name="text_next_9f81b4" formatted="false">"Далее"</string>
     <string name="text_next_b8f003" formatted="false">"Далее: "</string>
-    <string name="text_next_page" formatted="false">"Следующая страница"</string>
     <string name="text_next_track" formatted="false">"Следующий трек"</string>
     <string name="text_next_wallpaper_b7a1c2" formatted="false">"Следующие обои"</string>
     <string name="text_next_wallpaper_f38b4f" formatted="false">"Следующие обои"</string>
@@ -622,34 +539,25 @@
     <string name="text_night_scenes_custom_wallpaper" formatted="false">"Свои обои для ночных сцен"</string>
     <string name="text_no_apps_to_close" formatted="false">"Нет приложений для закрытия"</string>
     <string name="text_no_changelog_text_provided_for_this_rele" formatted="false">"Для этого релиза описание изменений не указано."</string>
-    <string name="text_no_disabled_packages_have_been_recorded" formatted="false">"CleanYourTV ещё не зафиксировал ни одного отключённого пакета."</string>
     <string name="text_no_enabled_slides_in_the_active_playlist" formatted="false">"В активном плейлисте нет включённых слайдов"</string>
     <string name="text_no_hidden_apps_hold_ok_on_any_app_on_the" formatted="false">"Нет скрытых приложений. Удерживайте OK на любом приложении в доке и выберите «Скрыть»."</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde" formatted="false">"В этой папке нет изображений (откройте подпапку ниже)"</string>
-    <string name="text_no_keep_all" formatted="false">"Нет, оставить всё"</string>
-    <string name="text_no_matching_apps_found" formatted="false">"Подходящие приложения не найдены"</string>
     <string name="text_no_movies_or_shows_found" formatted="false">"Фильмы и сериалы не найдены"</string>
     <string name="text_no_recent_apps_yet" formatted="false">"Пока нет недавних приложений"</string>
     <string name="text_no_results" formatted="false">"Ничего не найдено"</string>
-    <string name="text_no_saved_disabled_app_backup_was_found_a" formatted="false">"Резервная копия отключённых приложений не найдена, и модель TV не выбрана. Сначала выберите модель TV, если хотите восстановить пакеты по её профилю."</string>
     <string name="text_no_screensaver_or_sleep_while_presenting" formatted="false">"Отключить заставку и сон во время презентации"</string>
     <string name="text_no_settings_backup_json_found_in_this_fo" formatted="false">"В этой папке не найдена резервная копия настроек (.json)"</string>
     <string name="text_no_stock_android_tv_google_tv_launcher_p" formatted="false">"На этом TV не обнаружено пакетов штатных лаунчеров Android TV / Google TV."</string>
     <string name="text_no_stock_android_tv_google_tv_oem_launch" formatted="false">"На этом TV не обнаружено пакетов штатных лаунчеров Android TV / Google TV / OEM."</string>
     <string name="text_no_system_file_picker_available_on_this" formatted="false">"На этом TV нет системного выбора файлов."</string>
-    <string name="text_no_upcoming_or_live_matches_found_for_yo" formatted="false">"Для ваших любимых команд не найдено текущих или ближайших матчей."</string>
     <string name="text_none" formatted="false">"Нет"</string>
     <string name="text_none_choose_png" formatted="false">"Не выбрано — выбрать PNG ›"</string>
     <string name="text_none_clear_action" formatted="false">"Нет (очистить действие)"</string>
     <string name="text_none_found" formatted="false">"Ничего не найдено"</string>
     <string name="text_none_no_action" formatted="false">"Нет (без действия)"</string>
-    <string name="text_none_saved" formatted="false">"Нет записей"</string>
     <string name="text_not_allowed" formatted="false">"Запрещено"</string>
     <string name="text_not_connected_85d0dd" formatted="false">"Не подключено"</string>
     <string name="text_not_connected_ebd8d2" formatted="false">"Не подключено"</string>
-    <string name="text_not_done" formatted="false">"Не выполнено"</string>
-    <string name="text_not_done_select_tv_model_first" formatted="false">"Не выполнено (сначала выберите модель ТВ)"</string>
-    <string name="text_not_downloaded_tap_to_download" formatted="false">"Не загружено · Нажмите для загрузки ›"</string>
     <string name="text_not_installed" formatted="false">"Не установлено"</string>
     <string name="text_not_now" formatted="false">"Не сейчас"</string>
     <string name="text_not_on_this_tv" formatted="false">"Недоступно на этом ТВ"</string>
@@ -672,7 +580,6 @@
     <string name="text_ok_to_switch_or_edit" formatted="false">"OK — переключить или изменить"</string>
     <string name="text_on_default" formatted="false">"Вкл. (по умолчанию)"</string>
     <string name="status_on" formatted="false">"Вкл."</string>
-    <string name="text_on_google_tv_if_you_disable_setupwraith" formatted="false">"На Google TV при отключении setupwraith убедитесь, что ваша сеть Wi-Fi была заново добавлена в настройках Wi-Fi."</string>
     <string name="text_on_pressing_home_launches_tvos_launcher" formatted="false">"Вкл. — нажатие «Домой» открывает 4TreesTV"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the" formatted="false">"На телевизорах TCL и Philips с Android 11/12 прошивка производителя часто скрывает системный выбор главного экрана и принудительно открывает штатный лаунчер по кнопке «Домой». Отключение штатного лаунчера (пункт 2) или включение исправления кнопки «Домой» (пункт 3) гарантирует, что кнопка «Домой» всегда будет открывать 4TreesTV."</string>
     <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa" formatted="false">"На телевизорах TCL, Philips и Google TV прошивка часто принудительно запускает штатный лаунчер при нажатии «Домой». Выполните шаги ниже, чтобы кнопка «Домой» всегда открывала 4TreesTV, затем нажмите «Продолжить»."</string>
@@ -682,7 +589,6 @@
     <string name="text_one_scene_has_to_stay_on" formatted="false">"Хотя бы одна сцена должна оставаться включенной."</string>
     <string name="text_one_tap_actions" formatted="false">"БЫСТРЫЕ ДЕЙСТВИЯ"</string>
     <string name="text_one_wallpaper_has_to_stay_on" formatted="false">"Хотя бы одни обои должны оставаться включёнными."</string>
-    <string name="text_only_your_currently_selected_tv_model_is" formatted="false">"В папке Download сохранена только выбранная модель ТВ.\n\nЗагрузить все модели CleanYourTV снова, чтобы выбрать другую модель?"</string>
     <string name="text_open_4f0000" formatted="false">"Открыть"</string>
     <string name="text_open_55abf9" formatted="false">"Открыть"</string>
     <string name="text_open_android_default_home_settings" formatted="false">"Открыть выбор лаунчера по умолчанию Android"</string>
@@ -696,15 +602,11 @@
     <string name="text_open_system_file_picker" formatted="false">"Открыть системный выбор файлов…"</string>
     <string name="text_open_system_selector_if_supported_by_tv" formatted="false">"Открыть системный выбор (если поддерживается TV) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil" formatted="false">"Открыть фоновый режим / заставку TV (или встроенный вариант)"</string>
-    <string name="text_open_wi_fi_settings" formatted="false">"Открыть настройки Wi-Fi…"</string>
-    <string name="text_optional" formatted="false">" [Необязательно]"</string>
     <string name="text_options" formatted="false">"ПАРАМЕТРЫ"</string>
     <string name="text_or_open" formatted="false">"Или откройте "</string>
     <string name="text_orange" formatted="false">"Оранжевый"</string>
     <string name="text_other_apps_5ccac2" formatted="false">"Приложения"</string>
     <string name="text_other_apps_bdcc9c" formatted="false">"Приложения"</string>
-    <string name="text_packages" formatted="false">"пакетов"</string>
-    <string name="text_page_navigation" formatted="false">"НАВИГАЦИЯ ПО СТРАНИЦАМ"</string>
     <string name="text_pair_now" formatted="false">"Подключить"</string>
     <string name="text_pair_repair_adb_connection" formatted="false">"Подключить / Исправить ADB"</string>
     <string name="text_pair_repair_adb" formatted="false">"Сопрячь / Восстановить ADB"</string>
@@ -720,7 +622,7 @@
     <string name="text_permission_status" formatted="false">"СТАТУС РАЗРЕШЕНИЙ"</string>
     <string name="text_permissions_granted_adb_closed" formatted="false">"Разрешения выданы, ADB закрыт"</string>
     <string name="text_persistent_adb_mode_required" formatted="false">"Требуется постоянный режим ADB"</string>
-    <string name="text_persistent_adb_mode_selected_port_5555_s" formatted="false">"Выбран постоянный режим ADB — порт 5555 остаётся открытым для CleanYourTV и инструментов ADB."</string>
+    <string name="text_persistent_adb_mode_selected_port_5555_s" formatted="false">"Выбран постоянный режим ADB — порт 5555 остаётся открытым для 4TreesTV и инструментов ADB."</string>
     <string name="text_persistent_adb_setup" formatted="false">"Настройка постоянного ADB"</string>
     <string name="text_pictures" formatted="false">"Изображения"</string>
     <string name="text_pink" formatted="false">"Розовый"</string>
@@ -729,16 +631,12 @@
     <string name="text_play_pause" formatted="false">"Воспроизведение / Пауза"</string>
     <string name="text_playing" formatted="false">"Воспроизведение"</string>
     <string name="text_please_allow_install_unknown_apps_for_tv" formatted="false">"Разрешите установку неизвестных приложений для 4TreesTV."</string>
-    <string name="text_please_download_cleanyourtv_first_it_wil" formatted="false">"Сначала загрузите CleanYourTV. Последний выпуск будет загружен в папку Download и распакован с профилями ТВ."</string>
     <string name="text_please_enable_usb_debugging_network_debu" formatted="false">"Включите «Отладку по USB / сети» в разделе «Для разработчиков», затем вернитесь сюда для выполнения этого шага."</string>
     <string name="text_popular_movies_and_series_on_your_stream" formatted="false">"Популярные фильмы и сериалы на ваших стриминговых сервисах"</string>
     <string name="text_power_menu" formatted="false">"Меню питания"</string>
     <string name="text_power_off" formatted="false">"Выключить"</string>
     <string name="text_power_off_screen_off" formatted="false">"Выключить экран"</string>
-    <string name="text_preparing_cleanyourtv" formatted="false">"Подготовка CleanYourTV…"</string>
-    <string name="text_preparing_download_folder" formatted="false">"Подготовка папки Download…"</string>
     <string name="text_preparing_qr_code" formatted="false">"Подготовка QR-кода…"</string>
-    <string name="text_preparing_to_clean_up_unnecessary_files" formatted="false">"Подготовка к очистке ненужных файлов…"</string>
     <string name="text_preparing_uninstall" formatted="false">"Подготовка к удалению…"</string>
     <string name="text_presentation" formatted="false">"Презентация"</string>
     <string name="text_presentation_address_qr_code" formatted="false">"Адрес презентации и QR-код"</string>
@@ -753,20 +651,13 @@
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"Нажмите кнопку на пульте, которую хотите переназначить…\n\n(Стрелки, OK и Назад сохраняются для обычной навигации.)"</string>
     <string name="text_preview" formatted="false">"Предпросмотр"</string>
     <string name="text_preview_lock_screen_now" formatted="false">"Предпросмотр экрана блокировки"</string>
-    <string name="text_previous_page" formatted="false">"Предыдущая страница"</string>
     <string name="text_previous_track" formatted="false">"Предыдущий трек"</string>
     <string name="text_proceed_to_the_next_setup_step_when_you" formatted="false">"Переходите к следующему шагу настройки, когда закончите здесь"</string>
     <string name="text_profile" formatted="false">"Профиль "</string>
     <string name="text_protected_core_package" formatted="false">"Защищённый системный пакет"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_17de20" formatted="false">"Получить полный список приложений через ADB и подобрать модель по именам системных/OEM-пакетов"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_795599" formatted="false">"Получить полный список приложений через ADB и подобрать модель по системным/OEM-пакетам"</string>
-    <string name="text_pulling_full_package_list_from_adb_and_c" formatted="false">"Получение списка пакетов через ADB и сравнение системных/OEM-пакетов среди 341 модели TV…"</string>
     <string name="text_purple" formatted="false">"Фиолетовый"</string>
-    <string name="text_quick_brand_filters" formatted="false">"БЫСТРЫЙ ФИЛЬТР ПО БРЕНДУ"</string>
     <string name="text_quick_settings" formatted="false">"Быстрые настройки"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"ОЗУ: занято %s из %s"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"Wi-Fi переподключен (Далее)"</string>
-    <string name="text_re_enable_all_packages_disabled_by_clean" formatted="false">"Включить обратно все пакеты, отключённые через CleanYourTV по ADB"</string>
     <string name="text_re_enable_all_stock_launchers" formatted="false">"Включить все штатные лаунчеры обратно"</string>
     <string name="text_recent_apps" formatted="false">"Недавние приложения"</string>
     <string name="text_recent_apps_manager_cannot_clear_apps_wh" formatted="false">"Менеджер недавних приложений не может закрывать приложения в безопасном режиме ADB.\n\nВключите постоянный режим ADB в меню «Настройки › Расширенные › Режим работы ADB», чтобы пользоваться этой функцией."</string>
@@ -783,8 +674,6 @@
     <string name="text_reddit_wallpapers" formatted="false">"Обои с Reddit"</string>
     <string name="text_refresh" formatted="false">"Обновить"</string>
     <string name="text_refresh_carousel" formatted="false">"Обновить карусель"</string>
-    <string name="text_refresh_scores" formatted="false">"Обновить счёт"</string>
-    <string name="text_refresh_system_app_list" formatted="false">"↻ Обновить список системных приложений"</string>
     <string name="text_region_mode" formatted="false">"РЕЖИМ РЕГИОНА"</string>
     <string name="text_releases_country_auto" formatted="false">"Автоматически (по языку интерфейса)"</string>
     <string name="text_releases_country_setting" formatted="false">"Страны популярного"</string>
@@ -819,24 +708,15 @@
     <string name="text_reset_settings_to_defaults" formatted="false">"Сбросить настройки по умолчанию"</string>
     <string name="text_reset_to_default" formatted="false">"Сбросить по умолчанию"</string>
     <string name="text_reset_to_default_icon" formatted="false">"Сбросить значок по умолчанию"</string>
-    <string name="text_restore" formatted="false">"Восстановить ›"</string>
-    <string name="text_restore_all_0aeae4" formatted="false">"Восстановить все ›"</string>
-    <string name="text_restore_all_9e718c" formatted="false">"Восстановить все"</string>
     <string name="text_restore_apps_launchers_first" formatted="false">"Сначала восстановить приложения и лаунчеры"</string>
-    <string name="text_restore_by_selected_tv_model" formatted="false">"Восстановить по выбранной модели TV"</string>
     <string name="text_restore_complete" formatted="false">"Восстановление завершено"</string>
-    <string name="text_restore_debloated_apps_2f2301" formatted="false">"Восстановить отключённые приложения"</string>
-    <string name="text_restore_debloated_apps_3d05c1" formatted="false">"Восстановить отключенные приложения…"</string>
-    <string name="text_restore_debloated_apps_43153c" formatted="false">"Восстановить отключённые приложения"</string>
     <string name="text_restore_debloated_apps_disabled_launcher" formatted="false">"Восстановить отключённые приложения и лаунчеры, отозвать разрешения и удалить ›"</string>
     <string name="text_restore_failed" formatted="false">"Ошибка восстановления"</string>
-    <string name="text_restore_options" formatted="false">"ПАРАМЕТРЫ ВОССТАНОВЛЕНИЯ"</string>
     <string name="text_restore_settings_from_folder" formatted="false">"Восстановить настройки из папки…"</string>
     <string name="text_restoring_apps" formatted="false">"Восстановление приложений…"</string>
     <string name="text_resume_06852b" formatted="false">"Продолжить"</string>
     <string name="text_resume_45e750" formatted="false">"Продолжить"</string>
     <string name="text_resume_playback" formatted="false">"Возобновить воспроизведение"</string>
-    <string name="text_retry" formatted="false">"Повторить"</string>
     <string name="text_revoke_all_permissions" formatted="false">"Отозвать все разрешения"</string>
     <string name="text_revoke" formatted="false">"Отозвать ›"</string>
     <string name="text_revoking_all_permissions" formatted="false">"Отзыв всех разрешений…"</string>
@@ -848,19 +728,12 @@
     <string name="text_run_first_time_setup_again" formatted="false">"Запустить первоначальную настройку заново…"</string>
     <string name="text_run_role_home_set_home_activity" formatted="false">"Выполнить ROLE_HOME и set-home-activity ›"</string>
     <string name="text_run_role_home_set_home_activity_over_loc" formatted="false">"Выполнить ROLE_HOME и set-home-activity через локальный ADB ›"</string>
-    <string name="text_run_via_adb" formatted="false">"Выполнить через ADB ›"</string>
     <string name="text_running_settings_put_global_adb_enabled" formatted="false">"Выполнение «settings put global adb_enabled 0» и проверка порта 5555…"</string>
     <string name="text_s_active_s_found" formatted="false">"%s активных / %s найдено ›"</string>
     <string name="text_save" formatted="false">"Сохранить"</string>
-    <string name="text_saved_disabled_packages_tap_to_re_enable" formatted="false">"СОХРАНЁННЫЕ ОТКЛЮЧЁННЫЕ ПАКЕТЫ (НАЖМИТЕ, ЧТОБЫ ВКЛЮЧИТЬ)"</string>
     <string name="text_say_a_movie_show_or_app" formatted="false">"Назовите фильм, сериал или приложение"</string>
-    <string name="text_scan_apps_adb" formatted="false">"Сканировать приложения (ADB)"</string>
-    <string name="text_scan_installed_apps" formatted="false">"Сканировать установленные приложения"</string>
-    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"Сканировать системные приложения для подбора модели"</string>
-    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"Сканировать системные приложения через ADB"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a" formatted="false">"Отсканируйте код или откройте этот адрес на телефоне или компьютере в той же сети Wi-Fi."</string>
     <string name="text_scan_with_your_phone_and_approve" formatted="false">"Отсканируйте с телефона и подтвердите."</string>
-    <string name="text_scanning_tv_system_apps" formatted="false">"Сканирование системных приложений TV…"</string>
     <string name="text_scenes" formatted="false">"СЦЕНЫ"</string>
     <string name="text_screen_off" formatted="false">"Выключить экран"</string>
     <string name="text_screen_saver" formatted="false">"Заставка"</string>
@@ -869,10 +742,7 @@
     <string name="text_search_946f53" formatted="false">"Поиск"</string>
     <string name="text_search_button" formatted="false">"Кнопка «Поиск»"</string>
     <string name="text_search_by_name" formatted="false">"Поиск по названию"</string>
-    <string name="text_search_def46e" formatted="false">"Поиск…"</string>
-    <string name="text_search_filter_by_brand_or_model" formatted="false">"Поиск / Фильтр по бренду или модели…"</string>
     <string name="text_search_for_a_city_or_town" formatted="false">"Найти город или населенный пункт…"</string>
-    <string name="text_search_tv_model_or_brand" formatted="false">"Поиск модели или бренда TV"</string>
     <string name="text_searching" formatted="false">"Поиск…"</string>
     <string name="text_seconds_344f8a" formatted="false">"сек"</string>
     <string name="text_seconds_ee379b" formatted="false">" секунд"</string>
@@ -885,12 +755,8 @@
     <string name="text_security_note_keep_alive_is_enabled_by_d" formatted="false">"Примечание по безопасности: поддержание работы включено по умолчанию. В Безопасном режиме 4TreesTV использует WRITE_SECURE_SETTINGS для восстановления спец. возможностей напрямую без обращения к ADB (даже если ADB включён на TV). В постоянном режиме ADB также может использоваться локальный ADB на порту 5555."</string>
     <string name="text_select_a_folder_and_enable_or_disable_in" formatted="false">"Выберите папку и включайте или отключайте отдельные обои в ней"</string>
     <string name="text_select_a_usage_mode_for_permissions_butt" formatted="false">"Выберите режим выдачи разрешений (спец. возможности для кнопок, «Продолжить просмотр» и Wi-Fi). Выберите ОДИН вариант ниже:"</string>
-    <string name="text_select_all_none" formatted="false">"Выбрать все / снять"</string>
-    <string name="text_select_all_select_none" formatted="false">"Выбрать все / Снять всё"</string>
-    <string name="text_select_at_least_one_package_first" formatted="false">"Сначала выберите хотя бы один пакет."</string>
     <string name="text_select_home_app" formatted="false">"Выберите главный экран"</string>
     <string name="text_select_transparent_png_foreground" formatted="false">"Выберите прозрачный PNG для переднего плана"</string>
-    <string name="text_select_tv_model_first" formatted="false">"Сначала выберите модель TV"</string>
     <string name="text_select_wallpaper_folder_0c14ac" formatted="false">"Выберите папку с обоями"</string>
     <string name="text_select_wallpaper_folder_9bea6b" formatted="false">"Выбрать папку с обоями…"</string>
     <string name="text_select_wallpaper_image" formatted="false">"Выберите изображение обоев"</string>
@@ -930,13 +796,11 @@
     <string name="text_shuffle_folder_dc8ec3" formatted="false">"Случайные фото из папки"</string>
     <string name="text_sign_out" formatted="false">"Выйти"</string>
     <string name="text_signed_in_sign_out" formatted="false">"Вход выполнен · Выйти"</string>
-    <string name="text_similar_model_name" formatted="false">"Похожее название модели"</string>
     <string name="text_single_multi_wallpapers" formatted="false">"Одни / Несколько обоев"</string>
     <string name="text_single_tap_1x" formatted="false">"Одиночное нажатие (1x)"</string>
     <string name="text_skip_now" formatted="false">"Пропустить ›"</string>
     <string name="text_skip_restore_continue" formatted="false">"Пропустить восстановление и продолжить"</string>
     <string name="text_skip_setup" formatted="false">"Пропустить настройку"</string>
-    <string name="text_skip_setupwraith" formatted="false">"Пропустить setupwraith"</string>
     <string name="text_skip_this_step" formatted="false">"Пропустить этот шаг"</string>
     <string name="text_skip_to_the_next_reddit_wallpaper" formatted="false">"Перейти к следующим обоям с Reddit"</string>
     <string name="text_skipping_this_slide" formatted="false">"Пропуск этого слайда"</string>
@@ -948,7 +812,6 @@
     <string name="text_sound" formatted="false">"Звук"</string>
     <string name="text_sources_input_602_scan_757" formatted="false">"Источники / Вход (#602 · скан-код 757)"</string>
     <string name="text_standard_apple_tvos_dock_size" formatted="false">"Стандартный размер дока Apple tvOS"</string>
-    <string name="text_start" formatted="false">"Начать ›"</string>
     <string name="text_start_with_the_tv" formatted="false">"Запускать вместе с TV"</string>
     <string name="text_startup_keep_alive" formatted="false">"ЗАПУСК И ПОДДЕРЖАНИЕ РАБОТЫ"</string>
     <string name="text_step_1_complete_default_home_launcher_se" formatted="false">"Шаг 1 выполнен: лаунчер по умолчанию установлен через ADB!"</string>
@@ -956,8 +819,6 @@
     <string name="text_step_2_disable_system_launchers_google_t" formatted="false">"Шаг 2: Отключить системные лаунчеры (Google TV / Android TV / OEM)"</string>
     <string name="text_step_3_fix_home_button_via_accessibility" formatted="false">"Шаг 3: Исправить кнопку «Домой» через спец. возможности (Назначение кнопок)"</string>
     <string name="text_step_4_open_android_system_home_settings" formatted="false">"Шаг 4: Открыть системные настройки главного экрана Android"</string>
-    <string name="text_stock_android_tv_home_sponsored_rows" formatted="false">"Штатный главный экран Android TV и рекламные строки"</string>
-    <string name="text_stock_google_tv_home_banner_ads" formatted="false">"Штатный главный экран Google TV и рекламные баннеры"</string>
     <string name="text_stop" formatted="false">"Стоп"</string>
     <string name="text_storage" formatted="false">"Хранилище"</string>
     <string name="text_subreddits_select_single_or_multiple" formatted="false">"САБРЕДДИТЫ (ВЫБЕРИТЕ ОДИН ИЛИ НЕСКОЛЬКО)"</string>
@@ -968,12 +829,10 @@
     <string name="text_switch_profile" formatted="false">"Сменить профиль"</string>
     <string name="text_switch_tv_hdmi_inputs_on_screen_even_if" formatted="false">"Переключайте входы TV / HDMI на экране, даже если лаунчер Google TV отключён"</string>
     <string name="text_system_home_launcher_detected_on_this_tv" formatted="false">"На этом TV обнаружен системный лаунчер"</string>
-    <string name="text_system_launchers_83a49b" formatted="false">"Системные лаунчеры"</string>
     <string name="text_system_launchers_d659b5" formatted="false">"Системные лаунчеры"</string>
     <string name="text_tall_glass" formatted="false">"Высокое стекло"</string>
     <string name="text_tap_actions" formatted="false">"ДЕЙСТВИЯ ПО НАЖАТИЮ"</string>
     <string name="text_tap_check_for_updates" formatted="false">"Нажмите «Проверить обновления»"</string>
-    <string name="text_tap_to_detect_select" formatted="false">"Нажмите для определения / выбора…"</string>
     <string name="text_tap_to_include" formatted="false">"Нажмите, чтобы добавить"</string>
     <string name="text_tap_to_set_as_active_wallpaper" formatted="false">"Нажмите, чтобы сделать активными обоями"</string>
     <string name="text_tap_to_toggle_in_scene_rotation_long_pre" formatted="false">"Нажмите, чтобы вкл./выкл. в смене сцен · Удерживайте или используйте действия ниже"</string>
@@ -1016,7 +875,6 @@
     <string name="text_turning_on_adb" formatted="false">"Включение ADB…"</string>
     <string name="text_turning_on_adb_debugging_for_this_troubl" formatted="false">"Включение отладки по ADB для этого шага устранения неполадок…"</string>
     <string name="text_tv_input_source" formatted="false">"Вход / источник TV"</string>
-    <string name="text_tv_model_matched" formatted="false">"Модель TV определена"</string>
     <string name="text_tv_settings_32ce87" formatted="false">"Настройки ТВ"</string>
     <string name="text_tv_settings_95b137" formatted="false">"Настройки ТВ"</string>
     <string name="text_tv_speakers" formatted="false">"Динамики TV"</string>
@@ -1057,7 +915,6 @@
     <string name="text_version_info" formatted="false">"ИНФОРМАЦИЯ О ВЕРСИИ"</string>
     <string name="text_video_failed_1_s_2_s">"Ошибка видео: %1$s\n%2$s"</string>
     <string name="text_video_failed_1_s_media_error_2_d_3_d">"Ошибка видео: %1$s\nОшибка медиа %2$d (%3$d)"</string>
-    <string name="text_view_or_filter_the_complete_list_of_supp" formatted="false">"Просмотр и фильтрация полного списка поддерживаемых моделей TV"</string>
     <string name="text_voice_input_isn_t_available_on_this_tv" formatted="false">"Голосовой ввод недоступен на этом TV"</string>
     <string name="text_voice_needs_the_internet" formatted="false">"Для голосового ввода нужен интернет"</string>
     <string name="text_volume_button_fix_mode_28c643" formatted="false">"Режим исправления кнопок громкости"</string>
@@ -1090,21 +947,16 @@
     <string name="text_wi_fi" formatted="false">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location" formatted="false">"Имя Wi-Fi (геолокация)"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"Wi-Fi, изображение, звук и другие настройки ТВ"</string>
-    <string name="text_wi_fi_settings" formatted="false">"Настройки Wi-Fi…"</string>
     <string name="text_widget_settings" formatted="false">"НАСТРОЙКИ ВИДЖЕТОВ"</string>
     <string name="text_wind" formatted="false">"Ветер "</string>
     <string name="text_yellow" formatted="false">"Жёлтый"</string>
     <string name="text_yellow_button" formatted="false">"Жёлтая кнопка"</string>
-    <string name="text_yes_delete_unnecessary_files" formatted="false">"Да, удалить лишние файлы"</string>
     <string name="text_you_can_also_configure_buttons_later_in" formatted="false">"Кнопки также можно настроить позже в «Настройках»"</string>
     <string name="text_you_need_the_adb_mode_enabled_for_this_t" formatted="false">"Для этого шага устранения неполадок требуется включённый режим ADB. Позже вы всегда сможете изменить режим ADB в «Настройках».\n\nВключить ADB сейчас или пропустить этот шаг?"</string>
     <string name="text_you_re_all_set" formatted="false">"Всё готово"</string>
     <string name="text_your_home_screen" formatted="false">"Ваш главный экран"</string>
     <string name="text_your_name" formatted="false">"Ваше имя"</string>
     <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Ваше имя и аватар. У каждого профиля свои приложения, фон и главный экран. Можно создать до трёх профилей."</string>
-    <string name="text_your_selected_tv_model_s_files_in_the_do" formatted="false">"Файлы выбранной модели ТВ в папке Download были удалены.\n\nЗагрузить CleanYourTV снова для продолжения?"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"Ваша сеть Wi-Fi сейчас принадлежит setupwraith. Перед отключением setupwraith откройте «Настройки Wi-Fi», выберите «Забыть сеть» и подключитесь заново, чтобы сеть сохранилась."</string>
-    <string name="text_youtube_music_optional" formatted="false">"YouTube Music (необязательно)"</string>
     <string name="text_zoom" formatted="false">"Масштаб"</string>
     <string name="text_zoom_in" formatted="false">"Увеличить"</string>
     <string name="text_zoom_out" formatted="false">"Уменьшить"</string>
@@ -1121,22 +973,6 @@
     <string name="weather_condition_sleet">"Мокрый снег"</string>
     <string name="weather_condition_snow">"Снег"</string>
     <string name="weather_condition_thunderstorms">"Гроза"</string>
-    <string name="message_downloaded_1_s_tv_models_ready">"Загружено (готово моделей ТВ: %1$s)"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"Файлы выбранного ТВ отсутствуют (%1$s) — Загрузите CleanYourTV снова"</string>
-    <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"Выбранная модель ТВ:\n%1$s\n\nУдалить остальные ненужные файлы моделей CleanYourTV, чтобы освободить память?"</string>
-    <string name="message_deleting_unnecessary_model_files_1_s_2_s">"Удаление лишних файлов моделей… (%1$s / %2$s)"</string>
-    <string name="message_downloading_to_download_folder_1_s">"Загрузка в папку Download… (%1$s)"</string>
-    <string name="message_unzipping_tv_models_in_download_folder_1_s_files">"Распаковка моделей ТВ в папке Download… (файлов: %1$s)"</string>
-    <string name="message_could_not_download_cleanyourtv_from_github_1_s">"Не удалось загрузить CleanYourTV с GitHub.\n\n%1$s"</string>
-    <string name="message_model_1_s">"Модель: %1$s"</string>
-    <string name="message_product_1_s">"Продукт: %1$s"</string>
-    <string name="message_board_device_1_s">"Плата/Устройство: %1$s"</string>
-    <string name="message_oem_family_1_s">"Семейство OEM: %1$s"</string>
-    <string name="message_exact_tv_model_found_and_selected_automatically">"Найдена и автоматически выбрана точная модель ТВ:\n\n• %1$s (%2$s)\n%3$s"</string>
-    <string name="message_choose_closest_tv_model_1_s">"Выберите ближайшую модель ТВ — %1$s"</string>
-    <string name="message_on_google_tv_sets_wi_fi_networks_saved_during_in" formatted="false">"На телевизорах Google TV сети Wi-Fi, сохранённые при первой настройке, принадлежат пакету com.google.android.tungsten.setupwraith. Отключение setupwraith (чтобы штатный лаунчер Google TV не возвращался) удалит Wi-Fi-сеть, принадлежащую setupwraith.\n\nПеред отключением setupwraith:\n1. Откройте Настройки Wi-Fi → выберите вашу сеть Wi-Fi → Забыть сеть.\n2. Подключитесь к Wi-Fi заново (теперь сеть будет принадлежать com.android.tv.settings).\n3. Вернитесь сюда и нажмите «Wi-Fi переподключён — продолжить»."</string>
-    <string name="message_no_disabled_app_list_has_been_saved_by_cleanyour" formatted="false">"CleanYourTV ещё не сохранял список отключённых приложений.\n\nКогда вы запустите очистку, каждый отключённый пакет будет записан здесь, чтобы вы могли просмотреть их, включить отдельные приложения или восстановить все сразу."</string>
-    <string name="message_no_saved_disabled_app_backup_was_found_and_no_tv" formatted="false">"Резервная копия отключённых приложений не найдена, и модель TV не выбрана.\n\nСначала выберите модель вашего TV, чтобы восстановление знало, какие пакеты нужно включить обратно."</string>
     <string name="message_your_current_tvos_launcher_settings_have_been_sa">"Текущие настройки 4TreesTV сохранены в:\n\n%1$s"</string>
     <string name="message_persistent_adb_mode_keep_port_1_s_open">"Постоянный режим ADB (порт %1$s открыт)"</string>
     <string name="message_connected_paired_port_1_s_open">"Подключено и сопряжено (порт %1$s открыт)"</string>
@@ -1144,10 +980,6 @@
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over" formatted="false">"Будет выполнена команда «settings put global adb_enabled 0» через локальный ADB и проверено, что порт 5555 закрыт в вашей домашней сети.\n\nЕсли разрешение WRITE_SECURE_SETTINGS уже выдано, 4TreesTV продолжит восстанавливать спец. возможности напрямую без ADB!\n\nСовет: для максимальной безопасности также откройте «Для разработчиков» и выберите «Отозвать доступ к отладке по USB»."</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an" formatted="false">"Функция поддержания работы следит за службой специальных возможностей и автоматически включает её обратно, если телевизор её отключает.\n\n✓ Поскольку на этом TV выдано разрешение WRITE_SECURE_SETTINGS, восстановление выполняется напрямую внутри процесса — держать сетевой ADB (порт 5555) открытым не нужно."</string>
     <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"Предупреждение безопасности:\n\n«Поддержание работы» отслеживает и восстанавливает разрешения, если телевизор отключает их в фоне.\n\nБез разрешения WRITE_SECURE_SETTINGS для поддержания работы требуется постоянно включённая отладка по сети (ADB на порту 5555) в домашней сети. Для лучшей защиты сначала выполните «Сопрячь / Восстановить ADB» в Безопасном режиме, чтобы выдать WRITE_SECURE_SETTINGS и закрыть порт 5555.\n\nВсё равно включить «Поддержание работы»?"</string>
-    <string name="message_warning_manual_debloat_lists_all_system_apps_ins" formatted="false">"ВНИМАНИЕ: в ручной очистке показаны ВСЕ системные приложения вашего TV.\n\n• Отключайте пакеты, только если точно знаете, за что они отвечают.\n• Отключение базовых служб Android, служб входов/тюнера TV или пакетов настроек может сломать HDMI, Wi-Fi, пульт или привести к циклической перезагрузке.\n\nПродолжить на свой страх и риск?"</string>
-    <string name="message_browse_search_all_1_s_tv_models">"Просмотр / поиск всех %1$s моделей ТВ"</string>
-    <string name="message_scanning_installed_system_packages_over_adb_and">"Сканирование системных пакетов через ADB и сравнение по %1$s моделям ТВ…"</string>
-    <string name="message_all_1_s_tv_models">"Все %1$s моделей ТВ"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio" formatted="false">"Разрешение WRITE_SECURE_SETTINGS и все права лаунчера активны, а ADB (порт 5555) закрыт для вашей безопасности.\n\nСовет: для максимальной защиты также выберите «Отозвать доступ к отладке по USB» в разделе «Для разработчиков»."</string>
     <string name="search_offer_subscription">"Подписка"</string>
     <string name="search_offer_free">"Бесплатно"</string>
@@ -1169,13 +1001,6 @@
     <string name="control_item_settings" formatted="false">"Ярлык «Настройки»"</string>
     <string name="control_item_search" formatted="false">"Ярлык «Поиск / Ассистент»"</string>
     <string name="control_item_weather_panel" formatted="false">"Панель погоды (сегодня и завтра)"</string>
-    <string name="cyt_all_count">"Все (%1$s)"</string>
-    <string name="cyt_page_range">"СТРАНИЦА %1$s ИЗ %2$s (%3$s–%4$s ИЗ %5$s)"</string>
-    <string name="cyt_models_count">"МОДЕЛИ (%1$s)"</string>
-    <string name="cyt_page_number">"Страница %1$s из %2$s"</string>
-    <string name="cyt_packages_on_tv">"ПАКЕТЫ НА ЭТОМ ТВ (%1$s)"</string>
-    <string name="cyt_all_system_apps">"ВСЕ СИСТЕМНЫЕ ПРИЛОЖЕНИЯ (%1$s — НАЖМИТЕ ДЛЯ ВКЛ / ВЫКЛ)"</string>
-    <string name="football_favorite_team_added">"Добавлена любимая команда: %1$s"</string>
     <string name="wallpaper_tessellated_pavement" formatted="false">"Мозаичная мостовая"</string>
     <string name="wallpaper_grose_valley" formatted="false">"Долина Гроуз"</string>
     <string name="wallpaper_albury_storm" formatted="false">"Шторм в Олбери"</string>
@@ -1214,13 +1039,7 @@
     <string name="profile_color_peach" formatted="false">"Персиковый"</string>
     <string name="profile_color_silver" formatted="false">"Серебристый"</string>
     <string name="setup_adb_close_steps" formatted="false">"1. Откройте Настройки ТВ → Система → О системе и нажмите «Сборка» 7 раз, чтобы открыть параметры разработчика.\n2. Откройте Настройки → Система → Для разработчиков и включите Отладку по USB / Сети.\n3. Вернитесь сюда и выберите «Выдать разрешения» (порт ADB 5555 закроется автоматически сразу после настройки)."</string>
-    <string name="setup_adb_keep_steps" formatted="false">"1. Откройте Настройки ТВ → Система → О системе и нажмите «Сборка» 7 раз, чтобы открыть параметры разработчика.\n2. Откройте Настройки → Система → Для разработчиков и включите Отладку по USB / Сети.\n3. Вернитесь сюда и выберите «Выдать разрешения» (ADB останется включённым для CleanYourTV)."</string>
-    <string name="cyt_disable_selected_packages">"Отключить выбранные пакеты (%1$s)"</string>
-    <string name="cyt_restore_all_saved_packages">"Восстановить все сохранённые пакеты (%1$s)"</string>
-    <string name="cyt_all_tv_models">"Все модели ТВ (%1$s)"</string>
-    <string name="cyt_disabled_apps">"Отключённые приложения (%1$s — нажмите, чтобы включить)"</string>
-    <string name="cyt_restore_saved">"Восстановить сохранённые (%1$s)"</string>
-    <string name="cyt_restore_model_list">"Восстановить по списку модели (%1$s)"</string>
+    <string name="setup_adb_keep_steps" formatted="false">"1. Откройте Настройки ТВ → Система → О системе и нажмите «Сборка» 7 раз, чтобы открыть параметры разработчика.\n2. Откройте Настройки → Система → Для разработчиков и включите Отладку по USB / Сети.\n3. Вернитесь сюда и выберите «Выдать разрешения» (ADB останется включённым для 4TreesTV)."</string>
     <string name="launcher_desc_stock_google_tv_home_screen_banner_ads" formatted="false">"Штатный главный экран Google TV и рекламные баннеры"</string>
     <string name="launcher_desc_google_tv_launcher_watchdog_disable_together_with_launcherx" formatted="false">"Служба контроля лаунчера Google TV (отключайте вместе с LauncherX)"</string>
     <string name="launcher_desc_stock_android_tv_home_screen" formatted="false">"Штатный главный экран Android TV"</string>
@@ -1270,12 +1089,6 @@
     <string name="scene_night" formatted="false">"Ночь"</string>
     <string name="scene_rainforest_dawn" formatted="false">"Рассвет в тропиках"</string>
     <string name="scene_waterline" formatted="false">"Водная гладь"</string>
-    <string name="cyt_summary_done">"Готово (отключено: %1$s)"</string>
-    <string name="cyt_summary_not_done">"Не завершено (отключено %1$s/%2$s)"</string>
-    <string name="cyt_similar_apps_scanned">"Модели с похожими приложениями (проверено: %1$s)"</string>
-    <string name="cyt_closest_matches_scanned">"НАИБОЛЕЕ ПОХОЖИЕ (ПРОВЕРЕНО: %1$s)"</string>
-    <string name="cyt_restore_saved_disabled_apps">"Восстановить сохранённые отключённые приложения (пакетов: %1$s)"</string>
-    <string name="cyt_restore_package_count">"Восстановить (%1$s пак.)"</string>
     <string name="cyt_starting_disable">"Запуск очистки через ADB для %1$s пакетов…"</string>
     <string name="cyt_starting_restore">"Повторное включение %1$s пакетов через ADB…"</string>
     <string name="cyt_restore_success">"Восстановлено пакетов: %1$s. Изменения сохранены."</string>
@@ -1284,52 +1097,21 @@
     <string name="settings_restore_from_download">"Восстановить из Download/%1$s"</string>
     <string name="settings_restore_from_folder">"Восстановить из этой папки (%1$s)"</string>
     <string name="uninstall_restore_permissions_explanation" formatted="false">"Перед удалением 4TreesTV:\n\n1. Включите обратно все отключённые приложения и системные лаунчеры, чтобы у ТВ остался рабочий домашний экран.\n2. Автоматически отзовите все специальные разрешения 4TreesTV (Спец. возможности, Keep Alive, лаунчер по умолчанию), чтобы Android удалил приложение без ошибок.\n3. Откройте системный экран удаления 4TreesTV.\n\nКак вы хотите продолжить?"</string>
-    <string name="cyt_restore_saved_confirmation">"Найдены сохранённые данные об отключённых приложениях (пакетов: %1$s).\n\nВключить обратно все %1$s сохранённых пакетов через ADB?"</string>
     <string name="folder_shuffle_enabled">"Перемешивание папки включено: %1$s"</string>
     <string name="folder_shuffle_enabled_empty" formatted="false">"Перемешивание папки включено: "</string>
     <string name="lock_folder_shuffle_enabled">"Перемешивание папки экрана блокировки: %1$s"</string>
     <string name="lock_folder_shuffle_enabled_empty" formatted="false">"Перемешивание папки экрана блокировки: "</string>
-    <string name="cyt_no_direct_model">"Прямого совпадения для %1$s не найдено. Используйте «Сканировать системные приложения через ADB» выше для подбора ближайшего профиля ТВ."</string>
-    <string name="cyt_no_direct_model_empty" formatted="false">"Прямого совпадения не найдено. Используйте «Сканировать системные приложения через ADB» выше для подбора ближайшего профиля ТВ."</string>
-    <string name="cyt_selected_model">"Выбранная модель: %1$s"</string>
-    <string name="cyt_selected_model_empty" formatted="false">"Выбранная модель: "</string>
-    <string name="cyt_checking_model">"Проверка установленных пакетов через ADB для %1$s…"</string>
-    <string name="cyt_checking_model_empty" formatted="false">"Проверка установленных пакетов через ADB…"</string>
-    <string name="cyt_checking_model_wifi">"Проверка пакетов и статуса Wi-Fi через ADB для %1$s…"</string>
-    <string name="cyt_checking_model_wifi_empty" formatted="false">"Проверка пакетов и статуса Wi-Fi через ADB…"</string>
-    <string name="cyt_no_model_packages">"Ни один из пакетов списка %1$s не установлен на этом ТВ."</string>
-    <string name="cyt_no_model_packages_empty" formatted="false">"Ни один из пакетов этого списка не установлен на этом ТВ."</string>
-    <string name="cyt_restore_selected_model">"Восстановить профиль выбранной модели (%1$s — %2$s пакетов)"</string>
-    <string name="cyt_restore_selected_model_empty">"Восстановить профиль выбранной модели (%2$s пакетов)"</string>
-    <string name="cyt_reenable_model_packages">"Включить обратно все пакеты в %1$s"</string>
-    <string name="cyt_reenable_model_packages_empty" formatted="false">"Включить обратно все пакеты в профиле"</string>
-    <string name="cyt_brand_oem">"Бренд/OEM: %1$s"</string>
-    <string name="cyt_model_search">"Поиск: «%1$s» (%2$s)"</string>
     <string name="cyt_disabling_progress">"Отключение (%1$s/%2$s):\n%3$s"</string>
     <string name="cyt_enabling_progress">"Включение (%1$s/%2$s):\n%3$s"</string>
     <string name="settings_restored_from_path">"Настройки успешно восстановлены из:\n%1$s"</string>
     <string name="settings_restore_failed_from_path">"Не удалось восстановить настройки из:\n%1$s"</string>
     <string name="settings_backup_write_failed">"Не удалось записать в Download/%2$s%1$s\n\nРазрешите доступ к хранилищу и повторите попытку."</string>
-    <string name="cyt_one_model_kept">"Сохранена 1 модель (%1$s) · Нажмите, чтобы загрузить все"</string>
-    <string name="cyt_oem_package_match">"%1$s/%2$s OEM-пакетов: %3$s"</string>
     <string name="cyt_protected_package">"%1$s — защищённый системный пакет, его нельзя отключить автоматически."</string>
-    <string name="cyt_select_apps_for_model">"Выберите приложения для отключения — %1$s (найдено: %2$s)"</string>
-    <string name="cyt_select_apps_for_model_empty">"Выберите приложения для отключения (найдено: %2$s)"</string>
-    <string name="cyt_disabled_for_model">"Успешно отключено %1$s пакетов для %2$s.\n\n• Список отключённых приложений (%3$s) сохранён для быстрого восстановления.\n• Состояние пакетов записано на диск (sync)."</string>
-    <string name="cyt_disabled_for_model_empty">"Успешно отключено %1$s пакетов.\n\n• Список отключённых приложений (%3$s) сохранён для быстрого восстановления.\n• Состояние пакетов записано на диск (sync)."</string>
-    <string name="cyt_restore_model_confirmation">"Сохранённый список отключённых приложений не найден.\n\nВосстановление использует выбранную модель ТВ (%1$s) и включит %2$s пакетов через ADB."</string>
-    <string name="cyt_restore_model_confirmation_empty">"Сохранённый список отключённых приложений не найден.\n\nВосстановление использует выбранную модель ТВ и включит %2$s пакетов через ADB."</string>
     <string name="cyt_critical_service_warning">"%1$s (%2$s) — критическая системная служба, необходимая для работы пульта ТВ и Bluetooth.\n\nЕё нельзя отключать ни при каких обстоятельствах."</string>
-    <string name="cyt_critical_service_warning_hebrew_fallback">"%1$s (%2$s) — критическая системная служба, необходимая для работы пульта ТВ и Bluetooth.\n\nЕё нельзя отключать ни при каких обстоятельствах."</string>
-    <string name="cyt_core_package_warning">"%1$s (%2$s) — базовый системный пакет.\n\nЕго отключение может нарушить настройки системы, входы ТВ или стабильность работы. Всё равно отключить?"</string>
-    <string name="cyt_core_package_warning_hebrew_fallback">"%1$s (%2$s) — базовый системный пакет.\n\nЕго отключение может нарушить настройки системы, входы ТВ или стабильность работы. Всё равно отключить?"</string>
-    <string name="cyt_no_model_packages_scan">"Ни один из пакетов списка %1$s (%2$s) не установлен на этом ТВ.\n\nПросканировать установленные приложения через ADB для подбора ближайшей модели ТВ?"</string>
-    <string name="cyt_no_model_packages_scan_hebrew_fallback">"Ни один из пакетов списка %1$s (%2$s) не установлен на этом ТВ.\n\nПросканировать установленные приложения через ADB для подбора ближайшей модели ТВ?"</string>
     <string name="button_remap_removed">"Переназначение для %1$s удалено."</string>
     <string name="button_remap_removed_empty" formatted="false">"Переназначение удалено."</string>
     <string name="dock_move_tooltip">"Переместить %1$s  ·  Влево/Вправо, OK по завершении"</string>
     <string name="dock_move_tooltip_empty" formatted="false">"Перемещение  ·  Влево/Вправо, OK по завершении"</string>
-    <string name="cyt_package_match_reason">"%1$s/%2$s прил. (%3$s)"</string>
     <string name="profile_switch_to">"Переключиться на %1$s"</string>
     <string name="profile_switch_to_empty" formatted="false">"Переключиться на "</string>
     <string name="profile_switch_to_manual_setup" formatted="false">"Перейти к ручной настройке"</string>

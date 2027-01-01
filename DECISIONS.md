@@ -83,7 +83,26 @@ Feature F6. Planned. Related to F4 and F5. The owner's words:
 - "need to be able to link a Plex Manager User to a 4TreesTV user"
 - Open: how the TV reaches Plex Manager (same question as F4).
 - "we need to figure out how to link this content to a user, but we'll add that later on". For later: said about the widget content and the room name (F10, F11), which don't wait for it.
-- Open: how the link is made with a TV remote, and whether a 4TreesTV user is one of the app's existing profiles (up to 3).
+- Open: how the link is made with a TV remote, and whether the app's existing profiles become those profiles.
+
+Users and TVs, the end goal. Not part of the next build. The owner's words:
+- "the relationship between Plex Manager User and TVs will be a many to many relationship"
+- "a User can have a profile to many TVs"
+- "a TV will be shared by many Users"
+
+Recommended, not decided:
+- Plex Manager holds the links between users and TVs.
+- Some settings belong to the TV (room name, address, version). Others belong to the user's profile (calendar, news choices, unread messages) and follow the user to each TV.
+- Personal data needs that user's own approval on the TV, not just the TV's key.
+
+Checked against the next build. Nothing has to change first:
+- F9: the list of TVs stores nothing about users. Links go in a separate list later, never as one user on a TV's entry.
+- F11: the room name belongs to the TV, so it stays as designed.
+- F12: a backup covers the whole TV, with every profile on it. Restoring one replaces the settings of everyone who uses that TV. Later, a restore for one user needs the profile settings kept apart from the TV settings.
+
+To change when this is built, and to keep in mind for F5 and F7:
+- The app allows 3 profiles on a TV.
+- Widget choices, notes and calendar settings are stored once per TV today, so every profile shares them. New calendar and news choices (F5, F7) should be stored per profile from the start.
 
 ## Widget connections
 Feature F7. Planned. Related to F4 and F5. The owner's words:

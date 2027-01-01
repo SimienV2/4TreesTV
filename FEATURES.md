@@ -15,7 +15,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F2 | Simpler menus and navigation, so nothing is confusing | Needs an answer: agree the new layout first |
 | F4 | Live Home Screen: always pulling in new information from Plex Manager, news, sports and weather for several zip codes, with visible updates and transitions | Needs an answer: where the information goes on the screen, and how to reach Plex Manager. [Spec](DECISIONS.md#live-home-screen) |
 | F5 | Home Screen Widgets: 20% transparency that can be changed in Settings, and nine widget sources: US News Headlines, US Sports Headlines, Entertainment News, Weather, Calendar, and from Plex Manager Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages. Related to F4 | Needs an answer: what 20% means, where the widgets go on the screen, and how the TV reaches Plex Manager. [Spec](DECISIONS.md#home-screen-widgets) |
-| F6 | Account Links: link a Plex Manager user to a 4TreesTV user. Related to F4 and F5 | Needs an answer: how the TV reaches Plex Manager, and how the link is made with a remote. [Spec](DECISIONS.md#account-links) |
+| F6 | Account Links: link a Plex Manager user to a 4TreesTV user. End goal: a user can have a profile on many TVs, and a TV is shared by many users. Related to F4 and F5 | Needs an answer: how the TV reaches Plex Manager, and how the link is made with a remote. [Spec](DECISIONS.md#account-links) |
 | F7 | Widget connections: connect to a Google or Apple Calendar, and choose from popular news and sports resources that are free to use. Related to F4 and F5 | Needs an answer: how to sign in to a calendar with a TV remote, and which resources to offer. [Spec](DECISIONS.md#widget-connections) |
 | F8 | Lists in the app: Features, Wish List and Parked Items appear under Settings, About, and stay current as the project develops | Needs an answer: whether the TV only shows the lists or can also add and edit them, and the layout (mockup first). [Spec](DECISIONS.md#lists-in-the-app) |
 | F9 | **Next major update, and the next build after 1.0.001 has an APK.** Live deploy in Active Build Mode: when the APK is done, Claude tells the owner's home server to push it to the chosen TV over ADB. Nothing runs unattended. The TVs are in one list that Plex Manager and 4TreesTV will share. Temporary: later, an auto update feature with an on/off switch in Settings replaces it. Was P1 | Needs an answer: the TV's address and ADB port, kept on the home server. [Spec](DECISIONS.md#live-deploy) |
@@ -62,6 +62,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 22:11 | F11 | Added to Features |
 | 2027-01-01 22:11 | F6 | Note added: linking content to a user comes later |
 | 2027-01-01 22:12 | F12 | Added to Features |
+| 2027-01-01 22:15 | F6 | Decision added: users and TVs are many to many |
 
 ## Built
 

@@ -22,6 +22,7 @@ What the owner decided, and why. Read the entry before changing something, and u
 ## Signing
 - Decided: one permanent key, made on the owner's computer by `tools/signing/create-key.ps1` and stored as GitHub secrets.
 - Why: new versions then install over the old one.
+- The key is made once, on one computer, and backed up. Other devices never need it, because GitHub signs the builds.
 
 ## Java package name
 - `com.techgenius.tvoslauncher` became `com.fourtrees.tv` everywhere, so changes from the original project can't be merged automatically. Copy over the ones that are wanted.

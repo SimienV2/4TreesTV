@@ -33,6 +33,13 @@ Only the owner moves an item between lists.
 
 Installing on the TV is by hand for now. Live deploy is a Parked Item.
 
+## Working from several devices
+The owner works from a phone, a Windows PC and Macs, often on the same day.
+- GitHub is the only source of truth. Pull `main` before starting and push when done. Never leave work on one device.
+- Builds run on GitHub, so no device needs the Android tools or the signing key.
+- Give steps that work on the device the owner is using. Ask if it matters.
+- The signing key is made once. Never run `tools/signing/create-key.ps1` on a second device: it would make a different key.
+
 ## Keeping cost down
 - Start with this file, FEATURES.md and the one DECISIONS.md entry you need. Don't read the whole codebase or old threads.
 - Code map: docs/architecture.md. `MainActivity`, `SettingsActivity`, `HomeDashboard` and `PowerService` are very large: search them, then read only the lines you need.

@@ -402,7 +402,7 @@ What the app does today:
 - Profiles: a "Who's watching" screen, opened from the name bar on Home. It can also open when the TV wakes, if that is switched on and there are two or more profiles.
 - PIN: each profile can have its own 4-digit PIN, asked when switching to it and after a restart. It isn't asked when the TV wakes on the same profile.
 - Unknown User: there is no guest or anonymous mode. One profile is always active, and the TV wakes on the last one used.
-- Screen: the app can turn the screen off and keep it on, but has nothing that turns it on.
+- Screen: see Always awake and blank screen.
 - Senses: the app doesn't use a microphone or a camera.
 
 What senses the person. The owner's words:
@@ -413,6 +413,25 @@ What senses the person. The owner's words:
 
 Open:
 - Which of the three later ones to use: motion sensor, USB camera or USB microphone.
+
+## Always awake and blank screen
+Applies to W2 and F17. The owner's words:
+- "we want 4TreesTV to constantly be awake and on screen"
+- "the home screen launcher needs to include a blank screen or screen off option"
+- Open: which list the blank screen option goes in. It has no item number yet.
+
+What the app does today:
+
+| | What it does | Where it is | What brings the picture back | Does the app keep running |
+|---|---|---|---|---|
+| Screen off | Shows a full black picture and pauses what is playing. The TV stays on, so it is not standby. Only if that fails, it asks Android to sleep | Control Center, Power Off. Also the Sleep Timer and a remapped remote button | Any button on the remote | Yes, so it could receive a sensor signal |
+| Caffeine | Keeps the TV awake and blocks Android's own screensaver and sleep. Off by default | Settings, Advanced, Startup & keep alive | Not needed | Yes |
+| The TV's own standby | The TV is off, or nearly off | The power button on the remote | The remote | Don't count on it. Some TVs also leave the network |
+
+- So always awake plus a black picture suits W2: the app keeps running, and can remove the black picture itself when it gets a signal. Nothing in the app listens for a sensor today.
+- A black picture is not the same as off. On many TVs the backlight stays on, so the room may still see a faint glow, and the TV uses more power than in standby.
+- Burn-in: nothing in the app is made to prevent it. Caffeine also blocks Android's screensaver, so the clock, dock and widgets would stay in one place for hours.
+- Recommended, not decided: go to the black picture after a set time with no button pressed and nothing playing, and move the clock a little now and then while Home is showing.
 
 ## Two modes and profile PIN
 Features F17 and F18. Planned, and best built together. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:

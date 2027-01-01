@@ -260,6 +260,49 @@ Feature F13. Ready. Related to F6. The owner's words:
 - Build note: first-time setup says "Up to three people can have one". Change it in the English text and the 19 translations, and change "3" in README.md, docs/README.md, docs/features.md and docs/architecture.md.
 - The existing 3 profiles and older backups keep working.
 
+## Remove CleanYourTV
+Feature F14. Planned. Related to F2. The owner's words:
+- "Feature Removal - Advanced-CleanYourTV"
+- "remove all the menu options to CleanYourTV"
+- "keep disable system launchers and ad-blocking private DNS"
+
+| Option in Settings, Advanced, CleanYourTV (Beta) | What happens |
+|---|---|
+| Download CleanYourTV | Goes |
+| Choose TV model, with its scan and full model list | Goes |
+| Debloat status | Goes |
+| Debloat TV… | Goes |
+| Disable system launchers… | **Stays** |
+| Manual debloat (All system apps)… | Goes |
+| Disabled apps backup | Goes |
+| Restore debloated apps… | Goes |
+| Ad-blocking Private DNS (AdGuard) | **Stays** |
+| The CleanYourTV note under the list | Goes |
+
+What depends on what:
+- Neither option that stays needs the CleanYourTV download or a TV model. Both need the app's ADB connection, as they do today.
+- Ad-blocking Private DNS stands alone, and the same row turns it off again.
+- Disable system launchers shares code with the parts that go: the list of apps turned off, and the turn off and turn on commands. Keep those. Its own screen turns launchers back on, one at a time or all together.
+- The launcher screen also opens from the Default Home screen, first-time setup and the permission prompts. Those stay.
+- Uninstall 4TreesTV offers to turn apps and launchers back on first. That stays.
+
+The gap: apps turned off with Debloat TV or Manual debloat can't be turned back on from the app once the restore rows go, except by uninstalling 4TreesTV.
+- Recommended, not decided: one row, "Turn apps back on", shown only on a TV where the app's list still holds such apps. It disappears when they are all back on.
+- The app's list is lost when the app is uninstalled, unless a settings backup is restored. Apps turned off before that can only be turned on in Android's own settings or over ADB.
+
+Proposed layout, not decided. The last section of Advanced gets a plain name and two rows:
+
+```
+SYSTEM LAUNCHERS & AD BLOCKING
+  Disable system launchers…             All disabled (2)
+  Ad-blocking Private DNS (AdGuard)     On
+```
+
+- Build note: the launcher screen shares messages such as "Debloating TV". Reword them, and the Uninstall row's "Restore debloated apps".
+- Build note: when the last app is turned back on, the saved list is read again from an older file, so apps can look turned off when they are on. Clear that file too.
+- Build note: keep the preference names, so older backups still restore. Keep the CleanYourTV credit in NOTICE.
+- Open: the layout above, and the "Turn apps back on" row.
+
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.
 - Keep: LICENSE, his copyright in NOTICE, the line in README, and Original project on the About screen. The license requires the first two.

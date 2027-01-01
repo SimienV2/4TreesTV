@@ -197,6 +197,36 @@ Open:
 - The TV's address and ADB port, which go in the server's TV list and not in this repo.
 - The open point under How the two share the list. It doesn't hold up the first push.
 
+## Backup before an update
+Feature F12. Planned. Related to F9 (Live deploy). The owner's words:
+- "when deploying a new update, we need to make sure there is a backup created beforehand"
+- "backups and settings stored in JSON will be stored" on the home server, and "pushed from" it "when required"
+- "maybe not everytime there is a build but a centrally located backup would be help"
+
+What the app does today:
+- Settings has Backup and Restore. The backup is one JSON file in the TV's Download folder.
+- It copies every stored setting, including private ones in plain text: the TMDB token, the Stremio and Nuvio sign-ins, notes, the weather location, profile names and the scrambled (hashed) PINs.
+- It leaves out everything the app keeps as a file: custom icons, custom wallpapers, each profile's Continue Watching list, and the app's own ADB key.
+- The home server can't start a backup or a restore. Both need someone to press the row in Settings. The app gives ADB no command for it, Android's own backup is switched off for the app, and a release build doesn't let ADB read its private files.
+
+To build:
+- In the app: a backup command and a restore command that work over ADB with nobody at the TV. Only ADB may use them, not other apps on the TV, because the backup holds sign-ins.
+- Keep the backup format, so older backups still restore.
+- In the push script: back up, check that the file is complete, and only then install. A separate job restores a chosen backup.
+- After a restore, the ADB pairing state must match the TV and not the backup. Today a restored backup can say paired when the app is not.
+- The version on the TV needs these commands before the server can use them. So before the first update that adds them, the owner makes the backup by hand in Settings.
+
+Recommended, not decided:
+- Back up automatically before every push, because it is small and quick, and keep the last 10 for each TV.
+- Stop the push if the backup fails.
+- Restore only when the owner asks.
+- Backups stay in the private folder on the home server, one set per TV, and never go in this repo.
+- Build it together with F9.
+
+Open:
+- Whether to back up before every push, or only when the owner asks.
+- Whether to add custom icons and wallpapers to the backup. They aren't settings, and they make it bigger.
+
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.
 - Keep: LICENSE, his copyright in NOTICE, the line in README, and Original project on the About screen. The license requires the first two.

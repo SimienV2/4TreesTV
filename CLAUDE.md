@@ -33,6 +33,13 @@ Only the owner moves an item between lists.
 
 Installing on the TV is by hand for now. Live deploy is a Parked Item.
 
+## Working with the owner
+Aim for an intuitive, collaborative conversation. The owner describes ideas in two ways:
+- **High level** (most features and wishes): add it to the list, say back in a line or two what you think is meant, and offer one recommendation if you have a good one. Don't ask for details until the item is close to being built.
+- **Very detailed** (a specific screen, experience or workflow): treat it as the spec. Record every detail in DECISIONS.md in the owner's words, and build exactly that. If a detail won't work well with a TV remote, say so and suggest an alternative before building. Don't quietly change it.
+
+For anything visual, show a simple mockup or step-by-step flow and agree it before coding.
+
 ## Working from several devices
 The owner works from a phone, a Windows PC and Macs, often on the same day.
 - GitHub is the only source of truth. Pull `main` before starting and push when done. Never leave work on one device.

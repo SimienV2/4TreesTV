@@ -111,6 +111,27 @@ Open and recommended:
 - Open: the layout. Agree a mockup before coding.
 - For the build: the History table in FEATURES.md holds the dates. The Built table has no areas yet, so finished items need one before they can be grouped.
 
+## Live deploy
+Feature F9, was P1. Planned. The owner's words:
+- "the next major update is the auto deploy feature"
+
+What the app does today, from the code:
+- It looks for a newer GitHub release when Home opens, at most once every 15 minutes, if Automatic Updates is on (the default).
+- It never installs by itself. It always shows a popup, and someone has to press Install.
+- After that press, with ADB on and paired, it installs with no further question. With ADB off, Android's own installer asks for confirmation too.
+- It refuses an update that is signed with a different key.
+
+What is missing:
+- GitHub builds don't publish releases, so the app never finds an update. The build needs to publish one with the signed APK. The repo is public, so each APK will be a public download.
+- To install with no press at all, over ADB: skip the popup.
+- To install with no press and without ADB: possible on Android 12 or newer, where an app may update itself if it declares `UPDATE_PACKAGES_WITHOUT_USER_ACTION` and asks for no user action. The app does neither yet. Android can still decide to ask, so this needs a test on the TV. On Android 11 or older, it takes ADB.
+- The TV first needs a version signed with the permanent key, installed by hand once.
+
+Open:
+- Whether updates install by themselves, or after one press of Install.
+- If by themselves, when. Home closes and reopens during an install. Recommended, not decided: only while the TV is idle, never while something is playing.
+- Which Android version the TV has, and whether ADB is on in the app's settings.
+
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.
 - Keep: LICENSE, his copyright in NOTICE, the line in README, and Original project on the About screen. The license requires the first two.
@@ -118,7 +139,7 @@ Open and recommended:
 ## Builds
 - Decided: ideas are queued, and a build starts only on "build it". One build takes every Ready Feature.
 - How: GitHub builds only when `version.txt` changes on `main`, or when started by hand.
-- Decided: live deploy comes later.
+- Decided: live deploy is the next major update. See Live deploy.
 
 ## Signing
 - Decided: one permanent key, made on the owner's computer by `tools/signing/create-key.ps1` and stored as GitHub secrets.

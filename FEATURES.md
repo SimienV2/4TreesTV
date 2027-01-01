@@ -2,9 +2,9 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 6 |
+| [Features](#features) | 7 |
 | [Wish List](#wish-list) | 1 |
-| [Parked Items](#parked-items) | 1 |
+| [Parked Items](#parked-items) | 0 |
 
 A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for the process.
 
@@ -18,6 +18,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F6 | Account Links: link a Plex Manager user to a 4TreesTV user. Related to F4 and F5 | Needs an answer: how the TV reaches Plex Manager, and how the link is made with a remote. [Spec](DECISIONS.md#account-links) |
 | F7 | Widget connections: connect to a Google or Apple Calendar, and choose from popular news and sports resources that are free to use. Related to F4 and F5 | Needs an answer: how to sign in to a calendar with a TV remote, and which resources to offer. [Spec](DECISIONS.md#widget-connections) |
 | F8 | Lists in the app: Features, Wish List and Parked Items appear under Settings, About, and stay current as the project develops | Needs an answer: whether the TV only shows the lists or can also add and edit them, and the layout (mockup first). [Spec](DECISIONS.md#lists-in-the-app) |
+| F9 | **Next major update.** Live deploy (auto deploy): a new build reaches the TV without copying a file by hand. Was P1 | Needs an answer: whether updates install by themselves or after one press of Install, when they may install, and which Android version and ADB mode the TV uses. [Spec](DECISIONS.md#live-deploy) |
 
 ## Wish List
 
@@ -27,9 +28,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 
 ## Parked Items
 
-| # | Item | Waiting for |
-|---|---|---|
-| P1 | Live deploy: a new build reaches the TV without copying a file by hand | The owner's go-ahead. The app can already install updates from this repo's GitHub releases, but builds don't publish releases yet |
+Nothing parked.
 
 ## History
 
@@ -50,6 +49,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 18:44 | F6 | Added to Features |
 | 2027-01-01 18:44 | F7 | Added to Features |
 | 2027-01-01 18:47 | F8 | Added to Features |
+| 2027-01-01 18:52 | P1 | Moved from Parked Items to Features as F9, the next major update |
 
 ## Built
 

@@ -31,7 +31,7 @@ Only the owner moves an item between lists.
 6. Check that the **Build APK** run passed and says "permanent key". If it failed, fix it before reporting.
 7. Report the version, what changed, the link to the run, and what to check on the TV. Nothing else.
 
-Installing on the TV is by hand for now. Live deploy is a Parked Item.
+Installing on the TV is by hand for now. Live deploy is Feature F9, the next major update.
 
 ## Coding standards
 **Keep the documents and instructions up to date automatically. The owner should never have to remind you.** This applies to every chat and every device.

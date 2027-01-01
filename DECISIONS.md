@@ -58,7 +58,13 @@ Feature F4. Planned. The owner's words:
 - "As the clock moves around the screen based on its rotation and layout, this will feel like its live and in constant updates."
 - A custom RSS feed may come later. It is on the Wish List.
 - Keep: the Home Screen's open landscape and large clock, as decided in Look and style.
-- Open: where the information goes, which Plex Manager information to show beyond the widget sources in F5, how the TV signs in to Plex Manager, and which teams, leagues, news sources and zip codes.
+- Open: where the information goes, which Plex Manager information to show beyond the widget sources in F5, and which teams, leagues, news sources and zip codes.
+
+## Connection to Plex Manager
+Used by F4, F5, F6, F9 and F22.
+- Largely settled: 4TreesTV uses Plex Manager's own TV connection, a two-way API with pairing. The Plex Manager project reported it live on 2027-01-01. 4TreesTV has no code for it yet.
+- Still missing: the data for the widgets. The API was asked to leave room for it, and adding it is work for the Plex Manager project.
+- Check the API's current guide, in the Plex Manager project, before building.
 
 ## Home Screen Widgets
 Feature F5. Planned. Related to F4 (Live Home Screen), F6 and F7. The owner's words:
@@ -76,7 +82,7 @@ Feature F5. Planned. Related to F4 (Live Home Screen), F6 and F7. The owner's wo
   - Plex Manager - Unread Messages
 - Open: whether 20% transparency means 20% see-through (80% solid) or 20% solid. Menus and panels are 30% see-through.
 - Open: where the widgets go on the screen. Agree a mockup before coding.
-- Open: how the TV reaches Plex Manager (same question as F4).
+- Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
 
 ## Plex Manager library widgets
 Feature F22. Planned. Extends F5. Related to F6, F7 and F17. The owner's words:
@@ -98,14 +104,14 @@ How it fits with F5, so nothing is built twice:
 - The closest town needs a location lookup that Plex Manager doesn't have yet. Streaming location tracking is in its Parking Lot, and that work belongs to the Plex Manager project. The other parts of the widget don't depend on it.
 - A town worked out from an internet address is approximate. It can show a nearby city, or be wrong on a mobile connection or a VPN.
 - Recommended, not decided: who is watching, and where they are, is personal. Show this widget only in Known User mode, for the Admin.
-- Open: how the TV reaches Plex Manager (same question as F4).
+- Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
 - Open: whether the streaming widget waits for the town, or comes first without it.
 - Open: whether only the Admin sees the streaming widget.
 
 ## Account Links
 Feature F6. Planned. Related to F4 and F5. The owner's words:
 - "need to be able to link a Plex Manager User to a 4TreesTV user"
-- Open: how the TV reaches Plex Manager (same question as F4).
+- How the TV reaches Plex Manager: see [Connection to Plex Manager](#connection-to-plex-manager).
 - "we need to figure out how to link this content to a user, but we'll add that later on". For later: said about the widget content and the room name (F10, F11), which don't wait for it.
 - Open: how the link is made with a TV remote, and whether the app's existing profiles become those profiles.
 
@@ -226,7 +232,8 @@ One shared list of TVs. The owner's words:
 - "this should be in Plex Manager and the projects need to be able to share this information between them"
 - "updates can come from both sides; Plex Manager and 4TreesTV"
 - What that means: Plex Manager holds the one list, the push reads from it, and both Plex Manager and 4TreesTV can add and update TVs.
-- For now: Plex Manager has no such list yet, so `tvs.json` in the home server's private folder holds it, for Plex Manager to take over later. Nothing about a TV is written in the script or the job.
+- Update, 2027-01-01: the Plex Manager project reports that its TVs list and the pairing below are live. Check what it offers against this entry before building. See [Connection to Plex Manager](#connection-to-plex-manager).
+- Written before that: Plex Manager has no such list yet, so `tvs.json` in the home server's private folder holds it, for Plex Manager to take over later. Nothing about a TV is written in the script or the job.
 - The Plex Manager side is work for the Plex Manager project.
 - The format of `tvs.json` is in tools/deploy/README.md. Plex Manager is built to match it, so change both together.
 

@@ -13,9 +13,9 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | # | Feature | Status |
 |---|---|---|
 | F2 | Simpler menus and navigation, so nothing is confusing | Needs an answer: agree the new layout first |
-| F4 | Live Home Screen: always pulling in new information from Plex Manager, news, sports and weather for several zip codes, with visible updates and transitions | Needs an answer: where the information goes on the screen, and how to reach Plex Manager. [Spec](DECISIONS.md#live-home-screen) |
-| F5 | Home Screen Widgets: 20% transparency that can be changed in Settings, and nine widget sources: US News Headlines, US Sports Headlines, Entertainment News, Weather, Calendar, and from Plex Manager Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages. Related to F4 | Needs an answer: what 20% means, where the widgets go on the screen, and how the TV reaches Plex Manager. [Spec](DECISIONS.md#home-screen-widgets) |
-| F6 | Account Links: link a Plex Manager user to a 4TreesTV user. End goal: a user can have a profile on many TVs, and a TV is shared by many users. Related to F4 and F5 | Needs an answer: how the TV reaches Plex Manager, and how the link is made with a remote. [Spec](DECISIONS.md#account-links) |
+| F4 | Live Home Screen: always pulling in new information from Plex Manager, news, sports and weather for several zip codes, with visible updates and transitions | Needs an answer: where the information goes on the screen, and the Plex Manager data, which its TV connection doesn't offer yet. [Spec](DECISIONS.md#live-home-screen) |
+| F5 | Home Screen Widgets: 20% transparency that can be changed in Settings, and nine widget sources: US News Headlines, US Sports Headlines, Entertainment News, Weather, Calendar, and from Plex Manager Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages. Related to F4 | Needs an answer: what 20% means, where the widgets go on the screen, and the Plex Manager widget data, which its TV connection doesn't offer yet. [Spec](DECISIONS.md#home-screen-widgets) |
+| F6 | Account Links: link a Plex Manager user to a 4TreesTV user. End goal: a user can have a profile on many TVs, and a TV is shared by many users. Related to F4 and F5 | Needs an answer: how the link is made with a remote. [Spec](DECISIONS.md#account-links) |
 | F7 | Widget connections: connect to a Google or Apple Calendar, and choose from popular news and sports resources that are free to use. Related to F4 and F5 | Needs an answer: how to sign in to a calendar with a TV remote, and which resources to offer. [Spec](DECISIONS.md#widget-connections) |
 | F8 | Lists in the app: Features, Wish List and Parked Items appear under Settings, About, and stay current as the project develops | Needs an answer: whether the TV only shows the lists or can also add and edit them, and the layout (mockup first). [Spec](DECISIONS.md#lists-in-the-app) |
 | F9 | **Next major update, and the next build after 1.0.001 has an APK.** Live deploy in Active Build Mode: when the APK is done, Claude tells the owner's home server to push it to the chosen TV over ADB. Nothing runs unattended. The TVs are in one list that Plex Manager and 4TreesTV will share. Temporary: later, an auto update feature with an on/off switch in Settings replaces it. Was P1 | Needs an answer: the TV's address and ADB port, kept on the home server. [Spec](DECISIONS.md#live-deploy) |
@@ -31,7 +31,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F19 | Go blank after N minutes with no button pressed and nothing playing. Related to F17, F21 and W2 | Needs an answer: the default for N, and whether it works only on Home or over other apps too. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
 | F20 | Shift the clock slightly now and then, to protect against burn-in | Ready. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
 | F21 | Blank screen option in the notifications menu, where automatic blanking can also be switched on. Related to F19 | Needs an answer: agree the layout. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
-| F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town. Extends the Plex Manager widgets in F5. Related to F6 and F17 | Needs an answer: how the TV reaches Plex Manager, where the closest town comes from, and who may see the streaming widget. [Spec](DECISIONS.md#plex-manager-library-widgets) |
+| F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town. Extends the Plex Manager widgets in F5. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet, where the closest town comes from, and who may see the streaming widget. [Spec](DECISIONS.md#plex-manager-library-widgets) |
 
 ## Wish List
 
@@ -98,6 +98,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 23:27 | F20 | Added to Features |
 | 2027-01-01 23:27 | F21 | Added to Features |
 | 2027-01-01 23:32 | F22 | Added to Features |
+| 2027-01-01 23:33 | F4, F5, F6, F22 | How the TV reaches Plex Manager is largely settled: its new TV connection. The widget data is still missing |
 
 ## Built
 

@@ -2,7 +2,7 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 10 |
+| [Features](#features) | 11 |
 | [Wish List](#wish-list) | 1 |
 | [Parked Items](#parked-items) | 0 |
 
@@ -22,6 +22,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F10 | Remove Football Matches and Cricket from the widget content | Ready. [Spec](DECISIONS.md#remove-football-and-cricket) |
 | F11 | Room name: when 4TreesTV is installed, ask for the name of the room the TV is going into, and show it on the Home Screen. Related to F9 | Needs an answer: where the room name goes on the Home Screen for now. [Spec](DECISIONS.md#room-name) |
 | F12 | Backup before an update: save the TV's settings (JSON) to one central place on the owner's home server before a new version is pushed, and push them back to the TV when required. Related to F9 | Needs an answer: back up before every push, or only when the owner asks. [Spec](DECISIONS.md#backup-before-an-update) |
+| F13 | Allow 4 profiles on each TV, up from 3. Related to F6 | Ready. [Spec](DECISIONS.md#four-profiles) |
 
 ## Wish List
 
@@ -64,6 +65,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 22:12 | F12 | Added to Features |
 | 2027-01-01 22:15 | F6 | Decision added: users and TVs are many to many |
 | 2027-01-01 22:15 | F6 | Starting point added: one Admin user with many TVs |
+| 2027-01-01 22:39 | F13 | Added to Features |
 
 ## Built
 

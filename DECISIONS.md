@@ -106,7 +106,7 @@ Checked against the next build. Nothing has to change first:
 - F12: a backup covers the whole TV, with every profile on it. Restoring one replaces the settings of everyone who uses that TV. Later, a restore for one user needs the profile settings kept apart from the TV settings.
 
 To change when this is built, and to keep in mind for F5 and F7:
-- The app allows 3 profiles on a TV.
+- The app allows 3 profiles on a TV today. F13 raises that to 4.
 - Widget choices, notes and calendar settings are stored once per TV today, so every profile shares them. New calendar and news choices (F5, F7) should be stored per profile from the start.
 
 ## Widget connections
@@ -250,6 +250,15 @@ Recommended, not decided:
 Open:
 - Whether to back up before every push, or only when the owner asks.
 - Whether to add custom icons and wallpapers to the backup. They aren't settings, and they make it bigger.
+
+## Four profiles
+Feature F13. Ready. Related to F6. The owner's words:
+- "up that to 4 profiles per TV"
+- Build note: the limit is `MAX` in `Profiles.java`.
+- Build note: the profile picker already shows four items today (3 profiles and Add User), so 4 profiles take the same width and the remote moves along them in the same way. Settings, Profiles is a list and needs no layout change.
+- Build note: the name bar at the top right of Home shows every profile's name side by side and has no length limit. Test it with four long names, and shorten long names if they crowd the screen.
+- Build note: first-time setup says "Up to three people can have one". Change it in the English text and the 19 translations, and change "3" in README.md, docs/README.md, docs/features.md and docs/architecture.md.
+- The existing 3 profiles and older backups keep working.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.

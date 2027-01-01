@@ -362,7 +362,7 @@ final class PinLock {
         final Runnable flashErrorAndClear = () -> {
             busy[0] = true;
             for (int i = 0; i < PIN_LEN; i++) {
-                dotBgs[i].setColor(0xFFFF6B5E);
+                dotBgs[i].setColor(Look.BAD);
                 dotBgs[i].setStroke(0, Color.TRANSPARENT);
             }
             if (dotsRowRef[0] != null) {
@@ -399,7 +399,7 @@ final class PinLock {
                     } else {
                         firstStepPin[0] = null;
                         if (subRef[0] != null) {
-                            subRef[0].setTextColor(0xFFFF6B5E);
+                            subRef[0].setTextColor(Look.BAD);
                             subRef[0].setText(I18n.resourceString(hostCtx, R.string.pin_mismatch_error));
                         }
                         flashErrorAndClear.run();
@@ -411,7 +411,7 @@ final class PinLock {
                         if (onUnlocked != null) onUnlocked.run();
                     } else {
                         if (subRef[0] != null) {
-                            subRef[0].setTextColor(0xFFFF6B5E);
+                            subRef[0].setTextColor(Look.BAD);
                             subRef[0].setText(I18n.resourceString(hostCtx, R.string.pin_wrong_error));
                         }
                         flashErrorAndClear.run();
@@ -491,8 +491,7 @@ final class PinLock {
         card.setPadding(dp(u, 22), dp(u, 22), dp(u, 22), dp(u, 20));
         card.setElevation(dp(u, 28));
         MainActivity.LiquidGlass cardBg = new MainActivity.LiquidGlass(
-                cardRad, 0x26FFFFFF, glassBackdrop, screenW, screenH, u)
-                .adaptive().darker(0x52);
+                cardRad, Look.PANEL, glassBackdrop, screenW, screenH, u);
         cardBg.lens = dp(u, 8);
         cardBg.rimStrength = 1.0f;
         card.setBackground(cardBg);
@@ -606,10 +605,10 @@ final class PinLock {
                 kbg.setStroke(Math.max(1, dp(u, 1)), (isCancel || isBack) ? 0x20FFFFFF : 0x30FFFFFF);
                 key.setBackground(kbg);
                 key.setOnFocusChangeListener((v, has) -> {
-                    kbg.setColor(has ? 0xF7FFFFFF : ((isCancel || isBack) ? 0x14FFFFFF : 0x22FFFFFF));
+                    kbg.setColor(has ? Look.ACCENT : ((isCancel || isBack) ? 0x14FFFFFF : 0x22FFFFFF));
                     kbg.setStroke(has ? 0 : Math.max(1, dp(u, 1)),
                             has ? Color.TRANSPARENT : ((isCancel || isBack) ? 0x20FFFFFF : 0x30FFFFFF));
-                    key.setTextColor(has ? 0xFF111318 : ((isCancel || isBack) ? 0xCCFFFFFF : Color.WHITE));
+                    key.setTextColor(has ? 0xFF1B1503 : ((isCancel || isBack) ? 0xCCFFFFFF : Color.WHITE));
                     v.setElevation(has ? dp(u, 8) : 0f);
                     v.animate()
                             .scaleX(has ? 1.07f : 1f)

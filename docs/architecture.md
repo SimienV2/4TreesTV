@@ -31,6 +31,7 @@ source (Nayuki, MIT) under `src/io/nayuki/qrcodegen`.
 | `PowerService.java` | Accessibility service the user turns on: sleep (Power Off / Sleep Timer) where device admin is unavailable; Force stop for Clean |
 | `AirPlayGuard.java` | Keeps the AirPlay receiver app visible: mDNS check, restart via its settings / start-up receivers |
 | `Glyphs.java` | Line glyphs drawn in code (Control Center, Presentation tile, inputs, refresh) |
+| `Look.java` | The 4TreesTV colors, and the line icons used in text |
 | `Ui.java` | Resolution-based sizing (960×540 design grid), fonts |
 | `I18n.java` | Languages: active language, Android resource lookup, legacy error compatibility, date formats, reading direction (`isRtl`, `wrap`, `applyDirection`) |
 | `I18nHe.java` | Hebrew: compatibility patterns for strings built with values |

@@ -77,7 +77,7 @@
     <string name="adb_status_wifi_paired_on">"ADB WiFi pareado · Depuração por Wi-Fi ativada"</string>
     <string name="adb_wifi_autopair_title">"Pareamento automático ADB WiFi"</string>
     <string name="adb_wifi_autopairing">"Pareando automaticamente com a Depuração por Wi-Fi…"</string>
-    <string name="adb_wifi_banner_click_start">"🔍 Clique em “Iniciar sobreposição de pareamento” para parear sobre as Opções do desenvolvedor"</string>
+    <string name="adb_wifi_banner_click_start">"Clique em “Iniciar sobreposição de pareamento” para parear sobre as Opções do desenvolvedor"</string>
     <string name="adb_wifi_banner_handsfree_ready">"✓ Pareamento automático pronto (lê automaticamente a porta e o código de 6 dígitos na tela)"</string>
     <string name="adb_wifi_banner_overlay_ready">"✓ Sobreposição sempre visível pronta (detecta a porta + exibe teclado numérico na tela)"</string>
     <string name="adb_wifi_btn_display_over_apps">"Exibir sobre outros aplicativos"</string>
@@ -103,7 +103,7 @@
     <string name="adb_wifi_instructions">"Como funciona o pareamento automático ADB WiFi (Chromecast Google TV Android 14 / Android 11+):\n1. Ative as Opções do desenvolvedor (Configurações → Sistema → Sobre → clique 7 vezes em Compilação do SO).\n2. Clique em “Iniciar sobreposição de pareamento →” abaixo (abre as Opções do desenvolvedor com um assistente flutuante).\n3. ATIVE a Depuração por Wi-Fi → abra “Parear dispositivo com código de pareamento”.\n4. Fique nessa tela! O 4TreesTV detecta automaticamente a porta de pareamento, lê o código de 6 dígitos na tela e faz o pareamento automaticamente."</string>
     <string name="adb_wifi_invalid_pair_port">"Número de porta de pareamento inválido."</string>
     <string name="adb_wifi_keypad_prompt">"Digite o código de 6 dígitos mostrado à direita (Voltar para ocultar o teclado):"</string>
-    <string name="adb_wifi_listening">"🔍 Aguardando serviço de pareamento da Depuração por Wi-Fi…"</string>
+    <string name="adb_wifi_listening">"Aguardando serviço de pareamento da Depuração por Wi-Fi…"</string>
     <string name="adb_wifi_overlay_failed">"Não foi possível exibir a sobreposição. Ative a Acessibilidade ou Exibir sobre outros aplicativos."</string>
     <string name="adb_wifi_overlay_instr_a11y">"Abra Depuração por Wi-Fi → “Parear dispositivo com código de pareamento”. A porta e o código serão lidos automaticamente."</string>
     <string name="adb_wifi_overlay_instr_keypad">"Abra Depuração por Wi-Fi → “Parear dispositivo com código de pareamento”. A porta será preenchida e o teclado aparecerá."</string>
@@ -121,7 +121,7 @@
     <string name="adb_wifi_port_code_detail">"Porta: %1$d  ·  Código: %2$s"</string>
     <string name="adb_wifi_ready_all_granted">"✓ ADB WiFi pronto! Todas as permissões foram concedidas."</string>
     <string name="adb_wifi_requires_android_11">"O ADB WiFi requer Android 11 ou superior."</string>
-    <string name="adb_wifi_requires_android_11_detail">"⚠️ Android 11+ é necessário para o ADB WiFi (este dispositivo usa Android %1$s)."</string>
+    <string name="adb_wifi_requires_android_11_detail">"Android 11+ é necessário para o ADB WiFi (este dispositivo usa Android %1$s)."</string>
     <string name="adb_wifi_returning_settings">"Voltando para Configurações…"</string>
     <string name="adb_wifi_returning_setup">"Voltando para a Configuração inicial…"</string>
     <string name="adb_wifi_toast_paired_granted">"ADB WiFi pareado e todas as permissões concedidas!"</string>
@@ -245,7 +245,7 @@
     <string name="cyt_core_package_warning_hebrew_fallback">"%1$s (%2$s) é um pacote principal do sistema.\\n\\nDesativá-lo pode afetar as configurações do sistema, entradas da TV ou causar instabilidade. Desativar mesmo assim?"</string>
     <string name="cyt_critical_service_warning">"%1$s (%2$s) é um serviço crítico do sistema necessário para o controle remoto da TV e a conectividade Bluetooth.\\n\\nEle não pode ser desativado em nenhuma circunstância."</string>
     <string name="cyt_critical_service_warning_hebrew_fallback">"%1$s (%2$s) é um serviço crítico do sistema necessário para o controle remoto da TV e a conectividade Bluetooth.\\n\\nEle não pode ser desativado em nenhuma circunstância."</string>
-    <string name="cyt_disable_selected_packages">"✅ Desativar Pacotes Selecionados (%1$s)"</string>
+    <string name="cyt_disable_selected_packages">"Desativar Pacotes Selecionados (%1$s)"</string>
     <string name="cyt_disabled_apps">"Aplicativos Desativados (%1$s — Toque em um aplicativo para reativar)"</string>
     <string name="cyt_disabled_for_model">"%1$s pacotes desativados com sucesso para %2$s.\\n\\n• Lista de aplicativos desativados salva (%3$s aplicativos) para restauração com um toque.\\n• Estado dos pacotes gravado em disco (sync)."</string>
     <string name="cyt_disabled_for_model_empty">"%1$s pacotes desativados com sucesso para .\\n\\n• Lista de aplicativos desativados salva (%3$s aplicativos) para restauração com um toque.\\n• Estado dos pacotes gravado em disco (sync)."</string>
@@ -323,11 +323,11 @@
     <string name="message_all_1_s_tv_models">"Todos os %1$s Modelos de TV"</string>
     <string name="message_app_back_home">"%1$s voltou para a Tela Inicial"</string>
     <string name="message_app_hidden">"%1$s oculto (Configurações &gt; Aplicativos &gt; Aplicativos ocultos)"</string>
-    <string name="message_app_moved_to_other_apps">"%1$s movido para Outros Aplicativos"</string>
+    <string name="message_app_moved_to_other_apps">"%1$s movido para Aplicativos"</string>
     <string name="message_app_not_installed">"%1$s não está instalado nesta TV"</string>
     <string name="message_app_restored_home">"%1$s restaurado para a Tela Inicial."</string>
     <string name="message_board_device_1_s">"Placa/Dispositivo: %1$s"</string>
-    <string name="message_browse_search_all_1_s_tv_models">"📋 Navegar / Buscar Todos os %1$s Modelos de TV"</string>
+    <string name="message_browse_search_all_1_s_tv_models">"Navegar / Buscar Todos os %1$s Modelos de TV"</string>
     <string name="message_cannot_open_app">"Não foi possível abrir %1$s"</string>
     <string name="message_cannot_switch_input">"Não foi possível alternar para %1$s"</string>
     <string name="message_choose_closest_tv_model_1_s">"Escolher Modelo de TV Mais Próximo — %1$s"</string>
@@ -360,8 +360,8 @@
     <string name="message_refreshing">"Atualizando"</string>
     <string name="message_removed">"%1$s removido"</string>
     <string name="message_scanning_installed_system_packages_over_adb_and">"Verificando pacotes de sistema instalados via ADB e comparando com %1$s modelos de TV…"</string>
-    <string name="message_security_warning_keep_alive_monitors_and_restore">"⚠️ Aviso de Segurança:\\n\\nO Keep Alive monitora e restaura permissões caso sua TV as desative em segundo plano.\\n\\nSem WRITE_SECURE_SETTINGS, o Keep Alive exige que a Depuração por Rede (ADB na porta 5555) permaneça ativada na sua rede doméstica. Para maior segurança, execute Parear / Reparar ADB no Modo Seguro primeiro para conceder WRITE_SECURE_SETTINGS e fechar a porta 5555.\\n\\nAtivar o Keep Alive mesmo assim?"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"⚠️ Arquivos da TV selecionada ausentes (%1$s) — Baixe o CleanYourTV novamente"</string>
+    <string name="message_security_warning_keep_alive_monitors_and_restore">"Aviso de Segurança:\\n\\nO Keep Alive monitora e restaura permissões caso sua TV as desative em segundo plano.\\n\\nSem WRITE_SECURE_SETTINGS, o Keep Alive exige que a Depuração por Rede (ADB na porta 5555) permaneça ativada na sua rede doméstica. Para maior segurança, execute Parear / Reparar ADB no Modo Seguro primeiro para conceder WRITE_SECURE_SETTINGS e fechar a porta 5555.\\n\\nAtivar o Keep Alive mesmo assim?"</string>
+    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"Arquivos da TV selecionada ausentes (%1$s) — Baixe o CleanYourTV novamente"</string>
     <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"Modelo de TV selecionado:\\n%1$s\\n\\nDeseja excluir os outros arquivos desnecessários de modelos do CleanYourTV para liberar espaço de armazenamento?"</string>
     <string name="message_sleep_off_in_minutes">"Desliga em %1$s min"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over">"Isso executa \'settings put global adb_enabled 0\' via ADB Local e verifica se a porta 5555 está fechada na sua rede doméstica.\\n\\nSe WRITE_SECURE_SETTINGS já estiver concedida, o 4TreesTV continuará reparando a Acessibilidade diretamente no processo sem precisar do ADB!\\n\\nDica: Para segurança máxima, você também pode abrir as Opções do Desenvolvedor e clicar em \'Revogar autorizações de depuração USB\'."</string>
@@ -739,7 +739,7 @@
     <string name="text_bluetooth">"Bluetooth"</string>
     <string name="text_bm_inputs_overlay">"Painel de Entradas da TV (Sobreposição)"</string>
     <string name="text_bookmark_favorite">"Marcador / Favorito"</string>
-    <string name="text_browse_all_341_tv_models">"📋 Explorar Todos os 341 Modelos de TV"</string>
+    <string name="text_browse_all_341_tv_models">"Explorar Todos os 341 Modelos de TV"</string>
     <string name="text_built_in_actions">"AÇÕES INTEGRADAS"</string>
     <string name="text_button_mapper_7fa6e3">"Mapeador de Botões"</string>
     <string name="text_button_mapper_accessibility_service">"Serviço de acessibilidade do Mapeador de Botões"</string>
@@ -810,7 +810,7 @@
     <string name="text_cleanyourtv_beta">"CLEANYOURTV (BETA)"</string>
     <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de">"O CleanYourTV (Beta) executa os perfis de limpeza do CleanYourTV diretamente na sua TV via ADB local, sem precisar de um PC. Escolha o modelo da sua TV (ou escaneie pelos pacotes de aplicativos do sistema instalados), desative launchers padrão ou bloatware e restaure-os a qualquer momento com um toque."</string>
     <string name="text_cleanyourtv_downloaded_to_download_folde">"CleanYourTV baixado para a pasta Download."</string>
-    <string name="text_cleanyourtv_files_missing">"⚠️ Arquivos do CleanYourTV Ausentes"</string>
+    <string name="text_cleanyourtv_files_missing">"Arquivos do CleanYourTV Ausentes"</string>
     <string name="text_clear_aeec76">"Limpar"</string>
     <string name="text_clear_all_remapped_buttons">"Limpar todos os botões remapeados"</string>
     <string name="text_clear_continue_watching_history">"Limpar histórico de Continuar Assistindo"</string>
@@ -841,8 +841,8 @@
     <string name="text_control_panel_actions_and_items_reset_to">"Ações e itens do Painel de Controle redefinidos para o padrão."</string>
     <string name="text_control_panel_items_show_hide">"ITENS DO PAINEL DE CONTROLE (MOSTRAR / OCULTAR)"</string>
     <string name="text_control_panel_overlay">"Painel de Controle (Sobreposição)"</string>
-    <string name="text_core_system_package">"⚠️ Pacote principal do sistema"</string>
-    <string name="text_core_system_package_disabling_may_affect">"⚠️ Pacote principal do sistema — desativar pode afetar a estabilidade do sistema"</string>
+    <string name="text_core_system_package">"Pacote principal do sistema"</string>
+    <string name="text_core_system_package_disabling_may_affect">"Pacote principal do sistema — desativar pode afetar a estabilidade do sistema"</string>
     <string name="text_could_not_check_for_updates">"Não foi possível verificar atualizações."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw">"Não foi possível conectar ao ADB — ative a Depuração USB/de Rede ou use a Etapa 3 / Etapa 4."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75">"Não foi possível conectar ao ADB local na porta 5555.\n\nVerifique se a Depuração USB / Depuração de Rede está ATIVADA nas Opções do Desenvolvedor e tente novamente — ou escolha Configuração Manual."</string>
@@ -856,9 +856,9 @@
     <string name="text_couldn_t_search_check_the_internet_conne">"Não foi possível pesquisar. Verifique a conexão com a internet."</string>
     <string name="text_countries_select_one_or_multiple">"PAÍSES (SELECIONE UM OU MAIS)"</string>
     <string name="text_create_your_profile">"Crie seu perfil"</string>
-    <string name="text_critical_system_service">"🛑 Serviço crítico do sistema"</string>
+    <string name="text_critical_system_service">"Serviço crítico do sistema"</string>
     <string name="text_critical_system_service_protected">" [Serviço crítico do sistema — Protegido]"</string>
-    <string name="text_critical_system_service_protected_cannot">"🛑 Serviço crítico do sistema — protegido (não pode ser desativado)"</string>
+    <string name="text_critical_system_service_protected_cannot">"Serviço crítico do sistema — protegido (não pode ser desativado)"</string>
     <string name="text_current_place">"Local atual"</string>
     <string name="text_current_version">"Versão atual"</string>
     <string name="text_custom">"Personalizado"</string>
@@ -901,7 +901,7 @@
     <string name="text_depth_effect_foreground_removed">"Primeiro plano de efeito de profundidade removido."</string>
     <string name="text_depth_effect_foreground_updated">"Primeiro plano de efeito de profundidade atualizado."</string>
     <string name="text_detected_automatically">"Detectado automaticamente"</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o">"⚠️ Detectado: sua rede Wi-Fi atual PERTENCE ao setupwraith (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
+    <string name="text_detected_your_current_wi_fi_network_is_o">"Detectado: sua rede Wi-Fi atual PERTENCE ao setupwraith (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
     <string name="text_developer">"Desenvolvedor"</string>
     <string name="text_developer_options">"Opções do Desenvolvedor…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a">"Não entendi — pressione o microfone para tentar novamente"</string>
@@ -983,7 +983,7 @@
     <string name="text_filter_b3bfd1">"Filtrar"</string>
     <string name="text_filter_bf262c">"Filtrar ›"</string>
     <string name="text_filter_favorites">"Filtro: ★ Favoritos"</string>
-    <string name="text_filter_system_apps_b26cf2">"🔍 Filtrar aplicativos do sistema…"</string>
+    <string name="text_filter_system_apps_b26cf2">"Filtrar aplicativos do sistema…"</string>
     <string name="text_filter_system_apps_f2c530">"Filtrar aplicativos do sistema"</string>
     <string name="text_filter_tv_models">"Filtrar modelos de TV"</string>
     <string name="text_finish_setting_up">"Concluir configuração"</string>
@@ -1106,7 +1106,7 @@
     <string name="text_manage_system_apps_in_tv_settings">"Gerenciar aplicativos do sistema nas configurações da TV…"</string>
     <string name="text_manual_debloat_all_system_apps_22aced">"Debloat manual (Todos os apps do sistema)"</string>
     <string name="text_manual_debloat_all_system_apps_99b35c">"Debloat manual (Todos os apps do sistema)…"</string>
-    <string name="text_manual_debloat_warning">"⚠️ Aviso de Debloat Manual"</string>
+    <string name="text_manual_debloat_warning">"Aviso de Debloat Manual"</string>
     <string name="text_manual_setup">"Configuração manual"</string>
     <string name="text_map_any_button_on_your_remote_with_singl">"Mapeie qualquer botão do seu controle com ações de Toque Único (1x), Toque Duplo (2x) e Toque Triplo (3x) — abra o Painel de Controle, o Seletor de Apps Recentes ou qualquer aplicativo."</string>
     <string name="text_matching_models_for">"MODELOS CORRESPONDENTES PARA "</string>
@@ -1130,7 +1130,7 @@
     <string name="text_models_by_system_app_similarity">"Modelos por similaridade de apps do sistema"</string>
     <string name="text_move">"Mover"</string>
     <string name="text_move_icon">"Mover ícone"</string>
-    <string name="text_move_to_other_apps">"Mover para Outros Aplicativos"</string>
+    <string name="text_move_to_other_apps">"Mover para Aplicativos"</string>
     <string name="text_movie">"Filme"</string>
     <string name="text_movies_tv">"Filmes e TV"</string>
     <string name="text_mute_unmute_164">"Silenciar / Ativar som (164)"</string>
@@ -1218,13 +1218,13 @@
     <string name="text_open_system_file_picker">"Abrir seletor de arquivos do sistema…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"Abrir seletor do sistema (se compatível com a TV) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"Abrir Modo Ambiente / Protetor de tela da TV (ou padrão integrado)"</string>
-    <string name="text_open_wi_fi_settings">"📶 Abrir Configurações de Wi-Fi…"</string>
+    <string name="text_open_wi_fi_settings">"Abrir Configurações de Wi-Fi…"</string>
     <string name="text_optional">" [Opcional]"</string>
     <string name="text_options">"OPÇÕES"</string>
     <string name="text_or_open">"Ou abra "</string>
     <string name="text_orange">"Laranja"</string>
-    <string name="text_other_apps_5ccac2">"Outros aplicativos"</string>
-    <string name="text_other_apps_bdcc9c">"Outros Aplicativos"</string>
+    <string name="text_other_apps_5ccac2">"Aplicativos"</string>
+    <string name="text_other_apps_bdcc9c">"Aplicativos"</string>
     <string name="text_packages">"pacotes"</string>
     <string name="text_page_navigation">"NAVEGAÇÃO DE PÁGINA"</string>
     <string name="text_pair_now">"Parear agora"</string>
@@ -1283,7 +1283,7 @@
     <string name="text_purple">"Roxo"</string>
     <string name="text_quick_brand_filters">"FILTROS RÁPIDOS DE MARCA"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s usada de %s"</string>
-    <string name="text_re_added_wi_fi_continue">"✅ Wi-Fi readicionado (Continuar)"</string>
+    <string name="text_re_added_wi_fi_continue">"Wi-Fi readicionado (Continuar)"</string>
     <string name="text_re_enable_all_packages_disabled_by_clean">"Reativar todos os pacotes desativados pelo CleanYourTV via ADB"</string>
     <string name="text_re_enable_all_stock_launchers">"Reativar todos os launchers originais"</string>
     <string name="text_recent_apps_manager_cannot_clear_apps_wh">"O Gerenciador de Aplicativos Recentes não pode limpar aplicativos enquanto o Modo ADB Seguro estiver ativo.\n\nAtive o Modo ADB Persistente em Configurações › Avançado › Modo de operação ADB para usar o recurso Aplicativos Recentes."</string>
@@ -1367,8 +1367,8 @@
     <string name="text_say_a_movie_show_or_app">"Diga um filme, série ou aplicativo"</string>
     <string name="text_scan_apps_adb">"Escanear aplicativos (ADB)"</string>
     <string name="text_scan_installed_apps">"Escanear aplicativos instalados"</string>
-    <string name="text_scan_installed_system_apps_to_find_match">"🔍 Escanear aplicativos do sistema instalados para encontrar modelo compatível"</string>
-    <string name="text_scan_installed_system_apps_via_adb">"🔍 Escanear aplicativos do sistema instalados via ADB"</string>
+    <string name="text_scan_installed_system_apps_to_find_match">"Escanear aplicativos do sistema instalados para encontrar modelo compatível"</string>
+    <string name="text_scan_installed_system_apps_via_adb">"Escanear aplicativos do sistema instalados via ADB"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a">"Escaneie o código ou abra este endereço em um celular ou computador no mesmo Wi-Fi."</string>
     <string name="text_scan_with_your_phone_and_approve">"Escaneie com seu celular e aprove."</string>
     <string name="text_scanning_tv_system_apps">"Escaneando aplicativos do sistema da TV…"</string>
@@ -1380,8 +1380,8 @@
     <string name="text_search_946f53">"Pesquisar"</string>
     <string name="text_search_button">"Botão Pesquisar"</string>
     <string name="text_search_by_name">"Pesquisar por nome"</string>
-    <string name="text_search_def46e">"🔍 Pesquisar…"</string>
-    <string name="text_search_filter_by_brand_or_model">"🔍 Pesquisar / Filtrar por marca ou modelo…"</string>
+    <string name="text_search_def46e">"Pesquisar…"</string>
+    <string name="text_search_filter_by_brand_or_model">"Pesquisar / Filtrar por marca ou modelo…"</string>
     <string name="text_search_for_a_city_or_town">"Pesquisar uma cidade ou município…"</string>
     <string name="text_search_tv_model_or_brand">"Pesquisar Modelo ou Marca da TV"</string>
     <string name="text_searching">"Pesquisando…"</string>
@@ -1444,7 +1444,7 @@
     <string name="text_skip_now">"Pular agora ›"</string>
     <string name="text_skip_restore_continue">"Pular restauração e continuar"</string>
     <string name="text_skip_setup">"Pular configuração"</string>
-    <string name="text_skip_setupwraith">"🛡️ Pular setupwraith"</string>
+    <string name="text_skip_setupwraith">"Pular setupwraith"</string>
     <string name="text_skip_this_step">"Pular esta etapa"</string>
     <string name="text_skip_to_the_next_reddit_wallpaper">"Avançar para o próximo papel de parede do Reddit"</string>
     <string name="text_skipping_this_slide">"Pulando este slide"</string>
@@ -1591,7 +1591,7 @@
     <string name="text_who_s_watching">"Quem está assistindo?"</string>
     <string name="text_wi_fi">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location">"Nome do Wi-Fi (Localização)"</string>
-    <string name="text_wi_fi_settings">"📶 Configurações de Wi-Fi…"</string>
+    <string name="text_wi_fi_settings">"Configurações de Wi-Fi…"</string>
     <string name="text_wind">"Vento "</string>
     <string name="text_yellow">"Amarelo"</string>
     <string name="text_yellow_button">"Botão Amarelo"</string>
@@ -1603,7 +1603,7 @@
     <string name="text_your_name">"Seu nome"</string>
     <string name="text_your_name_and_an_avatar_each_profile_kee">"Seu nome e um avatar. Cada perfil mantém seus próprios aplicativos, plano de fundo e Tela Inicial. Até três pessoas podem ter um."</string>
     <string name="text_your_selected_tv_model_s_files_in_the_do">"Os arquivos do modelo de TV selecionado na pasta Download foram excluídos.\n\nGostaria de baixar o CleanYourTV novamente para continuar?"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by">"⚠️ Sua rede Wi-Fi pertence atualmente ao setupwraith. Antes de desativar o setupwraith, abra as Configurações de Wi-Fi, esqueça sua rede Wi-Fi e reconecte-se para que o Wi-Fi permaneça salvo."</string>
+    <string name="text_your_wi_fi_network_is_currently_owned_by">"Sua rede Wi-Fi pertence atualmente ao setupwraith. Antes de desativar o setupwraith, abra as Configurações de Wi-Fi, esqueça sua rede Wi-Fi e reconecte-se para que o Wi-Fi permaneça salvo."</string>
     <string name="text_youtube_music_optional">"YouTube Music (opcional)"</string>
     <string name="text_zoom">"Zoom"</string>
     <string name="text_zoom_in">"Aumentar zoom"</string>

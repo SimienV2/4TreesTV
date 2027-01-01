@@ -44,7 +44,7 @@
     <string name="message_sleep_off_in_minutes">"Вимкнення через %1$s хв"</string>
     <string name="message_cannot_open_app">"Не вдалося відкрити %1$s"</string>
     <string name="message_cannot_switch_input">"Не вдалося перемкнутися на %1$s"</string>
-    <string name="message_app_moved_to_other_apps">"%1$s переміщено в «Інші застосунки»"</string>
+    <string name="message_app_moved_to_other_apps">"%1$s переміщено в «Застосунки»"</string>
     <string name="message_app_hidden">"%1$s приховано (Налаштування &gt; Застосунки &gt; Приховані застосунки)"</string>
     <string name="message_app_back_home">"%1$s знову на головному екрані"</string>
     <string name="message_app_restored_home">"%1$s відновлено на головному екрані."</string>
@@ -189,7 +189,7 @@
     <string name="text_bluetooth" formatted="false">"Bluetooth"</string>
     <string name="text_bm_inputs_overlay" formatted="false">"Панель входів ТВ (поверх вікон)"</string>
     <string name="text_bookmark_favorite" formatted="false">"Закладка / Улюблене"</string>
-    <string name="text_browse_all_341_tv_models" formatted="false">"📋 Переглянути всі 341 модель ТВ"</string>
+    <string name="text_browse_all_341_tv_models" formatted="false">"Переглянути всі 341 модель ТВ"</string>
     <string name="text_built_in_actions" formatted="false">"ВБУДОВАНІ ДІЇ"</string>
     <string name="text_button_mapper_7fa6e3" formatted="false">"Призначення кнопок"</string>
     <string name="text_button_mapper_accessibility_service" formatted="false">"Служба спеціальних можливостей «Призначення кнопок»"</string>
@@ -261,7 +261,7 @@
     <string name="text_cleanyourtv_beta" formatted="false">"CLEANYOURTV (БЕТА)"</string>
     <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de" formatted="false">"CleanYourTV (Бета) застосовує профілі очищення CleanYourTV безпосередньо на вашому ТВ через локальний ADB без комп\'ютера. Виберіть модель ТВ (або проскануйте встановлені системні пакети), вимкніть стандартні лаунчери чи зайві застосунки й відновіть їх у будь-який момент одним натисканням."</string>
     <string name="text_cleanyourtv_downloaded_to_download_folde" formatted="false">"CleanYourTV завантажено в папку Download."</string>
-    <string name="text_cleanyourtv_files_missing" formatted="false">"⚠️ Файли CleanYourTV відсутні"</string>
+    <string name="text_cleanyourtv_files_missing" formatted="false">"Файли CleanYourTV відсутні"</string>
     <string name="text_clear_aeec76" formatted="false">"Очистити"</string>
     <string name="text_clear_all_remapped_buttons" formatted="false">"Очистити всі перепризначені кнопки"</string>
     <string name="text_clear_continue_watching_history" formatted="false">"Очистити історію «Продовжити перегляд»"</string>
@@ -293,8 +293,8 @@
     <string name="text_control_panel_actions_and_items_reset_to" formatted="false">"Дії та елементи Панелі керування скинуто до стандартних."</string>
     <string name="text_control_panel_items_show_hide" formatted="false">"ЕЛЕМЕНТИ ПАНЕЛІ КЕРУВАННЯ (ПОКАЗАТИ / ПРИХОВАТИ)"</string>
     <string name="text_control_panel_overlay" formatted="false">"Панель керування (поверх вікон)"</string>
-    <string name="text_core_system_package" formatted="false">"⚠️ Базовий системний пакет"</string>
-    <string name="text_core_system_package_disabling_may_affect" formatted="false">"⚠️ Базовий системний пакет — вимкнення може вплинути на стабільність системи"</string>
+    <string name="text_core_system_package" formatted="false">"Базовий системний пакет"</string>
+    <string name="text_core_system_package_disabling_may_affect" formatted="false">"Базовий системний пакет — вимкнення може вплинути на стабільність системи"</string>
     <string name="text_could_not_check_for_updates" formatted="false">"Не вдалося перевірити оновлення."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw" formatted="false">"Не вдалося підключитися до ADB — увімкніть налагодження через USB / мережу або скористайтеся Кроком 3 / Кроком 4."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75" formatted="false">"Не вдалося підключитися до локального ADB на порту 5555.\n\nПереконайтеся, що Налагодження через USB / Мережеве налагодження УВІМКНЕНО в Параметрах розробника, і спробуйте ще раз — або виберіть «Ручне налаштування»."</string>
@@ -312,8 +312,8 @@
     <string name="text_cp_bg_mode" formatted="false">"Фон Панелі керування"</string>
     <string name="text_cp_bg_transparent" formatted="false">"Прозорий"</string>
     <string name="text_create_your_profile" formatted="false">"Створіть свій профіль"</string>
-    <string name="text_critical_system_service" formatted="false">"🛑 Критична системна служба"</string>
-    <string name="text_critical_system_service_protected_cannot" formatted="false">"🛑 Критична системна служба — захищена (не можна вимкнути)"</string>
+    <string name="text_critical_system_service" formatted="false">"Критична системна служба"</string>
+    <string name="text_critical_system_service_protected_cannot" formatted="false">"Критична системна служба — захищена (не можна вимкнути)"</string>
     <string name="text_critical_system_service_protected" formatted="false">" [Критична системна служба — Захищено]"</string>
     <string name="text_current_place" formatted="false">"Поточне місцезнаходження"</string>
     <string name="text_current_version" formatted="false">"Поточна версія"</string>
@@ -361,7 +361,7 @@
     <string name="text_depth_effect_foreground_removed" formatted="false">"Передній план ефекту глибини видалено."</string>
     <string name="text_depth_effect_foreground_updated" formatted="false">"Передній план ефекту глибини оновлено."</string>
     <string name="text_detected_automatically" formatted="false">"Визначено автоматично"</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"⚠️ Виявлено: ваша поточна мережа Wi-Fi НАЛЕЖИТЬ setupwraith (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
+    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"Виявлено: ваша поточна мережа Wi-Fi НАЛЕЖИТЬ setupwraith (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
     <string name="text_developer" formatted="false">"Розробник"</string>
     <string name="text_developer_options" formatted="false">"Параметри розробника…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a" formatted="false">"Не вдалося розпізнати — натисніть мікрофон, щоб спробувати ще раз"</string>
@@ -447,7 +447,7 @@
     <string name="text_filter_b3bfd1" formatted="false">"Фільтр"</string>
     <string name="text_filter_bf262c" formatted="false">"Фільтр ›"</string>
     <string name="text_filter_favorites" formatted="false">"Фільтр: ★ Улюблені"</string>
-    <string name="text_filter_system_apps_b26cf2" formatted="false">"🔍 Фільтр системних застосунків…"</string>
+    <string name="text_filter_system_apps_b26cf2" formatted="false">"Фільтр системних застосунків…"</string>
     <string name="text_filter_system_apps_f2c530" formatted="false">"Фільтр системних застосунків"</string>
     <string name="text_filter_tv_models" formatted="false">"Фільтр моделей ТВ"</string>
     <string name="text_finish_setting_up" formatted="false">"Завершити налаштування"</string>
@@ -575,7 +575,7 @@
     <string name="text_manage_system_apps_in_tv_settings" formatted="false">"Керувати системними застосунками в налаштуваннях ТВ…"</string>
     <string name="text_manual_debloat_all_system_apps_22aced" formatted="false">"Ручне очищення (усі системні застосунки)"</string>
     <string name="text_manual_debloat_all_system_apps_99b35c" formatted="false">"Ручне очищення (усі системні застосунки)…"</string>
-    <string name="text_manual_debloat_warning" formatted="false">"⚠️ Попередження про ручне очищення"</string>
+    <string name="text_manual_debloat_warning" formatted="false">"Попередження про ручне очищення"</string>
     <string name="text_manual_setup" formatted="false">"Ручне налаштування"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"Призначте будь-якій кнопці пульта дії на одинарне (1x), подвійне (2x) і потрійне (3x) натискання — відкриття Панелі керування, Перемикача нещодавніх застосунків або будь-якого застосунку."</string>
     <string name="text_matching_models_for" formatted="false">"ВІДПОВІДНІ МОДЕЛІ ДЛЯ "</string>
@@ -599,7 +599,7 @@
     <string name="text_models_by_system_app_similarity" formatted="false">"Моделі за схожістю системних застосунків"</string>
     <string name="text_move" formatted="false">"Перемістити"</string>
     <string name="text_move_icon" formatted="false">"Перемістити значок"</string>
-    <string name="text_move_to_other_apps" formatted="false">"Перемістити в «Інші застосунки»"</string>
+    <string name="text_move_to_other_apps" formatted="false">"Перемістити в «Застосунки»"</string>
     <string name="text_movie" formatted="false">"Фільм"</string>
     <string name="text_movies_tv" formatted="false">"Фільми та серіали"</string>
     <string name="text_mute_unmute_164" formatted="false">"Вимкнути / увімкнути звук (164)"</string>
@@ -696,13 +696,13 @@
     <string name="text_open_system_file_picker" formatted="false">"Відкрити системний вибір файлів…"</string>
     <string name="text_open_system_selector_if_supported_by_tv" formatted="false">"Відкрити системний вибір (якщо підтримується ТВ) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil" formatted="false">"Відкрити Фоновий режим / Заставку ТВ (або вбудований варіант)"</string>
-    <string name="text_open_wi_fi_settings" formatted="false">"📶 Відкрити налаштування Wi-Fi…"</string>
+    <string name="text_open_wi_fi_settings" formatted="false">"Відкрити налаштування Wi-Fi…"</string>
     <string name="text_optional" formatted="false">" [Необов\'язково]"</string>
     <string name="text_options" formatted="false">"ПАРАМЕТРИ"</string>
     <string name="text_or_open" formatted="false">"Або відкрийте "</string>
     <string name="text_orange" formatted="false">"Помаранчевий"</string>
-    <string name="text_other_apps_5ccac2" formatted="false">"Інші застосунки"</string>
-    <string name="text_other_apps_bdcc9c" formatted="false">"Інші застосунки"</string>
+    <string name="text_other_apps_5ccac2" formatted="false">"Застосунки"</string>
+    <string name="text_other_apps_bdcc9c" formatted="false">"Застосунки"</string>
     <string name="text_packages" formatted="false">"пакетів"</string>
     <string name="text_page_navigation" formatted="false">"НАВІГАЦІЯ СТОРІНКАМИ"</string>
     <string name="text_pair_now" formatted="false">"Сполучити зараз"</string>
@@ -765,7 +765,7 @@
     <string name="text_quick_brand_filters" formatted="false">"ШВИДКІ ФІЛЬТРИ ЗА БРЕНДОМ"</string>
     <string name="text_quick_settings" formatted="false">"Швидкі налаштування"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"ОЗП: зайнято %s із %s"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"✅ Wi-Fi додано знову (Продовжити)"</string>
+    <string name="text_re_added_wi_fi_continue" formatted="false">"Wi-Fi додано знову (Продовжити)"</string>
     <string name="text_re_enable_all_packages_disabled_by_clean" formatted="false">"Повторно увімкнути всі пакети, вимкнені CleanYourTV через ADB"</string>
     <string name="text_re_enable_all_stock_launchers" formatted="false">"Увімкнути всі стандартні лаунчери знову"</string>
     <string name="text_recent_apps" formatted="false">"Нещодавні застосунки"</string>
@@ -856,8 +856,8 @@
     <string name="text_say_a_movie_show_or_app" formatted="false">"Назвіть фільм, серіал або застосунок"</string>
     <string name="text_scan_apps_adb" formatted="false">"Сканувати застосунки (ADB)"</string>
     <string name="text_scan_installed_apps" formatted="false">"Сканувати встановлені застосунки"</string>
-    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"🔍 Сканувати системні застосунки для підбору моделі"</string>
-    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"🔍 Сканувати системні застосунки через ADB"</string>
+    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"Сканувати системні застосунки для підбору моделі"</string>
+    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"Сканувати системні застосунки через ADB"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a" formatted="false">"Відскануйте код або відкрийте цю адресу на телефоні чи комп\'ютері в тій самій мережі Wi-Fi."</string>
     <string name="text_scan_with_your_phone_and_approve" formatted="false">"Відскануйте телефоном і підтвердіть."</string>
     <string name="text_scanning_tv_system_apps" formatted="false">"Сканування системних застосунків ТВ…"</string>
@@ -869,8 +869,8 @@
     <string name="text_search_946f53" formatted="false">"Пошук"</string>
     <string name="text_search_button" formatted="false">"Кнопка пошуку"</string>
     <string name="text_search_by_name" formatted="false">"Пошук за назвою"</string>
-    <string name="text_search_def46e" formatted="false">"🔍 Пошук…"</string>
-    <string name="text_search_filter_by_brand_or_model" formatted="false">"🔍 Пошук / Фільтр за брендом або моделлю…"</string>
+    <string name="text_search_def46e" formatted="false">"Пошук…"</string>
+    <string name="text_search_filter_by_brand_or_model" formatted="false">"Пошук / Фільтр за брендом або моделлю…"</string>
     <string name="text_search_for_a_city_or_town" formatted="false">"Знайти місто або населений пункт…"</string>
     <string name="text_search_tv_model_or_brand" formatted="false">"Пошук моделі або бренду ТВ"</string>
     <string name="text_searching" formatted="false">"Пошук…"</string>
@@ -936,7 +936,7 @@
     <string name="text_skip_now" formatted="false">"Пропустити зараз ›"</string>
     <string name="text_skip_restore_continue" formatted="false">"Пропустити відновлення та продовжити"</string>
     <string name="text_skip_setup" formatted="false">"Пропустити налаштування"</string>
-    <string name="text_skip_setupwraith" formatted="false">"🛡️ Пропустити setupwraith"</string>
+    <string name="text_skip_setupwraith" formatted="false">"Пропустити setupwraith"</string>
     <string name="text_skip_this_step" formatted="false">"Пропустити цей крок"</string>
     <string name="text_skip_to_the_next_reddit_wallpaper" formatted="false">"Перейти до наступних шпалер Reddit"</string>
     <string name="text_skipping_this_slide" formatted="false">"Пропуск цього слайда"</string>
@@ -1090,7 +1090,7 @@
     <string name="text_wi_fi" formatted="false">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location" formatted="false">"Назва Wi-Fi (місцезнаходження)"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"Wi-Fi, зображення, звук та інші налаштування ТВ"</string>
-    <string name="text_wi_fi_settings" formatted="false">"📶 Налаштування Wi-Fi…"</string>
+    <string name="text_wi_fi_settings" formatted="false">"Налаштування Wi-Fi…"</string>
     <string name="text_widget_settings" formatted="false">"НАЛАШТУВАННЯ ВІДЖЕТІВ"</string>
     <string name="text_wind" formatted="false">"Вітер "</string>
     <string name="text_yellow" formatted="false">"Жовтий"</string>
@@ -1103,7 +1103,7 @@
     <string name="text_your_name" formatted="false">"Ваше ім\'я"</string>
     <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Ваше ім\'я та аватар. Кожен профіль зберігає власні застосунки, фон і Головний екран. Можна створити до трьох профілів."</string>
     <string name="text_your_selected_tv_model_s_files_in_the_do" formatted="false">"Файли вибраної моделі ТВ у папці Download були видалені.\n\nЗавантажити CleanYourTV знову для продовження?"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"⚠️ Ваша мережа Wi-Fi зараз належить setupwraith. Перед вимкненням setupwraith відкрийте Налаштування Wi-Fi, виберіть «Забути» для своєї мережі й підключіться знову, щоб Wi-Fi залишився збереженим."</string>
+    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"Ваша мережа Wi-Fi зараз належить setupwraith. Перед вимкненням setupwraith відкрийте Налаштування Wi-Fi, виберіть «Забути» для своєї мережі й підключіться знову, щоб Wi-Fi залишився збереженим."</string>
     <string name="text_youtube_music_optional" formatted="false">"YouTube Music (необов\'язково)"</string>
     <string name="text_zoom" formatted="false">"Масштаб"</string>
     <string name="text_zoom_in" formatted="false">"Збільшити"</string>
@@ -1122,7 +1122,7 @@
     <string name="weather_condition_snow">"Сніг"</string>
     <string name="weather_condition_thunderstorms">"Гроза"</string>
     <string name="message_downloaded_1_s_tv_models_ready">"Завантажено (готово моделей ТВ: %1$s)"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"⚠️ Файли вибраного ТВ відсутні (%1$s) — Завантажте CleanYourTV знову"</string>
+    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"Файли вибраного ТВ відсутні (%1$s) — Завантажте CleanYourTV знову"</string>
     <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"Вибрана модель ТВ:\n%1$s\n\nВидалити інші зайві файли моделей CleanYourTV, щоб звільнити пам\'ять?"</string>
     <string name="message_deleting_unnecessary_model_files_1_s_2_s">"Видалення зайвих файлів моделей… (%1$s / %2$s)"</string>
     <string name="message_downloading_to_download_folder_1_s">"Завантаження до папки Download… (%1$s)"</string>
@@ -1143,9 +1143,9 @@
     <string name="message_port_1_s_open_ready_to_pair">"Порт %1$s відкритий · Готово до сполучення"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over" formatted="false">"Це виконає команду \'settings put global adb_enabled 0\' через локальний ADB і перевірить, що порт 5555 закрито у вашій домашній мережі.\n\nЯкщо дозвіл WRITE_SECURE_SETTINGS уже надано, 4TreesTV продовжить відновлювати Спеціальні можливості всередині процесу без ADB!\n\nПорада: для максимальної безпеки ви також можете відкрити Параметри розробника й натиснути «Відкликати авторизації налагодження через USB»."</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an" formatted="false">"Підтримка активності відстежує Службу спеціальних можливостей і автоматично відновлює її, якщо телевізор її вимикає.\n\n✓ Оскільки на цьому ТВ надано WRITE_SECURE_SETTINGS, Підтримка активності відновлює Спеціальні можливості безпосередньо всередині процесу без потреби тримати мережевий ADB (порт 5555) відкритим."</string>
-    <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"⚠️ Попередження безпеки:\n\nПідтримка активності відстежує й відновлює дозволи, якщо телевізор вимикає їх у фоні.\n\nБез WRITE_SECURE_SETTINGS для Підтримки активності потрібне постійно увімкнене мережеве налагодження (ADB на порту 5555) у вашій домашній мережі. Для кращої безпеки спершу виконайте «Сполучити / Відновити ADB» у Безпечному режимі, щоб отримати WRITE_SECURE_SETTINGS і закрити порт 5555.\n\nУсе одно ввімкнути Підтримку активності?"</string>
+    <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"Попередження безпеки:\n\nПідтримка активності відстежує й відновлює дозволи, якщо телевізор вимикає їх у фоні.\n\nБез WRITE_SECURE_SETTINGS для Підтримки активності потрібне постійно увімкнене мережеве налагодження (ADB на порту 5555) у вашій домашній мережі. Для кращої безпеки спершу виконайте «Сполучити / Відновити ADB» у Безпечному режимі, щоб отримати WRITE_SECURE_SETTINGS і закрити порт 5555.\n\nУсе одно ввімкнути Підтримку активності?"</string>
     <string name="message_warning_manual_debloat_lists_all_system_apps_ins" formatted="false">"ПОПЕРЕДЖЕННЯ: Ручне очищення показує ВСІ системні застосунки, встановлені на вашому ТВ.\n\n• Вимикайте пакети лише тоді, коли точно знаєте, що робите.\n• Вимкнення базових системних служб Android, служб входів/тюнера ТВ або пакетів Налаштувань може порушити роботу HDMI, Wi-Fi, пульта або спричинити циклічне перезавантаження.\n\nПродовжити на власний ризик?"</string>
-    <string name="message_browse_search_all_1_s_tv_models">"📋 Перегляд / пошук усіх %1$s моделей ТВ"</string>
+    <string name="message_browse_search_all_1_s_tv_models">"Перегляд / пошук усіх %1$s моделей ТВ"</string>
     <string name="message_scanning_installed_system_packages_over_adb_and">"Сканування системних пакетів через ADB та порівняння за %1$s моделями ТВ…"</string>
     <string name="message_all_1_s_tv_models">"Усі %1$s моделей ТВ"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio" formatted="false">"WRITE_SECURE_SETTINGS і всі дозволи лаунчера тепер активні, а ADB (порт 5555) закрито для вашої безпеки.\n\nПорада: для максимальної безпеки ви також можете вибрати «Відкликати авторизації налагодження через USB» у Параметрах розробника."</string>
@@ -1215,7 +1215,7 @@
     <string name="profile_color_silver" formatted="false">"Сріблястий"</string>
     <string name="setup_adb_close_steps" formatted="false">"1. Відкрийте Налаштування ТВ → Система → Про систему і натисніть «Збірка» 7 разів, щоб відкрити параметри розробника.\n2. Відкрийте Налаштування → Система → Для розробників і увімкніть Налагодження через USB / Мережу.\n3. Поверніться сюди й виберіть «Надати дозволи» (порт ADB 5555 закриється автоматично одразу після налаштування)."</string>
     <string name="setup_adb_keep_steps" formatted="false">"1. Відкрийте Налаштування ТВ → Система → Про систему і натисніть «Збірка» 7 разів, щоб відкрити параметри розробника.\n2. Відкрийте Налаштування → Система → Для розробників і увімкніть Налагодження через USB / Мережу.\n3. Поверніться сюди й виберіть «Надати дозволи» (ADB залишиться увімкненим для CleanYourTV)."</string>
-    <string name="cyt_disable_selected_packages">"✅ Вимкнути вибрані пакети (%1$s)"</string>
+    <string name="cyt_disable_selected_packages">"Вимкнути вибрані пакети (%1$s)"</string>
     <string name="cyt_restore_all_saved_packages">"Відновити всі збережені пакети (%1$s)"</string>
     <string name="cyt_all_tv_models">"Усі моделі ТВ (%1$s)"</string>
     <string name="cyt_disabled_apps">"Вимкнені застосунки (%1$s — натисніть, щоб увімкнути)"</string>
@@ -1365,7 +1365,7 @@
     <string name="adb_status_wifi_paired_on">"ADB WiFi сполучено · Бездротове налагодження увімк."</string>
     <string name="adb_wifi_autopair_title">"Автосполучення ADB WiFi"</string>
     <string name="adb_wifi_autopairing">"Автосполучення з бездротовим налагодженням…"</string>
-    <string name="adb_wifi_banner_click_start">"🔍 Натисніть «Запустити автосполучення» для сполучення поверх параметрів розробника"</string>
+    <string name="adb_wifi_banner_click_start">"Натисніть «Запустити автосполучення» для сполучення поверх параметрів розробника"</string>
     <string name="adb_wifi_banner_handsfree_ready">"✓ Автосполучення готове (автоматично зчитує порт і 6-значний код з екрана)"</string>
     <string name="adb_wifi_banner_overlay_ready">"✓ Вікно поверх екрана готове (автовизначення порту + екранна клавіатура)"</string>
     <string name="adb_wifi_btn_display_over_apps">"Поверх інших застосунків"</string>
@@ -1391,7 +1391,7 @@
     <string name="adb_wifi_instructions">"Як працює автосполучення ADB WiFi (Chromecast Google TV Android 14 / Android 11+):\n1. Увімкніть параметри розробника (Налаштування → Система → Про систему → натисніть 7 разів на «Збірка ОС»).\n2. Натисніть «Запустити автосполучення →» нижче (відкриються параметри розробника з плаваючим помічником зверху).\n3. Увімкніть «Налагодження через Wi-Fi» → відкрийте «Підключити пристрій за кодом».\n4. Залишайтеся на цьому екрані! 4TreesTV сам визначить порт і зчитає 6-значний код з екрана."</string>
     <string name="adb_wifi_invalid_pair_port">"Неправильний номер порту сполучення."</string>
     <string name="adb_wifi_keypad_prompt">"Введіть 6-значний код праворуч (Назад — сховати клавіатуру):"</string>
-    <string name="adb_wifi_listening">"🔍 Пошук служби сполучення бездротового налагодження…"</string>
+    <string name="adb_wifi_listening">"Пошук служби сполучення бездротового налагодження…"</string>
     <string name="adb_wifi_overlay_failed">"Не вдалося показати вікно поверх екрана. Увімкніть Спец. можливості або дозвіл «Поверх інших застосунків»."</string>
     <string name="adb_wifi_overlay_instr_a11y">"Відкрийте «Налагодження через Wi-Fi» → «Підключити пристрій за кодом». Порт і код зчитаються автоматично."</string>
     <string name="adb_wifi_overlay_instr_keypad">"Відкрийте «Налагодження через Wi-Fi» → «Підключити пристрій за кодом». Порт визначиться сам і з\'явиться клавіатура."</string>
@@ -1409,7 +1409,7 @@
     <string name="adb_wifi_port_code_detail">"Порт: %1$d  ·  Код: %2$s"</string>
     <string name="adb_wifi_ready_all_granted">"✓ ADB WiFi готовий! Усі дозволи надано."</string>
     <string name="adb_wifi_requires_android_11">"Для ADB WiFi потрібен Android 11 або новіший."</string>
-    <string name="adb_wifi_requires_android_11_detail">"⚠️ Для ADB WiFi потрібен Android 11+ (на цьому пристрої Android %1$s)."</string>
+    <string name="adb_wifi_requires_android_11_detail">"Для ADB WiFi потрібен Android 11+ (на цьому пристрої Android %1$s)."</string>
     <string name="adb_wifi_returning_settings">"Повернення до Налаштувань…"</string>
     <string name="adb_wifi_returning_setup">"Повернення до Налаштування…"</string>
     <string name="adb_wifi_toast_paired_granted">"ADB WiFi сполучено, усі дозволи надано!"</string>

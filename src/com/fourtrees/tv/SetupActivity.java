@@ -61,14 +61,12 @@ public class SetupActivity extends Activity {
         super.onCreate(b);
         Clicks.init(this);
         root = new FrameLayout(this);
-        root.setBackgroundColor(0xFF000000);
+        root.setBackgroundColor(Look.GREEN);
         backdrop = new ImageView(this);
         backdrop.setScaleType(ImageView.ScaleType.CENTER_CROP);
         backdrop.setAlpha(0f);
         root.addView(backdrop, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-        View dim = new View(this);
-        dim.setBackground(new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, new int[]{0x99000000, 0x66000000, 0xB3000000}));
-        root.addView(dim, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        backdrop.setVisibility(View.GONE);  // plain green, like every screen except Home
         page = new LinearLayout(this);
         page.setOrientation(LinearLayout.VERTICAL);
         page.setGravity(Gravity.CENTER_HORIZONTAL);
@@ -95,9 +93,9 @@ public class SetupActivity extends Activity {
         skipBg.setStroke(Math.max(1, u(1)), 0x40FFFFFF);
         skipBtn.setBackground(skipBg);
         skipBtn.setOnFocusChangeListener((v, has) -> {
-            skipBg.setColor(has ? 0xF2FFFFFF : 0x2EFFFFFF);
-            skipBg.setStroke(Math.max(1, u(1)), has ? Color.WHITE : 0x40FFFFFF);
-            skipBtn.setTextColor(has ? 0xFF111114 : Color.WHITE);
+            skipBg.setColor(has ? Look.ACCENT : 0x2EFFFFFF);
+            skipBg.setStroke(Math.max(1, u(1)), has ? Look.ACCENT : 0x40FFFFFF);
+            skipBtn.setTextColor(has ? Look.ON_ACCENT : Color.WHITE);
             v.animate().scaleX(has ? 1.06f : 1f).scaleY(has ? 1.06f : 1f).setDuration(180).start();
         });
         skipBtn.setOnClickListener(v -> {
@@ -316,7 +314,7 @@ public class SetupActivity extends Activity {
         r.addView(texts, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
         TextView tick = new TextView(this);
         tick.setText(checked ? "\u2713" : "");
-        tick.setTextColor(0xFF30D158);
+        tick.setTextColor(Look.GOOD);
         tick.setTypeface(Ui.font(this, "semibold"));
         Ui.textSize(tick, 17);
         LinearLayout.LayoutParams tickLp = new LinearLayout.LayoutParams(
@@ -325,10 +323,10 @@ public class SetupActivity extends Activity {
         r.addView(tick, tickLp);
         TextView dRef = d;
         r.setOnFocusChangeListener((v, has) -> {
-            bg.setColor(has ? 0xF2FFFFFF : 0x26FFFFFF);
-            l.setTextColor(has ? 0xFF111114 : Color.WHITE);
-            if (dRef != null) dRef.setTextColor(has ? 0x99111114 : 0x99FFFFFF);
-            tick.setTextColor(has ? 0xFF1E9E48 : 0xFF30D158);
+            bg.setColor(has ? Look.ACCENT : 0x26FFFFFF);
+            l.setTextColor(has ? Look.ON_ACCENT : Color.WHITE);
+            if (dRef != null) dRef.setTextColor(has ? 0x991B1503 : 0x99FFFFFF);
+            tick.setTextColor(has ? 0xFF1E9E48 : Look.GOOD);
             v.animate().scaleX(has ? 1.04f : 1f).scaleY(has ? 1.04f : 1f).setDuration(180).start();
         });
         r.setOnClickListener(v -> action.run());
@@ -444,15 +442,6 @@ public class SetupActivity extends Activity {
                 langRow.setNextFocusRightId(skipBtn.getId());
             }
         }
-        TextView by = new TextView(this);
-        by.setText("Based on tvOS Launcher by techgenius");
-        by.setTextColor(0x80FFFFFF);
-        by.setTypeface(Ui.font(this, "regular"));
-        Ui.textSize(by, 13);
-        by.setGravity(Gravity.CENTER);
-        LinearLayout.LayoutParams byLp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        byLp.topMargin = u(12);
-        page.addView(by, byLp);
     }
 
     void profile() {
@@ -469,7 +458,7 @@ public class SetupActivity extends Activity {
             FrameLayout box = new FrameLayout(this);
             box.setPaddingRelative(pad, pad / 2, pad, 0);
             box.addView(in);
-            android.app.AlertDialog dlg = new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+            android.app.AlertDialog dlg = new android.app.AlertDialog.Builder(this, R.style.TreesDialog)
                     .setTitle(I18n.resourceString(SetupActivity.this, R.string.text_your_name)).setView(box)
                     .setPositiveButton(I18n.resourceString(SetupActivity.this, R.string.text_ok), (d, w) -> {
                         String n = in.getText().toString().trim();
@@ -560,9 +549,9 @@ public class SetupActivity extends Activity {
                                 I18n.resourceString(SetupActivity.this, R.string.profile_pin_change),
                                 I18n.resourceString(SetupActivity.this, R.string.profile_pin_remove)
                         };
-                        new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                        new android.app.AlertDialog.Builder(this, R.style.TreesDialog)
                                 .setTitle(I18n.resourceString(SetupActivity.this, R.string.setup_profile_pin_title))
-                                .setItems(opts, (d, w) -> {
+                                .setItems(Look.icons(opts), (d, w) -> {
                                     if (w == 0) {
                                         PinLock.promptSetPin(
                                                 this,
@@ -794,7 +783,7 @@ public class SetupActivity extends Activity {
         FrameLayout box = new FrameLayout(this);
         box.setPaddingRelative(pad, pad / 2, pad, 0);
         box.addView(in);
-        android.app.AlertDialog dlg = new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        android.app.AlertDialog dlg = new android.app.AlertDialog.Builder(this, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(SetupActivity.this, R.string.text_choose_city))
                 .setView(box)
                 .setPositiveButton(I18n.resourceString(SetupActivity.this, R.string.text_search_946f53), (d, w) -> {
@@ -832,9 +821,9 @@ public class SetupActivity extends Activity {
             Weather.Place pl = res.get(i);
             names[i] = pl.detail.isEmpty() ? pl.name : pl.name + "  \u00b7  " + pl.detail;
         }
-        new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        new android.app.AlertDialog.Builder(this, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(SetupActivity.this, R.string.text_matching_places))
-                .setItems(names, (d, w) -> {
+                .setItems(Look.icons(names), (d, w) -> {
                     Weather.Place picked = res.get(w);
                     Weather.prefs(this).edit().putBoolean(Weather.K_ENABLED, true).apply();
                     Weather.setPlace(this, picked);
@@ -1069,7 +1058,7 @@ public class SetupActivity extends Activity {
     }
 
     private void executeStep1SetDefaultLauncherViaAdb() {
-        android.app.AlertDialog progress = new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        android.app.AlertDialog progress = new android.app.AlertDialog.Builder(this, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(SetupActivity.this, R.string.text_setting_default_launcher))
                 .setMessage(I18n.resourceString(SetupActivity.this, R.string.text_setting_role_home_and_default_home_activ))
                 .setCancelable(false)
@@ -1100,12 +1089,12 @@ public class SetupActivity extends Activity {
         boolean secureModeSelected = LocalAdb.getAdbMode(this) == LocalAdb.ADB_MODE_SECURE_CLOSE;
         boolean adbOff = !LocalAdb.isAdbSettingEnabled(this) && !LocalAdb.portReachable;
         if (secureModeSelected || adbOff) {
-            new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+            new android.app.AlertDialog.Builder(this, R.style.TreesDialog)
                     .setTitle(I18n.resourceString(SetupActivity.this, R.string.text_adb_mode_required))
                     .setMessage(I18n.resourceString(SetupActivity.this, R.string.text_you_need_the_adb_mode_enabled_for_this_t))
                     .setPositiveButton(I18n.resourceString(SetupActivity.this, R.string.text_enable_adb_now), (d, w) -> {
                         LocalAdb.setAdbMode(this, LocalAdb.ADB_MODE_PERSISTENT);
-                        android.app.AlertDialog progress = new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                        android.app.AlertDialog progress = new android.app.AlertDialog.Builder(this, R.style.TreesDialog)
                                 .setTitle(I18n.resourceString(SetupActivity.this, R.string.text_enabling_adb))
                                 .setMessage(I18n.resourceString(SetupActivity.this, R.string.text_turning_on_adb_debugging_for_this_troubl))
                                 .setCancelable(false)
@@ -1121,7 +1110,7 @@ public class SetupActivity extends Activity {
                             if (success || LocalAdb.isAdbSettingEnabled(this) || LocalAdb.portReachable) {
                                 stepAction.run();
                             } else {
-                                new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                                new android.app.AlertDialog.Builder(this, R.style.TreesDialog)
                                         .setTitle(I18n.resourceString(SetupActivity.this, R.string.text_turn_on_adb_debugging))
                                         .setMessage(I18n.resourceString(SetupActivity.this, R.string.text_please_enable_usb_debugging_network_debu))
                                         .setPositiveButton(I18n.resourceString(SetupActivity.this, R.string.text_open_developer_options), (d2, w2) -> {
@@ -1156,7 +1145,7 @@ public class SetupActivity extends Activity {
 
     private void runEasyAdbGrant() {
         final boolean closeAfter = LocalAdb.getAdbMode(this) == LocalAdb.ADB_MODE_SECURE_CLOSE;
-        android.app.AlertDialog progress = new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        android.app.AlertDialog progress = new android.app.AlertDialog.Builder(this, R.style.TreesDialog)
                 .setTitle(closeAfter
                         ? I18n.resourceString(SetupActivity.this, R.string.text_secure_setup_adb)
                         : I18n.resourceString(SetupActivity.this, R.string.text_persistent_adb_setup))
@@ -1173,7 +1162,7 @@ public class SetupActivity extends Activity {
             }
             if (success) {
                 if (closeAfter) {
-                    new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                    new android.app.AlertDialog.Builder(this, R.style.TreesDialog)
                             .setTitle(I18n.resourceString(SetupActivity.this, R.string.text_permissions_granted_adb_closed))
                             .setMessage(I18n.resourceString(SetupActivity.this, R.string.message_write_secure_settings_and_all_launcher_permissio))
                             .setPositiveButton(I18n.resourceString(SetupActivity.this, R.string.text_continue), (d, w) -> next())
@@ -1188,7 +1177,7 @@ public class SetupActivity extends Activity {
             } else {
                 permMode = 1;
                 show(5, 0);
-                new android.app.AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                new android.app.AlertDialog.Builder(this, R.style.TreesDialog)
                         .setTitle(I18n.resourceString(SetupActivity.this, R.string.text_adb_debugging_needed))
                         .setMessage(I18n.resourceString(SetupActivity.this, R.string.text_could_not_connect_to_local_adb_on_port_5_1f7e75))
                         .setPositiveButton(I18n.resourceString(SetupActivity.this, R.string.text_ok), null)
@@ -1249,7 +1238,7 @@ public class SetupActivity extends Activity {
         Bitmap cb = Bitmap.createBitmap(cs, cs, Bitmap.Config.ARGB_8888);
         android.graphics.Canvas cc = new android.graphics.Canvas(cb);
         android.graphics.Paint cp = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
-        cp.setColor(0xFF30D158);
+        cp.setColor(Look.GOOD);
         cc.drawCircle(cs / 2f, cs / 2f, cs / 2f, cp);
         cp.setColor(Color.WHITE);
         cp.setStyle(android.graphics.Paint.Style.STROKE);

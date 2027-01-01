@@ -35,7 +35,7 @@
     <string name="text_app_info_3cd62b" formatted="false">"アプリ情報"</string>
     <string name="text_appearance_and_scenes" formatted="false">"外観とシーン"</string>
     <string name="text_application" formatted="false">"アプリケーション"</string>
-    <string name="text_applications" formatted="false">"アプリケーション"</string>
+    <string name="text_applications" formatted="false">"アプリ"</string>
     <string name="text_apps_825c0a" formatted="false">"アプリ"</string>
     <string name="text_apps_ebb18e" formatted="false">"アプリ"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Nuvio を使うアプリ"</string>
@@ -144,7 +144,7 @@
     <string name="text_minutes" formatted="false">" 分"</string>
     <string name="text_move" formatted="false">"移動"</string>
     <string name="text_move_icon" formatted="false">"移動 icon"</string>
-    <string name="text_move_to_other_apps" formatted="false">"その他のアプリへ移動"</string>
+    <string name="text_move_to_other_apps" formatted="false">"アプリへ移動"</string>
     <string name="text_name" formatted="false">"名前"</string>
     <string name="text_navigation_click_sounds" formatted="false">"ナビゲーション効果音"</string>
     <string name="text_news" formatted="false">"ニュース"</string>
@@ -175,8 +175,8 @@
     <string name="text_open_55abf9" formatted="false">"開く"</string>
     <string name="text_open_android_tv_settings" formatted="false">"Android TVの設定を開く…"</string>
     <string name="text_optional" formatted="false">" [任意]"</string>
-    <string name="text_other_apps_5ccac2" formatted="false">"その他のアプリ"</string>
-    <string name="text_other_apps_bdcc9c" formatted="false">"その他のアプリ"</string>
+    <string name="text_other_apps_5ccac2" formatted="false">"アプリ"</string>
+    <string name="text_other_apps_bdcc9c" formatted="false">"アプリ"</string>
     <string name="text_packages" formatted="false">"パッケージ"</string>
     <string name="text_pair_now" formatted="false">"今すぐペアリング"</string>
     <string name="text_pair_repair_adb_connection" formatted="false">"ADB接続のペアリング / 修復"</string>
@@ -188,7 +188,7 @@
     <string name="text_press_on_an_app_to_close_it" formatted="false">"アプリ上で ▲ を押して終了"</string>
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"割り当てたいリモコンのボタンを押してください…\n\n（十字キー、決定、戻るボタンは通常操作のため維持されます）"</string>
     <string name="text_quick_settings" formatted="false">"クイック設定"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"✅ Wi-Fi再設定済み（続行）"</string>
+    <string name="text_re_added_wi_fi_continue" formatted="false">"Wi-Fi再設定済み（続行）"</string>
     <string name="text_recent_apps" formatted="false">"最近のアプリ"</string>
     <string name="text_recent_apps_switcher" formatted="false">"最近のアプリスイッチャー"</string>
     <string name="text_recent_apps_switcher_overlay" formatted="false">"最近のアプリスイッチャー (オーバーレイ)"</string>
@@ -224,7 +224,7 @@
     <string name="text_scroll_for_more" formatted="false">"スクロールしてもっと見る ›"</string>
     <string name="text_search_946f53" formatted="false">"検索"</string>
     <string name="text_search_by_name" formatted="false">"名前で検索"</string>
-    <string name="text_search_def46e" formatted="false">"🔍 検索…"</string>
+    <string name="text_search_def46e" formatted="false">"検索…"</string>
     <string name="text_search_for_a_city_or_town" formatted="false">"都市名を検索…"</string>
     <string name="text_select_all_none" formatted="false">"すべて選択 / 解除"</string>
     <string name="text_set_as_default" formatted="false">"デフォルトに設定…"</string>
@@ -235,7 +235,7 @@
     <string name="text_show_on_home_screen" formatted="false">"ホーム画面に表示"</string>
     <string name="text_single_tap_1x" formatted="false">"シングルタップ (1x)"</string>
     <string name="text_skip_setup" formatted="false">"セットアップをスキップ"</string>
-    <string name="text_skip_setupwraith" formatted="false">"🛡️ setupwraithをスキップ"</string>
+    <string name="text_skip_setupwraith" formatted="false">"setupwraithをスキップ"</string>
     <string name="text_sleep_timer_3ba051" formatted="false">"スリープタイマー"</string>
     <string name="text_sleep_timer_e034d8" formatted="false">"スリープタイマー"</string>
     <string name="text_small_clock" formatted="false">"小さい時計"</string>
@@ -277,7 +277,7 @@
     <string name="text_weather_updating" formatted="false">"更新中…"</string>
     <string name="text_welcome" formatted="false">"ようこそ"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"Wi-Fi、映像、音声、その他のテレビ設定"</string>
-    <string name="text_wi_fi_settings" formatted="false">"📶 Wi-Fi設定…"</string>
+    <string name="text_wi_fi_settings" formatted="false">"Wi-Fi設定…"</string>
     <string name="text_you_re_all_set" formatted="false">"準備完了"</string>
     <string name="weather_condition_sunny">"晴れ"</string>
     <string name="weather_condition_clear">"快晴"</string>
@@ -323,7 +323,7 @@
     <string name="adb_status_wifi_paired_on">"ADB WiFi ペアリング済み · ワイヤレス デバッグ オン"</string>
     <string name="adb_wifi_autopair_title">"ADB WiFi 自動ペアリング"</string>
     <string name="adb_wifi_autopairing">"ワイヤレス デバッグと自動ペアリング中…"</string>
-    <string name="adb_wifi_banner_click_start">"🔍「自動ペアリングを開始」を選択して開発者向けオプション上でペア設定"</string>
+    <string name="adb_wifi_banner_click_start">"「自動ペアリングを開始」を選択して開発者向けオプション上でペア設定"</string>
     <string name="adb_wifi_banner_handsfree_ready">"✓ 自動ペアリング準備完了（画面のポートと6桁コードを自動読み取り）"</string>
     <string name="adb_wifi_banner_overlay_ready">"✓ オーバーレイ準備完了（ポート自動検出＋画面キーパッド表示）"</string>
     <string name="adb_wifi_btn_display_over_apps">"他のアプリの上に重ねて表示"</string>
@@ -349,7 +349,7 @@
     <string name="adb_wifi_instructions">"ADB WiFi 自動ペアリングの手順 (Chromecast Google TV Android 14 / Android 11+):\n1. 開発者向けオプションを有効にします（設定 → システム → デバイス情報 → OSビルドを7回選択）。\n2. 下の「自動ペアリングを開始 →」を選択します（開発者向けオプション上にヘルパーが表示されます）。\n3. ワイヤレス デバッグをオン →「ペア設定コードによるデバイスのペア設定」を開きます。\n4. その画面のままお待ちください。4TreesTV がペアリングポートを自動検出し、6桁コードを画面から読み取って自動でペアリングします。"</string>
     <string name="adb_wifi_invalid_pair_port">"ペアリングポート番号が無効です。"</string>
     <string name="adb_wifi_keypad_prompt">"右に表示された6桁コードを入力してください（戻るでキーパッドを非表示）:"</string>
-    <string name="adb_wifi_listening">"🔍 ワイヤレス デバッグのペアリングサービスを検出中…"</string>
+    <string name="adb_wifi_listening">"ワイヤレス デバッグのペアリングサービスを検出中…"</string>
     <string name="adb_wifi_overlay_failed">"オーバーレイを表示できませんでした。ユーザー補助または「他のアプリの上に重ねて表示」を有効にしてください。"</string>
     <string name="adb_wifi_overlay_instr_a11y">"ワイヤレス デバッグ →「ペア設定コードによるデバイスのペア設定」を開いてください。ポートとコードは自動で読み取られます。"</string>
     <string name="adb_wifi_overlay_instr_keypad">"ワイヤレス デバッグ →「ペア設定コードによるデバイスのペア設定」を開いてください。ポートが自動入力され、キーパッドが表示されます。"</string>
@@ -367,7 +367,7 @@
     <string name="adb_wifi_port_code_detail">"ポート: %1$d  ·  コード: %2$s"</string>
     <string name="adb_wifi_ready_all_granted">"✓ ADB WiFi 準備完了！すべての権限が付与されました。"</string>
     <string name="adb_wifi_requires_android_11">"ADB WiFi には Android 11 以降が必要です。"</string>
-    <string name="adb_wifi_requires_android_11_detail">"⚠️ ADB WiFi には Android 11+ が必要です（このデバイスは Android %1$s）。"</string>
+    <string name="adb_wifi_requires_android_11_detail">"ADB WiFi には Android 11+ が必要です（このデバイスは Android %1$s）。"</string>
     <string name="adb_wifi_returning_settings">"設定に戻っています…"</string>
     <string name="adb_wifi_returning_setup">"セットアップに戻っています…"</string>
     <string name="adb_wifi_toast_paired_granted">"ADB WiFi のペアリングが完了し、すべての権限が付与されました！"</string>
@@ -491,7 +491,7 @@
     <string name="cyt_core_package_warning_hebrew_fallback">"%1$s (%2$s) はコアシステムパッケージです。\\n\\n無効にすると、システム設定やテレビ入力が機能しなくなったり、動作が不安定になったりする可能性があります。それでも無効にしますか？"</string>
     <string name="cyt_critical_service_warning">"%1$s (%2$s) はテレビのリモコンおよび Bluetooth 接続に必要な重要システムサービスです。\\n\\nいかなる場合でも無効にできません。"</string>
     <string name="cyt_critical_service_warning_hebrew_fallback">"%1$s (%2$s) はテレビのリモコンおよび Bluetooth 接続に必要な重要システムサービスです。\\n\\nいかなる場合でも無効にできません。"</string>
-    <string name="cyt_disable_selected_packages">"✅ 選択したパッケージを無効化 (%1$s)"</string>
+    <string name="cyt_disable_selected_packages">"選択したパッケージを無効化 (%1$s)"</string>
     <string name="cyt_disabled_apps">"無効化したアプリ (%1$s — タップして再有効化)"</string>
     <string name="cyt_disabled_for_model">"%2$s 向けに %1$s 個のパッケージを無効化しました。\\n\\n• ワンタップ復元のために無効化アプリリスト (%3$s 個) を保存しました。\\n• パッケージ状態をディスクに書き込みました (sync)。"</string>
     <string name="cyt_disabled_for_model_empty">"%1$s 個のパッケージを無効化しました。\\n\\n• ワンタップ復元のために無効化アプリリスト (%3$s 個) を保存しました。\\n• パッケージ状態をディスクに書き込みました (sync)。"</string>
@@ -564,11 +564,11 @@
     <string name="message_all_1_s_tv_models">"すべての %1$s テレビモデル"</string>
     <string name="message_app_back_home">"%1$s をホームに戻しました"</string>
     <string name="message_app_hidden">"%1$s を非表示にしました（設定 &gt; アプリ &gt; 非表示のアプリ）"</string>
-    <string name="message_app_moved_to_other_apps">"%1$s を「その他のアプリ」に移動しました"</string>
+    <string name="message_app_moved_to_other_apps">"%1$s を「アプリ」に移動しました"</string>
     <string name="message_app_not_installed">"%1$s はこのテレビにインストールされていません"</string>
     <string name="message_app_restored_home">"%1$s をホーム画面に復元しました。"</string>
     <string name="message_board_device_1_s">"ボード/デバイス: %1$s"</string>
-    <string name="message_browse_search_all_1_s_tv_models">"📋 全 %1$s テレビモデルを閲覧 / 検索"</string>
+    <string name="message_browse_search_all_1_s_tv_models">"全 %1$s テレビモデルを閲覧 / 検索"</string>
     <string name="message_cannot_open_app">"%1$s を開けません"</string>
     <string name="message_cannot_switch_input">"%1$s に切り替えられません"</string>
     <string name="message_choose_closest_tv_model_1_s">"最も近いテレビモデルを選択 — %1$s"</string>
@@ -601,8 +601,8 @@
     <string name="message_refreshing">"更新中"</string>
     <string name="message_removed">"%1$s を削除しました"</string>
     <string name="message_scanning_installed_system_packages_over_adb_and">"ADB 経由でインストール済みシステムパッケージをスキャンし、%1$s 種類のテレビモデルと比較中…"</string>
-    <string name="message_security_warning_keep_alive_monitors_and_restore">"⚠️ セキュリティ警告:\\n\\n常駐維持（Keep Alive）は、テレビ側がバックグラウンドで権限をオフにした場合に監視して復元します。\\n\\nWRITE_SECURE_SETTINGS がない場合、ホームネットワーク上でネットワークデバッグ（ポート 5555 の ADB）を有効のままにする必要があります。より安全に使用するには、先にセキュアモードで「ADB をペアリング / 修復」を実行して WRITE_SECURE_SETTINGS を付与し、ポート 5555 を閉じられるようにしてください。\\n\\nそれでも常駐維持を有効にしますか？"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"⚠️ 選択したテレビのファイルが見つかりません (%1$s) — CleanYourTV を再ダウンロードしてください"</string>
+    <string name="message_security_warning_keep_alive_monitors_and_restore">"セキュリティ警告:\\n\\n常駐維持（Keep Alive）は、テレビ側がバックグラウンドで権限をオフにした場合に監視して復元します。\\n\\nWRITE_SECURE_SETTINGS がない場合、ホームネットワーク上でネットワークデバッグ（ポート 5555 の ADB）を有効のままにする必要があります。より安全に使用するには、先にセキュアモードで「ADB をペアリング / 修復」を実行して WRITE_SECURE_SETTINGS を付与し、ポート 5555 を閉じられるようにしてください。\\n\\nそれでも常駐維持を有効にしますか？"</string>
+    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"選択したテレビのファイルが見つかりません (%1$s) — CleanYourTV を再ダウンロードしてください"</string>
     <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"選択中のテレビモデル:\\n%1$s\\n\\nストレージ容量を空けるため、他の不要な CleanYourTV モデルファイルを削除しますか？"</string>
     <string name="message_sleep_off_in_minutes">"%1$s 分後にオフ"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over">"ローカル ADB 経由で \'settings put global adb_enabled 0\' を実行し、ホームネットワーク上でポート 5555 が閉じられたことを確認します。\\n\\nWRITE_SECURE_SETTINGS がすでに付与されている場合、4TreesTV は ADB を使わずにプロセス内でユーザー補助の修復を継続できます。\\n\\nヒント: セキュリティを最大限に高めるには、開発者向けオプションを開いて「USB デバッグの認証を取消し」も選択できます。"</string>
@@ -935,7 +935,7 @@
     <string name="text_bluetooth">"Bluetooth"</string>
     <string name="text_bm_inputs_overlay">"TV 入力切替パネル（オーバーレイ）"</string>
     <string name="text_bookmark_favorite">"ブックマーク / お気に入り"</string>
-    <string name="text_browse_all_341_tv_models">"📋 全 341 種類の TV モデルを閲覧"</string>
+    <string name="text_browse_all_341_tv_models">"全 341 種類の TV モデルを閲覧"</string>
     <string name="text_built_in_actions">"内蔵アクション"</string>
     <string name="text_button_mapper_accessibility_service">"Button Mapper ユーザー補助サービス"</string>
     <string name="text_button_mapper_control_panel_accessibilit">"Button Mapper とコントロールパネル（ユーザー補助）"</string>
@@ -984,7 +984,7 @@
     <string name="text_cleaning_up_files">"ファイルをクリーンアップ中…"</string>
     <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de">"CleanYourTV（ベータ）は、PC 不要でローカル ADB 経由で CleanYourTV の不要アプリ削除プロファイルを TV 上で直接実行します。TV モデルを選択（またはインストール済みシステムアプリをスキャン）して、標準ランチャーや不要アプリを無効化し、ワンタップでいつでも元に戻せます。"</string>
     <string name="text_cleanyourtv_downloaded_to_download_folde">"CleanYourTV を Download フォルダーにダウンロードしました。"</string>
-    <string name="text_cleanyourtv_files_missing">"⚠️ CleanYourTV ファイルが見つかりません"</string>
+    <string name="text_cleanyourtv_files_missing">"CleanYourTV ファイルが見つかりません"</string>
     <string name="text_clear_all_remapped_buttons">"割り当てたボタンをすべて消去"</string>
     <string name="text_clear_continue_watching_history">"「視聴を続ける」の履歴を消去"</string>
     <string name="text_clear_filter">"フィルターを解除"</string>
@@ -1004,8 +1004,8 @@
     <string name="text_control_center">"コントロールセンター"</string>
     <string name="text_control_panel_actions_and_items_reset_to">"コントロールパネルのアクションと項目をデフォルトにリセットしました。"</string>
     <string name="text_control_panel_items_show_hide">"コントロールパネル項目（表示 / 非表示）"</string>
-    <string name="text_core_system_package">"⚠️ コアシステムパッケージ"</string>
-    <string name="text_core_system_package_disabling_may_affect">"⚠️ コアシステムパッケージ — 無効にするとシステムの安定性に影響する場合があります"</string>
+    <string name="text_core_system_package">"コアシステムパッケージ"</string>
+    <string name="text_core_system_package_disabling_may_affect">"コアシステムパッケージ — 無効にするとシステムの安定性に影響する場合があります"</string>
     <string name="text_could_not_check_for_updates">"アップデートを確認できませんでした。"</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw">"ADB に接続できませんでした — USB/ネットワークデバッグを有効にするか、ステップ 3 / ステップ 4 を使用してください。"</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75">"ポート 5555 でローカル ADB に接続できませんでした。\\n\\n開発者向けオプションで USB デバッグ / ネットワークデバッグがオンになっていることを確認してから再試行するか、手動設定を選択してください。"</string>
@@ -1023,9 +1023,9 @@
     <string name="text_cp_bg_mode">"コントロールパネルの背景"</string>
     <string name="text_cp_bg_transparent">"透明"</string>
     <string name="text_create_your_profile">"プロフィールを作成"</string>
-    <string name="text_critical_system_service">"🛑 重要システムサービス"</string>
+    <string name="text_critical_system_service">"重要システムサービス"</string>
     <string name="text_critical_system_service_protected">" [重要システムサービス — 保護済み]"</string>
-    <string name="text_critical_system_service_protected_cannot">"🛑 重要システムサービス — 保護済み（無効化できません）"</string>
+    <string name="text_critical_system_service_protected_cannot">"重要システムサービス — 保護済み（無効化できません）"</string>
     <string name="text_currently_synced_to_d6cd7b">"現在の同期先: "</string>
     <string name="text_custom_background_updated">"カスタム背景を更新しました。"</string>
     <string name="text_custom_folder_shuffle">"カスタム＆フォルダーシャッフル"</string>
@@ -1060,7 +1060,7 @@
     <string name="text_depth_effect_foreground_png">"深度エフェクト前景 (PNG) #"</string>
     <string name="text_depth_effect_foreground_removed">"深度エフェクト前景を削除しました。"</string>
     <string name="text_depth_effect_foreground_updated">"深度エフェクト前景を更新しました。"</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o">"⚠️ 検出: 現在の Wi-Fi ネットワークは setupwraith (cname=com.google.android.tungsten.setupwraith) によって所有されています。\\n\\n"</string>
+    <string name="text_detected_your_current_wi_fi_network_is_o">"検出: 現在の Wi-Fi ネットワークは setupwraith (cname=com.google.android.tungsten.setupwraith) によって所有されています。\\n\\n"</string>
     <string name="text_developer_options">"開発者向けオプション…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a">"聞き取れませんでした — マイクボタンを押してやり直してください"</string>
     <string name="text_disable_all">"すべて無効化 ›"</string>
@@ -1129,7 +1129,7 @@
     <string name="text_filter_b3bfd1">"フィルター"</string>
     <string name="text_filter_bf262c">"フィルター ›"</string>
     <string name="text_filter_favorites">"フィルター: ★ お気に入り"</string>
-    <string name="text_filter_system_apps_b26cf2">"🔍 システムアプリを絞り込み…"</string>
+    <string name="text_filter_system_apps_b26cf2">"システムアプリを絞り込み…"</string>
     <string name="text_filter_system_apps_f2c530">"システムアプリを絞り込み"</string>
     <string name="text_filter_tv_models">"TV モデルを絞り込み"</string>
     <string name="text_fix_home_button_launch_tvos_launcher">"ホームボタンを修正 (4TreesTV を起動)"</string>
@@ -1229,7 +1229,7 @@
     <string name="text_manage_system_apps_in_tv_settings">"TV 設定でシステムアプリを管理…"</string>
     <string name="text_manual_debloat_all_system_apps_22aced">"手動デブロート (全システムアプリ)"</string>
     <string name="text_manual_debloat_all_system_apps_99b35c">"手動デブロート (全システムアプリ)…"</string>
-    <string name="text_manual_debloat_warning">"⚠️ 手動デブロートの警告"</string>
+    <string name="text_manual_debloat_warning">"手動デブロートの警告"</string>
     <string name="text_matching_models_for">"一致するモデル: "</string>
     <string name="text_matching_places">"一致する場所"</string>
     <string name="text_media_file_is_missing_for_slide">"スライドのメディアファイルが見つかりません"</string>
@@ -1313,7 +1313,7 @@
     <string name="text_open_system_file_picker">"システムファイルピッカーを開く…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"システムセレクターを開く（TVが対応している場合） ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"TV アンビエントモード / スクリーンセーバーを開く（または内蔵フォールバック）"</string>
-    <string name="text_open_wi_fi_settings">"📶 Wi-Fi 設定を開く…"</string>
+    <string name="text_open_wi_fi_settings">"Wi-Fi 設定を開く…"</string>
     <string name="text_options">"オプション"</string>
     <string name="text_or_open">"または次を開く: "</string>
     <string name="text_orange">"オレンジ"</string>
@@ -1428,15 +1428,15 @@
     <string name="text_saved_disabled_packages_tap_to_re_enable">"保存済みの無効化パッケージ（タップで再有効化）"</string>
     <string name="text_say_a_movie_show_or_app">"映画、番組、またはアプリを話しかけてください"</string>
     <string name="text_scan_installed_apps">"インストール済みアプリをスキャン"</string>
-    <string name="text_scan_installed_system_apps_to_find_match">"🔍 インストール済みシステムアプリをスキャンして一致するモデルを検索"</string>
-    <string name="text_scan_installed_system_apps_via_adb">"🔍 ADB 経由でインストール済みシステムアプリをスキャン"</string>
+    <string name="text_scan_installed_system_apps_to_find_match">"インストール済みシステムアプリをスキャンして一致するモデルを検索"</string>
+    <string name="text_scan_installed_system_apps_via_adb">"ADB 経由でインストール済みシステムアプリをスキャン"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a">"同じ Wi-Fi に接続されたスマートフォンまたはパソコンでコードをスキャンするか、このアドレスを開いてください。"</string>
     <string name="text_scan_with_your_phone_and_approve">"スマートフォンでスキャンして承認してください。"</string>
     <string name="text_scanning_tv_system_apps">"TV のシステムアプリをスキャン中…"</string>
     <string name="text_screen_off">"画面オフ"</string>
     <string name="text_screen_saver">"スクリーンセーバー"</string>
     <string name="text_search_button">"検索ボタン"</string>
-    <string name="text_search_filter_by_brand_or_model">"🔍 ブランドまたはモデルで検索 / 絞り込み…"</string>
+    <string name="text_search_filter_by_brand_or_model">"ブランドまたはモデルで検索 / 絞り込み…"</string>
     <string name="text_search_tv_model_or_brand">"TV モデルまたはブランドを検索"</string>
     <string name="text_searching">"検索中…"</string>
     <string name="text_seconds_344f8a">"秒"</string>
@@ -1615,7 +1615,7 @@
     <string name="text_your_name">"名前"</string>
     <string name="text_your_name_and_an_avatar_each_profile_kee">"名前とアバターを設定します。各プロフィールは独自のアプリ、背景、ホーム画面を保持します。最大3人まで作成できます。"</string>
     <string name="text_your_selected_tv_model_s_files_in_the_do">"Download フォルダ内の選択した TV モデルのファイルが削除されました。\\n\\n続行するために CleanYourTV を再度ダウンロードしますか？"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by">"⚠️ 現在、Wi-Fi ネットワークは setupwraith によって管理されています。setupwraith を無効にする前に、Wi-Fi 設定を開いて Wi-Fi ネットワークを「削除（忘れる）」し、再接続して Wi-Fi 設定が保存されたままになるようにしてください。"</string>
+    <string name="text_your_wi_fi_network_is_currently_owned_by">"現在、Wi-Fi ネットワークは setupwraith によって管理されています。setupwraith を無効にする前に、Wi-Fi 設定を開いて Wi-Fi ネットワークを「削除（忘れる）」し、再接続して Wi-Fi 設定が保存されたままになるようにしてください。"</string>
     <string name="text_youtube_music_optional">"YouTube Music（任意）"</string>
     <string name="text_zoom">"ズーム"</string>
     <string name="text_zoom_in">"拡大"</string>

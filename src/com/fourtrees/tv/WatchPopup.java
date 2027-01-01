@@ -1008,7 +1008,7 @@ final class WatchPopup {
         return bar;
     }
 
-    private static final int NAME_DIM = 0xB8F4F4F6, NAME_SELECTED = 0xFFF4F4F6, NAME_ON_WHITE = 0xFF111114;
+    private static final int NAME_DIM = 0xB8F4F4F6, NAME_SELECTED = 0xFFF4F4F6, NAME_ON_WHITE = Look.ON_ACCENT;
     private static final android.animation.ArgbEvaluator ARGB = new android.animation.ArgbEvaluator();
 
     /** Slides the highlight to the focused name, or back to the selected profile when focus left. */
@@ -1038,7 +1038,7 @@ final class WatchPopup {
 
     /** The highlight pill behind the profile names; position, size and whiteness animate together. */
     private static final class Slider extends View {
-        private static final int SOFT = 0x40FFFFFF, WHITE = 0xF2FFFFFF;
+        private static final int SOFT = 0x40FFFFFF, WHITE = Look.ACCENT;
         private final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
         private final android.graphics.RectF box = new android.graphics.RectF();
         private final float radius;

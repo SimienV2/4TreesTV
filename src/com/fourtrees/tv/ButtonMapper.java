@@ -801,7 +801,7 @@ public final class ButtonMapper {
     // ---------------------------------------------------------------- Shared UI Dialogs (Settings & Setup Assistant)
 
     private static AlertDialog.Builder themedDialog(Activity a, String title) {
-        return new AlertDialog.Builder(a, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        return new AlertDialog.Builder(a, R.style.TreesDialog)
                 .setTitle(title);
     }
 
@@ -877,7 +877,7 @@ public final class ButtonMapper {
         }
 
         themedDialog(a, keyName)
-                .setItems(items.toArray(new String[0]), (d, which) -> {
+                .setItems(Look.icons(items.toArray(new String[0])), (d, which) -> {
                     if (which == 0) {
                         showTargetPickerForKeyTap(a, keyCode, TAP_SINGLE, onChanged);
                     } else if (which == 1) {
@@ -974,7 +974,7 @@ public final class ButtonMapper {
         }
 
         themedDialog(a, keyName + " · " + tapName)
-                .setItems(labels.toArray(new String[0]), (d, which) -> {
+                .setItems(Look.icons(labels.toArray(new String[0])), (d, which) -> {
                     String chosenTarget = targets.get(which);
                     if (TARGET_PICK_KEYCODE.equals(chosenTarget)) {
                         showSendKeyCodePickerDialog(a, keyCode, tapCount, () -> {
@@ -1003,7 +1003,7 @@ public final class ButtonMapper {
             codes.add(kc);
         }
         themedDialog(a, I18n.resourceString(a, R.string.text_send_key_code_fb16e1))
-                .setItems(items.toArray(new String[0]), (d, which) -> {
+                .setItems(Look.icons(items.toArray(new String[0])), (d, which) -> {
                     int picked = codes.get(which);
                     if (picked == -1) {
                         showCustomKeyCodeInputDialog(a, keyCode, tapCount, onDone);

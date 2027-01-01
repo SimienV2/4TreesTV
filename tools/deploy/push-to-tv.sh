@@ -1,6 +1,6 @@
 #!/bin/bash
 # Installs the newest 4TreesTV release on one TV over ADB. Runs on the home server, only when it is started.
-#   push-to-tv.sh <tv>           push to the TV described in tvs/<tv>.conf
+#   push-to-tv.sh <tv>           push to the TV with this id in tvs.json
 #   push-to-tv.sh <tv> --check   check the setup without contacting the TV
 # See docs/deploy.md. Addresses and keys stay on the server, never in the repo.
 set -euo pipefail
@@ -21,14 +21,25 @@ TV="${1:-}"; MODE="${2:-push}"
 [[ "$MODE" == push || "$MODE" == --check ]] || fail "Unknown option: $MODE"
 mkdir -p "$DIR/log"
 exec > >(tee "$DIR/log/$TV.log") 2>&1
+TEE=$!
+ADB_USED=''
+finish() {   # stop our adb server, then let the log finish writing
+    [ -z "$ADB_USED" ] || adb kill-server > /dev/null 2>&1 || true
+    exec 1>&- 2>&-
+    wait "$TEE" || true
+}
+trap finish EXIT
 exec 9> "$DIR/.lock"
 flock -n 9 || fail "Another push is running."
 
 for t in adb jq wget sha256sum timeout; do command -v "$t" > /dev/null || fail "$t is not installed."; done
-CONF="$DIR/tvs/$TV.conf"
-[ -f "$CONF" ] || fail "There is no settings file for $TV."
-ADDRESS="$(sed -n 's/^ADDRESS=//p' "$CONF" | tail -1 | tr -d '[:space:]')"
-PORT="$(sed -n 's/^PORT=//p' "$CONF" | tail -1 | tr -d '[:space:]')"
+LIST="$DIR/tvs.json"
+[ -f "$LIST" ] || fail "There is no TV list (tvs.json)."
+COUNT="$(jq --arg id "$TV" '[.tvs[] | select(.id == $id)] | length' "$LIST" 2> /dev/null)" || fail "The TV list (tvs.json) can't be read."
+[ "$COUNT" = 1 ] || fail "The TV list has $COUNT entries for $TV. It needs exactly one."
+field() { jq -r --arg id "$TV" --arg f "$1" '.tvs[] | select(.id == $id) | .[$f] // "" | tostring' "$LIST"; }
+ADDRESS="$(field address)"
+PORT="$(field port)"
 if [ "$MODE" = push ]; then
     [[ "$ADDRESS" =~ ^[A-Za-z0-9.-]+$ ]] || fail "ADDRESS is not filled in for $TV."
     [[ "$PORT" =~ ^[0-9]+$ ]] || fail "PORT is not filled in for $TV."
@@ -65,7 +76,7 @@ wget -qO "$APK.part" --timeout=60 --tries=2 "$URL" || fail "The download did not
 echo "$SUM  $APK.part" | sha256sum -c --status || { rm -f "$APK.part"; fail "The download does not match its SHA-256."; }
 mv -f "$APK.part" "$APK"
 
-trap 'adb kill-server > /dev/null 2>&1 || true' EXIT
+ADB_USED=1
 S="$ADDRESS:$PORT"
 say "Connecting to $TV"
 timeout 60 adb connect "$S" > /dev/null 2>&1 9>&- || true

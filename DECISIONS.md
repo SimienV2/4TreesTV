@@ -143,8 +143,8 @@ Design. It copies how Plex Manager is deployed:
 
 One-time setup on the home server. The owner said to add the job:
 - The `adb` package.
-- One folder, not shared on the network, with the script, a settings file with each TV's address, the server's ADB key, and the last APK and log.
-- One on-demand job for each TV.
+- One folder, not shared on the network, with the script, one list of TVs (`tvs.json`), the server's ADB key, and the last APK and log.
+- One on-demand job for each TV, so the TV is always an explicit choice. The job holds only the TV's id. Its address and port come from the list.
 - It adds no service that keeps running, no open port and no GitHub key.
 - The script is `tools/deploy/push-to-tv.sh`, and the steps are in docs/deploy.md. Names, addresses and keys stay on the server.
 
@@ -155,12 +155,23 @@ One-time setup on each TV:
 - Approve "Allow USB debugging?" once for the home server, with "Always allow".
 - Recommended, not decided: turn off Automatic updates in Settings, Updates. Otherwise the app's own popup can appear for the same release before the push. Pressing Install there does no harm. Restoring a settings backup can turn it on again.
 
+One shared list of TVs. The owner's words:
+- "we need to centrally store the TVs (could be multiple TVs) where we want to connect and push installs"
+- "this should be in Plex Manager and the projects need to be able to share this information between them"
+- "updates can come from both sides; Plex Manager and 4TreesTV"
+- What that means: Plex Manager holds the one list, the push reads from it, and both Plex Manager and 4TreesTV can add and update TVs.
+- For now: Plex Manager has no such list yet, so `tvs.json` in the home server's private folder holds it, for Plex Manager to take over later. Nothing about a TV is written in the script or the job.
+- The Plex Manager side is work for the Plex Manager project.
+- Open: what each entry holds. It has an id, name, address and port now. Installed version and last push are suggestions.
+- Open: how 4TreesTV proves to Plex Manager that it may update an entry, and which side wins if both change it.
+
 To build:
 - The GitHub build publishes a release with the signed APK. It doesn't today. The repo is public, so each APK will be a public download.
 - No change to the app is needed.
 
 Open:
-- The TV's address and ADB port, which go in the server's settings file and not in this repo.
+- The TV's address and ADB port, which go in the server's TV list and not in this repo.
+- The two open points under One shared list of TVs. They don't hold up the first push.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.

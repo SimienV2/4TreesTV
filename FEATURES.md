@@ -20,12 +20,12 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F8 | Lists in the app: Features, Wish List and Parked Items appear under Settings, About, and stay current as the project develops | Needs an answer: whether the TV only shows the lists or can also add and edit them, and the layout (mockup first). [Spec](DECISIONS.md#lists-in-the-app) |
 | F9 | **Next major update, and the next build after 1.0.001 has an APK.** Live deploy in Active Build Mode: when the APK is done, Claude tells the owner's home server to push it to the chosen TV over ADB. Nothing runs unattended. The TVs are in one list that Plex Manager and 4TreesTV will share. Temporary: later, an auto update feature with an on/off switch in Settings replaces it. Was P1 | Needs an answer: the TV's address and ADB port, kept on the home server. [Spec](DECISIONS.md#live-deploy) |
 | F10 | Remove Football Matches and Cricket from the widget content | Ready. [Spec](DECISIONS.md#remove-football-and-cricket) |
-| F11 | Room name: when 4TreesTV is installed, ask for the name of the room the TV is going into, and show it on the Home Screen. Related to F9 | Needs an answer: where the room name goes on the Home Screen for now. [Spec](DECISIONS.md#room-name) |
-| F12 | Backup before an update: save the TV's settings (JSON) to one central place on the owner's home server before a new version is pushed, and push them back to the TV when required. Related to F9 | Needs an answer: back up before every push, or only when the owner asks. [Spec](DECISIONS.md#backup-before-an-update) |
+| F11 | Room name: when 4TreesTV is installed, ask for the name of the room the TV is going into, and show it on the Home Screen. Related to F9 | Ready. [Spec](DECISIONS.md#room-name) |
+| F12 | Backup before an update: save the TV's settings (JSON) to one central place on the owner's home server before a new version is pushed, and push them back to the TV when required. Related to F9 | Ready. [Spec](DECISIONS.md#backup-before-an-update) |
 | F13 | Allow 4 profiles on each TV, up from 3. Related to F6 | Ready. [Spec](DECISIONS.md#four-profiles) |
-| F14 | Remove CleanYourTV from Settings, Advanced. Keep Disable system launchers and Ad-blocking Private DNS. Related to F2 | Needs an answer: the new layout in Advanced, and whether a TV with apps already turned off keeps a way to turn them back on. [Spec](DECISIONS.md#remove-cleanyourtv) |
-| F15 | Network backup: save a settings backup to an SMB location (a network share), and restore from one. Related to F12 | Needs an answer: whether to add an SMB library to the app, and the menu layout. [Spec](DECISIONS.md#network-backup) |
-| F16 | About screen: update the Original project text | Needs an answer: the wording, because the code comes from tvOS Launcher by techgenius and not from Apple. [Spec](DECISIONS.md#about-text) |
+| F14 | Remove CleanYourTV from Settings, Advanced. Keep Disable system launchers and Ad-blocking Private DNS. Related to F2 | Ready. [Spec](DECISIONS.md#remove-cleanyourtv) |
+| F15 | Network backup: save a settings backup to an SMB location (a network share), and restore from one. Related to F12 | Ready. [Spec](DECISIONS.md#network-backup) |
+| F16 | About screen: replace the Original project line with "Inspired by: tvOS by Apple Inc.", and put the license and credits files in the APK | Ready. [Spec](DECISIONS.md#about-text) |
 
 ## Wish List
 
@@ -72,6 +72,11 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 22:50 | F14 | Added to Features |
 | 2027-01-01 22:52 | F15 | Added to Features |
 | 2027-01-01 22:52 | F16 | Added to Features |
+| 2027-01-01 22:56 | F11 | Changed from Needs an answer to Ready |
+| 2027-01-01 22:56 | F12 | Changed from Needs an answer to Ready |
+| 2027-01-01 22:56 | F14 | Changed from Needs an answer to Ready |
+| 2027-01-01 22:56 | F15 | Changed from Needs an answer to Ready |
+| 2027-01-01 22:56 | F16 | Changed from Needs an answer to Ready |
 
 ## Built
 

@@ -123,14 +123,15 @@ Feature F10. Ready. Related to F5. The owner's words:
 - Build note: a TV that already has them switched on, and a settings backup that includes them, must still load without an error or a gap on the Home Screen.
 
 ## Room name
-Feature F11. Planned. Related to F9 (the shared list of TVs). The owner's words:
+Feature F11. Ready. Related to F9 (the shared list of TVs). The owner's words:
 - "when installing 4TreesTV you need to get the name of the Room the TV is going into"
 - "this is displayed on the Home Screen, but that we'll change later on"
 - What the app does today: first-time setup asks for a profile name and avatar, not a room. The name in the Home Screen greeting ("Good evening, ...") is that profile name, so the room name is a new, separate setting.
 - Build note: a TV that is already set up doesn't run setup again, so the app must ask for the room name once after the update.
 - Build note: the room name belongs to the TV, not to a profile. Restoring one TV's backup on another TV must not give both the same room name without asking.
-- Recommended, not decided: use the same name as the TV's entry in Plex Manager, and make it editable in Settings.
-- Open: where the room name goes on the Home Screen for now. Agree a mockup before coding.
+- Decided: for now, the room name is on its own small line above the greeting on Home.
+- Build note: the greeting can be switched off in Settings. The room name still shows in the same place.
+- Recommended, not decided: make it editable in Settings, and later use the same name as the TV's entry in Plex Manager.
 
 ## Lists in the app
 Feature F8. Planned. The owner's words:
@@ -222,7 +223,7 @@ Open:
 - The open point under How the two share the list. It doesn't hold up the first push.
 
 ## Backup before an update
-Feature F12. Planned. Related to F9 (Live deploy). The owner's words:
+Feature F12. Ready. Related to F9 (Live deploy). The owner's words:
 - "when deploying a new update, we need to make sure there is a backup created beforehand"
 - "backups and settings stored in JSON will be stored" on the home server, and "pushed from" it "when required"
 - "maybe not everytime there is a build but a centrally located backup would be help"
@@ -240,16 +241,15 @@ To build:
 - After a restore, the ADB pairing state must match the TV and not the backup. Today a restored backup can say paired when the app is not.
 - The version on the TV needs these commands before the server can use them. So before the first update that adds them, the owner makes the backup by hand in Settings.
 
+Decided: back up before every push, and keep the last 5 for each TV.
+
 Recommended, not decided:
-- Back up automatically before every push, because it is small and quick, and keep the last 10 for each TV.
 - Stop the push if the backup fails.
 - Restore only when the owner asks.
 - Backups stay in the private folder on the home server, one set per TV, and never go in this repo.
 - Build it together with F9.
 
-Open:
-- Whether to back up before every push, or only when the owner asks.
-- Whether to add custom icons and wallpapers to the backup. They aren't settings, and they make it bigger.
+Not in this build: custom icons and wallpapers stay out of the backup, as today. They aren't settings, and they make it bigger.
 
 ## Four profiles
 Feature F13. Ready. Related to F6. The owner's words:
@@ -261,7 +261,7 @@ Feature F13. Ready. Related to F6. The owner's words:
 - The existing 3 profiles and older backups keep working.
 
 ## Remove CleanYourTV
-Feature F14. Planned. Related to F2. The owner's words:
+Feature F14. Ready. Related to F2. The owner's words:
 - "Feature Removal - Advanced-CleanYourTV"
 - "remove all the menu options to CleanYourTV"
 - "keep disable system launchers and ad-blocking private DNS"
@@ -287,10 +287,10 @@ What depends on what:
 - Uninstall 4TreesTV offers to turn apps and launchers back on first. That stays.
 
 The gap: apps turned off with Debloat TV or Manual debloat can't be turned back on from the app once the restore rows go, except by uninstalling 4TreesTV.
-- Recommended, not decided: one row, "Turn apps back on", shown only on a TV where the app's list still holds such apps. It disappears when they are all back on.
+- Decided: one row, "Turn apps back on", shown only on a TV where the app's list still holds such apps. It disappears when they are all back on.
 - The app's list is lost when the app is uninstalled, unless a settings backup is restored. Apps turned off before that can only be turned on in Android's own settings or over ADB.
 
-Proposed layout, not decided. The last section of Advanced gets a plain name and two rows:
+Decided layout. The last section of Advanced gets a plain name and two rows:
 
 ```
 SYSTEM LAUNCHERS & AD BLOCKING
@@ -301,10 +301,10 @@ SYSTEM LAUNCHERS & AD BLOCKING
 - Build note: the launcher screen shares messages such as "Debloating TV". Reword them, and the Uninstall row's "Restore debloated apps".
 - Build note: when the last app is turned back on, the saved list is read again from an older file, so apps can look turned off when they are on. Clear that file too.
 - Build note: keep the preference names, so older backups still restore. Keep the CleanYourTV credit in NOTICE.
-- Open: the layout above, and the "Turn apps back on" row.
+- Build note: "Turn apps back on" goes under these two rows when it shows.
 
 ## Network backup
-Feature F15. Planned. Related to F12. The owner's words:
+Feature F15. Ready. Related to F12. The owner's words:
 - "Backup Settings - add an option to save to an SMB location"
 - "Restore Settings - add an option to save to an SMB location". Read as: restore from an SMB location.
 
@@ -312,7 +312,7 @@ What the app does today: backup saves to the TV's Download folder, and restore p
 
 How it relates to F12: F12 is started by the home server over ADB, before an update. F15 is started by the owner on the TV. Both can use the same file format and the same share.
 
-Proposed layout, not decided. The same rows in both places:
+Decided layout. The same rows in both places:
 
 ```
 BACKUP & RESTORE
@@ -329,30 +329,29 @@ Recommended, not decided:
 - Store the password encrypted on the TV. Never write it into a backup. Today's backup copies every stored setting, so it has to be left out on purpose, and a restore must not clear the share that is set up.
 - A backup holds sign-ins as readable text (see F12), so use a share that only the owner can open.
 
-Open:
-- Whether to add an SMB library. Android has no built-in way to save to an SMB share, and this project uses no libraries today. Recommended: add one well-known library with a license that fits Apache 2.0, and credit it in NOTICE. Writing SMB from scratch is slower and riskier.
-- The layout above.
+Decided: add a ready-made SMB library to the app. Android has no built-in way to save to an SMB share.
+- Build note: this is the project's first library. Pick a well-known one whose license fits Apache 2.0, credit it in NOTICE, check that it works on the oldest Android the app supports (6.0), and update "no libraries" in CLAUDE.md.
 
 ## About text
-Feature F16. Planned. The owner's words:
+Feature F16. Ready. The owner's words:
 - "under About menu option update the Original Project text to tvOS by Apple, INC."
+- "remove reference to techgenius; include reference to Apple, INC"
 
-Today the line reads: Original project, "tvOS Launcher by techgenius".
+Decided: on the About screen, the line Original project, "tvOS Launcher by techgenius", goes. In its place: Inspired by, "tvOS by Apple Inc."
+- It says "Inspired by" and not "Original project", because the code comes from tvOS Launcher and not from Apple.
 
-What the license (Apache 2.0, section 4) requires when the app is shared:
+What stays, because the license (Apache 2.0, section 4) requires it when the app is shared:
 - A copy of the license.
 - The original copyright and credits from NOTICE: "tvOS Launcher, Copyright 2026 techgenius", and the projects listed there.
 - A notice that the files were changed.
-- It doesn't require a line on the About screen, as long as NOTICE goes with the app. It also gives no right to use the original project's names or trademarks, beyond saying where the work comes from.
+- None of this has to be on the About screen, as long as the files go with the app.
 
-Why this needs an answer: the code comes from tvOS Launcher by techgenius. Apple didn't make it, and NOTICE says this project isn't affiliated with Apple.
-- Recommended, not decided: keep the Original project line, and add a separate line, Inspired by, "tvOS by Apple Inc."
-- Build note: the APK doesn't contain LICENSE or NOTICE today. Add both to it before F9 publishes APKs as public downloads.
-- Open: the wording.
+Build note: the APK contains neither LICENSE nor NOTICE today. Add both as files inside the APK in this change, before F9 publishes APKs as public downloads. Keep both in the repo.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.
-- Keep: LICENSE, his copyright in NOTICE, the line in README, and Original project on the About screen. The license requires the first two.
+- Keep: LICENSE, his copyright in NOTICE, and the line in README. The license requires the first two, in the repo and with every APK.
+- Changed: the About screen no longer names the original project once F16 is built. See About text.
 
 ## Builds
 - Decided: ideas are queued, and a build starts only on "build it". One build takes every Ready Feature.

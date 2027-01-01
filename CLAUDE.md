@@ -74,4 +74,4 @@ The owner works from a phone, a Windows PC and Macs, often on the same day.
 - Keep the settings backup format and existing preference names, so the owner's setup survives updates.
 - Never put keys, passwords, host names, IP addresses or personal details in this repo.
 - Never change the signing key or the application ID. Either one forces an uninstall.
-- Keep LICENSE, NOTICE and the credit to the original author.
+- Keep LICENSE, NOTICE and the credit to the original author in them and in README.md. The About screen doesn't show it (F16).

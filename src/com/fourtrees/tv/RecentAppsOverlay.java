@@ -601,7 +601,7 @@ public final class RecentAppsOverlay {
             card.setClipChildren(false);
             card.setClipToPadding(false);
             MainActivity.LiquidGlass cardGlass = new MainActivity.LiquidGlass(
-                    dp(unit, 28), 0x28FFFFFF, glassBackdrop, screenW, screenH, unit).adaptive().darker(0x70);
+                    dp(unit, 28), Look.PANEL, glassBackdrop, screenW, screenH, unit);
             cardGlass.lens = dp(unit, 8);
             card.setBackground(cardGlass);
             card.setPadding(dp(unit, 40), dp(unit, 34), dp(unit, 40), dp(unit, 34));
@@ -695,7 +695,7 @@ public final class RecentAppsOverlay {
         ramPill.setGravity(Gravity.CENTER_VERTICAL);
         int pillH = dp(unit, 40);
         MainActivity.LiquidGlass pillGlass = new MainActivity.LiquidGlass(
-                pillH / 2f, 0x28FFFFFF, glassBackdrop, screenW, screenH, unit).adaptive().darker(0x55);
+                pillH / 2f, Look.PANEL, glassBackdrop, screenW, screenH, unit);
         pillGlass.lens = dp(unit, 6);
         ramPill.setBackground(pillGlass);
         ramPill.setPadding(dp(unit, 16), 0, dp(unit, 16), 0);
@@ -983,7 +983,7 @@ public final class RecentAppsOverlay {
                     .alpha(hasFocus ? 1f : 0.7f)
                     .setDuration(220)
                     .start();
-            circleBg.setColor(hasFocus ? 0xF2FFFFFF : 0x33FFFFFF);
+            circleBg.setColor(hasFocus ? Look.ACCENT : 0x33FFFFFF);
             trashIv.setImageBitmap(Glyphs.get("trash", iconSize, hasFocus ? 0xFF1C1C1E : Color.WHITE));
             if (hasFocus) {
                 updateDeckFocus(v, cardW, unit);
@@ -1526,8 +1526,8 @@ public final class RecentAppsOverlay {
         btn.setTextColor(0xE6FFFFFF);
 
         btn.setOnFocusChangeListener((v, hasFocus) -> {
-            bg.setColor(hasFocus ? Color.WHITE : 0x26FFFFFF);
-            btn.setTextColor(hasFocus ? 0xFF111111 : 0xE6FFFFFF);
+            bg.setColor(hasFocus ? Look.ACCENT : 0x26FFFFFF);
+            btn.setTextColor(hasFocus ? Look.ON_ACCENT : 0xE6FFFFFF);
             v.animate().scaleX(hasFocus ? 1.06f : 1f).scaleY(hasFocus ? 1.06f : 1f)
                     .setDuration(140).start();
         });

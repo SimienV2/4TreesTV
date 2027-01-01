@@ -203,7 +203,7 @@ public final class CleanYourTv {
     }
 
     private static AlertDialog.Builder dialog(Context c, String title) {
-        return new AlertDialog.Builder(c, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        return new AlertDialog.Builder(c, R.style.TreesDialog)
                 .setTitle(title);
     }
 
@@ -2339,7 +2339,7 @@ public final class CleanYourTv {
             labels[i] = it.appLabel + state + "\n" + it.pkg;
         }
         dialog(activity, I18n.resourceString(activity, R.string.text_disable_system_launchers_072c87))
-                .setItems(labels, (d, which) -> {
+                .setItems(Look.icons(labels), (d, which) -> {
                     DebloatItem picked = launchers.get(which);
                     toggleSinglePackage(activity, picked.pkg, picked.checked, false, onChanged);
                 })

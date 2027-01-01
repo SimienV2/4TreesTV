@@ -350,6 +350,61 @@ final class Glyphs {
                 path.lineTo(s * 0.86f, s * 0.78f);
                 c.drawPath(path, p);
                 break;
+            case "news":  // Newspaper
+                r.set(s * 0.14f, s * 0.2f, s * 0.86f, s * 0.8f);
+                c.drawRoundRect(r, s * 0.07f, s * 0.07f, p);
+                r.set(s * 0.25f, s * 0.33f, s * 0.47f, s * 0.53f);
+                c.drawRect(r, p);
+                c.drawLine(s * 0.58f, s * 0.35f, s * 0.75f, s * 0.35f, p);
+                c.drawLine(s * 0.58f, s * 0.51f, s * 0.75f, s * 0.51f, p);
+                c.drawLine(s * 0.25f, s * 0.67f, s * 0.75f, s * 0.67f, p);
+                break;
+            case "calendar":
+                r.set(s * 0.16f, s * 0.22f, s * 0.84f, s * 0.84f);
+                c.drawRoundRect(r, s * 0.08f, s * 0.08f, p);
+                c.drawLine(s * 0.16f, s * 0.42f, s * 0.84f, s * 0.42f, p);
+                c.drawLine(s * 0.34f, s * 0.13f, s * 0.34f, s * 0.28f, p);
+                c.drawLine(s * 0.66f, s * 0.13f, s * 0.66f, s * 0.28f, p);
+                break;
+            case "ball":
+                c.drawCircle(m, m, s * 0.36f, p);
+                for (int i = 0; i < 5; i++) {
+                    double t = Math.toRadians(-90 + i * 72);
+                    float px = m + (float) Math.cos(t) * s * 0.15f, py = m + (float) Math.sin(t) * s * 0.15f;
+                    if (i == 0) path.moveTo(px, py); else path.lineTo(px, py);
+                    c.drawLine(px, py, m + (float) Math.cos(t) * s * 0.34f, m + (float) Math.sin(t) * s * 0.34f, p);
+                }
+                path.close();
+                c.drawPath(path, p);
+                break;
+            case "film":
+                r.set(s * 0.14f, s * 0.2f, s * 0.86f, s * 0.8f);
+                c.drawRoundRect(r, s * 0.07f, s * 0.07f, p);
+                c.drawLine(s * 0.32f, s * 0.2f, s * 0.32f, s * 0.8f, p);
+                c.drawLine(s * 0.68f, s * 0.2f, s * 0.68f, s * 0.8f, p);
+                c.drawLine(s * 0.14f, m, s * 0.86f, m, p);
+                break;
+            case "note":
+                r.set(s * 0.22f, s * 0.14f, s * 0.78f, s * 0.86f);
+                c.drawRoundRect(r, s * 0.08f, s * 0.08f, p);
+                c.drawLine(s * 0.35f, s * 0.36f, s * 0.65f, s * 0.36f, p);
+                c.drawLine(s * 0.35f, s * 0.51f, s * 0.65f, s * 0.51f, p);
+                c.drawLine(s * 0.35f, s * 0.66f, s * 0.54f, s * 0.66f, p);
+                break;
+            case "folder":
+                path.moveTo(s * 0.14f, s * 0.78f);
+                path.lineTo(s * 0.14f, s * 0.24f);
+                path.lineTo(s * 0.4f, s * 0.24f);
+                path.lineTo(s * 0.49f, s * 0.34f);
+                path.lineTo(s * 0.86f, s * 0.34f);
+                path.lineTo(s * 0.86f, s * 0.78f);
+                path.close();
+                c.drawPath(path, p);
+                break;
+            case "ban":
+                c.drawCircle(m, m, s * 0.35f, p);
+                c.drawLine(s * 0.26f, s * 0.26f, s * 0.74f, s * 0.74f, p);
+                break;
             case "globe":  // Globe icon for Language
                 c.drawCircle(m, m, s * 0.36f, p);
                 c.drawLine(s * 0.14f, m, s * 0.86f, m, p);
@@ -364,7 +419,7 @@ final class Glyphs {
                 break;
             case "check_on":  // Green circle check badge (#30D158) with white checkmark
                 p.setStyle(Paint.Style.FILL);
-                p.setColor(0xFF30D158);
+                p.setColor(0xFF4CD471);
                 c.drawCircle(m, m, s * 0.42f, p);
                 p.setStyle(Paint.Style.STROKE);
                 p.setColor(0xFFFFFFFF);

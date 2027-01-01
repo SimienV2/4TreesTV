@@ -76,6 +76,8 @@ public class MainActivity extends Activity {
 
     static final int COLS = 6;
     static final String SETTINGS_KEY = "special:settings";
+    /** The launcher's own settings, shown in the Apps folder beside TV Settings. */
+    static final String HOME_SETTINGS_KEY = "special:home_settings";
     static final String PRESENT_KEY = "special:present";
     static final String INPUTS_KEY = "special:inputs";
     static final String FOLDER_KEY = "special:folder";
@@ -165,6 +167,8 @@ public class MainActivity extends Activity {
     final List<AppEntry> otherApps = new ArrayList<>();
     /** Other apps including any dock overflow when the dock is enlarged (> 100%). */
     final List<AppEntry> effectiveOtherApps = new ArrayList<>();
+    /** Home Settings and TV Settings: always the last two items in the Apps folder, never in the dock. */
+    final List<AppEntry> settingsEntries = new ArrayList<>();
     int currentDockCols = COLS;
     boolean lastClassicCompactDock = false;
     /** Apps the user hid; reachable through Launcher Settings > Apps > Hidden apps. */
@@ -590,7 +594,7 @@ public class MainActivity extends Activity {
         // Opened from the app list while another launcher is the home screen: offer once to take over.
         if (SetupActivity.done(this) && !PinLock.needsBootUnlock(this) && !Perms.isDefaultHome(this) && !prefs.getBoolean("asked_default_home", false)) {
             prefs.edit().putBoolean("asked_default_home", true).apply();
-            new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+            new AlertDialog.Builder(this, R.style.TreesDialog)
                     .setTitle(I18n.resourceString(this, R.string.text_make_tvos_launcher_your_home_screen))
                     .setMessage(I18n.resourceString(this, R.string.text_the_home_button_on_the_remote_will_open))
                     .setPositiveButton(I18n.resourceString(this, R.string.text_make_home_screen), (d, w) -> Perms.requestDefaultHome(this))
@@ -883,10 +887,10 @@ public class MainActivity extends Activity {
         clockBox.addView(classicWeatherButton, cwxlp);
         GradientDrawable cwxLit = new GradientDrawable();
         cwxLit.setShape(GradientDrawable.OVAL);
-        cwxLit.setColor(Color.WHITE);
+        cwxLit.setColor(Look.ACCENT);
         classicWeatherButton.setOnFocusChangeListener((v, has) -> {
             classicWeatherButton.setBackground(has ? cwxLit : cwxGlass);
-            classicWeatherButton.setImageBitmap(Glyphs.get("cloud", dp(19), has ? 0xFF111114 : Color.WHITE));
+            classicWeatherButton.setImageBitmap(Glyphs.get("cloud", dp(19), has ? Look.ON_ACCENT : Color.WHITE));
             v.animate().scaleX(has ? 1.12f : 1f).scaleY(has ? 1.12f : 1f).setDuration(200).setInterpolator(LIFT).start();
             if (has) onClassicNonAppFocused();
         });
@@ -906,10 +910,10 @@ public class MainActivity extends Activity {
         clockBox.addView(refreshButton, rblp);
         GradientDrawable rfLit = new GradientDrawable();
         rfLit.setShape(GradientDrawable.OVAL);
-        rfLit.setColor(Color.WHITE);
+        rfLit.setColor(Look.ACCENT);
         refreshButton.setOnFocusChangeListener((v, has) -> {
             refreshButton.setBackground(has ? rfLit : rfGlass);
-            refreshButton.setImageBitmap(Glyphs.get("refresh", dp(20), has ? 0xFF111114 : Color.WHITE));
+            refreshButton.setImageBitmap(Glyphs.get("refresh", dp(20), has ? Look.ON_ACCENT : Color.WHITE));
             v.animate().scaleX(has ? 1.12f : 1f).scaleY(has ? 1.12f : 1f).setDuration(200).setInterpolator(LIFT).start();
             if (has) onClassicNonAppFocused();
         });
@@ -929,10 +933,10 @@ public class MainActivity extends Activity {
         clockBox.addView(searchButton, sblp);
         GradientDrawable seLit = new GradientDrawable();
         seLit.setShape(GradientDrawable.OVAL);
-        seLit.setColor(Color.WHITE);
+        seLit.setColor(Look.ACCENT);
         searchButton.setOnFocusChangeListener((v, has) -> {
             searchButton.setBackground(has ? seLit : seGlass);
-            searchButton.setImageBitmap(Glyphs.get("search", dp(20), has ? 0xFF111114 : Color.WHITE));
+            searchButton.setImageBitmap(Glyphs.get("search", dp(20), has ? Look.ON_ACCENT : Color.WHITE));
             v.animate().scaleX(has ? 1.12f : 1f).scaleY(has ? 1.12f : 1f).setDuration(200).setInterpolator(LIFT).start();
             if (has) onClassicNonAppFocused();
         });
@@ -952,10 +956,10 @@ public class MainActivity extends Activity {
         clockBox.addView(ccButton, cblp);
         GradientDrawable ccLit = new GradientDrawable();
         ccLit.setShape(GradientDrawable.OVAL);
-        ccLit.setColor(Color.WHITE);
+        ccLit.setColor(Look.ACCENT);
         ccButton.setOnFocusChangeListener((v, has) -> {
             ccButton.setBackground(has ? ccLit : ccGlass);
-            ccButton.setImageBitmap(Glyphs.get("controls", dp(20), has ? 0xFF111114 : Color.WHITE));
+            ccButton.setImageBitmap(Glyphs.get("controls", dp(20), has ? Look.ON_ACCENT : Color.WHITE));
             v.animate().scaleX(has ? 1.12f : 1f).scaleY(has ? 1.12f : 1f).setDuration(200).setInterpolator(LIFT).start();
             if (has) onClassicNonAppFocused();
         });
@@ -982,7 +986,7 @@ public class MainActivity extends Activity {
         GradientDrawable avRing = new GradientDrawable();
         avRing.setShape(GradientDrawable.OVAL);
         avRing.setColor(Color.TRANSPARENT);
-        avRing.setStroke(dp(2), Color.WHITE);
+        avRing.setStroke(dp(2), Look.ACCENT);
         avatar.setOnFocusChangeListener((v, has) -> {
             avatar.setForeground(has ? avRing : null);
             v.animate().withLayer().scaleX(has ? 1.14f : 1f).scaleY(has ? 1.14f : 1f)
@@ -1196,6 +1200,7 @@ public class MainActivity extends Activity {
         int dockPadVScaled = focusGrowY + focusedRimMargin;
 
         effectiveOtherApps.addAll(otherApps);
+        effectiveOtherApps.addAll(settingsEntries);
         if (folderMode && effectiveOtherApps.isEmpty()) {
             folderMode = false;
         }
@@ -1268,7 +1273,7 @@ public class MainActivity extends Activity {
 
         if (squareMode) {
             boolean hasCustom = CustomMedia.hasCustomAppIcon(this, a.key, a.pkg);
-            boolean isSettingsTile = !hasCustom && (SETTINGS_KEY.equals(a.key) || TV_SETTINGS.equals(a.pkg));
+            boolean isSettingsTile = false;  // Settings tiles use their own art (settingsArt)
             boolean isFolderTile = FOLDER_KEY.equals(a.key);
             boolean whiteCorners = isFolderTile;
 
@@ -1401,9 +1406,6 @@ public class MainActivity extends Activity {
             stopSway(v);
             if (FOLDER_KEY.equals(a.key)) {
                 enterFolder();
-            } else if (SETTINGS_KEY.equals(a.key) || TV_SETTINGS.equals(a.pkg)) {
-                if (sceneHome != null) sceneHome.showGearSheet(v);
-                else launchAnimated(v, a);
             } else {
                 launchAnimated(v, a);
             }
@@ -1836,6 +1838,8 @@ public class MainActivity extends Activity {
         final Backdrop backdrop;
         final int screenW, screenH;
         final int baseTint;
+        /** 4TreesTV panel: flat green with a thin outline, no lens or shine. */
+        final boolean solid;
         float lens;
         float rimStrength = 1f;
         // Every layer is a single rounded-rect draw (shader-filled), which the GPU does cheaply;
@@ -1862,6 +1866,7 @@ public class MainActivity extends Activity {
             this.screenW = screenW;
             this.screenH = screenH;
             this.density = density;
+            solid = tint == Look.PANEL;
             fill.setColor(tint);
             lens1.setStyle(Paint.Style.STROKE);
             lens2.setStyle(Paint.Style.STROKE);
@@ -2116,6 +2121,16 @@ public class MainActivity extends Activity {
         }
 
         private void drawLayers(Canvas c, Bitmap b) {
+            if (solid) {
+                if (b != null && !b.isRecycled()) c.drawRoundRect(box, r, r, body);
+                c.drawRoundRect(box, r, r, fill);
+                float half = rim.getStrokeWidth() / 2f;
+                rim.setShader(null);
+                rim.setColor(Look.LINE);
+                c.drawRoundRect(box.left + half, box.top + half, box.right - half, box.bottom - half,
+                        Math.max(0f, r - half), Math.max(0f, r - half), rim);
+                return;
+            }
             if (b != null && !b.isRecycled()) {
                 body.setAlpha(clearDockGlass ? 155 : 255);
                 c.drawRoundRect(box, r, r, body);
@@ -2508,8 +2523,8 @@ public class MainActivity extends Activity {
         boolean sug = !"continue".equals(shelfMode);
         TextView on = sug ? tabSuggest : tabContinue, off = sug ? tabContinue : tabSuggest;
         GradientDrawable onBg = sug ? tabSuggestBg : tabContinueBg, offBg = sug ? tabContinueBg : tabSuggestBg;
-        onBg.setColor(focused ? 0xFFFFFFFF : 0x33FFFFFF);
-        on.setTextColor(focused ? 0xFF111114 : Color.WHITE);
+        onBg.setColor(focused ? Look.ACCENT : 0x33FFFFFF);
+        on.setTextColor(focused ? Look.ON_ACCENT : Color.WHITE);
         offBg.setColor(Color.TRANSPARENT);
         off.setTextColor(0xB3FFFFFF);
     }
@@ -3199,8 +3214,8 @@ public class MainActivity extends Activity {
             setHeroShown(true);
             heroButton.animate().scaleX(1.08f).scaleY(1.08f).setDuration(220).setInterpolator(LIFT).start();
             heroButton.setElevation(dp(10));
-            heroBtnBg.setColor(0xFFFFFFFF);
-            heroBtnText.setTextColor(0xFF111114);
+            heroBtnBg.setColor(Look.ACCENT);
+            heroBtnText.setTextColor(Look.ON_ACCENT);
             scroll.smoothScrollTo(0, 0);
             scroll.animate().translationY(screenH - shelfH + dp(30)).setDuration(380).setInterpolator(EASE)
                     .setUpdateListener(null).withEndAction(this::invalidateGlass).start();
@@ -3243,10 +3258,10 @@ public class MainActivity extends Activity {
     /** Moves the highlight between Resume and Remove (the carousel keeps focus). */
     void selectRemove(boolean on) {
         removeSelected = on;
-        heroBtnBg.setColor(on ? 0x47FFFFFF : 0xFFFFFFFF);
-        heroBtnText.setTextColor(on ? Color.WHITE : 0xFF111114);
-        heroRemoveBg.setColor(on ? 0xFFFFFFFF : 0x47FFFFFF);
-        heroRemove.setTextColor(on ? 0xFF111114 : Color.WHITE);
+        heroBtnBg.setColor(on ? 0x47FFFFFF : Look.ACCENT);
+        heroBtnText.setTextColor(on ? Color.WHITE : Look.ON_ACCENT);
+        heroRemoveBg.setColor(on ? Look.ACCENT : 0x47FFFFFF);
+        heroRemove.setTextColor(on ? Look.ON_ACCENT : Color.WHITE);
         heroButton.animate().scaleX(on ? 1f : 1.08f).scaleY(on ? 1f : 1.08f).setDuration(180).start();
         heroRemove.animate().scaleX(on ? 1.08f : 1f).scaleY(on ? 1.08f : 1f).setDuration(180).start();
     }
@@ -3630,6 +3645,11 @@ public class MainActivity extends Activity {
             return;
         }
         if (a == null || a.launch == null) return;
+        if (HOME_SETTINGS_KEY.equals(a.key)) {
+            returningFromSettings = true;
+            startActivity(a.launch);
+            return;
+        }
         PinLock.guardAppLaunch(this, a.pkg, a.label, () -> performLaunchAnimated(tile, a));
     }
 
@@ -4246,6 +4266,7 @@ public class MainActivity extends Activity {
         apps.clear();
         otherApps.clear();
         hiddenApps.clear();
+        settingsEntries.clear();
         boolean scenesLook = Scenes.isScenesLook(this);
         PackageManager pm = getPackageManager();
         Set<String> pkgs = new HashSet<>();
@@ -4276,13 +4297,29 @@ public class MainActivity extends Activity {
         Set<String> hidden = prefs.getStringSet(PREF_HIDDEN, Collections.emptySet());
         Set<String> other = prefs.getStringSet(PREF_OTHER, Collections.emptySet());
         Map<String, AppEntry> pool = new LinkedHashMap<>();
+        AppEntry tvSettings = null;
         for (AppEntry e : all.values()) {
+            if (SETTINGS_KEY.equals(e.key) || TV_SETTINGS.equals(e.pkg)) {
+                if (tvSettings == null) tvSettings = e;
+                continue;
+            }
             if (hidden.contains(e.key) || (e.pkg != null && hidden.contains(e.pkg))) {
                 hiddenApps.add(e);
             } else if (other.contains(e.key) || (e.pkg != null && other.contains(e.pkg))) {
                 otherApps.add(e);
             } else {
                 pool.put(e.key, e);
+            }
+        }
+        settingsEntries.add(homeSettingsEntry());
+        if (tvSettings != null) {
+            tvSettings.label = getCustomAppName(this, tvSettings.key, tvSettings.pkg,
+                    I18n.resourceString(this, R.string.text_tv_settings_32ce87));
+            settingsEntries.add(tvSettings);
+        }
+        for (AppEntry e : settingsEntries) {
+            if (!CustomMedia.hasCustomAppIcon(this, e.key, e.pkg)) {
+                e.banner = new BitmapDrawable(getResources(), settingsArt(e, 360, 216));
             }
         }
         Collections.sort(hiddenApps, (x, y) -> x.label.compareToIgnoreCase(y.label));
@@ -4328,6 +4365,32 @@ public class MainActivity extends Activity {
         all.put(s.key, s);
     }
 
+    AppEntry homeSettingsEntry() {
+        AppEntry s = new AppEntry();
+        s.key = HOME_SETTINGS_KEY;
+        s.defaultLabel = I18n.resourceString(this, R.string.text_home_settings_c5e57e);
+        s.label = getCustomAppName(this, s.key, null, s.defaultLabel);
+        s.system = true;
+        s.color = 0xFF1B4639;
+        s.launch = new Intent(this, SettingsActivity.class);
+        s.icon = new BitmapDrawable(getResources(), settingsArt(s, 192, 192));
+        return s;
+    }
+
+    /** Green tile with a white line icon: sliders for Home Settings, a gear for TV Settings. */
+    static Bitmap settingsArt(AppEntry e, int w, int h) {
+        Bitmap b = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
+        Canvas c = new Canvas(b);
+        c.drawColor(0xFF1B4639);
+        Bitmap g = Glyphs.get(HOME_SETTINGS_KEY.equals(e.key) ? "sliders" : "gear", Math.round(h * 0.54f), Color.WHITE);
+        if (g != null) c.drawBitmap(g, (w - g.getWidth()) / 2f, (h - g.getHeight()) / 2f, null);
+        return b;
+    }
+
+    static boolean isSettingsEntry(AppEntry e) {
+        return e != null && (HOME_SETTINGS_KEY.equals(e.key) || SETTINGS_KEY.equals(e.key) || TV_SETTINGS.equals(e.pkg));
+    }
+
     int priority(AppEntry e) {
         if (INPUTS_KEY.equals(e.key)) return -1;
         if (isSettings(e)) return 2000;
@@ -4337,7 +4400,7 @@ public class MainActivity extends Activity {
     }
 
     boolean isSettings(AppEntry e) {
-        return SETTINGS_KEY.equals(e.key) || TV_SETTINGS.equals(e.pkg) || PRESENT_KEY.equals(e.key);
+        return isSettingsEntry(e) || PRESENT_KEY.equals(e.key);
     }
 
     List<Inputs.Input> inputs = new ArrayList<>();
@@ -4683,7 +4746,7 @@ public class MainActivity extends Activity {
         box.addView(in);
 
         String fallback = (a.defaultLabel != null && !a.defaultLabel.isEmpty()) ? a.defaultLabel : a.label;
-        AlertDialog.Builder b = new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        AlertDialog.Builder b = new AlertDialog.Builder(this, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(this, R.string.text_rename_app))
                 .setView(box)
                 .setPositiveButton(I18n.resourceString(this, R.string.text_save), (d, w) -> {
@@ -4955,7 +5018,7 @@ public class MainActivity extends Activity {
                 boolean square, View.OnClickListener click) {
         boolean circle = title == null;
         float radius = circle ? h / 2f : square ? dp(26) : h / 2f;
-        LiquidGlass glass = new LiquidGlass(radius, 0x24FFFFFF, glassSource, screenW, screenH, unit).adaptive().darker(0x59);
+        LiquidGlass glass = new LiquidGlass(radius, Look.PANEL, glassSource, screenW, screenH, unit);
         glass.lens = dp(7);
         LinearLayout t = new LinearLayout(this);
         t.setOrientation(square ? LinearLayout.VERTICAL : LinearLayout.HORIZONTAL);
@@ -4966,7 +5029,7 @@ public class MainActivity extends Activity {
         t.setPadding(circle ? 0 : dp(16), 0, circle ? 0 : dp(14), 0);
         int gs = square ? dp(54) : circle ? dp(30) : dp(28);
         ImageView gi = new ImageView(this);
-        gi.setImageBitmap(Glyphs.get(glyph, gs, glyph.equals("wifi") ? 0xFF0A84FF : Color.WHITE));
+        gi.setImageBitmap(Glyphs.get(glyph, gs, Color.WHITE));
         t.addView(gi, new LinearLayout.LayoutParams(gs, gs));
         TextView sub = null;
         TextView[] titleRef = {null};
@@ -4998,23 +5061,23 @@ public class MainActivity extends Activity {
         // Focused (tvOS): the tile turns solid white with a dark glyph and text.
         GradientDrawable white = new GradientDrawable();
         white.setCornerRadius(radius);
-        white.setColor(0xF7FFFFFF);
-        int glyphColor = glyph.equals("wifi") ? 0xFF0A84FF : Color.WHITE;
+        white.setColor(Look.ACCENT);
+        int glyphColor = Color.WHITE;
         t.setOnFocusChangeListener((v, has) -> {
             t.setBackground(has ? white : glass);
-            gi.setImageBitmap(Glyphs.get(glyph, gs, has ? (glyph.equals("wifi") ? 0xFF0A84FF : 0xFF111114) : glyphColor));
+            gi.setImageBitmap(Glyphs.get(glyph, gs, has ? Look.ON_ACCENT : glyphColor));
             TextView tt = titleRef[0];
             if (tt != null) {
-                tt.setTextColor(has ? 0xFF111114 : Color.WHITE);
+                tt.setTextColor(has ? Look.ON_ACCENT : Color.WHITE);
                 tt.setShadowLayer(has ? 0 : dp(4), 0, has ? 0 : dp(1), 0x99000000);
             }
             if (subRef != null) {
-                subRef.setTextColor(has ? 0xB3111114 : Color.WHITE);
+                subRef.setTextColor(has ? 0xB31B1503 : Color.WHITE);
                 subRef.setShadowLayer(has ? 0 : dp(4), 0, has ? 0 : dp(1), 0x99000000);
             }
             if (memBarFill != null && memBarFill.getParent() != null && v == ((View) memBarFill.getParent()).getParent().getParent()) {
-                ((GradientDrawable) ((View) memBarFill.getParent()).getBackground()).setColor(has ? 0x33111114 : 0x40FFFFFF);
-                ((GradientDrawable) memBarFill.getBackground()).setColor(has ? 0xFF111114 : (memoryUsed() > 0.85f ? 0xFFFF9F0A : Color.WHITE));
+                ((GradientDrawable) ((View) memBarFill.getParent()).getBackground()).setColor(has ? 0x331B1503 : 0x40FFFFFF);
+                ((GradientDrawable) memBarFill.getBackground()).setColor(has ? Look.ON_ACCENT : (memoryUsed() > 0.85f ? 0xFFFF9F0A : Color.WHITE));
             }
             v.animate().scaleX(has ? 1.06f : 1f).scaleY(has ? 1.06f : 1f)
                     .setDuration(200).setInterpolator(LIFT).start();
@@ -5819,7 +5882,7 @@ public class MainActivity extends Activity {
                 rightSide ? Gravity.END : Gravity.START));
 
         WeatherView panel = new WeatherView(this, true, unit);
-        LiquidGlass glass = new LiquidGlass(dp(26), 0x33000000, glassSource, screenW, screenH, unit).adaptive();
+        LiquidGlass glass = new LiquidGlass(dp(26), Look.PANEL, glassSource, screenW, screenH, unit);
         glass.lens = dp(7);
         panel.setBackground(glass);
         panel.setFocusable(true);
@@ -6376,7 +6439,7 @@ public class MainActivity extends Activity {
         Bitmap b = Bitmap.createBitmap(s, s, Bitmap.Config.ARGB_8888);
         Canvas c = new Canvas(b);
         Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
-        p.setColor(0xFF34C759);
+        p.setColor(Look.GOOD);
         c.drawCircle(s / 2f, s / 2f, s / 2f, p);
         p.setColor(Color.WHITE);
         p.setStyle(Paint.Style.STROKE);
@@ -6438,7 +6501,7 @@ public class MainActivity extends Activity {
                 items[i] = free.get(i) + "   " + Profiles.emojiName(this, free.get(i));
                 if (free.get(i).equals(prof.emoji)) cur = i;
             }
-            new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+            new AlertDialog.Builder(this, R.style.TreesDialog)
                     .setTitle(I18n.resourceString(this, R.string.text_emoji))
                     .setSingleChoiceItems(items, cur, (d, w) -> {
                         prof.emoji = free.get(w);
@@ -6449,7 +6512,7 @@ public class MainActivity extends Activity {
                     }).show();
         });
         l.add(I18n.resourceString(this, R.string.text_change_colour));
-        act.add(() -> new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        act.add(() -> new AlertDialog.Builder(this, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(this, R.string.text_colour))
                 .setSingleChoiceItems(Profiles.colorNames(this), prof.color, (d, w) -> {
                     prof.color = w;
@@ -6500,7 +6563,7 @@ public class MainActivity extends Activity {
             del = l.size();
             l.add(I18n.resourceString(this, R.string.text_delete));
             act.add(() -> {
-                Runnable showDeleteConfirm = () -> new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                Runnable showDeleteConfirm = () -> new AlertDialog.Builder(this, R.style.TreesDialog)
                         .setTitle(I18n.resourceString(this, R.string.message_delete_profile, prof.name))
                         .setMessage(I18n.resourceString(this, R.string.text_its_layout_and_continue_watching_list_wi))
                         .setPositiveButton(I18n.resourceString(this, R.string.text_delete), (d, w) -> {
@@ -6539,7 +6602,7 @@ public class MainActivity extends Activity {
         int pad = dp(14);
         box.setPadding(pad, pad / 2, pad, 0);
         box.addView(in);
-        AlertDialog dlg = new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        AlertDialog dlg = new AlertDialog.Builder(this, R.style.TreesDialog)
                 .setTitle(title)
                 .setView(box)
                 .setPositiveButton(I18n.resourceString(this, R.string.text_save), (d, w) -> {
@@ -6630,7 +6693,7 @@ public class MainActivity extends Activity {
         panel.setOrientation(LinearLayout.VERTICAL);
         panel.setPadding(dp(8), dp(12), dp(8), dp(10));
         // "Regular" Liquid Glass: heavier dimming so the menu text stays legible over anything.
-        LiquidGlass glass = new LiquidGlass(dp(20), 0xB81A1A20, glassSource, screenW, screenH, unit);
+        LiquidGlass glass = new LiquidGlass(dp(20), Look.PANEL, glassSource, screenW, screenH, unit);
         glass.lens = dp(8);
         panel.setBackground(glass);
         panel.setClipChildren(false);
@@ -6656,15 +6719,15 @@ public class MainActivity extends Activity {
             row.setLineSpacing(0f, 1.08f);
             row.setFocusable(true);
             row.setClickable(true);
-            int base = i == destructive ? 0xFFFF6B5E : Color.WHITE;
+            int base = i == destructive ? Look.BAD : Color.WHITE;
             row.setTextColor(base);
             GradientDrawable pill = new GradientDrawable();
             pill.setCornerRadius(dp(12));
             pill.setColor(Color.TRANSPARENT);
             row.setBackground(pill);
             row.setOnFocusChangeListener((v, has) -> {
-                pill.setColor(has ? 0xFFFFFFFF : Color.TRANSPARENT);
-                row.setTextColor(has ? (idx == destructive ? 0xFFD7372A : 0xFF111114) : base);
+                pill.setColor(has ? Look.ACCENT : Color.TRANSPARENT);
+                row.setTextColor(has ? (idx == destructive ? 0xFF8A1C12 : Look.ON_ACCENT) : base);
             });
             row.setOnClickListener(v -> {
                 closeMenu();

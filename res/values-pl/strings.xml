@@ -169,13 +169,13 @@
     <string name="text_control_panel" formatted="false">"Panel sterowania"</string>
     <string name="text_control_panel_items_show_hide" formatted="false">"ELEMENTY PANELU STEROWANIA (POKAŻ / UKRYJ)"</string>
     <string name="text_control_panel_overlay" formatted="false">"Panel sterowania (Nakładka)"</string>
-    <string name="text_core_system_package" formatted="false">"⚠️ Podstawowy pakiet systemowy"</string>
+    <string name="text_core_system_package" formatted="false">"Podstawowy pakiet systemowy"</string>
     <string name="text_countries_select_one_or_multiple" formatted="false">"KRAJE (WYBIERZ JEDEN LUB WIELE)"</string>
     <string name="text_cp_bg_blurry" formatted="false">"Rozmyte (Rozmycie bieżącej zawartości)"</string>
     <string name="text_cp_bg_mode" formatted="false">"Tło panelu sterowania"</string>
     <string name="text_cp_bg_transparent" formatted="false">"Przezroczyste"</string>
     <string name="text_create_your_profile" formatted="false">"Utwórz swój profil"</string>
-    <string name="text_critical_system_service" formatted="false">"🛑 Krytyczna usługa systemowa"</string>
+    <string name="text_critical_system_service" formatted="false">"Krytyczna usługa systemowa"</string>
     <string name="text_critical_system_service_protected" formatted="false">" [Krytyczna usługa systemowa — Chronione]"</string>
     <string name="text_current_place" formatted="false">"Aktualne miejsce"</string>
     <string name="text_current_version" formatted="false">"Aktualna wersja"</string>
@@ -225,7 +225,7 @@
     <string name="text_enabled_tap_to_disable_046b6f" formatted="false">" [Włączone — Stuknij, aby wyłączyć]"</string>
     <string name="text_enabled_tap_to_disable_fff589" formatted="false">" [Włączone — Stuknij, aby wyłączyć]"</string>
     <string name="text_filter_b3bfd1" formatted="false">"Filtruj"</string>
-    <string name="text_filter_system_apps_b26cf2" formatted="false">"🔍 Filtruj aplikacje systemowe…"</string>
+    <string name="text_filter_system_apps_b26cf2" formatted="false">"Filtruj aplikacje systemowe…"</string>
     <string name="text_filter_system_apps_f2c530" formatted="false">"Filtruj aplikacje systemowe"</string>
     <string name="text_finish_setting_up" formatted="false">"Zakończ konfigurację"</string>
     <string name="text_fix_home_button_launch_tvos_launcher" formatted="false">"Napraw przycisk Home (Uruchom 4TreesTV)"</string>
@@ -331,7 +331,7 @@
     <string name="text_open_android_tv_settings" formatted="false">"Otwórz ustawienia Android TV…"</string>
     <string name="text_open_system_selector_if_supported_by_tv" formatted="false">"Otwórz selektor systemu (jeśli TV go obsługuje) ›"</string>
     <string name="text_options" formatted="false">"OPCJE"</string>
-    <string name="text_other_apps_5ccac2" formatted="false">"Inne aplikacje"</string>
+    <string name="text_other_apps_5ccac2" formatted="false">"Aplikacje"</string>
     <string name="text_page_navigation" formatted="false">"NAWIGACJA STRON"</string>
     <string name="text_pair_now" formatted="false">"Paruj teraz"</string>
     <string name="text_pair_repair_adb_connection" formatted="false">"Sparuj / Napraw połączenie ADB"</string>
@@ -545,7 +545,7 @@
     <string name="text_auto_launch_lock_screen_when_idle" formatted="false">"Automatycznie uruchamiaj ekran blokady podczas bezczynności"</string>
     <string name="text_back_to_return_hold_ok_for_options" formatted="false">"Wstecz, aby wrócić   ·   Przytrzymaj OK, aby wyświetlić opcje"</string>
     <string name="text_blue_button" formatted="false">"Niebieski przycisk"</string>
-    <string name="text_browse_all_341_tv_models" formatted="false">"📋 Przeglądaj wszystkie 341 modeli TV"</string>
+    <string name="text_browse_all_341_tv_models" formatted="false">"Przeglądaj wszystkie 341 modeli TV"</string>
     <string name="text_built_in_actions" formatted="false">"WBUDOWANE DZIAŁANIA"</string>
     <string name="text_button_mapper_control_panel" formatted="false">"Mapowanie przycisków i panel sterowania"</string>
     <string name="text_by_default_live_news_automatically_syncs" formatted="false">"Domyślnie wiadomości na żywo dostosowują się do wybranego języka launchera. Wybór kraju powyżej zastępuje to ustawienie dla widżetu wiadomości."</string>
@@ -557,7 +557,7 @@
     <string name="text_classic_look" formatted="false">"Klasyczny wygląd"</string>
     <string name="text_classic_top_shelf" formatted="false">"Klasyczna górna półka"</string>
     <string name="text_cleaning_up_files" formatted="false">"Czyszczenie plików…"</string>
-    <string name="text_cleanyourtv_files_missing" formatted="false">"⚠️ Brak plików CleanYourTV"</string>
+    <string name="text_cleanyourtv_files_missing" formatted="false">"Brak plików CleanYourTV"</string>
     <string name="text_close_adb_disable_port_5555" formatted="false">"Zamknij ADB (wyłącz port 5555)"</string>
     <string name="text_close_adb_now" formatted="false">"Zamknij ADB teraz"</string>
     <string name="text_closing_adb" formatted="false">"Zamykanie ADB…"</string>
@@ -565,14 +565,14 @@
     <string name="text_continue_watching_do_not_disturb" formatted="false">"Kontynuowanie oglądania i tryb Nie przeszkadzać"</string>
     <string name="text_continue_watching_isn_t_available_on_thi" formatted="false">"Kontynuowanie oglądania nie jest dostępne na tym telewizorze (Android ogranicza tę funkcję na telewizorach z małą ilością pamięci)."</string>
     <string name="text_control_center" formatted="false">"Centrum sterowania"</string>
-    <string name="text_core_system_package_disabling_may_affect" formatted="false">"⚠️ Podstawowy pakiet systemowy — wyłączenie może wpłynąć na stabilność systemu"</string>
+    <string name="text_core_system_package_disabling_may_affect" formatted="false">"Podstawowy pakiet systemowy — wyłączenie może wpłynąć na stabilność systemu"</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw" formatted="false">"Nie można połączyć się z ADB — włącz debugowanie USB/sieciowe lub wykonaj krok 3 albo 4."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75" formatted="false">"Nie można połączyć się z lokalnym ADB na porcie 5555.\n\nUpewnij się, że debugowanie USB/sieciowe jest włączone w opcjach programisty, i spróbuj ponownie albo wybierz konfigurację ręczną."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_2d1be7" formatted="false">"Nie można połączyć się z lokalnym ADB na porcie 5555.\n\n1. Otwórz Ustawienia → System → Informacje i naciśnij numer kompilacji 7 razy.\n2. Otwórz opcje programisty i włącz debugowanie USB/sieciowe.\n3. Wróć tutaj i ponownie wybierz Sparuj / Napraw."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_4d4bb1" formatted="false">"Nie można połączyć się z lokalnym ADB na porcie 5555.\nWłącz debugowanie USB/sieciowe w opcjach programisty, a następnie wybierz Sparuj / Napraw ADB."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_58099e" formatted="false">"Nie można połączyć się z lokalnym ADB na porcie 5555.\nUpewnij się, że debugowanie USB/sieciowe jest włączone w opcjach programisty, a następnie wybierz Sparuj / Napraw ADB."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_ac5816" formatted="false">"Nie można połączyć się z lokalnym ADB na porcie 5555."</string>
-    <string name="text_critical_system_service_protected_cannot" formatted="false">"🛑 Krytyczna usługa systemowa — chroniona (nie można jej wyłączyć)"</string>
+    <string name="text_critical_system_service_protected_cannot" formatted="false">"Krytyczna usługa systemowa — chroniona (nie można jej wyłączyć)"</string>
     <string name="text_custom_background_updated" formatted="false">"Zaktualizowano własne tło."</string>
     <string name="text_custom_folder_shuffle" formatted="false">"WŁASNE TAPETY I LOSOWANIE Z FOLDERU"</string>
     <string name="text_custom_image" formatted="false">"Własny obraz"</string>
@@ -591,7 +591,7 @@
     <string name="text_depth_effect_foreground_png" formatted="false">"Pierwszy plan efektu głębi (PNG) #"</string>
     <string name="text_depth_effect_foreground_removed" formatted="false">"Usunięto pierwszy plan efektu głębi."</string>
     <string name="text_depth_effect_foreground_updated" formatted="false">"Zaktualizowano pierwszy plan efektu głębi."</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"⚠️ Wykryto: obecna sieć Wi-Fi należy do setupwraith (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
+    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"Wykryto: obecna sieć Wi-Fi należy do setupwraith (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
     <string name="text_developer_options" formatted="false">"Opcje programisty…"</string>
     <string name="text_disabled_apps_record" formatted="false">"Lista wyłączonych aplikacji"</string>
     <string name="text_disabling_package" formatted="false">"Wyłączanie pakietu…"</string>
@@ -966,7 +966,7 @@
     <string name="text_long_press_volume_fix_enabled_for_tvs_wh" formatted="false">"Poprawka długiego naciśnięcia przycisku głośności włączona (dla telewizorów, które przestają reagować na przytrzymanie przycisku)."</string>
     <string name="text_m" formatted="false">"m"</string>
     <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"Ustaw 4TreesTV jako ekran główny"</string>
-    <string name="text_manual_debloat_warning" formatted="false">"⚠️ Ostrzeżenie dotyczące ręcznego oczyszczania"</string>
+    <string name="text_manual_debloat_warning" formatted="false">"Ostrzeżenie dotyczące ręcznego oczyszczania"</string>
     <string name="text_manual_setup" formatted="false">"Konfiguracja ręczna"</string>
     <string name="text_matching_models_for" formatted="false">"PASUJĄCE MODELE DLA "</string>
     <string name="text_matching_places" formatted="false">"Pasujące miejsca"</string>
@@ -1039,11 +1039,11 @@
     <string name="text_open_settings" formatted="false">"Otwórz ustawienia"</string>
     <string name="text_open_system_file_picker" formatted="false">"Otwórz systemowy wybór plików…"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil" formatted="false">"Otwórz tryb otoczenia / wygaszacz ekranu telewizora (lub wbudowaną alternatywę)"</string>
-    <string name="text_open_wi_fi_settings" formatted="false">"📶 Otwórz ustawienia Wi-Fi…"</string>
+    <string name="text_open_wi_fi_settings" formatted="false">"Otwórz ustawienia Wi-Fi…"</string>
     <string name="text_optional" formatted="false">" [Opcjonalnie]"</string>
     <string name="text_or_open" formatted="false">"Lub otwórz "</string>
     <string name="text_orange" formatted="false">"Pomarańczowy"</string>
-    <string name="text_other_apps_bdcc9c" formatted="false">"Inne aplikacje"</string>
+    <string name="text_other_apps_bdcc9c" formatted="false">"Aplikacje"</string>
     <string name="text_packages" formatted="false">"pakiety"</string>
     <string name="text_pair_repair_adb" formatted="false">"Sparuj / napraw ADB"</string>
     <string name="text_pair_with_the_tv_pin_first" formatted="false">"Najpierw sparuj za pomocą kodu PIN telewizora"</string>
@@ -1083,7 +1083,7 @@
     <string name="text_pulling_full_package_list_from_adb_and_c" formatted="false">"Pobieranie pełnej listy pakietów przez ADB i porównywanie nazw pakietów systemowych i producenta dla 341 modeli TV…"</string>
     <string name="text_purple" formatted="false">"Fioletowy"</string>
     <string name="text_quick_brand_filters" formatted="false">"SZYBKIE FILTRY MAREK"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"✅ Ponownie dodano Wi-Fi (kontynuuj)"</string>
+    <string name="text_re_added_wi_fi_continue" formatted="false">"Ponownie dodano Wi-Fi (kontynuuj)"</string>
     <string name="text_recent_apps_manager_cannot_clear_apps_wh" formatted="false">"Menedżer ostatnich aplikacji nie może ich czyścić, gdy aktywny jest bezpieczny tryb ADB.\n\nAby korzystać z ostatnich aplikacji, włącz stały tryb ADB w Ustawienia › Zaawansowane › Tryb działania ADB."</string>
     <string name="text_recent_apps_switcher" formatted="false">"Przełączanie ostatnich aplikacji"</string>
     <string name="text_recent_searches" formatted="false">"Ostatnie wyszukiwania"</string>
@@ -1138,8 +1138,8 @@
     <string name="text_say_a_movie_show_or_app" formatted="false">"Powiedz nazwę filmu, serialu lub aplikacji"</string>
     <string name="text_scan_apps_adb" formatted="false">"Skanuj aplikacje (ADB)"</string>
     <string name="text_scan_installed_apps" formatted="false">"Skanuj zainstalowane aplikacje"</string>
-    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"🔍 Skanuj zainstalowane aplikacje systemowe, aby znaleźć pasujący model"</string>
-    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"🔍 Skanuj zainstalowane aplikacje systemowe przez ADB"</string>
+    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"Skanuj zainstalowane aplikacje systemowe, aby znaleźć pasujący model"</string>
+    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"Skanuj zainstalowane aplikacje systemowe przez ADB"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a" formatted="false">"Zeskanuj kod lub otwórz ten adres na telefonie albo komputerze w tej samej sieci Wi-Fi."</string>
     <string name="text_scan_with_your_phone_and_approve" formatted="false">"Zeskanuj telefonem i zatwierdź."</string>
     <string name="text_scanning_tv_system_apps" formatted="false">"Skanowanie aplikacji systemowych TV…"</string>
@@ -1147,8 +1147,8 @@
     <string name="text_screen_saver" formatted="false">"Wygaszacz ekranu"</string>
     <string name="text_scroll_for_more" formatted="false">"Przewiń, aby zobaczyć więcej ›"</string>
     <string name="text_search_button" formatted="false">"Przycisk wyszukiwania"</string>
-    <string name="text_search_def46e" formatted="false">"🔍 Szukaj…"</string>
-    <string name="text_search_filter_by_brand_or_model" formatted="false">"🔍 Szukaj / filtruj według marki lub modelu…"</string>
+    <string name="text_search_def46e" formatted="false">"Szukaj…"</string>
+    <string name="text_search_filter_by_brand_or_model" formatted="false">"Szukaj / filtruj według marki lub modelu…"</string>
     <string name="text_search_tv_model_or_brand" formatted="false">"Wyszukaj model lub markę TV"</string>
     <string name="text_searching" formatted="false">"Wyszukiwanie…"</string>
     <string name="text_seconds_344f8a" formatted="false">"sekund"</string>
@@ -1191,7 +1191,7 @@
     <string name="text_similar_model_name" formatted="false">"Podobna nazwa modelu"</string>
     <string name="text_skip_now" formatted="false">"Pomiń teraz ›"</string>
     <string name="text_skip_restore_continue" formatted="false">"Pomiń przywracanie i kontynuuj"</string>
-    <string name="text_skip_setupwraith" formatted="false">"🛡️ Pomiń setupwraith"</string>
+    <string name="text_skip_setupwraith" formatted="false">"Pomiń setupwraith"</string>
     <string name="text_skip_this_step" formatted="false">"Pomiń ten krok"</string>
     <string name="text_skip_to_the_next_reddit_wallpaper" formatted="false">"Przejdź do następnej tapety z Reddita"</string>
     <string name="text_skipping_this_slide" formatted="false">"Pomijanie tego slajdu"</string>
@@ -1288,7 +1288,7 @@
     <string name="text_white" formatted="false">"Biały"</string>
     <string name="text_who_s_watching" formatted="false">"Kto ogląda?"</string>
     <string name="text_wi_fi" formatted="false">"Wi-Fi"</string>
-    <string name="text_wi_fi_settings" formatted="false">"📶 Ustawienia Wi-Fi…"</string>
+    <string name="text_wi_fi_settings" formatted="false">"Ustawienia Wi-Fi…"</string>
     <string name="text_widget_settings" formatted="false">"USTAWIENIA WIDŻETÓW"</string>
     <string name="text_yellow" formatted="false">"Żółty"</string>
     <string name="text_yellow_button" formatted="false">"Żółty przycisk"</string>
@@ -1296,13 +1296,13 @@
     <string name="text_you_need_the_adb_mode_enabled_for_this_t" formatted="false">"Do tego kroku diagnostyki wymagany jest włączony tryb ADB. Tryb ADB można później zmienić w ustawieniach.\n\nCzy chcesz teraz włączyć ADB, czy pominąć ten krok?"</string>
     <string name="text_your_home_screen" formatted="false">"Twój ekran główny"</string>
     <string name="text_your_selected_tv_model_s_files_in_the_do" formatted="false">"Pliki wybranego modelu TV w folderze Pobrane zostały usunięte.\n\nCzy chcesz ponownie pobrać CleanYourTV, aby kontynuować?"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"⚠️ Twoja sieć Wi-Fi należy obecnie do setupwraith. Przed wyłączeniem setupwraith otwórz ustawienia Wi-Fi, usuń zapisaną sieć i połącz się z nią ponownie, aby pozostała zapisana."</string>
+    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"Twoja sieć Wi-Fi należy obecnie do setupwraith. Przed wyłączeniem setupwraith otwórz ustawienia Wi-Fi, usuń zapisaną sieć i połącz się z nią ponownie, aby pozostała zapisana."</string>
     <string name="text_youtube_music_optional" formatted="false">"YouTube Music (opcjonalnie)"</string>
     <string name="text_zoom" formatted="false">"Powiększenie"</string>
     <string name="text_zoom_in" formatted="false">"Powiększ"</string>
     <string name="text_zoom_out" formatted="false">"Pomniejsz"</string>
     <string name="message_downloaded_1_s_tv_models_ready" formatted="false">"Pobrano (modele TV gotowe: %1$s)"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour" formatted="false">"⚠️ Brak plików wybranego telewizora (%1$s) — pobierz ponownie CleanYourTV"</string>
+    <string name="message_selected_tv_files_missing_1_s_download_cleanyour" formatted="false">"Brak plików wybranego telewizora (%1$s) — pobierz ponownie CleanYourTV"</string>
     <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t" formatted="false">"Wybrany model TV:\n%1$s\n\nCzy chcesz usunąć pozostałe niepotrzebne pliki modeli CleanYourTV, aby zwolnić miejsce?"</string>
     <string name="message_deleting_unnecessary_model_files_1_s_2_s" formatted="false">"Usuwanie niepotrzebnych plików modeli… (%1$s / %2$s)"</string>
     <string name="message_downloading_to_download_folder_1_s" formatted="false">"Pobieranie do folderu Pobrane… (%1$s)"</string>
@@ -1323,9 +1323,9 @@
     <string name="message_port_1_s_open_ready_to_pair" formatted="false">"Port %1$s otwarty · Gotowe do sparowania"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over" formatted="false">"Ta opcja uruchamia polecenie „settings put global adb_enabled 0” przez lokalne ADB i sprawdza, czy port 5555 jest zamknięty w sieci domowej.\n\nJeśli WRITE_SECURE_SETTINGS jest już przyznane, 4TreesTV będzie nadal naprawiać ułatwienia dostępu we własnym procesie, bez potrzeby korzystania z ADB!\n\nWskazówka: dla maksymalnego bezpieczeństwa możesz również otworzyć opcje programisty i wybrać „Cofnij autoryzacje debugowania USB”."</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an" formatted="false">"Podtrzymywanie działania monitoruje usługę ułatwień dostępu i automatycznie ją przywraca, jeśli telewizor ją wyłączy.\n\n✓ Ponieważ na tym telewizorze przyznano WRITE_SECURE_SETTINGS, funkcja naprawia ułatwienia dostępu bezpośrednio we własnym procesie, bez potrzeby pozostawiania otwartego sieciowego ADB (port 5555)."</string>
-    <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"⚠️ Ostrzeżenie o bezpieczeństwie:\n\nPodtrzymywanie działania monitoruje i przywraca uprawnienia, jeśli telewizor wyłączy je w tle.\n\nBez WRITE_SECURE_SETTINGS funkcja wymaga, aby debugowanie sieciowe (ADB na porcie 5555) pozostało włączone w sieci domowej. Dla większego bezpieczeństwa najpierw uruchom Sparuj / napraw ADB w trybie bezpiecznym, aby przyznać WRITE_SECURE_SETTINGS i zamknąć port 5555.\n\nMimo to włączyć podtrzymywanie działania?"</string>
+    <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"Ostrzeżenie o bezpieczeństwie:\n\nPodtrzymywanie działania monitoruje i przywraca uprawnienia, jeśli telewizor wyłączy je w tle.\n\nBez WRITE_SECURE_SETTINGS funkcja wymaga, aby debugowanie sieciowe (ADB na porcie 5555) pozostało włączone w sieci domowej. Dla większego bezpieczeństwa najpierw uruchom Sparuj / napraw ADB w trybie bezpiecznym, aby przyznać WRITE_SECURE_SETTINGS i zamknąć port 5555.\n\nMimo to włączyć podtrzymywanie działania?"</string>
     <string name="message_warning_manual_debloat_lists_all_system_apps_ins" formatted="false">"OSTRZEŻENIE: ręczne oczyszczanie wyświetla WSZYSTKIE aplikacje systemowe zainstalowane na telewizorze.\n\n• Wyłączaj pakiety tylko wtedy, gdy dokładnie wiesz, co robisz.\n• Wyłączenie podstawowych usług Androida, usług wejść / tunera TV lub pakietów ustawień może spowodować awarię wejść HDMI, Wi-Fi lub pilota albo zapętlenie uruchamiania.\n\nKontynuować na własne ryzyko?"</string>
-    <string name="message_browse_search_all_1_s_tv_models" formatted="false">"📋 Przeglądaj / wyszukaj wszystkie modele TV (%1$s)"</string>
+    <string name="message_browse_search_all_1_s_tv_models" formatted="false">"Przeglądaj / wyszukaj wszystkie modele TV (%1$s)"</string>
     <string name="message_scanning_installed_system_packages_over_adb_and" formatted="false">"Skanowanie zainstalowanych pakietów systemowych przez ADB i porównywanie modeli TV (%1$s)…"</string>
     <string name="message_all_1_s_tv_models" formatted="false">"Wszystkie modele TV (%1$s)"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio" formatted="false">"WRITE_SECURE_SETTINGS i wszystkie uprawnienia launchera są teraz aktywne, a ADB (port 5555) zostało zamknięte dla bezpieczeństwa.\n\nWskazówka: dla maksymalnego bezpieczeństwa możesz również wybrać „Cofnij autoryzacje debugowania USB” w opcjach programisty."</string>
@@ -1387,7 +1387,7 @@
     <string name="profile_color_silver" formatted="false">"Srebrny"</string>
     <string name="setup_adb_close_steps" formatted="false">"1. Otwórz Ustawienia TV → System → Informacje i naciśnij numer kompilacji 7 razy, aby odblokować opcje programisty.\n2. Otwórz Ustawienia → System → Opcje programisty i włącz debugowanie USB / sieciowe.\n3. Wróć tutaj i wybierz Przyznaj uprawnienia teraz (port ADB 5555 zostanie automatycznie zamknięty po konfiguracji)."</string>
     <string name="setup_adb_keep_steps" formatted="false">"1. Otwórz Ustawienia TV → System → Informacje i naciśnij numer kompilacji 7 razy, aby odblokować opcje programisty.\n2. Otwórz Ustawienia → System → Opcje programisty i włącz debugowanie USB / sieciowe.\n3. Wróć tutaj i wybierz Przyznaj uprawnienia teraz (ADB pozostanie włączone dla CleanYourTV)."</string>
-    <string name="cyt_disable_selected_packages" formatted="false">"✅ Wyłącz wybrane pakiety (%1$s)"</string>
+    <string name="cyt_disable_selected_packages" formatted="false">"Wyłącz wybrane pakiety (%1$s)"</string>
     <string name="cyt_restore_all_saved_packages" formatted="false">"Przywróć wszystkie zapisane pakiety (%1$s)"</string>
     <string name="cyt_all_tv_models" formatted="false">"Wszystkie modele TV (%1$s)"</string>
     <string name="cyt_disabled_apps" formatted="false">"Wyłączone aplikacje (%1$s — naciśnij aplikację, aby ją ponownie włączyć)"</string>
@@ -1509,7 +1509,7 @@
     <string name="adb_status_wifi_paired_on">"ADB WiFi sparowane · Debugowanie bezprzewodowe włączone"</string>
     <string name="adb_wifi_autopair_title">"Auto-parowanie ADB WiFi"</string>
     <string name="adb_wifi_autopairing">"Automatyczne parowanie z Debugowaniem bezprzewodowym…"</string>
-    <string name="adb_wifi_banner_click_start">"🔍 Kliknij „Uruchom nakładkę auto-parowania”, aby sparować nad Opcjami programisty"</string>
+    <string name="adb_wifi_banner_click_start">"Kliknij „Uruchom nakładkę auto-parowania”, aby sparować nad Opcjami programisty"</string>
     <string name="adb_wifi_banner_handsfree_ready">"✓ Automatyczne parowanie gotowe (automatycznie odczytuje port i 6-cyfrowy kod z ekranu)"</string>
     <string name="adb_wifi_banner_overlay_ready">"✓ Nakładka zawsze na wierzchu gotowa (wykrywa port + pokazuje klawiaturę ekranową)"</string>
     <string name="adb_wifi_btn_display_over_apps">"Wyświetlaj nad innymi aplikacjami"</string>
@@ -1535,7 +1535,7 @@
     <string name="adb_wifi_instructions">"Jak działa auto-parowanie ADB WiFi (Chromecast Google TV Android 14 / Android 11+):\n1. Włącz Opcje programisty (Ustawienia → System → Informacje → kliknij Kompilacja systemu 7 razy).\n2. Kliknij „Uruchom nakładkę auto-parowania →” poniżej (otworzy Opcje programisty z pływającym pomocnikiem).\n3. Włącz Debugowanie bezprzewodowe → otwórz „Sparuj urządzenie za pomocą kodu parowania”.\n4. Pozostań na tym ekranie! 4TreesTV automatycznie wykryje port parowania, odczyta 6-cyfrowy kod z ekranu i przeprowadzi parowanie."</string>
     <string name="adb_wifi_invalid_pair_port">"Nieprawidłowy numer portu parowania."</string>
     <string name="adb_wifi_keypad_prompt">"Wpisz 6-cyfrowy kod widoczny po prawej (Wstecz, aby ukryć klawiaturę):"</string>
-    <string name="adb_wifi_listening">"🔍 Nasłuchiwanie usługi parowania Debugowania bezprzewodowego…"</string>
+    <string name="adb_wifi_listening">"Nasłuchiwanie usługi parowania Debugowania bezprzewodowego…"</string>
     <string name="adb_wifi_overlay_failed">"Nie udało się wyświetlić nakładki. Włącz Ułatwienia dostępu lub Wyświetlaj nad innymi aplikacjami."</string>
     <string name="adb_wifi_overlay_instr_a11y">"Otwórz Debugowanie bezprzewodowe → „Sparuj urządzenie za pomocą kodu parowania”. Port i kod zostaną odczytane automatycznie."</string>
     <string name="adb_wifi_overlay_instr_keypad">"Otwórz Debugowanie bezprzewodowe → „Sparuj urządzenie za pomocą kodu parowania”. Port uzupełni się automatycznie i pojawi się klawiatura."</string>
@@ -1553,7 +1553,7 @@
     <string name="adb_wifi_port_code_detail">"Port: %1$d  ·  Kod: %2$s"</string>
     <string name="adb_wifi_ready_all_granted">"✓ ADB WiFi gotowe! Wszystkie uprawnienia zostały przyznane."</string>
     <string name="adb_wifi_requires_android_11">"ADB WiFi wymaga systemu Android 11 lub nowszego."</string>
-    <string name="adb_wifi_requires_android_11_detail">"⚠️ ADB WiFi wymaga systemu Android 11+ (to urządzenie ma Android %1$s)."</string>
+    <string name="adb_wifi_requires_android_11_detail">"ADB WiFi wymaga systemu Android 11+ (to urządzenie ma Android %1$s)."</string>
     <string name="adb_wifi_returning_settings">"Powrót do Ustawień…"</string>
     <string name="adb_wifi_returning_setup">"Powrót do Konfiguracji…"</string>
     <string name="adb_wifi_toast_paired_granted">"ADB WiFi sparowane i wszystkie uprawnienia przyznane!"</string>

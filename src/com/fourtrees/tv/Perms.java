@@ -298,9 +298,9 @@ final class Perms {
             I18n.resourceString(a, R.string.text_open_android_default_home_settings)
         };
 
-        new AlertDialog.Builder(a, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        new AlertDialog.Builder(a, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(a, R.string.text_set_default_home_launcher))
-                .setItems(items, (d, which) -> {
+                .setItems(Look.icons(items), (d, which) -> {
                     switch (which) {
                         case 0:
                             LocalAdb.setDefaultLauncherViaAdb(a, (ok, msg) -> a.runOnUiThread(() -> {
@@ -375,7 +375,7 @@ final class Perms {
 
     /** Only when the TV has no screen for it: explain plainly, with the command for whoever installs the TV. */
     private static void lastResort(Activity a, String what, String cmd) {
-        new AlertDialog.Builder(a, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        new AlertDialog.Builder(a, R.style.TreesDialog)
                 .setTitle(what)
                 .setMessage(I18n.resourceString(a, R.string.text_this_tv_s_settings_have_no_switch_for_th) + cmd)
                 .setPositiveButton(I18n.resourceString(a, R.string.text_ok), null)

@@ -113,52 +113,6 @@ The feature list below comes from the original project.
 
 ---
 
-## 📸 Screenshots
-
-### Home Screen, Control Panel & Recent Apps Switcher
-
-| Night Scenes Home & macOS Glass Dock | Glass Control Panel Overlay |
-| :---: | :---: |
-| ![Home Screen](screenshots_en/Home.png) | ![Control Panel](screenshots_en/controlpanel.png) |
-
-| Recent Apps Switcher & RAM Cleaner |
-| :---: |
-| ![Recent Apps Switcher](screenshots_en/Recent%20apps.png) |
-
----
-
-### First-Time Setup Assistant
-
-| 1. Welcome & Language Selection | 2. Profile & Avatar Setup |
-| :---: | :---: |
-| ![Welcome](screenshots_en/Welcome.png) | ![Profile Setup](screenshots_en/User.png) |
-
-| 3. Appearance Mode (`Night Scenes` / `Classic`) | 4. Weather & Location |
-| :---: | :---: |
-| ![Appearance Setup](screenshots_en/Apperance.png) | ![Weather Setup](screenshots_en/Weather.png) |
-
-| 5. Easy Setup (Auto ADB) vs. Manual Permissions | 6. Remote Button Mapper Setup (`1x / 2x / 3x`) |
-| :---: | :---: |
-| ![Complete Setup](screenshots_en/Setup.png) | ![Button Mapper Setup](screenshots_en/buttonmapper.png) |
-
----
-
-### Home Settings
-
-| Appearance & Scenes (`Dock Size 50%–150%`) | Control Panel (`Quick Settings`) |
-| :---: | :---: |
-| ![Settings - Appearance and Scenes](screenshots_en/Setting1.png) | ![Settings - Control Panel](screenshots_en/Setting2.png) |
-
-| Button Mapper (`1x / 2x / 3x Tap` & Home Button Fix) | Advanced, ADB Status & Permission Check (`5 / 5`) |
-| :---: | :---: |
-| ![Settings - Button Mapper](screenshots_en/Setting3.png) | ![Settings - Advanced & ADB](screenshots_en/Setting4.png) |
-
-| CleanYourTV — Disable System Launchers | Automatic & Manual GitHub Updates |
-| :---: | :---: |
-| ![Settings - Disable System Launchers](screenshots_en/Setting5.png) | ![Settings - Updates](screenshots_en/Setting6.png) |
-
----
-
 ## 🚀 Quick Start (Build & Install)
 
 ### Prerequisites

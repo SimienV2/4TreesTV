@@ -955,8 +955,8 @@ final class AdbWifi {
             card.setPadding(dp(16), dp(12), dp(16), dp(12));
             cardBg = new GradientDrawable();
             cardBg.setCornerRadius(dp(16));
-            cardBg.setColor(0xEB141824);
-            cardBg.setStroke(Math.max(2, dp(1.5f)), 0xCC3B82F6);
+            cardBg.setColor(Look.DIALOG);
+            cardBg.setStroke(Math.max(2, dp(1.5f)), 0xCC7FC8A0);
             card.setBackground(cardBg);
 
             // Header row: status dot + title + close X
@@ -967,7 +967,7 @@ final class AdbWifi {
             statusDot = new View(winCtx);
             dotBg = new GradientDrawable();
             dotBg.setShape(GradientDrawable.OVAL);
-            dotBg.setColor(0xFF3B82F6);
+            dotBg.setColor(0xFF7FC8A0);
             statusDot.setBackground(dotBg);
             LinearLayout.LayoutParams dlp = new LinearLayout.LayoutParams(dp(9), dp(9));
             dlp.setMarginEnd(dp(8));
@@ -1003,7 +1003,7 @@ final class AdbWifi {
             card.addView(statusTv, slp);
 
             detailTv = new TextView(winCtx);
-            detailTv.setTextColor(0xFF93C5FD);
+            detailTv.setTextColor(0xFFBFE3CF);
             Ui.textSize(detailTv, 11f);
             detailTv.setTypeface(Ui.font(appCtx, "medium"));
             detailTv.setText(I18n.resourceString(appCtx, R.string.adb_wifi_listening));
@@ -1114,16 +1114,16 @@ final class AdbWifi {
             tv.setClickable(true);
             Ui.textSize(tv, 12.5f);
             tv.setTypeface(Ui.font(appCtx, "semibold"));
-            final int baseColor = primary ? 0xCC2563EB : 0x26FFFFFF;
+            final int baseColor = primary ? 0x40F0B429 : 0x26FFFFFF;
             tv.setTextColor(Color.WHITE);
             final GradientDrawable bg = new GradientDrawable();
             bg.setCornerRadius(dp(9));
             bg.setColor(baseColor);
-            bg.setStroke(dp(1), primary ? 0xFF60A5FA : 0x33FFFFFF);
+            bg.setStroke(dp(1), primary ? Look.ACCENT : 0x33FFFFFF);
             tv.setBackground(bg);
             tv.setOnFocusChangeListener((v, has) -> {
-                bg.setColor(has ? Color.WHITE : baseColor);
-                tv.setTextColor(has ? 0xFF111114 : Color.WHITE);
+                bg.setColor(has ? Look.ACCENT : baseColor);
+                tv.setTextColor(has ? Look.ON_ACCENT : Color.WHITE);
             });
             return tv;
         }
@@ -1187,7 +1187,7 @@ final class AdbWifi {
             if (tornDown || keypadShown || pairedSuccess) return;
             keypadShown = true;
             keypadBox.setVisibility(View.VISIBLE);
-            setBannerStyle(0xFF3B82F6,
+            setBannerStyle(0xFF7FC8A0,
                     I18n.resourceString(appCtx, R.string.adb_wifi_keypad_prompt),
                     I18n.resourceString(appCtx, R.string.adb_wifi_detected_pair_port, port));
             // Anchor bottom-left so Android TV's right-side pairing dialog stays 100% visible!
@@ -1232,7 +1232,7 @@ final class AdbWifi {
                 detailTv.setText(detail);
                 detailTv.setTextColor(accentColor == 0xFF22C55E ? 0xFF4ADE80
                         : (accentColor == 0xFFEF4444 ? 0xFFFCA5A5
-                        : (accentColor == 0xFFF59E0B ? 0xFFFDE047 : 0xFF93C5FD)));
+                        : (accentColor == 0xFFF59E0B ? 0xFFFDE047 : 0xFFBFE3CF)));
             }
         }
 
@@ -1467,11 +1467,11 @@ final class AdbWifi {
         final TextView scanTv = new TextView(c);
         scanTv.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.5f);
         scanTv.setTypeface(Typeface.DEFAULT_BOLD);
-        scanTv.setTextColor(canShowPairingOverlay(c) ? 0xFF4ADE80 : 0xFF93C5FD);
+        scanTv.setTextColor(canShowPairingOverlay(c) ? 0xFF4ADE80 : 0xFFBFE3CF);
         scanTv.setPadding(dp12, dp8, dp12, dp8);
         GradientDrawable scanBg = new GradientDrawable();
         scanBg.setCornerRadius(dp8);
-        scanBg.setColor(canShowPairingOverlay(c) ? 0x2222C55E : 0x223B82F6);
+        scanBg.setColor(canShowPairingOverlay(c) ? 0x2222C55E : 0x227FC8A0);
         scanTv.setBackground(scanBg);
         scanTv.setText(!isSupported()
                 ? I18n.resourceString(c, R.string.adb_wifi_requires_android_11_detail, Build.VERSION.RELEASE)
@@ -1620,7 +1620,7 @@ final class AdbWifi {
             }
         };
 
-        AlertDialog dlg = new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        AlertDialog dlg = new AlertDialog.Builder(activity, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(c, R.string.adb_wifi_dialog_title))
                 .setView(scroll)
                 .setPositiveButton(I18n.resourceString(c, R.string.adb_wifi_btn_start_overlay), (d, w) -> {
@@ -1675,7 +1675,7 @@ final class AdbWifi {
                                 android.widget.Toast.LENGTH_LONG).show();
                         return;
                     }
-                    AlertDialog prog = new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                    AlertDialog prog = new AlertDialog.Builder(activity, R.style.TreesDialog)
                             .setTitle(I18n.resourceString(c, R.string.adb_wifi_pairing_progress_title))
                             .setMessage(I18n.resourceString(c, R.string.adb_wifi_pairing_progress_msg))
                             .setCancelable(false)
@@ -1687,7 +1687,7 @@ final class AdbWifi {
                         if (ok) {
                             runWifiGrantWithProgress(activity, onPairedAndGranted);
                         } else {
-                            new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+                            new AlertDialog.Builder(activity, R.style.TreesDialog)
                                     .setTitle(I18n.resourceString(c, R.string.adb_wifi_pair_failed_title))
                                     .setMessage(I18n.resourceString(c, R.string.adb_wifi_pair_failed_msg, detail))
                                     .setPositiveButton(I18n.resourceString(c, R.string.adb_wifi_btn_try_again),
@@ -1709,7 +1709,7 @@ final class AdbWifi {
 
     private static void showOverlayPermissionPrompt(final Activity activity, final Runnable onPairedAndGranted) {
         final Context c = activity;
-        new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        new AlertDialog.Builder(activity, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(c, R.string.adb_wifi_overlay_perm_title))
                 .setMessage(I18n.resourceString(c, R.string.adb_wifi_overlay_perm_msg))
                 .setPositiveButton(I18n.resourceString(c, R.string.adb_wifi_btn_open_a11y), (d, w) -> {
@@ -1728,7 +1728,7 @@ final class AdbWifi {
 
     private static void runWifiGrantWithProgress(final Activity activity, final Runnable onDone) {
         final Context c = activity;
-        AlertDialog prog = new AlertDialog.Builder(activity, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+        AlertDialog prog = new AlertDialog.Builder(activity, R.style.TreesDialog)
                 .setTitle(I18n.resourceString(c, R.string.adb_wifi_connected_title))
                 .setMessage(I18n.resourceString(c, R.string.adb_wifi_connected_granting_msg))
                 .setCancelable(false)

@@ -203,7 +203,7 @@ final class SearchPanel {
         card.setClipToPadding(true);
         boolean hasGlassBlur = host.glassSource() != null && host.glassSource().get() != null;
         MainActivity.LiquidGlass cardGlass = new MainActivity.LiquidGlass(
-                dp(24), hasGlassBlur ? 0xB8181A22 : 0xE2161820, host.glassSource(), host.screenW(), host.screenH(), host.unit());
+                dp(24), hasGlassBlur ? Look.PANEL : Look.DIALOG, host.glassSource(), host.screenW(), host.screenH(), host.unit());
         cardGlass.lens = dp(10);
         cardGlass.rimStrength = 0.45f;
         card.setBackground(cardGlass);
@@ -325,8 +325,8 @@ final class SearchPanel {
         clearBg.setColor(0x1EFFFFFF);
         clearBtn.setBackground(clearBg);
         clearBtn.setOnFocusChangeListener((v, has) -> {
-            clearBg.setColor(has ? 0xF2FFFFFF : 0x1EFFFFFF);
-            clearBtn.setTextColor(has ? 0xFF111114 : 0xFFF4F4F6);
+            clearBg.setColor(has ? Look.ACCENT : 0x1EFFFFFF);
+            clearBtn.setTextColor(has ? Look.ON_ACCENT : 0xFFF4F4F6);
             v.animate().scaleX(has ? 1.1f : 1f).scaleY(has ? 1.1f : 1f).setDuration(140).start();
         });
         clearBtn.setOnClickListener(v -> {
@@ -563,9 +563,9 @@ final class SearchPanel {
     void paintSourcesBtn() {
         if (sourcesBtn == null) return;
         boolean f = sourcesBtn.isFocused();
-        sourcesBg.setColor(f ? 0xF2FFFFFF : 0x1EFFFFFF);
-        sourcesBg.setStroke(Math.max(1, dp(0.8f)), f ? 0xFFFFFFFF : 0x2EFFFFFF);
-        sourcesBtn.setImageBitmap(Glyphs.get("gear", dp(18), f ? 0xFF111114 : 0xFFF4F4F6));
+        sourcesBg.setColor(f ? Look.ACCENT : 0x1EFFFFFF);
+        sourcesBg.setStroke(Math.max(1, dp(0.8f)), f ? Look.ACCENT : 0x2EFFFFFF);
+        sourcesBtn.setImageBitmap(Glyphs.get("gear", dp(18), f ? Look.ON_ACCENT : 0xFFF4F4F6));
     }
 
     void type(String s) {
@@ -617,9 +617,9 @@ final class SearchPanel {
     void paintMic() {
         if (mic == null) return;
         boolean f = mic.isFocused();
-        micBg.setColor(listening ? 0xFFFF3B30 : f ? 0xF2FFFFFF : 0x1EFFFFFF);
-        micBg.setStroke(Math.max(1, dp(0.8f)), listening ? 0xFFFF3B30 : f ? 0xFFFFFFFF : 0x2EFFFFFF);
-        mic.setImageBitmap(Glyphs.get("mic", dp(20), listening || !f ? 0xFFF4F4F6 : 0xFF111114));
+        micBg.setColor(listening ? 0xFFFF3B30 : f ? Look.ACCENT : 0x1EFFFFFF);
+        micBg.setStroke(Math.max(1, dp(0.8f)), listening ? 0xFFFF3B30 : f ? Look.ACCENT : 0x2EFFFFFF);
+        mic.setImageBitmap(Glyphs.get("mic", dp(20), listening || !f ? 0xFFF4F4F6 : Look.ON_ACCENT));
     }
 
     void listen() {
@@ -858,9 +858,9 @@ final class SearchPanel {
 
             tv.setOnFocusChangeListener((v, has) -> {
                 boolean isSel = tabId.equals(activeTab);
-                bg.setColor(has ? 0xF5FFFFFF : (isSel ? 0x42FFFFFF : 0x14FFFFFF));
-                bg.setStroke(Math.max(1, dp(0.9f)), has ? 0xFFFFFFFF : (isSel ? 0x88FFFFFF : 0x22FFFFFF));
-                tv.setTextColor(has ? 0xFF111114 : (isSel ? 0xFFFFFFFF : 0xD4F4F4F6));
+                bg.setColor(has ? Look.ACCENT : (isSel ? 0x42FFFFFF : 0x14FFFFFF));
+                bg.setStroke(Math.max(1, dp(0.9f)), has ? Look.ACCENT : (isSel ? 0x88FFFFFF : 0x22FFFFFF));
+                tv.setTextColor(has ? Look.ON_ACCENT : (isSel ? 0xFFFFFFFF : 0xD4F4F4F6));
                 v.animate().scaleX(has ? 1.05f : 1f).scaleY(has ? 1.05f : 1f).setDuration(140).start();
             });
             tv.setOnClickListener(v -> {
@@ -1479,9 +1479,9 @@ final class SearchPanel {
         bg.setStroke(Math.max(1, dp(0.8f)), 0x28FFFFFF);
         t.setBackground(bg);
         t.setOnFocusChangeListener((v, has) -> {
-            bg.setColor(has ? 0xF2FFFFFF : 0x1AFFFFFF);
-            bg.setStroke(Math.max(1, dp(0.8f)), has ? 0xFFFFFFFF : 0x28FFFFFF);
-            t.setTextColor(has ? 0xFF111114 : 0xFFF4F4F6);
+            bg.setColor(has ? Look.ACCENT : 0x1AFFFFFF);
+            bg.setStroke(Math.max(1, dp(0.8f)), has ? Look.ACCENT : 0x28FFFFFF);
+            t.setTextColor(has ? Look.ON_ACCENT : 0xFFF4F4F6);
             v.animate().scaleX(has ? 1.06f : 1f).scaleY(has ? 1.06f : 1f).setDuration(160).start();
         });
         t.setOnClickListener(v -> click.run());
@@ -1554,7 +1554,7 @@ final class SearchPanel {
         card.setOrientation(LinearLayout.VERTICAL);
         card.setClickable(true);
         card.setFocusable(false);
-        card.setBackgroundColor(0xF0171922);
+        card.setBackgroundColor(Look.DIALOG);
         card.setOutlineProvider(roundedOutline(new float[]{dp(22)}));
         card.setClipToOutline(true);
         card.setElevation(dp(30));
@@ -1645,16 +1645,16 @@ final class SearchPanel {
                 stateTv.setText(on
                         ? I18n.resourceString(a, R.string.status_on)
                         : I18n.resourceString(a, R.string.status_off));
-                sbg.setColor(on ? 0xFF34C759 : (foc ? 0x33000000 : 0x26FFFFFF));
-                stateTv.setTextColor(on ? 0xFFFFFFFF : (foc ? 0xFF111114 : 0xB8FFFFFF));
+                sbg.setColor(on ? Look.GOOD : (foc ? 0x33000000 : 0x26FFFFFF));
+                stateTv.setTextColor(on ? 0xFFFFFFFF : (foc ? Look.ON_ACCENT : 0xB8FFFFFF));
             };
             paintState.run();
             row.addView(stateTv);
 
             row.setOnFocusChangeListener((v, has) -> {
-                rbg.setColor(has ? 0xF2FFFFFF : 0x14FFFFFF);
-                lbl.setTextColor(has ? 0xFF111114 : 0xFFF4F4F6);
-                meta.setTextColor(has ? 0x99111114 : 0x9EF4F4F6);
+                rbg.setColor(has ? Look.ACCENT : 0x14FFFFFF);
+                lbl.setTextColor(has ? Look.ON_ACCENT : 0xFFF4F4F6);
+                meta.setTextColor(has ? 0x991B1503 : 0x9EF4F4F6);
                 paintState.run();
             });
             row.setOnClickListener(v -> {
@@ -1710,7 +1710,7 @@ final class SearchPanel {
         FrameLayout card = new FrameLayout(a);
         card.setClickable(true);
         card.setFocusable(false);
-        card.setBackgroundColor(0xFF14161E);
+        card.setBackgroundColor(Look.GREEN);
         card.setOutlineProvider(roundedOutline(new float[]{dp(24)}));
         card.setClipToOutline(true);
         card.setElevation(dp(30));
@@ -1720,7 +1720,7 @@ final class SearchPanel {
         card.addView(back, match());
         View scrim = new View(a);
         scrim.setBackground(new GradientDrawable(GradientDrawable.Orientation.LEFT_RIGHT,
-                new int[]{0xF012141C, 0xCC12141C, 0x4412141C}));
+                new int[]{0xF012352B, 0xCC12352B, 0x4412352B}));
         card.addView(scrim, match());
         String art = !t.backdrop.isEmpty() ? t.backdrop : t.poster;
         if (!art.isEmpty()) load(back, art, Math.min(1280, panelW), null);
@@ -1833,9 +1833,9 @@ final class SearchPanel {
         kind.setText(have ? kindLabel : kindLabel.isEmpty() ? notInstalled : kindLabel + "  \u00b7  " + notInstalled);
         b.addView(kind);
         b.setOnFocusChangeListener((v, has) -> {
-            bg.setColor(has ? Color.WHITE : 0x33FFFFFF);
-            name.setTextColor(has ? 0xFF111114 : Color.WHITE);
-            kind.setTextColor(has ? 0xFF111114 : Color.WHITE);
+            bg.setColor(has ? Look.ACCENT : 0x33FFFFFF);
+            name.setTextColor(has ? Look.ON_ACCENT : Color.WHITE);
+            kind.setTextColor(has ? Look.ON_ACCENT : Color.WHITE);
             v.animate().scaleX(has ? 1.05f : 1f).scaleY(has ? 1.05f : 1f).setDuration(180).setInterpolator(MainActivity.LIFT).start();
         });
         b.setPivotX(0);

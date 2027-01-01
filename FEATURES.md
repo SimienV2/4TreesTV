@@ -31,7 +31,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F19 | Go blank after N minutes with no button pressed and nothing playing. Related to F17, F21 and W2 | Needs an answer: the default for N, and whether it works only on Home or over other apps too. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
 | F20 | Shift the clock slightly now and then, to protect against burn-in | Ready. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
 | F21 | Blank screen option in the notifications menu, where automatic blanking can also be switched on. Related to F19 | Needs an answer: agree the layout. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
-| F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town. Extends the Plex Manager widgets in F5. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet, where the closest town comes from, and who may see the streaming widget. [Spec](DECISIONS.md#plex-manager-library-widgets) |
+| F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town (blank when unknown). Extends the Plex Manager widgets in F5. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet, and who may see the streaming widget. [Spec](DECISIONS.md#plex-manager-library-widgets) |
 
 ## Wish List
 
@@ -99,6 +99,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 23:27 | F21 | Added to Features |
 | 2027-01-01 23:32 | F22 | Added to Features |
 | 2027-01-01 23:33 | F4, F5, F6, F22 | How the TV reaches Plex Manager is largely settled: its new TV connection. The widget data is still missing |
+| 2027-01-01 23:42 | F22 | Decided: the town stays blank when the location is unknown. The owner is adding the location lookup to Plex Manager |
 
 ## Built
 

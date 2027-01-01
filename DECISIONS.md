@@ -101,11 +101,11 @@ How it fits with F5, so nothing is built twice:
 | Recently added TV Shows and Movies | New |
 | Currently streaming | Watching Now. The same widget, with the user and the closest town added |
 
-- The closest town needs a location lookup that Plex Manager doesn't have yet. Streaming location tracking is in its Parking Lot, and that work belongs to the Plex Manager project. The other parts of the widget don't depend on it.
+- Decided: "Plex Manager Location - if its unknown, please leave it blank". The widget shows no town when the location is unknown.
+- The closest town comes from a location lookup in Plex Manager. The owner is adding it there now (2027-01-01: "I'll add the feature now to Plex Manager"). The widget includes the town once that is live. The other parts of the widget don't depend on it.
 - A town worked out from an internet address is approximate. It can show a nearby city, or be wrong on a mobile connection or a VPN.
 - Recommended, not decided: who is watching, and where they are, is personal. Show this widget only in Known User mode, for the Admin.
 - Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
-- Open: whether the streaming widget waits for the town, or comes first without it.
 - Open: whether only the Admin sees the streaming widget.
 
 ## Account Links

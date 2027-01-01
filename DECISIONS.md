@@ -78,6 +78,30 @@ Feature F5. Planned. Related to F4 (Live Home Screen), F6 and F7. The owner's wo
 - Open: where the widgets go on the screen. Agree a mockup before coding.
 - Open: how the TV reaches Plex Manager (same question as F4).
 
+## Plex Manager library widgets
+Feature F22. Planned. Extends F5. Related to F6, F7 and F17. The owner's words:
+- "add Plex Manager library information as a 4TreesTV widget"
+  - "most watched TV Shows"
+  - "most Watch Movies"
+  - "recently added TV Shows and Movies"
+  - "currently streaming widget that shows the User who is actively watching and what is being watch; include the physical location (closest town) of the user"
+
+How it fits with F5, so nothing is built twice:
+
+| This Feature | Already in F5 as |
+|---|---|
+| Most watched TV Shows | Most Watched TV Shows. The same widget |
+| Most watched Movies | Most Popular Movies. Build one widget, unless the owner wants both |
+| Recently added TV Shows and Movies | New |
+| Currently streaming | Watching Now. The same widget, with the user and the closest town added |
+
+- The closest town needs a location lookup that Plex Manager doesn't have yet. Streaming location tracking is in its Parking Lot, and that work belongs to the Plex Manager project. The other parts of the widget don't depend on it.
+- A town worked out from an internet address is approximate. It can show a nearby city, or be wrong on a mobile connection or a VPN.
+- Recommended, not decided: who is watching, and where they are, is personal. Show this widget only in Known User mode, for the Admin.
+- Open: how the TV reaches Plex Manager (same question as F4).
+- Open: whether the streaming widget waits for the town, or comes first without it.
+- Open: whether only the Admin sees the streaming widget.
+
 ## Account Links
 Feature F6. Planned. Related to F4 and F5. The owner's words:
 - "need to be able to link a Plex Manager User to a 4TreesTV user"
@@ -460,7 +484,8 @@ Notifications (3)  [gear]            Clear All
 - "Blank screen now" shows the black picture right away. "Go blank when idle" steps through Off and the minutes (F19).
 - Build note: both rows show even with no notifications, or without notification access.
 - Build note: Power Off in Control Center keeps its own Screen off, as today. The Notifications panel can be hidden in Settings, and these rows go with it, so put "Go blank when idle" in Settings too.
-- Open: the layout.
+- A picture of both screens was shown to the owner on 2027-01-01. In it, each new row is its own card above the notifications.
+- Open: the owner's OK on that picture.
 
 ## Two modes and profile PIN
 Features F17 and F18. Planned, and best built together. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:

@@ -39,7 +39,11 @@ Feature F3. Planned.
 - Decided: Night Scenes is the default Home style, 100%. It needs a new name.
 - Decided: the Classic app grid stays as an alternative the owner can select.
 - Decided: menus and panels are 30% transparent (70% solid), not fully solid.
-- Open: the new name for Night Scenes, whether photos stay behind Home only, and the icon style. Mockups shown.
+- Decided: **the Home Screen keeps its look.** Don't change the open landscape, the large clock, the greeting and date, or the dock's shape and place.
+- Decided: for now the UI updates cover the font, the color scheme, the menu overlays, the settings and setup screens, and the renaming of objects.
+- On Home itself, only these change: Settings leaves the dock (F1), the folder is called Apps, and the selected item's outline and label use the new colors.
+- Font: the app already uses Inter. Plex Manager uses the device's own font. The large clock keeps its own fonts.
+- Open: the new name for Night Scenes, and the icon style. Mockups shown.
 - Code: colors are written directly in about 1,100 places, so put them in one file first.
 
 ## Builds

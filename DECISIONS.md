@@ -34,7 +34,12 @@ Feature F3. Planned.
 - Decided: input is by TV remote for now.
 - Colors. From the icon: dark green `#12352B`, light green `#7FC8A0`, white. From Plex Manager: yellow-orange `#F0B429` with dark text `#1B1503`, good `#4CD471`, problem `#FF7A6B`.
 - Plex Manager's shapes: flat panels, thin borders, 8 to 12 px corners. Only the main button and the selected item are yellow-orange. Other buttons are dark.
-- Open: background, how much yellow-orange, which Home look, wallpapers, icons.
+- Decided: the background is dark green, `#12352B`.
+- Decided: only the main button and the selected item are yellow-orange. Other buttons are dark green.
+- Decided: Night Scenes is the default Home style, 100%. It needs a new name.
+- Decided: the Classic app grid stays as an alternative the owner can select.
+- Decided: menus and panels are 30% transparent (70% solid), not fully solid.
+- Open: the new name for Night Scenes, whether photos stay behind Home only, and the icon style. Mockups shown.
 - Code: colors are written directly in about 1,100 places, so put them in one file first.
 
 ## Builds

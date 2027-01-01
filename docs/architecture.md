@@ -93,7 +93,7 @@ same Android string resource rather than keeping another copy of its translation
   and Continue Watching uses published media sessions.
 
 - **Search without a list of services.** JustWatch says which services in India have a title and
-  gives each one's links; tvOS Launcher finds the app for each service itself (the package in the Android
+  gives each one's links; 4TreesTV finds the app for each service itself (the package in the Android
   TV link, an installed non-browser handler of the web link, a remembered match, or an installed
   app with the same name), so new services need no update. Android 11+ hides other apps unless
   declared, so the manifest's `<queries>` lists launcher apps, voice input, the speech service
@@ -119,5 +119,5 @@ same Android string resource rather than keeping another copy of its translation
   caused ~1 s freezes moving to/from the dock).
 - Legibility gradients are baked into the wallpaper and artwork; the window background is removed
   to avoid hidden full-screen fills.
-- Measure with `adb shell dumpsys gfxinfo com.techgenius.tvoslauncher` — dock navigation runs at a 16 ms
+- Measure with `adb shell dumpsys gfxinfo com.fourtrees.tv` — dock navigation runs at a 16 ms
   median; full-screen transitions are limited by the GPU's fill rate (~30 fps on this box).

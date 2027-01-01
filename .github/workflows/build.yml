@@ -1,7 +1,9 @@
 name: Build APK
+# Builds only when version.txt changes, which happens on "build it". See CLAUDE.md.
 on:
   push:
     branches: [main]
+    paths: [version.txt]
   workflow_dispatch:
 permissions:
   contents: read

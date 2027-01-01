@@ -4,6 +4,13 @@ A home screen for Android TV and Google TV.
 
 > 4TreesTV is a modified version of [tvOS Launcher 2.5.0](https://github.com/techgenius1/tvOS-Launcher) by techgenius, used under the Apache License 2.0. It is not affiliated with or endorsed by techgenius or Apple. See [NOTICE](NOTICE) for what changed.
 
+| | |
+|---|---|
+| [Features, Wish List and Parked Items](FEATURES.md) | What is built, what is queued and what is waiting |
+| [Build history](CHANGELOG.md) | Every version, with what changed |
+| [Decisions](DECISIONS.md) | What was decided, and why |
+| [Detailed guide](docs/features.md) | How each part of the original launcher works |
+
 **Get the APK:** open the **Actions** tab, choose the latest **Build APK** run, and download **4TreesTV-apk**.
 
 The feature list below comes from the original project.
@@ -69,7 +76,7 @@ The feature list below comes from the original project.
 - **Multi-Tap Remote Button Mapper, ScanCode Discrimination & 3-Mode Volume Button Hold Fix**
   - Accessibility Service available after user unlock that intercepts remote buttons with independent actions for **Single Tap (1x)**, **Double Tap (2x)**, and **Triple Tap (3x)**, plus **Send Key Code**. Keep Alive can reconnect an enabled service that has failed to bind.
   - **Hardware ScanCode Support & Bluetooth Remote Safety**: Distinguishes buttons that share the same Android keyCode (such as Philips TV *Sources* `scanCode 757` and *Settings* `scanCode 641` on keyCode `#602`) while passing standard gamepad controller buttons and keyboard D-Pad hold inputs through untouched without blocking Bluetooth TV remotes.
-  - **Fix Home Button & Instant Boot Priority**: Intercepts Home key presses and launches tvOS Launcher after boot/unlock, without waiting for the OEM launcher.
+  - **Fix Home Button & Instant Boot Priority**: Intercepts Home key presses and launches 4TreesTV after boot/unlock, without waiting for the OEM launcher.
   - **Universal Volume Button Hold Fix**:
     - **Mode 1 (Standard — Default)**: Smooth volume repeat (`320ms` delay, `85ms` repeat) and instant stopping (`<= 45ms`) on Android 9–14 TVs.
     - **Mode 2 (HY320 / Projector)**: Binder dump watcher with IR pulse-burst handling tailored for Magcubic HY320 and Android 9–12 projectors.
@@ -79,7 +86,7 @@ The feature list below comes from the original project.
   - Downloads the latest **[CleanYourTV](https://github.com/Gathin23/cleanyourtv)** release archive on demand into `Download/cleanyourtv`, extracts TV debloat profiles with a live progress popup, and lets you clean up unneeded model files after selecting your TV to keep storage usage minimal.
   - **Smart OEM Model Detection & ADB Package Similarity Scanner**: Automatically identifies exact or similar models from hardware properties or scans installed vendor packages.
   - **One-Tap Stock Launcher Disabler & Manual Debloater**: Disable stock launchers (*Google TV Home / LauncherX, Android TV Home / Leanback, TCL, Philips, Xiaomi, Sony, Amlogic/Droidlogic*) with safety confirmations and one-tap restore.
-  - **Safe Uninstall Helper**: Dedicated **Uninstall tvOS Launcher** option in Advanced Settings that offers to restore debloated apps and re-enable OEM launchers, revokes special permissions cleanly, and opens the system uninstall screen.
+  - **Safe Uninstall Helper**: Dedicated **Uninstall 4TreesTV** option in Advanced Settings that offers to restore debloated apps and re-enable OEM launchers, revokes special permissions cleanly, and opens the system uninstall screen.
 
 - **Settings Backup & Restore (`Settings → System / About / Quick & Home`)**
   - Full backup of launcher preferences, dock order, custom app names, custom icons, button remapping, and scene settings to `Download/tvos-launcher-settings.json`.
@@ -88,7 +95,7 @@ The feature list below comes from the original project.
   - Hold **OK** on any app to pick any `.jpg`, `.jpeg`, `.png`, or Windows `.ico` file from internal storage or USB drives with a built-in 14-color rounded-square **App Icon Editor** (live preview, auto edge-color sampling, zoom, and pan).
 
 - **Automatic & Manual GitHub Updates (`Settings → Updates`)**
-  - Downloads updates into `Download/tvOSLauncherUpdates` without re-downloading existing files, installs silently via Local ADB (`pm install -r`) in Persistent ADB Mode or via the system PackageInstaller in Secure Mode, and automatically cleans up the update folder on first launch after updating.
+  - Downloads updates into `Download/4TreesTVUpdates` without re-downloading existing files, installs silently via Local ADB (`pm install -r`) in Persistent ADB Mode or via the system PackageInstaller in Secure Mode, and automatically cleans up the update folder on first launch after updating.
 
 - **Dual-Mode Secure Local ADB Setup (with Dynamic Port Discovery & ADB Wi-Fi TLS/SPAKE2)**
   - Automatically scans and connects to your TV's local ADB port (`5555`, `5070`, `adb.tcp.port`) OR pairs natively over **Android 11–14+ Wireless Debugging (ADB Wi-Fi)** using BoringSSL TLS 1.3 + SPAKE2 with guided on-screen pairing.
@@ -161,22 +168,22 @@ The feature list below comes from the original project.
 ### Build on Windows (PowerShell)
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\build.ps1
-# Output APK -> build\tvos-home.apk
+# Output APK -> build\4TreesTV.apk
 ```
 
 ### Build on macOS / Linux
 ```sh
 ./build.sh
-# Output APK -> build/tvos-home.apk
+# Output APK -> build/4TreesTV.apk
 ```
 
 ### 1-Click Windows TV Installer
-Double-click [`tools/windows-installer/Install-tvOS-TV.cmd`](tools/windows-installer/Install-tvOS-TV.cmd) to auto-detect TVs on Wi-Fi (`5555` / `5070`), verify TV compatibility (Android 6.0+ / API 23+, TV form-factor, free storage), choose your TV IP/port and default setup options, install the APK, and set Home — or run [`Uninstall-tvOS-TV.cmd`](tools/windows-installer/Uninstall-tvOS-TV.cmd) to cleanly uninstall and restore your TV to its original state.
+Double-click [`tools/windows-installer/Install-4TreesTV.cmd`](tools/windows-installer/Install-4TreesTV.cmd) to auto-detect TVs on Wi-Fi (`5555` / `5070`), verify TV compatibility (Android 6.0+ / API 23+, TV form-factor, free storage), choose your TV IP/port and default setup options, install the APK, and set Home — or run [`Uninstall-4TreesTV.cmd`](tools/windows-installer/Uninstall-4TreesTV.cmd) to cleanly uninstall and restore your TV to its original state.
 
 ### Install via ADB
 ```sh
 adb connect <tv-ip>:5555
-adb install -r build/tvos-home.apk
+adb install -r build/4TreesTV.apk
 adb shell am start -n com.fourtrees.tv/.MainActivity
 ```
 
@@ -203,7 +210,7 @@ adb shell am start -n com.fourtrees.tv/.MainActivity
 
 ## 🙌 Credits & Acknowledgements
 
-Special thanks to the open-source projects that inspired and contributed to **tvOS Launcher**:
+Special thanks to the open-source projects that inspired and contributed to the original **tvOS Launcher**:
 
 - **[Hume Launcher](https://github.com/petrobot-admin/hume-launcher)** by [@petrobot-admin](https://github.com/petrobot-admin) — Foundation for the zero-dependency Android TV Java architecture, Classic home layout, and system integrations.
 - **[Couch TV](https://github.com/Seagey/couch-tv)** by [@Seagey](https://github.com/Seagey) — Design and inspiration for the Night Scenes depth wallpapers, giant glass clock, and glassmorphic Home Settings UI.

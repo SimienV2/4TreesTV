@@ -1,0 +1,27 @@
+# Decisions
+
+What the owner decided, and why. Read the entry before changing something, and update it in the same build.
+
+## Name
+- Decided: the app is called 4TreesTV.
+- Why: tvOS is Apple's trademark.
+- The GitHub repo still has the original name. If it is renamed, update the address in `AppUpdater.java`, `tools/` and the documents.
+
+## Religious widgets
+- Decided: Prayer Times and Bible Verse are removed completely, not just turned off.
+
+## Menus
+- Decided: the interface and menu navigation must not be confusing.
+- Agree the layout with the owner before writing code.
+
+## Builds
+- Decided: ideas are queued, and a build starts only on "build it". One build takes every Ready Feature.
+- How: GitHub builds only when `version.txt` changes on `main`, or when started by hand.
+- Decided: live deploy comes later.
+
+## Signing
+- Decided: one permanent key, made on the owner's computer by `tools/signing/create-key.ps1` and stored as GitHub secrets.
+- Why: new versions then install over the old one.
+
+## Java package name
+- `com.techgenius.tvoslauncher` became `com.fourtrees.tv` everywhere, so changes from the original project can't be merged automatically. Copy over the ones that are wanted.

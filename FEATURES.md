@@ -2,7 +2,7 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 7 |
+| [Features](#features) | 9 |
 | [Wish List](#wish-list) | 1 |
 | [Parked Items](#parked-items) | 0 |
 
@@ -19,6 +19,8 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F7 | Widget connections: connect to a Google or Apple Calendar, and choose from popular news and sports resources that are free to use. Related to F4 and F5 | Needs an answer: how to sign in to a calendar with a TV remote, and which resources to offer. [Spec](DECISIONS.md#widget-connections) |
 | F8 | Lists in the app: Features, Wish List and Parked Items appear under Settings, About, and stay current as the project develops | Needs an answer: whether the TV only shows the lists or can also add and edit them, and the layout (mockup first). [Spec](DECISIONS.md#lists-in-the-app) |
 | F9 | **Next major update, and the next build after 1.0.001 has an APK.** Live deploy in Active Build Mode: when the APK is done, Claude tells the owner's home server to push it to the chosen TV over ADB. Nothing runs unattended. The TVs are in one list that Plex Manager and 4TreesTV will share. Temporary: later, an auto update feature with an on/off switch in Settings replaces it. Was P1 | Needs an answer: the TV's address and ADB port, kept on the home server. [Spec](DECISIONS.md#live-deploy) |
+| F10 | Remove Football Matches and Cricket from the widget content | Ready. [Spec](DECISIONS.md#remove-football-and-cricket) |
+| F11 | Room name: when 4TreesTV is installed, ask for the name of the room the TV is going into, and show it on the Home Screen. Related to F9 | Needs an answer: where the room name goes on the Home Screen for now. [Spec](DECISIONS.md#room-name) |
 
 ## Wish List
 
@@ -55,6 +57,9 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 18:58 | F9 | Changed: Claude starts each push in Active Build Mode, nothing runs unattended |
 | 2027-01-01 19:07 | F9 | Spec added: one shared list of TVs, kept in Plex Manager |
 | 2027-01-01 19:17 | F9 | Proposed: how 4TreesTV and Plex Manager pair and share the TV list |
+| 2027-01-01 22:11 | F10 | Added to Features |
+| 2027-01-01 22:11 | F11 | Added to Features |
+| 2027-01-01 22:11 | F6 | Note added: linking content to a user comes later |
 
 ## Built
 

@@ -82,6 +82,7 @@ Feature F5. Planned. Related to F4 (Live Home Screen), F6 and F7. The owner's wo
 Feature F6. Planned. Related to F4 and F5. The owner's words:
 - "need to be able to link a Plex Manager User to a 4TreesTV user"
 - Open: how the TV reaches Plex Manager (same question as F4).
+- "we need to figure out how to link this content to a user, but we'll add that later on". For later: said about the widget content and the room name (F10, F11), which don't wait for it.
 - Open: how the link is made with a TV remote, and whether a 4TreesTV user is one of the app's existing profiles (up to 3).
 
 ## Widget connections
@@ -90,6 +91,22 @@ Feature F7. Planned. Related to F4 and F5. The owner's words:
 - "Need to be able to select from popular news and sports resources that are free to use and input"
 - Open: how to sign in to a calendar with a TV remote.
 - Open: which news and sports resources to offer, and whether "input" means the owner can also type in their own source. W1 (custom RSS feed) is related.
+
+## Remove Football and Cricket
+Feature F10. Ready. Related to F5. The owner's words:
+- "Remove Football Matches, Cricket from Widget content"
+- Build note: both widgets go from the Home Screen and from the widget choices in Settings. The other widgets stay. US Sports Headlines (F5) is a separate source and is still wanted.
+- Build note: a TV that already has them switched on, and a settings backup that includes them, must still load without an error or a gap on the Home Screen.
+
+## Room name
+Feature F11. Planned. Related to F9 (the shared list of TVs). The owner's words:
+- "when installing 4TreesTV you need to get the name of the Room the TV is going into"
+- "this is displayed on the Home Screen, but that we'll change later on"
+- What the app does today: first-time setup asks for a profile name and avatar, not a room. The name in the Home Screen greeting ("Good evening, ...") is that profile name, so the room name is a new, separate setting.
+- Build note: a TV that is already set up doesn't run setup again, so the app must ask for the room name once after the update.
+- Build note: the room name belongs to the TV, not to a profile. Restoring one TV's backup on another TV must not give both the same room name without asking.
+- Recommended, not decided: use the same name as the TV's entry in Plex Manager, and make it editable in Settings.
+- Open: where the room name goes on the Home Screen for now. Agree a mockup before coding.
 
 ## Lists in the app
 Feature F8. Planned. The owner's words:

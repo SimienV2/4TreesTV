@@ -1,3 +1,16 @@
+4TreesTV
+Modifications copyright 2027 SimienV2
+
+4TreesTV is a modified version of tvOS Launcher 2.5.0 by techgenius
+(https://github.com/techgenius1/tvOS-Launcher). It is an independent project and is not
+affiliated with or endorsed by techgenius or Apple. Changes from the original:
+- New name, application ID (com.fourtrees.tv), icon and banner
+- Prayer Times and Bible Verse widgets removed
+- Updates are checked on this project's own releases
+- APK build added with GitHub Actions
+
+The original notice follows.
+
 tvOS Launcher
 Copyright 2026 techgenius
 

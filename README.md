@@ -1,11 +1,15 @@
-# tvOS Launcher (`v2.5.0`)
+# 4TreesTV
 
-> 🇹🇷 **Türkçe dokümantasyon ve kurulum rehberi için:** **[README_TR.md (Türkçe)](README_TR.md)**  
-> 📦 **Download Latest APK (`v2.5.0`):** **[GitHub Releases](https://github.com/techgenius1/tvOS-Launcher/releases/latest)**
+A home screen for Android TV and Google TV.
 
-![tvOS Launcher Header](screenshots_en/Header_EN.jpg)
+> 4TreesTV is a modified version of [tvOS Launcher 2.5.0](https://github.com/techgenius1/tvOS-Launcher) by techgenius, used under the Apache License 2.0. It is not affiliated with or endorsed by techgenius or Apple. See [NOTICE](NOTICE) for what changed.
 
-A fast, lightweight, tvOS 26 & macOS–inspired home screen for Android TV & Google TV — built in pure Java with zero third-party runtime dependencies (**~7.0 MB APK with 20 full languages, `0.0%` background CPU, baked Liquid Glass rendering**). Designed to stay smooth from **Android 6.0 (API 23)** to **Android 14+** even on 1 GB RAM TV boxes while bringing a **resizable Multi-Row Liquid Glass Dock (`50%–150%`, `1–3 rows`) + tvOS 26 Clear Liquid Glass Classic Dock**, **App Lock & Profile PIN Lock (with Boot Lock & Liquid Glass Keypad)**, a **Home Quick Settings Notifications Panel with 1×4 Media Controls**, a **System-Wide All Apps Overlay**, a **macOS 26–inspired Applications Popup**, a **Native Liquid Glass Universal Search & Overlay Search**, rotating **Night Scenes** with **Custom Foreground Depth Cutouts** and **Big Glass Clock or Small Header Clock**, **12 Interactive Home Dashboard Widgets** (including **Memory Cleanup**, **Now in Cinemas**, **Notes & Calendar**, **Bible Verse of the Day**, **Prayer Times**, **Football**, **Cricket**, **Live News**), **Custom Wallpapers (`Single/Multi, Folder Shuffle & Reddit Wallpapers` with Max Resolution option)**, a **Built-In Lock Screen / Idle Screensaver**, an **App Icon Changer & Interactive Icon Editor**, **Automatic GitHub App Updates**, a **built-in PC-free CleanYourTV Debloater**, **Dual-Mode Local ADB (Secure Mode & Android 11+ ADB Wi-Fi TLS/SPAKE2)**, **Recent Apps Switcher (synced with custom names, icons & RAM cleaner)**, **multi-tap (`1x / 2x / 3x`) ScanCode Button Mapper**, and a **1-Click Windows TV Installer**.
+**Get the APK:** open the **Actions** tab, choose the latest **Build APK** run, and download **4TreesTV-apk**.
+
+The feature list below comes from the original project.
+
+---
+
 
 ---
 
@@ -16,13 +20,11 @@ A fast, lightweight, tvOS 26 & macOS–inspired home screen for Android TV & Goo
   - Filters **Movies & TV** results to your actually installed streaming apps and active region, plus **Search in Apps** quick launchers and **In-App Results** from installed TV apps' search providers.
   - Toggleable **Search shortcut** button next to the Weather & Control Panel buttons on the Home Screen (**Settings → Home Dashboard / Quick & Home**).
 
-- **Home Dashboard (12 Interactive & Customizable Widgets)**
+- **Home Dashboard (10 Interactive & Customizable Widgets)**
   - Displays a horizontally scrollable row of Liquid Glass widget tiles with native Liquid Glass detail popups (**Hold OK** on any widget to **Move** or **Disable** directly from the Home Screen, and zero-flash Home button handling):
     - 🧠 **Memory Cleanup**: Live circular usage gauge (`%` ring, used/total memory) with one-tap background app cleanup synchronized with Recent Apps.
     - 🎥 **Now in Cinemas**: Current cinema releases with posters, IMDb ratings, and built-in full-screen trailer playback.
     - 📝 **Notes & Calendar**: Quick TV notes and local / iCal / device Calendar events (with **Vietnamese Lunar Calendar** support when `vi` is active).
-    - 📖 **Bible Verse of the Day**: Daily curated verse widget inside the Home Dashboard widgets row with daily midnight/resume refresh (disabled by default alongside Prayer Times; toggleable in Settings).
-    - 🕌 **Prayer Times**: Daily schedule (Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha), live countdown, 10 calculation methods, and **Country/City selector** or **Sync with Weather location** (disabled by default; enable in Setup or Settings).
     - ⚽ **Interactive Football Matches**: Upcoming and live fixtures across global leagues and competitions with dual team logos and D-Pad browsing.
     - 🎬 **Most Watched (Çok İzlenenler)**: Popular and trending movies and TV series across streaming platforms synced with your UI language or custom countries.
     - ⛅ **Weather**: Current temperature, condition, location name, and today's & tomorrow's forecast.
@@ -175,7 +177,7 @@ Double-click [`tools/windows-installer/Install-tvOS-TV.cmd`](tools/windows-insta
 ```sh
 adb connect <tv-ip>:5555
 adb install -r build/tvos-home.apk
-adb shell am start -n com.techgenius.tvoslauncher/.MainActivity
+adb shell am start -n com.fourtrees.tv/.MainActivity
 ```
 
 ---

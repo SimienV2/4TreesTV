@@ -130,14 +130,13 @@
     <string name="text_language" formatted="false">"اللغة"</string>
     <string name="text_language_weather_scenes_apps_and_people" formatted="false">"اللغة والطقس والمشاهد والتطبيقات والأشخاص"</string>
     <string name="text_left" formatted="false">"يسار"</string>
-    <string name="text_let_s_set_up_tvos_launcher" formatted="false">"لنقم بإعداد tvOS Launcher."</string>
+    <string name="text_let_s_set_up_tvos_launcher" formatted="false">"لنقم بإعداد 4TreesTV."</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"اربط إصدارات Nuvio المعدّلة (مثل Nuvio Native Legacy) التي تسجّل الدخول بحساب Nuvio نفسه. ستعرض أيقونتها في الشريط قائمة متابعة المشاهدة من Nuvio، وسيفتح البحث العناوين فيها."</string>
     <string name="text_live_cricket_scores" formatted="false">"نتائج الكريكيت المباشرة"</string>
     <string name="text_location_873ca7" formatted="false">"الموقع"</string>
-    <string name="text_location_eeea97" formatted="false">"الموقع"</string>
     <string name="text_long_press_volume_button_fix" formatted="false">"إصلاح الضغط المطول على زر الصوت"</string>
     <string name="text_look" formatted="false">"المظهر"</string>
-    <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"اجعل tvOS Launcher الشاشة الرئيسية"</string>
+    <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"اجعل 4TreesTV الشاشة الرئيسية"</string>
     <string name="text_manual_setup" formatted="false">"إعداد يدوي"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"عيّن أي زر في الريموت بضغطة واحدة (1x) أو مزدوجة (2x) أو ثلاثية (3x) لفتح لوحة التحكم أو مبدل التطبيقات الحديثة أو أي تطبيق."</string>
     <string name="text_memory" formatted="false">"الذاكرة"</string>
@@ -255,7 +254,7 @@
     <string name="text_tv_settings_95b137" formatted="false">"إعدادات التلفزيون"</string>
     <string name="text_uninstall_3fd78c" formatted="false">"إلغاء التثبيت"</string>
     <string name="text_uninstall_f2f89e" formatted="false">"إلغاء التثبيت"</string>
-    <string name="text_uninstall_tvos_launcher" formatted="false">"إلغاء تثبيت tvOS Launcher"</string>
+    <string name="text_uninstall_tvos_launcher" formatted="false">"إلغاء تثبيت 4TreesTV"</string>
     <string name="text_universal_shortcut_actions" formatted="false">"إجراءات الاختصار الشاملة"</string>
     <string name="text_up_and_down_to_browse_ok_to_change_back" formatted="false">"لأعلى ولأسفل للتصفح، موافق للتغيير، رجوع للإغلاق"</string>
     <string name="text_up_and_down_to_move_ok_when_done" formatted="false">"لأعلى ولأسفل للنقل، وموافق عند الانتهاء"</string>
@@ -312,7 +311,7 @@
     <string name="profile_switch_to_manual_setup" formatted="false">"التبديل إلى الإعداد اليدوي"</string>
     <string name="legacy_error_remove_from_dock_b27d77465c" formatted="false">"إزالة من الشريط"</string>
     <string name="language_option_title" formatted="false">"العربية"</string>
-    <string name="language_option_description" formatted="false">"استخدم tvOS Launcher باللغة العربية"</string>
+    <string name="language_option_description" formatted="false">"استخدم 4TreesTV باللغة العربية"</string>
     <string name="search_available_on">"على %1$s"</string>
 
     <!-- Added local feature & UI strings -->
@@ -347,14 +346,14 @@
     <string name="adb_wifi_hint_connect_port">"منفذ الاتصال (تلقائي)"</string>
     <string name="adb_wifi_hint_ip">"عنوان IP (الافتراضي: 127.0.0.1)"</string>
     <string name="adb_wifi_hint_pair_port">"منفذ الإقران (بديل يدوي)"</string>
-    <string name="adb_wifi_instructions">"آلية عمل الإقران التلقائي عبر ADB WiFi (Chromecast Google TV Android 14 / Android 11+):\n1. فعّل خيارات المطور (الإعدادات → النظام → لمحة → اضغط على رقم إصدار النظام 7 مرات).\n2. اضغط على “بدء طبقة الإقران التلقائي →” أدناه (يفتح خيارات المطور مع مساعد عائم في الأعلى).\n3. فعّل تصحيح الأخطاء اللاسلكي → افتح “إقران الجهاز باستخدام رمز الإقران”.\n4. ابقَ على تلك الشاشة! يكتشف tvOS Launcher منفذ الإقران ويقرأ الرمز المكوّن من 6 أرقام مباشرة من الشاشة ويقترن تلقائياً."</string>
+    <string name="adb_wifi_instructions">"آلية عمل الإقران التلقائي عبر ADB WiFi (Chromecast Google TV Android 14 / Android 11+):\n1. فعّل خيارات المطور (الإعدادات → النظام → لمحة → اضغط على رقم إصدار النظام 7 مرات).\n2. اضغط على “بدء طبقة الإقران التلقائي →” أدناه (يفتح خيارات المطور مع مساعد عائم في الأعلى).\n3. فعّل تصحيح الأخطاء اللاسلكي → افتح “إقران الجهاز باستخدام رمز الإقران”.\n4. ابقَ على تلك الشاشة! يكتشف 4TreesTV منفذ الإقران ويقرأ الرمز المكوّن من 6 أرقام مباشرة من الشاشة ويقترن تلقائياً."</string>
     <string name="adb_wifi_invalid_pair_port">"رقم منفذ الإقران غير صالح."</string>
     <string name="adb_wifi_keypad_prompt">"أدخل الرمز المكوّن من 6 أرقام الظاهر على اليمين (رجوع لإخفاء لوحة المفاتيح):"</string>
     <string name="adb_wifi_listening">"🔍 جارٍ البحث عن خدمة إقران تصحيح الأخطاء اللاسلكي…"</string>
     <string name="adb_wifi_overlay_failed">"تعذّر عرض الطبقة العلوية. يُرجى تفعيل تسهيلات الاستخدام أو العرض فوق التطبيقات الأخرى."</string>
     <string name="adb_wifi_overlay_instr_a11y">"افتح تصحيح الأخطاء اللاسلكي → “إقران الجهاز باستخدام رمز الإقران”. ستُقرأ بيانات المنفذ والرمز تلقائياً."</string>
     <string name="adb_wifi_overlay_instr_keypad">"افتح تصحيح الأخطاء اللاسلكي → “إقران الجهاز باستخدام رمز الإقران”. سيُملأ المنفذ تلقائياً وستظهر لوحة المفاتيح."</string>
-    <string name="adb_wifi_overlay_perm_msg">"لأن Android TV يغلق رمز إقران تصحيح الأخطاء اللاسلكي بمجرد مغادرة الإعدادات، يحتاج tvOS Launcher إلى الظهور فوق شاشة الإقران.\n\n• فعّل خدمة تسهيلات الاستخدام لـ tvOS Launcher (موصى به): تقرأ منفذ الإقران والرمز المكوّن من 6 أرقام تلقائياً دون أي كتابة.\n• أو اسمح بـ “العرض فوق التطبيقات الأخرى”: يكتشف منفذ الإقران عبر mDNS ويعرض لوحة مفاتيح سريعة فوق رمز الإقران مباشرة."</string>
+    <string name="adb_wifi_overlay_perm_msg">"لأن Android TV يغلق رمز إقران تصحيح الأخطاء اللاسلكي بمجرد مغادرة الإعدادات، يحتاج 4TreesTV إلى الظهور فوق شاشة الإقران.\n\n• فعّل خدمة تسهيلات الاستخدام لـ 4TreesTV (موصى به): تقرأ منفذ الإقران والرمز المكوّن من 6 أرقام تلقائياً دون أي كتابة.\n• أو اسمح بـ “العرض فوق التطبيقات الأخرى”: يكتشف منفذ الإقران عبر mDNS ويعرض لوحة مفاتيح سريعة فوق رمز الإقران مباشرة."</string>
     <string name="adb_wifi_overlay_perm_title">"الطبقة العلوية مطلوبة لإقران ADB WiFi"</string>
     <string name="adb_wifi_pair_failed_banner">"فشل الإقران — أبقِ شاشة “الإقران بالرمز” مفتوحة أو أعد المحاولة."</string>
     <string name="adb_wifi_pair_failed_msg">"تعذّر الإقران مع تصحيح الأخطاء اللاسلكي (%1$s).\n\nاستخدم “بدء طبقة الإقران التلقائي →” حتى يبقى رمز الإقران ظاهراً على الشاشة أثناء الإقران."</string>
@@ -463,7 +462,7 @@
     <string name="update_manual_btn_install">"تثبيت يدوي"</string>
     <string name="update_manual_file_hint">"إذا كان التلفزيون يحظر المثبّتات داخل التطبيق، افتح ملف APK المحفوظ أعلاه باستخدام أي تطبيق مدير ملفات."</string>
     <string name="update_manual_installer_failed">"خطأ في المثبّت: %1$s"</string>
-    <string name="update_manual_perm_needed">"فعّل «تثبيت التطبيقات غير المعروفة» لـ tvOS Launcher، ثم ارجع إلى هنا للتثبيت."</string>
+    <string name="update_manual_perm_needed">"فعّل «تثبيت التطبيقات غير المعروفة» لـ 4TreesTV، ثم ارجع إلى هنا للتثبيت."</string>
     <string name="update_manual_saved_apk">"ملف APK للتحديث تم تنزيله بالفعل وجاهز للتثبيت:\n%1$s"</string>
     <string name="update_manual_title">"التثبيت اليدوي — v%1$s"</string>
 
@@ -606,9 +605,9 @@
     <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"⚠️ ملفات التلفاز المحدد مفقودة (%1$s) — نزّل CleanYourTV مجددًا"</string>
     <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"طراز التلفاز المحدد:\\n%1$s\\n\\nهل تريد حذف ملفات طرازات CleanYourTV الأخرى غير الضرورية لتوفير مساحة التخزين؟"</string>
     <string name="message_sleep_off_in_minutes">"إيقاف بعد %1$s د"</string>
-    <string name="message_this_runs_settings_put_global_adb_enabled_0_over">"يشغّل هذا الأمر \'settings put global adb_enabled 0\' عبر ADB المحلي ويتحقق من إغلاق المنفذ 5555 على شبكتك المنزلية.\\n\\nإذا كان إذن WRITE_SECURE_SETTINGS ممنوحًا بالفعل، فسيواصل tvOS Launcher إصلاح إمكانية الوصول مباشرةً دون الحاجة إلى ADB!\\n\\nتلميح: لأقصى درجات الأمان، يمكنك أيضًا فتح خيارات المطور والنقر على «إبطال تخويلات تصحيح أخطاء USB»."</string>
+    <string name="message_this_runs_settings_put_global_adb_enabled_0_over">"يشغّل هذا الأمر \'settings put global adb_enabled 0\' عبر ADB المحلي ويتحقق من إغلاق المنفذ 5555 على شبكتك المنزلية.\\n\\nإذا كان إذن WRITE_SECURE_SETTINGS ممنوحًا بالفعل، فسيواصل 4TreesTV إصلاح إمكانية الوصول مباشرةً دون الحاجة إلى ADB!\\n\\nتلميح: لأقصى درجات الأمان، يمكنك أيضًا فتح خيارات المطور والنقر على «إبطال تخويلات تصحيح أخطاء USB»."</string>
     <string name="message_unzipping_tv_models_in_download_folder_1_s_files">"جارٍ فك ضغط طرازات التلفاز في مجلد Download… (%1$s ملف)"</string>
-    <string name="message_update_available_details">"يتوفر إصدار جديد من tvOS Launcher على GitHub.\\nالإصدار الحالي: v%1$s  →  الإصدار الجديد: v%2$s\\n\\n%3$s"</string>
+    <string name="message_update_available_details">"يتوفر إصدار جديد من 4TreesTV على GitHub.\\nالإصدار الحالي: v%1$s  →  الإصدار الجديد: v%2$s\\n\\n%3$s"</string>
     <string name="message_update_changelog">"سجل التغييرات — v%1$s"</string>
     <string name="message_update_current">"لديك أحدث إصدار (v%1$s)"</string>
     <string name="message_update_downloading">"جارٍ تنزيل التحديث v%1$s…"</string>
@@ -617,7 +616,7 @@
     <string name="message_use_arrows_to_move">"استخدم الأسهم للتحريك · OK عند الانتهاء"</string>
     <string name="message_warning_manual_debloat_lists_all_system_apps_ins">"تحذير: يعرض التنظيف اليدوي كل تطبيقات النظام المثبّتة على التلفاز.\\n\\n• لا تعطّل أي حزمة إلا إذا كنت تعرف تمامًا ما تفعله.\\n• قد يؤدي تعطيل خدمات نظام Android الأساسية أو خدمات مداخل/موالف التلفاز أو حزم الإعدادات إلى تعطل مداخل HDMI أو Wi-Fi أو جهاز التحكم عن بُعد أو حدوث حلقة إقلاع.\\n\\nهل تريد المتابعة على مسؤوليتك الخاصة؟"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio">"تم تفعيل WRITE_SECURE_SETTINGS وكل أذونات المشغّل الآن، وأُغلق ADB (المنفذ 5555) حفاظًا على أمانك.\\n\\nتلميح: لأقصى درجات الأمان، يمكنك أيضًا تحديد «إبطال تخويلات تصحيح أخطاء USB» في خيارات المطور."</string>
-    <string name="message_your_current_tvos_launcher_settings_have_been_sa">"تم حفظ إعدادات tvOS Launcher الحالية في:\\n\\n%1$s"</string>
+    <string name="message_your_current_tvos_launcher_settings_have_been_sa">"تم حفظ إعدادات 4TreesTV الحالية في:\\n\\n%1$s"</string>
     <string name="network_no_internet">"لا يوجد اتصال بالإنترنت"</string>
     <string name="network_offline">"غير متصل"</string>
     <string name="network_online">"متصل"</string>
@@ -625,7 +624,7 @@
     <string name="news_age_minutes">"منذ %1$s د"</string>
     <string name="news_age_now">"الآن"</string>
     <string name="news_age_yesterday">"أمس"</string>
-    <string name="power_service_desc">"يتيح لـ tvOS Launcher من techgenius إعادة تعيين أزرار جهاز التحكم عن بُعد، وفتح لوحة التحكم فوق أي تطبيق، ووضع التلفاز في وضع السكون (إيقاف التشغيل، مؤقت النوم)، وإغلاق تطبيقات الخلفية."</string>
+    <string name="power_service_desc">"يتيح لـ 4TreesTV من SimienV2 إعادة تعيين أزرار جهاز التحكم عن بُعد، وفتح لوحة التحكم فوق أي تطبيق، ووضع التلفاز في وضع السكون (إيقاف التشغيل، مؤقت النوم)، وإغلاق تطبيقات الخلفية."</string>
     <string name="presentation_duplicate_id">"تحتوي الشريحة %1$d على معرّف مكرر"</string>
     <string name="presentation_image_missing_media">"شريحة الصورة تفتقد إلى الوسائط"</string>
     <string name="presentation_invalid_duration">"يجب أن تكون مدة الشريحة %1$d بين ثانية واحدة و24 ساعة"</string>
@@ -720,7 +719,7 @@
     <string name="presentation_web_playback_2db1db07">"التشغيل"</string>
     <string name="presentation_web_playlist_7af36c50">"قائمة التشغيل"</string>
     <string name="presentation_web_plays_to_the_end_194589fa">"يعمل حتى النهاية"</string>
-    <string name="presentation_web_presentation_tvos_launcher_c959811f">"العرض التقديمي · tvOS Launcher"</string>
+    <string name="presentation_web_presentation_tvos_launcher_c959811f">"العرض التقديمي · 4TreesTV"</string>
     <string name="presentation_web_previous_slide_bfb54922">"الشريحة السابقة"</string>
     <string name="presentation_web_remove_slide_913ae394">"إزالة الشريحة"</string>
     <string name="presentation_web_request_failed_status_d5f9abf9">"فشل الطلب ({status})"</string>
@@ -845,13 +844,13 @@
     <string name="settings_restored_from_path">"تمت استعادة الإعدادات بنجاح من:\\n%1$s"</string>
     <string name="setup_adb_close_steps">"1. افتح إعدادات التلفاز → النظام → لمحة واضغط على رقم الإصدار 7 مرات لتفعيل خيارات المطوّر.\\n2. افتح الإعدادات → النظام → خيارات المطوّر وفعّل تصحيح أخطاء USB / تصحيح أخطاء الشبكة.\\n3. عد إلى هنا واختر «منح الأذونات الآن» (سيُغلق منفذ ADB 5555 تلقائيًا بعد الإعداد مباشرة)."</string>
     <string name="setup_adb_keep_steps">"1. افتح إعدادات التلفاز → النظام → لمحة واضغط على رقم الإصدار 7 مرات لتفعيل خيارات المطوّر.\\n2. افتح الإعدادات → النظام → خيارات المطوّر وفعّل تصحيح أخطاء USB / تصحيح أخطاء الشبكة.\\n3. عد إلى هنا واختر «منح الأذونات الآن» (سيبقى ADB مفعّلًا لـ CleanYourTV)."</string>
-    <string name="text_1_set_tvos_launcher_as_default_via_local">"1. تعيين tvOS Launcher كافتراضي عبر ADB المحلي"</string>
+    <string name="text_1_set_tvos_launcher_as_default_via_local">"1. تعيين 4TreesTV كافتراضي عبر ADB المحلي"</string>
     <string name="text_2_disable_system_launchers_google_tv_and">"2. تعطيل مشغلات النظام (Google TV / Android TV / OEM)"</string>
     <string name="text_3_days">"3 أيام"</string>
     <string name="text_3_fix_home_button_via_accessibility_butt">"3. إصلاح زر الرئيسية عبر إمكانية الوصول (Button Mapper)"</string>
     <string name="text_4_open_android_system_home_settings">"4. فتح إعدادات الشاشة الرئيسية لنظام Android"</string>
     <string name="text_5_day_forecast">"توقعات 5 أيام"</string>
-    <string name="text_a_small_weather_display_on_home_with_a_5">"عرض مصغّر للطقس على الشاشة الرئيسية مع توقعات 5 أيام (يزامن أيضًا موقع مواقيت الصلاة)."</string>
+    <string name="text_a_small_weather_display_on_home_with_a_5">"عرض مصغّر للطقس على الشاشة الرئيسية مع توقعات 5 أيام."</string>
     <string name="text_accessibility">"إمكانية الوصول"</string>
     <string name="text_accessibility_service_bb9182">"خدمة إمكانية الوصول"</string>
     <string name="text_account">"الحساب"</string>
@@ -917,7 +916,6 @@
     <string name="text_automatic_launch_on_boot_disabled">"تم تعطيل التشغيل التلقائي عند بدء التشغيل."</string>
     <string name="text_automatic_updates_disabled">"تم تعطيل التحديثات التلقائية."</string>
     <string name="text_automatic_updates_enabled">"تم تفعيل التحديثات التلقائية."</string>
-    <string name="text_automatically_follows_your_weather_locat">"يتبع موقع الطقس تلقائيًا"</string>
     <string name="text_back">"رجوع"</string>
     <string name="text_back_4">"رجوع (4)"</string>
     <string name="text_back_to_folders">"العودة إلى المجلدات"</string>
@@ -944,7 +942,6 @@
     <string name="text_button_remapping">"إعادة تعيين الأزرار"</string>
     <string name="text_by_default_live_news_automatically_syncs">"افتراضيًا، تتم مزامنة الأخبار المباشرة تلقائيًا مع لغة المشغّل المختارة. يؤدي اختيار بلد أعلاه إلى تجاوز ذلك لأداة الأخبار."</string>
     <string name="text_by_default_most_watched_automatically_sy">"افتراضيًا، تتم مزامنة الأكثر مشاهدة تلقائيًا مع لغة الواجهة المختارة. يؤدي اختيار أي بلد أعلاه إلى التبديل إلى الوضع المخصص متعدد البلدان."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w">"افتراضيًا، تتم مزامنة مواقيت الصلاة مع موقع الطقس المختار أثناء الإعداد أو في إعدادات الطقس. ابحث أو اختر أي مدينة أعلاه لتعيين موقع منفصل لمواقيت الصلاة."</string>
     <string name="text_caffeine_desc">"يعطّل Caffeine وضع الخمول في Android ويمنع تشغيل الوضع المحيطي التلقائي في Android TV، مما يُبقي التلفاز نشطًا ويمنعه من الدخول في وضع السكون."</string>
     <string name="text_caffeine_disabled">"تم تعطيل Caffeine."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"تم تفعيل Caffeine — سيبقى التلفاز نشطًا ويحظر الوضع المحيطي / السكون التلقائي."</string>
@@ -957,8 +954,8 @@
     <string name="text_channel_down">"القناة السابقة"</string>
     <string name="text_channel_up">"القناة التالية"</string>
     <string name="text_channels">"القنوات"</string>
-    <string name="text_checked_items_are_currently_disabled_dis">"العناصر المحددة معطّلة حاليًا. يؤدي تعطيل مشغّل النظام الافتراضي (مثل Google TV Home / LauncherX + setupwraith، أو Android TV Home، أو مشغّل TCL/Philips الأصلي) إلى إجبار Android على استخدام tvOS Launcher عند الضغط على زر الشاشة الرئيسية."</string>
-    <string name="text_checks_github_releases_techgenius1_tvos">"يتحقق من GitHub Releases (techgenius1/tvOS-Launcher) للحصول على أحدث ملف APK وتثبيت التحديثات مباشرة على التلفاز."</string>
+    <string name="text_checked_items_are_currently_disabled_dis">"العناصر المحددة معطّلة حاليًا. يؤدي تعطيل مشغّل النظام الافتراضي (مثل Google TV Home / LauncherX + setupwraith، أو Android TV Home، أو مشغّل TCL/Philips الأصلي) إلى إجبار Android على استخدام 4TreesTV عند الضغط على زر الشاشة الرئيسية."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos">"يتحقق من GitHub Releases (SimienV2/tvOS-Launcher) للحصول على أحدث ملف APK وتثبيت التحديثات مباشرة على التلفاز."</string>
     <string name="text_choose_action">"اختر إجراءً"</string>
     <string name="text_choose_activity">"اختر نشاطًا"</string>
     <string name="text_choose_background_folder_to_shuffle">"اختر مجلد الخلفيات للتبديل العشوائي"</string>
@@ -973,11 +970,10 @@
     <string name="text_choose_lock_screen_image">"اختر صورة شاشة القفل"</string>
     <string name="text_choose_tv_model_6fead7">"اختر طراز التلفاز…"</string>
     <string name="text_choose_tv_model_fcb2e7">"اختر طراز التلفاز…"</string>
-    <string name="text_choose_tvos_launcher_when_asked">"اختر tvOS Launcher عند الطلب"</string>
+    <string name="text_choose_tvos_launcher_when_asked">"اختر 4TreesTV عند الطلب"</string>
     <string name="text_choose_wallpaper_folder_to_shuffle">"اختر مجلد الخلفيات للتبديل العشوائي"</string>
     <string name="text_chromecast_built_in_google_cast_receiver">"Chromecast المدمج / مستقبل Google Cast (اختياري — أبقِه إذا كنت تبث من الهاتف)"</string>
     <string name="text_city_name_e_g_istanbul">"اسم المدينة، مثل: إسطنبول"</string>
-    <string name="text_city_or_country_e_g_istanbul_london">"المدينة أو البلد، مثل: إسطنبول، لندن"</string>
     <string name="text_classic_clock_weather">"الساعة والطقس الكلاسيكيان"</string>
     <string name="text_classic_custom_wallpaper">"خلفية مخصصة كلاسيكية"</string>
     <string name="text_classic_look">"مظهر كلاسيكي"</string>
@@ -1031,7 +1027,6 @@
     <string name="text_critical_system_service_protected">" [خدمة نظام حرجة — محمية]"</string>
     <string name="text_critical_system_service_protected_cannot">"🛑 خدمة نظام حرجة — محمية (لا يمكن تعطيلها)"</string>
     <string name="text_currently_synced_to_d6cd7b">"تتم المزامنة حاليًا مع: "</string>
-    <string name="text_currently_synced_to_e6a065">"تتم المزامنة حاليًا مع: "</string>
     <string name="text_custom_background_updated">"تم تحديث الخلفية المخصصة."</string>
     <string name="text_custom_folder_shuffle">"مخصص وتبديل المجلدات"</string>
     <string name="text_custom_image">"صورة مخصصة"</string>
@@ -1047,7 +1042,6 @@
     <string name="text_custom_wallpapers_unlimited">"خلفيات مخصصة (غير محدودة)"</string>
     <string name="text_dark">"داكن"</string>
     <string name="text_dash_football">"مباريات كرة القدم"</string>
-    <string name="text_dash_prayer_times">"مواقيت الصلاة"</string>
     <string name="text_dashboard_widgets">"أدوات لوحة المعلومات"</string>
     <string name="text_date_time">"التاريخ والوقت"</string>
     <string name="text_debloat_tv_af7d50">"تنظيف التلفاز — "</string>
@@ -1071,7 +1065,7 @@
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a">"لم أفهم ذلك — اضغط على الميكروفون للمحاولة مجددًا"</string>
     <string name="text_disable_all">"تعطيل الكل ›"</string>
     <string name="text_disable_all_stock_launchers">"تعطيل جميع المشغّلات الافتراضية"</string>
-    <string name="text_disable_all_stock_launchers_set_tvos_lau">"تعطيل المشغّلات الافتراضية وتعيين tvOS Launcher كشاشة رئيسية"</string>
+    <string name="text_disable_all_stock_launchers_set_tvos_lau">"تعطيل المشغّلات الافتراضية وتعيين 4TreesTV كشاشة رئيسية"</string>
     <string name="text_disable_anyway">"تعطيل على أي حال"</string>
     <string name="text_disable_stock_tv_launchers_tcl_philips_g">"تعطيل مشغّلات التلفاز الافتراضية (TCL / Philips / Google TV)"</string>
     <string name="text_disable_system_launchers_072c87">"تعطيل مشغّلات النظام"</string>
@@ -1138,7 +1132,7 @@
     <string name="text_filter_system_apps_b26cf2">"🔍 تصفية تطبيقات النظام…"</string>
     <string name="text_filter_system_apps_f2c530">"تصفية تطبيقات النظام"</string>
     <string name="text_filter_tv_models">"تصفية طرز التلفاز"</string>
-    <string name="text_fix_home_button_launch_tvos_launcher">"إصلاح زر الشاشة الرئيسية (تشغيل tvOS Launcher)"</string>
+    <string name="text_fix_home_button_launch_tvos_launcher">"إصلاح زر الشاشة الرئيسية (تشغيل 4TreesTV)"</string>
     <string name="text_folder_shuffle">"تبديل عشوائي للمجلد"</string>
     <string name="text_football_fav_teams">"الفرق المفضلة"</string>
     <string name="text_football_loading">"جارٍ تحميل المباريات…"</string>
@@ -1180,7 +1174,7 @@
     <string name="text_home_button_fix_enabled_5232e5">"تم تفعيل إصلاح زر الشاشة الرئيسية."</string>
     <string name="text_home_button_fix_enabled_d7a9be">"تم تفعيل إصلاح زر الشاشة الرئيسية!"</string>
     <string name="text_home_button_fix_enabled_please_also_enab">"تم تفعيل إصلاح زر الشاشة الرئيسية — يُرجى أيضًا تفعيل خدمة إمكانية الوصول أعلاه لالتقاط ضغط زر الشاشة الرئيسية."</string>
-    <string name="text_home_button_fix_enabled_pressing_home_wi">"تم تفعيل إصلاح زر الشاشة الرئيسية — سيؤدي الضغط على زر الرئيسية إلى تشغيل tvOS Launcher."</string>
+    <string name="text_home_button_fix_enabled_pressing_home_wi">"تم تفعيل إصلاح زر الشاشة الرئيسية — سيؤدي الضغط على زر الرئيسية إلى تشغيل 4TreesTV."</string>
     <string name="text_home_screen_search_shortcut">"اختصار البحث في الشاشة الرئيسية"</string>
     <string name="text_home_screen_weather_shortcut">"اختصار الطقس في الشاشة الرئيسية"</string>
     <string name="text_home_screen_widget_settings">"إعدادات ودجت الشاشة الرئيسية"</string>
@@ -1220,7 +1214,6 @@
     <string name="text_loading_next_reddit_wallpaper">"جارٍ تحميل خلفية Reddit التالية…"</string>
     <string name="text_loading_top_headlines">"جارٍ تحميل أهم العناوين…"</string>
     <string name="text_loading_tv_models">"جارٍ تحميل طرز التلفاز…"</string>
-    <string name="text_location_mode">"وضع الموقع"</string>
     <string name="text_lock_now">"قفل الآن"</string>
     <string name="text_lock_screen">"شاشة القفل"</string>
     <string name="text_lock_screen_options">"خيارات شاشة القفل"</string>
@@ -1231,8 +1224,8 @@
     <string name="text_looks_like">"يبدو "</string>
     <string name="text_m">"د"</string>
     <string name="text_make_home_screen">"تعيين كشاشة رئيسية"</string>
-    <string name="text_make_tvos_launcher_default_home">"تعيين tvOS Launcher كشاشة رئيسية افتراضية"</string>
-    <string name="text_make_tvos_launcher_your_home_screen">"تعيين tvOS Launcher كشاشتك الرئيسية؟"</string>
+    <string name="text_make_tvos_launcher_default_home">"تعيين 4TreesTV كشاشة رئيسية افتراضية"</string>
+    <string name="text_make_tvos_launcher_your_home_screen">"تعيين 4TreesTV كشاشتك الرئيسية؟"</string>
     <string name="text_manage_system_apps_in_tv_settings">"إدارة تطبيقات النظام في إعدادات التلفاز…"</string>
     <string name="text_manual_debloat_all_system_apps_22aced">"الإزالة اليدوية (جميع تطبيقات النظام)"</string>
     <string name="text_manual_debloat_all_system_apps_99b35c">"الإزالة اليدوية (جميع تطبيقات النظام)…"</string>
@@ -1273,7 +1266,6 @@
     <string name="text_no_images_in_this_folder_open_a_subfolde">"لا توجد صور في هذا المجلد (افتح مجلدًا فرعيًا أدناه)"</string>
     <string name="text_no_keep_all">"لا، إبقاء الكل"</string>
     <string name="text_no_matching_apps_found">"لم يتم العثور على تطبيقات مطابقة"</string>
-    <string name="text_no_matching_city_or_country_found">"لم يتم العثور على مدينة أو دولة مطابقة."</string>
     <string name="text_no_movies_or_shows_found">"لم يتم العثور على أفلام أو مسلسلات"</string>
     <string name="text_no_results">"لا توجد نتائج"</string>
     <string name="text_no_saved_disabled_app_backup_was_found_a">"لم يتم العثور على نسخة احتياطية محفوظة للتطبيقات المعطّلة، ولم يتم تحديد طراز تلفاز بعد. اختر طراز التلفاز أولًا إذا أردت الاستعادة حسب ملف تعريف الطراز."</string>
@@ -1304,9 +1296,9 @@
     <string name="text_ok_to_switch_or_edit">"OK للتبديل أو التعديل"</string>
     <string name="text_on_default">"مفعّل (الافتراضي)"</string>
     <string name="text_on_google_tv_if_you_disable_setupwraith">"على Google TV، إذا عطّلت setupwraith، فتأكد من إعادة إضافة شبكة Wi-Fi في إعدادات Wi-Fi."</string>
-    <string name="text_on_pressing_home_launches_tvos_launcher">"مفعّل — الضغط على الرئيسية يشغّل tvOS Launcher"</string>
-    <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"في أجهزة تلفاز TCL وPhilips بنظام Android 11/12، غالبًا ما يُخفي برنامج OEM الثابت واجهة الشاشة الرئيسية الافتراضية لـ Android ويفرض المشغّل الأساسي عند الضغط على الرئيسية. تعطيل المشغّل الأساسي (الخيار 2) أو تفعيل إصلاح زر الرئيسية (الخيار 3) يضمن فتح tvOS Launcher دائمًا عند الضغط على الرئيسية."</string>
-    <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa">"في أجهزة تلفاز TCL وPhilips وGoogle TV، غالبًا ما يفرض برنامج OEM الثابت المشغّل الأساسي عند الضغط على الرئيسية. اتبع الخطوات أدناه ليفتح tvOS Launcher دائمًا عند الضغط على الرئيسية، ثم انقر على متابعة."</string>
+    <string name="text_on_pressing_home_launches_tvos_launcher">"مفعّل — الضغط على الرئيسية يشغّل 4TreesTV"</string>
+    <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"في أجهزة تلفاز TCL وPhilips بنظام Android 11/12، غالبًا ما يُخفي برنامج OEM الثابت واجهة الشاشة الرئيسية الافتراضية لـ Android ويفرض المشغّل الأساسي عند الضغط على الرئيسية. تعطيل المشغّل الأساسي (الخيار 2) أو تفعيل إصلاح زر الرئيسية (الخيار 3) يضمن فتح 4TreesTV دائمًا عند الضغط على الرئيسية."</string>
+    <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa">"في أجهزة تلفاز TCL وPhilips وGoogle TV، غالبًا ما يفرض برنامج OEM الثابت المشغّل الأساسي عند الضغط على الرئيسية. اتبع الخطوات أدناه ليفتح 4TreesTV دائمًا عند الضغط على الرئيسية، ثم انقر على متابعة."</string>
     <string name="text_on_the_lock_screen_only_clock_date_and_g">"في شاشة القفل، تظهر الساعة والتاريخ والتحية فقط فوق الخلفيات التي اخترتها. يؤدي الضغط على أي زر في جهاز التحكم إلى العودة حيث كنت."</string>
     <string name="text_one_tap_actions">"إجراءات بنقرة واحدة"</string>
     <string name="text_one_wallpaper_has_to_stay_on">"يجب إبقاء خلفية واحدة مفعّلة."</string>
@@ -1346,25 +1338,12 @@
     <string name="text_play_as_soon_as_the_tv_turns_on_signage">"التشغيل فور تشغيل التلفاز (عرض إعلاني)"</string>
     <string name="text_play_pause">"تشغيل / إيقاف مؤقت"</string>
     <string name="text_playing">"قيد التشغيل"</string>
-    <string name="text_please_allow_install_unknown_apps_for_tv">"يرجى السماح بـ «تثبيت التطبيقات غير المعروفة» لـ tvOS Launcher."</string>
+    <string name="text_please_allow_install_unknown_apps_for_tv">"يرجى السماح بـ «تثبيت التطبيقات غير المعروفة» لـ 4TreesTV."</string>
     <string name="text_please_download_cleanyourtv_first_it_wil">"يرجى تنزيل CleanYourTV أولًا. سينزّل أحدث إصدار إلى مجلد Download ويستخرج ملفات تعريف التلفاز."</string>
     <string name="text_please_enable_usb_debugging_network_debu">"يرجى تفعيل تصحيح أخطاء USB / تصحيح الأخطاء عبر الشبكة في خيارات المطوّر، ثم العودة إلى هنا لتنفيذ هذه الخطوة."</string>
-    <string name="text_popular_cities">"المدن الشائعة"</string>
     <string name="text_popular_movies_and_series_on_your_stream">"الأفلام والمسلسلات الرائجة على خدمات البث لديك"</string>
     <string name="text_power_menu">"قائمة الطاقة"</string>
     <string name="text_power_off_screen_off">"إيقاف التشغيل (إطفاء الشاشة)"</string>
-    <string name="text_prayer_asr">"العصر"</string>
-    <string name="text_prayer_calculation_method_92d541">"طريقة حساب الصلاة"</string>
-    <string name="text_prayer_calculation_method_f4f921">"طريقة حساب الصلاة"</string>
-    <string name="text_prayer_dhuhr">"الظهر"</string>
-    <string name="text_prayer_fajr">"الفجر"</string>
-    <string name="text_prayer_isha">"العشاء"</string>
-    <string name="text_prayer_maghrib">"المغرب"</string>
-    <string name="text_prayer_method_label">"طريقة الحساب"</string>
-    <string name="text_prayer_remaining">"متبقٍ"</string>
-    <string name="text_prayer_sunrise">"الشروق"</string>
-    <string name="text_prayer_times_location_01fe75">"موقع مواقيت الصلاة"</string>
-    <string name="text_prayer_times_location_3a3188">"موقع مواقيت الصلاة"</string>
     <string name="text_preparing_cleanyourtv">"جارٍ تجهيز CleanYourTV…"</string>
     <string name="text_preparing_download_folder">"جارٍ تجهيز مجلد Download…"</string>
     <string name="text_preparing_qr_code">"جارٍ تجهيز رمز QR…"</string>
@@ -1375,7 +1354,6 @@
     <string name="text_presentation_system">"العرض والنظام"</string>
     <string name="text_press_back_again_to_exit">"اضغط رجوع مرة أخرى للخروج"</string>
     <string name="text_press_ok_to_include_releases_from_this_c">"اضغط OK لتضمين الإصدارات من هذه الدولة"</string>
-    <string name="text_press_ok_to_select_this_city">"اضغط OK لاختيار هذه المدينة"</string>
     <string name="text_press_ok_to_select_this_country">"اضغط OK لاختيار هذه الدولة"</string>
     <string name="text_preview">"معاينة"</string>
     <string name="text_preview_lock_screen_now">"معاينة شاشة القفل الآن"</string>
@@ -1458,10 +1436,6 @@
     <string name="text_screen_off">"إطفاء الشاشة"</string>
     <string name="text_screen_saver">"شاشة التوقف"</string>
     <string name="text_search_button">"زر البحث"</string>
-    <string name="text_search_city_or_country_65bcc6">"البحث عن مدينة أو دولة"</string>
-    <string name="text_search_city_or_country_96234e">"ابحث عن مدينة أو دولة…"</string>
-    <string name="text_search_city_or_country_e_g_istanbul_lond">"ابحث عن مدينة أو دولة (مثل إسطنبول، لندن)…"</string>
-    <string name="text_search_failed_check_internet_connection">"فشل البحث. تحقق من الاتصال بالإنترنت."</string>
     <string name="text_search_filter_by_brand_or_model">"🔍 بحث / تصفية حسب العلامة التجارية أو الطراز…"</string>
     <string name="text_search_tv_model_or_brand">"البحث عن طراز التلفاز أو العلامة التجارية"</string>
     <string name="text_searching">"جارٍ البحث…"</string>
@@ -1473,7 +1447,7 @@
     <string name="text_secure_mode_selected_adb_will_grant_writ">"تم تحديد الوضع الآمن — سيمنح ADB إذن WRITE_SECURE_SETTINGS ويغلق المنفذ 5555 عند الاقتران."</string>
     <string name="text_secure_mode_write_secure_settings_close">"الوضع الآمن — WRITE_SECURE_SETTINGS وإغلاق ADB (موصى به)"</string>
     <string name="text_secure_setup_adb">"الإعداد الآمن (ADB)"</string>
-    <string name="text_security_note_keep_alive_is_enabled_by_d">"ملاحظة أمنية: ميزة الإبقاء نشطًا (Keep Alive) مفعّلة افتراضيًا. في الوضع الآمن، يستخدم tvOS Launcher إذن WRITE_SECURE_SETTINGS لاستعادة إمكانية الوصول مباشرةً دون المساس بـ ADB (حتى لو كان ADB مفعّلًا على التلفاز). في وضع ADB المستمر، يمكن لميزة الإبقاء نشطًا أيضًا استخدام ADB المحلي على المنفذ 5555."</string>
+    <string name="text_security_note_keep_alive_is_enabled_by_d">"ملاحظة أمنية: ميزة الإبقاء نشطًا (Keep Alive) مفعّلة افتراضيًا. في الوضع الآمن، يستخدم 4TreesTV إذن WRITE_SECURE_SETTINGS لاستعادة إمكانية الوصول مباشرةً دون المساس بـ ADB (حتى لو كان ADB مفعّلًا على التلفاز). في وضع ADB المستمر، يمكن لميزة الإبقاء نشطًا أيضًا استخدام ADB المحلي على المنفذ 5555."</string>
     <string name="text_select_a_folder_and_enable_or_disable_in">"اختر مجلدًا وفعّل أو عطّل الخلفيات الفردية بداخله"</string>
     <string name="text_select_a_usage_mode_for_permissions_butt">"اختر وضع استخدام للأذونات (إمكانية الوصول لـ Button Mapper، ومتابعة المشاهدة، وWi-Fi). اختر وضع استخدام واحدًا أدناه:"</string>
     <string name="text_select_all_select_none">"تحديد الكل / إلغاء التحديد"</string>
@@ -1528,7 +1502,7 @@
     <string name="text_start_with_the_tv">"البدء مع تشغيل التلفاز"</string>
     <string name="text_startup_keep_alive">"بدء التشغيل والإبقاء نشطًا"</string>
     <string name="text_step_1_complete_default_home_launcher_se">"اكتملت الخطوة 1: تم تعيين مشغّل الشاشة الرئيسية الافتراضي عبر ADB!"</string>
-    <string name="text_step_1_set_tvos_launcher_as_default_via">"الخطوة 1: تعيين tvOS Launcher كافتراضي عبر ADB المحلي"</string>
+    <string name="text_step_1_set_tvos_launcher_as_default_via">"الخطوة 1: تعيين 4TreesTV كافتراضي عبر ADB المحلي"</string>
     <string name="text_step_2_disable_system_launchers_google_t">"الخطوة 2: تعطيل مشغّلات النظام (Google TV / Android TV / الشركة المصنّعة)"</string>
     <string name="text_step_3_fix_home_button_via_accessibility">"الخطوة 3: إصلاح زر الشاشة الرئيسية عبر إمكانية الوصول (Button Mapper)"</string>
     <string name="text_step_4_open_android_system_home_settings">"الخطوة 4: فتح إعدادات الشاشة الرئيسية لنظام Android"</string>
@@ -1542,8 +1516,6 @@
     <string name="text_switch_between_secure_auto_setup_persist">"التبديل بين الإعداد الآمن التلقائي أو ADB المستمر أو الإعداد اليدوي"</string>
     <string name="text_switch_profile">"تبديل الملف الشخصي"</string>
     <string name="text_switch_tv_hdmi_inputs_on_screen_even_if">"تبديل مداخل التلفاز / HDMI على الشاشة حتى لو كان مشغّل Google TV معطّلًا"</string>
-    <string name="text_sync_with_weather">"المزامنة مع الطقس"</string>
-    <string name="text_sync_with_weather_location">"المزامنة مع موقع الطقس"</string>
     <string name="text_system_home_launcher_detected_on_this_tv">"تم اكتشاف مشغّل شاشة رئيسية للنظام على هذا التلفاز"</string>
     <string name="text_system_launchers_83a49b">"مشغّلات النظام"</string>
     <string name="text_system_launchers_d659b5">"مشغّلات النظام"</string>
@@ -1556,8 +1528,8 @@
     <string name="text_target_action_application">"الإجراء / التطبيق المستهدف"</string>
     <string name="text_teal">"أزرق مخضر"</string>
     <string name="text_that_pin_doesn_t_match_the_one_on_the_tv">"رمز PIN هذا لا يطابق الرمز الظاهر على التلفاز."</string>
-    <string name="text_the_home_button_on_the_remote_will_open">"سيفتح زر الشاشة الرئيسية في جهاز التحكم عن بُعد تطبيق tvOS Launcher."</string>
-    <string name="text_the_home_button_opens_tvos_launcher">"زر الشاشة الرئيسية يفتح tvOS Launcher"</string>
+    <string name="text_the_home_button_on_the_remote_will_open">"سيفتح زر الشاشة الرئيسية في جهاز التحكم عن بُعد تطبيق 4TreesTV."</string>
+    <string name="text_the_home_button_opens_tvos_launcher">"زر الشاشة الرئيسية يفتح 4TreesTV"</string>
     <string name="text_this_tv_does_not_have_a_built_in_accessi">"لا يحتوي هذا التلفاز على شاشة مدمجة لإعدادات إمكانية الوصول. يمكنك تفعيل خدمة Button Mapper ولوحة التحكم تلقائيًا عبر ADB المحلي."</string>
     <string name="text_this_tv_s_settings_have_no_switch_for_th">"لا تحتوي إعدادات هذا التلفاز على مفتاح لهذا الإذن. يمكن لمن أعدّ التلفاز تفعيله مرة واحدة من جهاز كمبيوتر على نفس الشبكة:\\n\\n"</string>
     <string name="text_this_will_disable_keep_alive_and_remove">"سيؤدي هذا إلى تعطيل ميزة الإبقاء نشطًا وإزالة خدمة إمكانية الوصول، والوصول إلى الإشعارات، ودور الشاشة الرئيسية الافتراضي، وأذونات المشغّل (محليًا وعبر ADB)."</string>
@@ -1587,8 +1559,8 @@
     <string name="text_tv_input_source">"مدخل / مصدر التلفاز"</string>
     <string name="text_tv_model_matched">"تمت مطابقة طراز التلفاز"</string>
     <string name="text_tv_speakers">"سماعات التلفاز"</string>
-    <string name="text_tvos_launcher_will_launch_immediately_on">"سيعمل tvOS Launcher فور إقلاع النظام."</string>
-    <string name="text_tvos_launcher_works_best_as_the_home_scr">"يعمل tvOS Launcher بأفضل شكل كشاشة رئيسية. اسمح بهذه الأذونات مرة واحدة؛ وسيتم تخطي أي شيء لا يدعمه هذا التلفاز."</string>
+    <string name="text_tvos_launcher_will_launch_immediately_on">"سيعمل 4TreesTV فور إقلاع النظام."</string>
+    <string name="text_tvos_launcher_works_best_as_the_home_scr">"يعمل 4TreesTV بأفضل شكل كشاشة رئيسية. اسمح بهذه الأذونات مرة واحدة؛ وسيتم تخطي أي شيء لا يدعمه هذا التلفاز."</string>
     <string name="text_unexpected_server_error">"خطأ غير متوقع في الخادم"</string>
     <string name="text_unsupported_playback_command">"أمر تشغيل غير مدعوم"</string>
     <string name="text_up">"أعلى"</string>
@@ -1648,7 +1620,7 @@
     <string name="text_zoom">"التكبير"</string>
     <string name="text_zoom_in">"تكبير"</string>
     <string name="text_zoom_out">"تصغير"</string>
-    <string name="uninstall_restore_permissions_explanation">"قبل إلغاء تثبيت tvOS Launcher:\\n\\n1. أعد تحميل / تفعيل أي تطبيقات أُزيلت ومشغّلات النظام المعطّلة ليعمل التلفاز بشاشة رئيسية أصلية سليمة.\\n2. اسحب تلقائيًا جميع الأذونات الخاصة لـ tvOS Launcher (إمكانية الوصول، الإبقاء نشطًا، دور الشاشة الرئيسية الافتراضي) ليتمكن Android من إلغاء التثبيت بسلاسة.\\n3. افتح شاشة إلغاء تثبيت تطبيق Android الخاصة بـ tvOS Launcher.\\n\\nكيف تود المتابعة؟"</string>
+    <string name="uninstall_restore_permissions_explanation">"قبل إلغاء تثبيت 4TreesTV:\\n\\n1. أعد تحميل / تفعيل أي تطبيقات أُزيلت ومشغّلات النظام المعطّلة ليعمل التلفاز بشاشة رئيسية أصلية سليمة.\\n2. اسحب تلقائيًا جميع الأذونات الخاصة لـ 4TreesTV (إمكانية الوصول، الإبقاء نشطًا، دور الشاشة الرئيسية الافتراضي) ليتمكن Android من إلغاء التثبيت بسلاسة.\\n3. افتح شاشة إلغاء تثبيت تطبيق Android الخاصة بـ 4TreesTV.\\n\\nكيف تود المتابعة؟"</string>
     <string name="unit_hour_one">"ساعة"</string>
     <string name="unit_hour_other">"ساعات"</string>
     <string name="unit_row_one">"صف"</string>
@@ -1702,13 +1674,6 @@
     <string name="text_wallpaper_quality_compressed">"افتراضي (مضغوط)"</string>
     <string name="text_wallpaper_quality_max">"القصوى (الدقة الأصلية)"</string>
     <string name="text_wallpaper_quality_hint">"تحافظ الجودة القصوى على الخلفيات المحلية وخلفيات Reddit الأصلية دون ضغط، وتعرض المشاهد الليلية وشاشة القفل والساعة بتنسيق ARGB_8888 بالدقة الأصلية الكاملة. تستهلك ذاكرة RAM أكبر على أجهزة التلفاز بذاكرة 1 جيجابايت."</string>
-    <string name="widget_bible_fallback_ref">"الكتاب المقدس"</string>
-    <string name="widget_bible_load_failed">"تعذر تحميل الآية. تحقق من اتصالك بالإنترنت واضغط على تحديث."</string>
-    <string name="widget_bible_loading">"جارٍ تحميل آية اليوم..."</string>
-    <string name="widget_bible_offline">"لا يوجد اتصال. اضغط على OK للمحاولة مجددًا."</string>
-    <string name="widget_bible_refreshing">"جارٍ تحديث آية اليوم..."</string>
-    <string name="widget_bible_source">"المصدر: %1$s"</string>
-    <string name="widget_bible_title">"آية اليوم"</string>
 
     <string name="bm_open_all_apps">"فتح جميع التطبيقات"</string>
     <string name="bm_reboot_device">"إعادة تشغيل الجهاز"</string>

@@ -33,7 +33,7 @@ if ($LASTEXITCODE -ne 0) { throw "aapt2 compile failed" }
 
 & "$BT\aapt2.exe" link -o build\linked.apk -I "$JAR" --manifest AndroidManifest.xml `
     --java build\gen --min-sdk-version 23 --target-sdk-version 34 `
-    --version-code 19 --version-name "2.5.0" build\res.zip
+    --version-code 1 --version-name "1.0.0" build\res.zip
 if ($LASTEXITCODE -ne 0) { throw "aapt2 link failed" }
 
 # Preserve dynamic getIdentifier() drawable names (provider_*) while collapsing long string key names
@@ -91,11 +91,11 @@ if ($LASTEXITCODE -ne 0) { throw "zipalign failed" }
 $KS = "debug.keystore"
 if (-not (Test-Path $KS)) {
     & keytool -genkeypair -keystore $KS -storepass android -keypass android -alias debug `
-        -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=tvOS Launcher debug" | Out-Null
+        -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=4TreesTV debug" | Out-Null
 }
 
 & "$BT\apksigner.bat" sign --ks $KS --ks-pass pass:android --key-pass pass:android `
-    --out build\tvos-home.apk build\aligned.apk
+    --out build\4TreesTV.apk build\aligned.apk
 if ($LASTEXITCODE -ne 0) { throw "apksigner failed" }
 
-Write-Host "Built build\tvos-home.apk"
+Write-Host "Built build\4TreesTV.apk"

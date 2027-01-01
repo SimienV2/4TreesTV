@@ -64,7 +64,6 @@
     <string name="text_dash_football" formatted="false">"Futbol Oyunları"</string>
     <string name="text_dash_latest_releases" formatted="false">"Çox İzlənənlər"</string>
     <string name="text_dash_news" formatted="false">"Canlı Xəbərlər"</string>
-    <string name="text_dash_prayer_times" formatted="false">"Namaz Vaxtları"</string>
     <string name="text_dash_top_media" formatted="false">"Ən Yaxşı Film və Seriallar"</string>
     <string name="text_default" formatted="false">"Varsayılan"</string>
     <string name="text_default_wallpaper_clock_alignment" formatted="false">"Varsayılan divar kağızı saat düzləndirilməsi"</string>
@@ -93,7 +92,6 @@
     <string name="text_left" formatted="false">"Sol"</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"Eyni Nuvio hesabı ilə daxil olan Nuvio versiyalarını (Nuvio Native Legacy kimi) əlaqələndirin. Onda onların dock plitəsi Nuvio-nun İzləməyə davam et siyahısını göstərəcək, Axtarış isə başlıqları onlarda açacaq."</string>
     <string name="text_live_cricket_scores" formatted="false">"Canlı Kriket Xalları"</string>
-    <string name="text_location_eeea97" formatted="false">"Məkan"</string>
     <string name="text_lock_screen" formatted="false">"Kilid Ekranı"</string>
     <string name="text_look" formatted="false">"GÖRÜNÜŞ"</string>
     <string name="text_memory" formatted="false">"Yaddaş"</string>
@@ -112,14 +110,6 @@
     <string name="text_other_apps_5ccac2" formatted="false">"Digər tətbiqlər"</string>
     <string name="text_people_3a2eb8" formatted="false">"Profillər"</string>
     <string name="text_power_off" formatted="false">"Söndür"</string>
-    <string name="text_prayer_asr" formatted="false">"Əsr"</string>
-    <string name="text_prayer_dhuhr" formatted="false">"Zöhr"</string>
-    <string name="text_prayer_fajr" formatted="false">"Sübh"</string>
-    <string name="text_prayer_isha" formatted="false">"İşa"</string>
-    <string name="text_prayer_maghrib" formatted="false">"Məğrib"</string>
-    <string name="text_prayer_method_label" formatted="false">"Hesablama Metodu"</string>
-    <string name="text_prayer_remaining" formatted="false">"qaldı"</string>
-    <string name="text_prayer_sunrise" formatted="false">"Günəş"</string>
     <string name="text_recent_apps_switcher_overlay" formatted="false">"Son Tətbiqlər (Ekran Üstü)"</string>
     <string name="text_reddit_wallpapers" formatted="false">"Reddit Divar Kağızları"</string>
     <string name="text_refresh" formatted="false">"Yenilə"</string>
@@ -151,7 +141,7 @@
     <string name="text_tv_settings_32ce87" formatted="false">"TV Tənzimləmələri"</string>
     <string name="text_tv_settings_95b137" formatted="false">"TV tənzimləmələri"</string>
     <string name="text_uninstall_f2f89e" formatted="false">"SİL"</string>
-    <string name="text_uninstall_tvos_launcher" formatted="false">"tvOS Launcher-i sil"</string>
+    <string name="text_uninstall_tvos_launcher" formatted="false">"4TreesTV-i sil"</string>
     <string name="text_updates_22906d" formatted="false">"YENİLƏMƏLƏR"</string>
     <string name="text_updates_3c957c" formatted="false">"Yeniləmələr"</string>
     <string name="text_used_recent_apps" formatted="false">"% · Recent Apps"</string>
@@ -190,7 +180,7 @@
     <string name="profile_name_kids" formatted="false">"Uşaqlar"</string>
     <string name="profile_name_person" formatted="false">"Şəxs %1$s"</string>
     <string name="language_option_title" formatted="false">"Azərbaycan dili"</string>
-    <string name="language_option_description" formatted="false">"tvOS Launcher-i Azərbaycan dilində istifadə edin"</string>
+    <string name="language_option_description" formatted="false">"4TreesTV-i Azərbaycan dilində istifadə edin"</string>
     <string name="search_available_on">"%1$s vasitəsilə"</string>
 
     <!-- Added local feature & UI strings -->
@@ -225,14 +215,14 @@
     <string name="adb_wifi_hint_connect_port">"Qoşulma Portu (avtomatik aşkarlanır)"</string>
     <string name="adb_wifi_hint_ip">"IP Ünvanı (standart: 127.0.0.1)"</string>
     <string name="adb_wifi_hint_pair_port">"Cütləşdirmə Portu (əl ilə ehtiyat)"</string>
-    <string name="adb_wifi_instructions">"ADB WiFi Avtomatik Cütləşdirmə necə işləyir (Chromecast Google TV Android 14 / Android 11+):\n1. Tərtibatçı seçimlərini aktivləşdirin (Tənzimləmələr → Sistem → Haqqında → ƏS yığımına 7 dəfə toxunun).\n2. Aşağıdakı “Avtomatik Cütləşdirməni Başlat →” düyməsinə basın (Tərtibatçı seçimləri üzərində üzən köməkçi açılır).\n3. Simsiz sazlamanı AÇIN → “Cihazı cütləşdirmə kodu ilə cütləşdir” bölməsini açın.\n4. Həmin ekranda qalın! tvOS Launcher Cütləşdirmə Portunu avtomatik aşkarlayır, 6 rəqəmli Kodu birbaşa ekrandan oxuyur və avtomatik cütləşdirir."</string>
+    <string name="adb_wifi_instructions">"ADB WiFi Avtomatik Cütləşdirmə necə işləyir (Chromecast Google TV Android 14 / Android 11+):\n1. Tərtibatçı seçimlərini aktivləşdirin (Tənzimləmələr → Sistem → Haqqında → ƏS yığımına 7 dəfə toxunun).\n2. Aşağıdakı “Avtomatik Cütləşdirməni Başlat →” düyməsinə basın (Tərtibatçı seçimləri üzərində üzən köməkçi açılır).\n3. Simsiz sazlamanı AÇIN → “Cihazı cütləşdirmə kodu ilə cütləşdir” bölməsini açın.\n4. Həmin ekranda qalın! 4TreesTV Cütləşdirmə Portunu avtomatik aşkarlayır, 6 rəqəmli Kodu birbaşa ekrandan oxuyur və avtomatik cütləşdirir."</string>
     <string name="adb_wifi_invalid_pair_port">"Yanlış cütləşdirmə portu nömrəsi."</string>
     <string name="adb_wifi_keypad_prompt">"Sağda göstərilən 6 rəqəmli kodu daxil edin (Paneli gizlətmək üçün Geri):"</string>
     <string name="adb_wifi_listening">"🔍 Simsiz sazlama cütləşdirmə xidməti dinlənilir…"</string>
     <string name="adb_wifi_overlay_failed">"Ekranüstü göstərilə bilmədi. Zəhmət olmasa Əlçatanlıq və ya Digər tətbiqlərin üzərində göstər icazəsini aktivləşdirin."</string>
     <string name="adb_wifi_overlay_instr_a11y">"Simsiz sazlama → “Cihazı cütləşdirmə kodu ilə cütləşdir” açın. Port və kod avtomatik oxunacaq."</string>
     <string name="adb_wifi_overlay_instr_keypad">"Simsiz sazlama → “Cihazı cütləşdirmə kodu ilə cütləşdir” açın. Port avtomatik doldurulacaq və rəqəm paneli açılacaq."</string>
-    <string name="adb_wifi_overlay_perm_msg">"Android TV Tənzimləmələrdən çıxan kimi Simsiz sazlama cütləşdirmə kodunu bağladığına görə tvOS Launcher cütləşdirmə ekranının üzərində görünməlidir.\n\n• tvOS Launcher Əlçatanlıq Xidmətini aktivləşdirin (Tövsiyə olunur): cütləşdirmə portunu və 6 rəqəmli kodu heç nə yazmadan avtomatik oxuyur.\n• Və ya “Digər tətbiqlərin üzərində göstər” icazəsini verin: cütləşdirmə portunu mDNS vasitəsilə aşkarlayır və birbaşa kodun üzərində sürətli rəqəm paneli göstərir."</string>
+    <string name="adb_wifi_overlay_perm_msg">"Android TV Tənzimləmələrdən çıxan kimi Simsiz sazlama cütləşdirmə kodunu bağladığına görə 4TreesTV cütləşdirmə ekranının üzərində görünməlidir.\n\n• 4TreesTV Əlçatanlıq Xidmətini aktivləşdirin (Tövsiyə olunur): cütləşdirmə portunu və 6 rəqəmli kodu heç nə yazmadan avtomatik oxuyur.\n• Və ya “Digər tətbiqlərin üzərində göstər” icazəsini verin: cütləşdirmə portunu mDNS vasitəsilə aşkarlayır və birbaşa kodun üzərində sürətli rəqəm paneli göstərir."</string>
     <string name="adb_wifi_overlay_perm_title">"ADB WiFi Cütləşdirməsi üçün Ekran Üstü Lazımdır"</string>
     <string name="adb_wifi_pair_failed_banner">"Cütləşdirmə uğursuz oldu — “Kodla cütləşdir” ekranını açıq saxlayın və ya yenidən cəhd edin."</string>
     <string name="adb_wifi_pair_failed_msg">"Simsiz sazlama ilə cütləşdirilə bilmədi (%1$s).\n\nCütləşdirmə zamanı kodun ekranda açıq qalması üçün “Avtomatik Cütləşdirməni Başlat →” seçimindən istifadə edin."</string>
@@ -341,7 +331,7 @@
     <string name="update_manual_btn_install">"Əl ilə quraşdır"</string>
     <string name="update_manual_file_hint">"TV tətbiqdaxili quraşdırıcıları bloklayırsa, yuxarıdakı saxlanılmış APK faylını istənilən Fayl Meneceri ilə açın."</string>
     <string name="update_manual_installer_failed">"Quraşdırıcı xətası: %1$s"</string>
-    <string name="update_manual_perm_needed">"tvOS Launcher üçün \'Naməlum tətbiqləri quraşdır\' icazəsini aktivləşdirin, sonra quraşdırmaq üçün bura qayıdın."</string>
+    <string name="update_manual_perm_needed">"4TreesTV üçün \'Naməlum tətbiqləri quraşdır\' icazəsini aktivləşdirin, sonra quraşdırmaq üçün bura qayıdın."</string>
     <string name="update_manual_saved_apk">"Yeniləmə APK faylı artıq endirilib və quraşdırmaya hazırdır:\n%1$s"</string>
     <string name="update_manual_title">"Əl ilə quraşdırma — v%1$s"</string>
 
@@ -487,9 +477,9 @@
     <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"⚠️ Seçilmiş TV faylları əskikdir (%1$s) — CleanYourTV-ni yenidən endirin"</string>
     <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"Seçilmiş TV modeli:\n%1$s\n\nYaddaş yerini təmizləmək üçün digər lazımsız CleanYourTV model fayllarını silmək istəyirsiniz?"</string>
     <string name="message_sleep_off_in_minutes">"%1$s dəq sonra sönəcək"</string>
-    <string name="message_this_runs_settings_put_global_adb_enabled_0_over">"Bu əməliyyat Yerli ADB üzərindən \'settings put global adb_enabled 0\' əmrini icra edir və ev şəbəkənizdə port 5555-in bağlı olduğunu yoxlayır.\n\nƏgər WRITE_SECURE_SETTINGS artıq verilibsə, tvOS Launcher ADB-yə ehtiyac olmadan Əlçatanlığı proses daxilində təmir etməyə davam edəcək!\n\nMəsləhət: Maksimum təhlükəsizlik üçün Tərtibatçı Seçimlərini açıb \'USB sazlama icazələrini ləğv et\' seçiminə də klikləyə bilərsiniz."</string>
+    <string name="message_this_runs_settings_put_global_adb_enabled_0_over">"Bu əməliyyat Yerli ADB üzərindən \'settings put global adb_enabled 0\' əmrini icra edir və ev şəbəkənizdə port 5555-in bağlı olduğunu yoxlayır.\n\nƏgər WRITE_SECURE_SETTINGS artıq verilibsə, 4TreesTV ADB-yə ehtiyac olmadan Əlçatanlığı proses daxilində təmir etməyə davam edəcək!\n\nMəsləhət: Maksimum təhlükəsizlik üçün Tərtibatçı Seçimlərini açıb \'USB sazlama icazələrini ləğv et\' seçiminə də klikləyə bilərsiniz."</string>
     <string name="message_unzipping_tv_models_in_download_folder_1_s_files">"Download qovluğundakı TV modelləri arxivdən çıxarılır… (%1$s fayl)"</string>
-    <string name="message_update_available_details">"GitHub-da tvOS Launcher-in yeni versiyası mövcuddur.\nCari versiya: v%1$s  →  Yeni versiya: v%2$s\n\n%3$s"</string>
+    <string name="message_update_available_details">"GitHub-da 4TreesTV-in yeni versiyası mövcuddur.\nCari versiya: v%1$s  →  Yeni versiya: v%2$s\n\n%3$s"</string>
     <string name="message_update_changelog">"Dəyişikliklər — v%1$s"</string>
     <string name="message_update_current">"Ən son versiyadan istifadə edirsiniz (v%1$s)"</string>
     <string name="message_update_downloading">"Yeniləmə endirilir v%1$s…"</string>
@@ -498,7 +488,7 @@
     <string name="message_use_arrows_to_move">"Hərəkət etdirmək üçün oxlardan istifadə edin · Bitdikdə OK"</string>
     <string name="message_warning_manual_debloat_lists_all_system_apps_ins">"XƏBƏRDARLIQ: Əl ilə Debloat TV-də quraşdırılmış BÜTÜN sistem tətbiqlərini siyahılayır.\n\n• Paketləri yalnız nə etdiyinizi dəqiq bilirsinizsə deaktiv edin.\n• Əsas Android sistem xidmətlərini, TV giriş/tüner xidmətlərini və ya Tənzimləmələr paketlərini deaktiv etmək HDMI girişlərini, Wi-Fi-ı, pult idarəetməsini poza və ya bootloop-a səbəb ola bilər.\n\nRiski öz üzərinizə götürərək davam edirsiniz?"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio">"WRITE_SECURE_SETTINGS və bütün başlatıcı icazələri artıq aktivdir, təhlükəsizliyiniz üçün ADB (port 5555) bağlanıb.\n\nMəsləhət: Maksimum təhlükəsizlik üçün Tərtibatçı Seçimlərində “USB sazlama icazələrini ləğv et” seçimini də seçə bilərsiniz."</string>
-    <string name="message_your_current_tvos_launcher_settings_have_been_sa">"Cari tvOS Launcher tənzimləmələriniz buraya yadda saxlanıldı:\n\n%1$s"</string>
+    <string name="message_your_current_tvos_launcher_settings_have_been_sa">"Cari 4TreesTV tənzimləmələriniz buraya yadda saxlanıldı:\n\n%1$s"</string>
     <string name="network_no_internet">"İnternet yoxdur"</string>
     <string name="network_offline">"Oflayn"</string>
     <string name="network_online">"Onlayn"</string>
@@ -506,7 +496,7 @@
     <string name="news_age_minutes">"%1$s dəq əvvəl"</string>
     <string name="news_age_now">"İndicə"</string>
     <string name="news_age_yesterday">"Dünən"</string>
-    <string name="power_service_desc">"techgenius tərəfindən hazırlanmış tvOS Launcher-ə pult düymələrini yenidən təyin etməyə, istənilən tətbiqin üzərində İdarəetmə Panelini açmağa, TV-ni yuxu rejiminə keçirməyə (Gücü söndür, Yuxu taymeri) və arxa plan tətbiqlərini bağlamağa imkan verir."</string>
+    <string name="power_service_desc">"SimienV2 tərəfindən hazırlanmış 4TreesTV-ə pult düymələrini yenidən təyin etməyə, istənilən tətbiqin üzərində İdarəetmə Panelini açmağa, TV-ni yuxu rejiminə keçirməyə (Gücü söndür, Yuxu taymeri) və arxa plan tətbiqlərini bağlamağa imkan verir."</string>
     <string name="presentation_duplicate_id">"Slayd %1$d təkrarlanan ID-yə malikdir"</string>
     <string name="presentation_image_missing_media">"Şəkil slaydında media əskikdir"</string>
     <string name="presentation_invalid_duration">"Slayd %1$d müddəti 1 saniyə ilə 24 saat arasında olmalıdır"</string>
@@ -601,7 +591,7 @@
     <string name="presentation_web_playback_2db1db07">"Oxutma"</string>
     <string name="presentation_web_playlist_7af36c50">"Oxutma siyahısı"</string>
     <string name="presentation_web_plays_to_the_end_194589fa">"Sona qədər oxudulur"</string>
-    <string name="presentation_web_presentation_tvos_launcher_c959811f">"Təqdimat · tvOS Launcher"</string>
+    <string name="presentation_web_presentation_tvos_launcher_c959811f">"Təqdimat · 4TreesTV"</string>
     <string name="presentation_web_previous_slide_bfb54922">"Əvvəlki slayd"</string>
     <string name="presentation_web_remove_slide_913ae394">"Slaydı sil"</string>
     <string name="presentation_web_request_failed_status_d5f9abf9">"Sorğu uğursuz oldu ({status})"</string>
@@ -723,13 +713,13 @@
     <string name="settings_restored_from_path">"Tənzimləmələr buradan uğurla bərpa edildi:\\n%1$s"</string>
     <string name="setup_adb_close_steps">"1. TV Tənzimləmələri → Sistem → Haqqında bölməsini açın və Tərtibatçı Seçimlərini açmaq üçün Quruluş nömrəsinə 7 dəfə basın.\\n2. Tənzimləmələr → Sistem → Tərtibatçı Seçimləri bölməsini açın və USB Sazlama / Şəbəkə Sazlamasını aktiv edin.\\n3. Buraya qayıdın və İndi İcazə Ver seçin (quraşdırmadan dərhal sonra ADB portu 5555 avtomatik bağlanacaq)."</string>
     <string name="setup_adb_keep_steps">"1. TV Tənzimləmələri → Sistem → Haqqında bölməsini açın və Tərtibatçı Seçimlərini açmaq üçün Quruluş nömrəsinə 7 dəfə basın.\\n2. Tənzimləmələr → Sistem → Tərtibatçı Seçimləri bölməsini açın və USB Sazlama / Şəbəkə Sazlamasını aktiv edin.\\n3. Buraya qayıdın və İndi İcazə Ver seçin (CleanYourTV üçün ADB aktiv qalacaq)."</string>
-    <string name="text_1_set_tvos_launcher_as_default_via_local">"1. Yerli ADB ilə tvOS Launcher-i standart olaraq təyin et"</string>
+    <string name="text_1_set_tvos_launcher_as_default_via_local">"1. Yerli ADB ilə 4TreesTV-i standart olaraq təyin et"</string>
     <string name="text_2_disable_system_launchers_google_tv_and">"2. Sistem Başlatıcılarını deaktiv et (Google TV / Android TV / OEM)"</string>
     <string name="text_3_days">"3 gün"</string>
     <string name="text_3_fix_home_button_via_accessibility_butt">"3. Əlçatanlıq vasitəsilə Ana Ekran düyməsini düzəlt (Button Mapper)"</string>
     <string name="text_4_open_android_system_home_settings">"4. Android Sistem Ana Ekran Tənzimləmələrini aç"</string>
     <string name="text_5_day_forecast">"5 GÜNLÜK PROQNOZ"</string>
-    <string name="text_a_small_weather_display_on_home_with_a_5">"Ana ekranda 5 günlük proqnozlu kiçik hava göstəricisi (həmçinin Namaz Vaxtları məkanını sinxronlaşdırır)."</string>
+    <string name="text_a_small_weather_display_on_home_with_a_5">"Ana ekranda 5 günlük proqnozlu kiçik hava göstəricisi."</string>
     <string name="text_accessibility">"Əlçatanlıq"</string>
     <string name="text_accessibility_service_a268b7">"ƏLÇATANLIQ XİDMƏTİ"</string>
     <string name="text_accessibility_service_bb9182">"Əlçatanlıq Xidməti"</string>
@@ -810,7 +800,6 @@
     <string name="text_automatic_launch_on_boot_disabled">"Açılışda avtomatik işə salma deaktiv edildi."</string>
     <string name="text_automatic_updates_disabled">"Avtomatik yeniləmələr deaktiv edildi."</string>
     <string name="text_automatic_updates_enabled">"Avtomatik yeniləmələr aktiv edildi."</string>
-    <string name="text_automatically_follows_your_weather_locat">"Hava Proqnozu məkanınızı avtomatik izləyir"</string>
     <string name="text_back_4">"Geri (4)"</string>
     <string name="text_back_to_apps">"Tətbiqlərə Qayıt"</string>
     <string name="text_back_to_folders">"Qovluqlara qayıt"</string>
@@ -836,7 +825,6 @@
     <string name="text_button_remapping">"DÜYMƏLƏRİN YENİDƏN TƏYİNİ"</string>
     <string name="text_by_default_live_news_automatically_syncs">"Susmaya görə Canlı Xəbərlər seçilmiş başlatıcı dili ilə avtomatik sinxronlaşır. Yuxarıda ölkə seçmək Xəbərlər vidceti üçün bunu əvəz edir."</string>
     <string name="text_by_default_most_watched_automatically_sy">"Susmaya görə Ən Çox İzlənilənlər seçilmiş interfeys dili ilə avtomatik sinxronlaşır. Yuxarıda istənilən ölkəni seçmək fərdi çoxölkəli rejimə keçirir."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w">"Susmaya görə Namaz Vaxtları quraşdırma zamanı və ya Hava Proqnozu tənzimləmələrində seçilmiş məkanla sinxronlaşır. Namaz Vaxtları üçün ayrı məkan təyin etmək üçün yuxarıda istənilən şəhəri axtarın və ya seçin."</string>
     <string name="text_caffeine_disabled">"Kofein rejimi deaktiv edildi."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"Kofein rejimi aktivdir — TV oyaq qalacaq və avtomatik Mühit / yuxu rejimi bloklanacaq."</string>
     <string name="text_can_t_reach_the_internet">"İnternetə qoşulmaq olmur"</string>
@@ -851,9 +839,9 @@
     <string name="text_channels">"Kanallar"</string>
     <string name="text_check_now">"İndi yoxla ›"</string>
     <string name="text_check_permissions">"İcazələri yoxla"</string>
-    <string name="text_checked_items_are_currently_disabled_dis">"İşarələnmiş elementlər hazırda DEAKTİVDİR. Standart sistem başlatıcısını (məsələn, Google TV Home / LauncherX + setupwraith, Android TV Home və ya TCL/Philips OEM Home) deaktiv etmək Ana səhifə düyməsinə basıldıqda Android-i tvOS Launcher-dən istifadə etməyə məcbur edir."</string>
+    <string name="text_checked_items_are_currently_disabled_dis">"İşarələnmiş elementlər hazırda DEAKTİVDİR. Standart sistem başlatıcısını (məsələn, Google TV Home / LauncherX + setupwraith, Android TV Home və ya TCL/Philips OEM Home) deaktiv etmək Ana səhifə düyməsinə basıldıqda Android-i 4TreesTV-dən istifadə etməyə məcbur edir."</string>
     <string name="text_checking">"Yoxlanılır…"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos">"Ən son APK üçün GitHub Releases (techgenius1/tvOS-Launcher) bölməsini yoxlayır və yeniləmələri birbaşa TV-nizdə quraşdırır."</string>
+    <string name="text_checks_github_releases_techgenius1_tvos">"Ən son APK üçün GitHub Releases (SimienV2/tvOS-Launcher) bölməsini yoxlayır və yeniləmələri birbaşa TV-nizdə quraşdırır."</string>
     <string name="text_choose_a_background">"Arxa Plan Seçin"</string>
     <string name="text_choose_a_city">"Şəhər Seçin…"</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b">"Tətbiqlərinizin arxası üçün şəkil və ya mühit rəng mövzusu seçin."</string>
@@ -874,13 +862,12 @@
     <string name="text_choose_tv_model_6fead7">"TV modeli seç…"</string>
     <string name="text_choose_tv_model_eb4b40">"TV modeli seç"</string>
     <string name="text_choose_tv_model_fcb2e7">"TV Modeli Seçin…"</string>
-    <string name="text_choose_tvos_launcher_when_asked">"Soruşulduqda tvOS Launcher seçin"</string>
+    <string name="text_choose_tvos_launcher_when_asked">"Soruşulduqda 4TreesTV seçin"</string>
     <string name="text_choose_wallpaper_folder_to_shuffle">"Qarışdırmaq üçün divar kağızı qovluğu seçin"</string>
     <string name="text_choose_which_scenes_take_turns_behind_th">"Şüşə saatın arxasında hansı səhnələrin növbə ilə görünəcəyini seçin."</string>
     <string name="text_choose_your_scenes">"Səhnələrinizi Seçin"</string>
     <string name="text_chromecast_built_in_google_cast_receiver">"Daxili Chromecast / Google Cast qəbuledicisi (istəyə bağlı — telefondan yayım edirsinizsə saxlayın)"</string>
     <string name="text_city_name_e_g_istanbul">"Şəhər adı, məs. İstanbul"</string>
-    <string name="text_city_or_country_e_g_istanbul_london">"Şəhər və ya ölkə, məs. İstanbul, London"</string>
     <string name="text_classic_background">"KLASSİK ARXA PLAN"</string>
     <string name="text_classic_custom_wallpaper">"Klassik Fərdi Divar Kağızı"</string>
     <string name="text_classic_look">"Klassik görünüş"</string>
@@ -936,7 +923,6 @@
     <string name="text_critical_system_service_protected_cannot">"🛑 Kritik sistem xidməti — qorunur (deaktiv edilə bilməz)"</string>
     <string name="text_current_place">"Hazırkı məkan"</string>
     <string name="text_currently_synced_to_d6cd7b">"Hazırda sinxronlaşdırılıb: "</string>
-    <string name="text_currently_synced_to_e6a065">"Hazırda sinxronlaşdırılıb: "</string>
     <string name="text_custom_background_updated">"Fərdi arxa plan yeniləndi."</string>
     <string name="text_custom_folder_shuffle">"FƏRDİ VƏ QOVLUQDAN QARIŞIQ"</string>
     <string name="text_custom_image">"Fərdi şəkil"</string>
@@ -974,7 +960,7 @@
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a">"Anlaşılmadı — yenidən cəhd etmək üçün mikrofona basın"</string>
     <string name="text_disable_all">"Hamısını söndür ›"</string>
     <string name="text_disable_all_stock_launchers">"Bütün standart başlatıcıları söndür"</string>
-    <string name="text_disable_all_stock_launchers_set_tvos_lau">"Bütün standart başlatıcıları söndür və tvOS Launcher-i Əsas kimi təyin et"</string>
+    <string name="text_disable_all_stock_launchers_set_tvos_lau">"Bütün standart başlatıcıları söndür və 4TreesTV-i Əsas kimi təyin et"</string>
     <string name="text_disable_anyway">"Yenə də söndür"</string>
     <string name="text_disable_selected">"Seçilənləri söndür"</string>
     <string name="text_disable_stock_tv_launchers_tcl_philips_g">"Standart TV başlatıcılarını söndür (TCL / Philips / Google TV)"</string>
@@ -1051,7 +1037,7 @@
     <string name="text_filter_system_apps_f2c530">"Sistem Tətbiqlərini Süzgəcdən Keçir"</string>
     <string name="text_filter_tv_models">"TV Modellərini Süzgəcdən Keçir"</string>
     <string name="text_finish_setting_up">"Quraşdırmanı Tamamla"</string>
-    <string name="text_fix_home_button_launch_tvos_launcher">"Əsas düyməni düzəlt (tvOS Launcher-i başlat)"</string>
+    <string name="text_fix_home_button_launch_tvos_launcher">"Əsas düyməni düzəlt (4TreesTV-i başlat)"</string>
     <string name="text_folder_shuffle">"Qovluq qarışdırması"</string>
     <string name="text_forecast_provider">"PROQNOZ TƏMİNATÇISI"</string>
     <string name="text_found_from_your_internet_connection">"İnternet bağlantınızdan tapıldı"</string>
@@ -1094,7 +1080,7 @@
     <string name="text_home_button_fix_enabled_5232e5">"Əsas düymə düzəlişi aktiv edildi."</string>
     <string name="text_home_button_fix_enabled_d7a9be">"Əsas Düymə Düzəlişi aktiv edildi!"</string>
     <string name="text_home_button_fix_enabled_please_also_enab">"Əsas düymə düzəlişi aktiv edildi — Əsas düymənin tutulması üçün yuxarıdakı Əlçatanlıq xidmətini də aktiv edin."</string>
-    <string name="text_home_button_fix_enabled_pressing_home_wi">"Əsas düymə düzəlişi aktiv edildi — Əsas düyməyə basdıqda tvOS Launcher açılacaq."</string>
+    <string name="text_home_button_fix_enabled_pressing_home_wi">"Əsas düymə düzəlişi aktiv edildi — Əsas düyməyə basdıqda 4TreesTV açılacaq."</string>
     <string name="text_home_permissions">"ƏSAS EKRAN VƏ İCAZƏLƏR"</string>
     <string name="text_home_screen">"Əsas ekran"</string>
     <string name="text_home_screen_search_shortcut">"Əsas ekran axtarış qısayolu"</string>
@@ -1130,7 +1116,7 @@
     <string name="text_language_weather_scenes_apps_and_people">"Dil, hava proqnozu, səhnələr, tətbiqlər və insanlar"</string>
     <string name="text_last_channel">"Son Kanal"</string>
     <string name="text_launch_automatically_on_system_boot">"Sistem açıldıqda avtomatik başlat"</string>
-    <string name="text_let_s_set_up_tvos_launcher">"Gəlin tvOS Launcher-i quraşdıraq."</string>
+    <string name="text_let_s_set_up_tvos_launcher">"Gəlin 4TreesTV-i quraşdıraq."</string>
     <string name="text_listening">"Dinlənilir…"</string>
     <string name="text_live_news_headlines">"Canlı Xəbər Başlıqları"</string>
     <string name="text_loading_cricket_scores">"Kriket hesabları yüklənir…"</string>
@@ -1139,7 +1125,6 @@
     <string name="text_loading_top_headlines">"Əsas başlıqlar yüklənir…"</string>
     <string name="text_loading_tv_models">"TV modelləri yüklənir…"</string>
     <string name="text_location_873ca7">"MƏKAN"</string>
-    <string name="text_location_mode">"MƏKAN REJİMİ"</string>
     <string name="text_lock_now">"İndi Kilidlə"</string>
     <string name="text_lock_screen_options">"KİLİD EKRANI SEÇİMLƏRİ"</string>
     <string name="text_lock_screen_settings_8b5317">"Kilid ekranı tənzimləmələri…"</string>
@@ -1150,9 +1135,9 @@
     <string name="text_looks_like">"Oxşayır: "</string>
     <string name="text_m">"m"</string>
     <string name="text_make_home_screen">"Əsas ekran et"</string>
-    <string name="text_make_tvos_launcher_default_home">"tvOS Launcher-i defolt əsas ekran et"</string>
-    <string name="text_make_tvos_launcher_the_home_screen">"tvOS Launcher-i əsas ekran et"</string>
-    <string name="text_make_tvos_launcher_your_home_screen">"tvOS Launcher əsas ekranınız edilsin?"</string>
+    <string name="text_make_tvos_launcher_default_home">"4TreesTV-i defolt əsas ekran et"</string>
+    <string name="text_make_tvos_launcher_the_home_screen">"4TreesTV-i əsas ekran et"</string>
+    <string name="text_make_tvos_launcher_your_home_screen">"4TreesTV əsas ekranınız edilsin?"</string>
     <string name="text_manage_system_apps_in_tv_settings">"TV tənzimləmələrində sistem tətbiqlərini idarə et…"</string>
     <string name="text_manual_debloat_all_system_apps_22aced">"Əl ilə təmizləmə (Bütün sistem tətbiqləri)"</string>
     <string name="text_manual_debloat_all_system_apps_99b35c">"Əl ilə təmizləmə (Bütün sistem tətbiqləri)…"</string>
@@ -1202,7 +1187,6 @@
     <string name="text_no_images_in_this_folder_open_a_subfolde">"Bu qovluqda şəkil yoxdur (aşağıdakı alt qovluğu açın)"</string>
     <string name="text_no_keep_all">"Xeyr, hamısını saxla"</string>
     <string name="text_no_matching_apps_found">"Uyğun tətbiq tapılmadı"</string>
-    <string name="text_no_matching_city_or_country_found">"Uyğun şəhər və ya ölkə tapılmadı."</string>
     <string name="text_no_movies_or_shows_found">"Film və ya serial tapılmadı"</string>
     <string name="text_no_recent_apps_yet">"Hələ son tətbiqlər yoxdur"</string>
     <string name="text_no_results">"Nəticə yoxdur"</string>
@@ -1243,9 +1227,9 @@
     <string name="text_ok_to_switch_or_edit">"Keçid və ya redaktə üçün OK"</string>
     <string name="text_on_default">"Açıq (Defolt)"</string>
     <string name="text_on_google_tv_if_you_disable_setupwraith">"Google TV-də setupwraith-i deaktiv etsəniz, Wi-Fi şəbəkənizin Wi-Fi tənzimləmələrində yenidən əlavə edildiyinə əmin olun."</string>
-    <string name="text_on_pressing_home_launches_tvos_launcher">"Aktivdir — Əsas ekran düyməsinə basdıqda tvOS Launcher açılır"</string>
-    <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"TCL və Philips Android 11/12 TV-lərdə OEM proqram təminatı tez-tez Android Defolt Əsas Ekran interfeysini gizlədir və Əsas ekran düyməsinə basdıqda standart launcher-i məcburi açır. Standart launcher-i deaktiv etmək (Seçim 2) və ya Əsas Ekran Düyməsi Düzəlişini aktivləşdirmək (Seçim 3) düyməyə basdıqda həmişə tvOS Launcher-in açılmasını təmin edir."</string>
-    <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa">"TCL, Philips və Google TV-lərdə OEM proqram təminatı tez-tez Əsas ekran düyməsinə basdıqda standart launcher-i məcburi açır. Düyməyə basdıqda həmişə tvOS Launcher-in açılması üçün aşağıdakı addımları izləyin, sonra Davam et düyməsini basın."</string>
+    <string name="text_on_pressing_home_launches_tvos_launcher">"Aktivdir — Əsas ekran düyməsinə basdıqda 4TreesTV açılır"</string>
+    <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"TCL və Philips Android 11/12 TV-lərdə OEM proqram təminatı tez-tez Android Defolt Əsas Ekran interfeysini gizlədir və Əsas ekran düyməsinə basdıqda standart launcher-i məcburi açır. Standart launcher-i deaktiv etmək (Seçim 2) və ya Əsas Ekran Düyməsi Düzəlişini aktivləşdirmək (Seçim 3) düyməyə basdıqda həmişə 4TreesTV-in açılmasını təmin edir."</string>
+    <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa">"TCL, Philips və Google TV-lərdə OEM proqram təminatı tez-tez Əsas ekran düyməsinə basdıqda standart launcher-i məcburi açır. Düyməyə basdıqda həmişə 4TreesTV-in açılması üçün aşağıdakı addımları izləyin, sonra Davam et düyməsini basın."</string>
     <string name="text_on_the_lock_screen_only_clock_date_and_g">"Kilid ekranında seçdiyiniz fonların üzərində yalnız Saat, Tarix və Salamlama göstərilir. Pultun istənilən düyməsinə basdıqda əvvəlki yerinizə qayıdırsınız."</string>
     <string name="text_on_this_tv">"Bu TV-də"</string>
     <string name="text_one_scene_has_to_stay_on">"Ən azı bir səhnə aktiv qalmalıdır."</string>
@@ -1295,17 +1279,12 @@
     <string name="text_play_as_soon_as_the_tv_turns_on_signage">"TV açılan kimi oynat (ekran lövhəsi)"</string>
     <string name="text_play_pause">"Oynat / Fasilə"</string>
     <string name="text_playing">"Oynadılır"</string>
-    <string name="text_please_allow_install_unknown_apps_for_tv">"Zəhmət olmasa, tvOS Launcher üçün \'Naməlum tətbiqləri quraşdır\' icazəsini verin."</string>
+    <string name="text_please_allow_install_unknown_apps_for_tv">"Zəhmət olmasa, 4TreesTV üçün \'Naməlum tətbiqləri quraşdır\' icazəsini verin."</string>
     <string name="text_please_download_cleanyourtv_first_it_wil">"Zəhmət olmasa, əvvəlcə CleanYourTV-ni endirin. O, ən son buraxılışı Download qovluğunuza endirəcək və TV profillərini çıxaracaq."</string>
     <string name="text_please_enable_usb_debugging_network_debu">"Zəhmət olmasa, Tərtibatçı Seçimlərində USB Sazlama / Şəbəkə Sazlamanı aktiv edin, sonra bu addımı icra etmək üçün buraya qayıdın."</string>
-    <string name="text_popular_cities">"MƏŞHUR ŞƏHƏRLƏR"</string>
     <string name="text_popular_movies_and_series_on_your_stream">"Yayım xidmətlərinizdə populyar filmlər və seriallar"</string>
     <string name="text_power_menu">"Güc menyusu"</string>
     <string name="text_power_off_screen_off">"Söndür (Ekranı söndür)"</string>
-    <string name="text_prayer_calculation_method_92d541">"Namaz vaxtlarının hesablama metodu"</string>
-    <string name="text_prayer_calculation_method_f4f921">"Namaz Vaxtlarının Hesablama Metodu"</string>
-    <string name="text_prayer_times_location_01fe75">"Namaz Vaxtları Məkanı"</string>
-    <string name="text_prayer_times_location_3a3188">"Namaz vaxtları məkanı"</string>
     <string name="text_preparing_cleanyourtv">"CleanYourTV hazırlanır…"</string>
     <string name="text_preparing_download_folder">"Download qovluğu hazırlanır…"</string>
     <string name="text_preparing_qr_code">"QR kod hazırlanır…"</string>
@@ -1319,7 +1298,6 @@
     <string name="text_presentation_system">"TƏQDİMAT VƏ SİSTEM"</string>
     <string name="text_press_back_again_to_exit">"Çıxmaq üçün Geri düyməsini yenidən basın"</string>
     <string name="text_press_ok_to_include_releases_from_this_c">"Bu ölkənin buraxılışlarını daxil etmək üçün OK basın"</string>
-    <string name="text_press_ok_to_select_this_city">"Bu şəhəri seçmək üçün OK basın"</string>
     <string name="text_press_ok_to_select_this_country">"Bu ölkəni seçmək üçün OK basın"</string>
     <string name="text_press_on_an_app_to_close_it">"Tətbiqi bağlamaq üçün üzərində ▲ basın"</string>
     <string name="text_press_the_button_on_your_remote_that_you">"Pultunuzda yenidən təyin etmək istədiyiniz düyməni basın…\\n\\n(D-Pad naviqasiyası, OK və Geri düymələri normal naviqasiya üçün saxlanılır.)"</string>
@@ -1428,11 +1406,7 @@
     <string name="text_screensaver">"Ekran qoruyucu"</string>
     <string name="text_search_button">"Axtarış Düyməsi"</string>
     <string name="text_search_by_name">"Ada görə axtar"</string>
-    <string name="text_search_city_or_country_65bcc6">"Şəhər və ya Ölkə Axtar"</string>
-    <string name="text_search_city_or_country_96234e">"Şəhər və ya ölkə axtar…"</string>
-    <string name="text_search_city_or_country_e_g_istanbul_lond">"Şəhər və ya ölkə axtar (məs. İstanbul, London)…"</string>
     <string name="text_search_def46e">"🔍 Axtar…"</string>
-    <string name="text_search_failed_check_internet_connection">"Axtarış baş tutmadı. İnternet bağlantısını yoxlayın."</string>
     <string name="text_search_filter_by_brand_or_model">"🔍 Marka və ya modelə görə axtar / filtrlə…"</string>
     <string name="text_search_for_a_city_or_town">"Şəhər və ya qəsəbə axtar…"</string>
     <string name="text_search_tv_model_or_brand">"TV Modeli və ya Markası Axtar"</string>
@@ -1444,7 +1418,7 @@
     <string name="text_secure_mode_selected_adb_will_grant_writ">"Təhlükəsiz Rejim seçildi — qoşulduqda ADB WRITE_SECURE_SETTINGS icazəsini verəcək və 5555 portunu bağlayacaq."</string>
     <string name="text_secure_mode_write_secure_settings_close">"Təhlükəsiz Rejim — WRITE_SECURE_SETTINGS və ADB-ni Bağla (Tövsiyə olunur)"</string>
     <string name="text_secure_setup_adb">"Təhlükəsiz Quraşdırma (ADB)"</string>
-    <string name="text_security_note_keep_alive_is_enabled_by_d">"Təhlükəsizlik Qeydi: Aktiv Saxlama ilkin olaraq aktivdir. Təhlükəsiz Rejimdə tvOS Launcher, TV-də ADB aktiv olsa belə ADB-yə toxunmadan Əlçatanlığı birbaşa proses daxilində bərpa etmək üçün WRITE_SECURE_SETTINGS istifadə edir. Daimi ADB Rejimində Aktiv Saxlama 5555 portunda Yerli ADB-dən də istifadə edə bilər."</string>
+    <string name="text_security_note_keep_alive_is_enabled_by_d">"Təhlükəsizlik Qeydi: Aktiv Saxlama ilkin olaraq aktivdir. Təhlükəsiz Rejimdə 4TreesTV, TV-də ADB aktiv olsa belə ADB-yə toxunmadan Əlçatanlığı birbaşa proses daxilində bərpa etmək üçün WRITE_SECURE_SETTINGS istifadə edir. Daimi ADB Rejimində Aktiv Saxlama 5555 portunda Yerli ADB-dən də istifadə edə bilər."</string>
     <string name="text_select_a_folder_and_enable_or_disable_in">"Qovluq seçin və içindəki ayrı-ayrı divar kağızlarını aktiv və ya deaktiv edin"</string>
     <string name="text_select_a_usage_mode_for_permissions_butt">"İcazələr üçün istifadə rejimini seçin (Düymə Təyinatı Əlçatanlığı, İzləməyə Davam Et və Wi-Fi). Aşağıdan BİR istifadə rejimi seçin:"</string>
     <string name="text_select_all_none">"Hamısını Seç / Seçmə"</string>
@@ -1503,7 +1477,7 @@
     <string name="text_start_with_the_tv">"TV ilə birlikdə başlat"</string>
     <string name="text_startup_keep_alive">"BAŞLANĞIC VƏ AKTİV SAXLAMA"</string>
     <string name="text_step_1_complete_default_home_launcher_se">"Addım 1 tamamlandı: İlkin əsas başladıcı ADB ilə təyin edildi!"</string>
-    <string name="text_step_1_set_tvos_launcher_as_default_via">"Addım 1: Yerli ADB ilə tvOS Launcher-i İlkin Təyin Et"</string>
+    <string name="text_step_1_set_tvos_launcher_as_default_via">"Addım 1: Yerli ADB ilə 4TreesTV-i İlkin Təyin Et"</string>
     <string name="text_step_2_disable_system_launchers_google_t">"Addım 2: Sistem Başladıcılarını Deaktiv Et (Google TV / Android TV / OEM)"</string>
     <string name="text_step_3_fix_home_button_via_accessibility">"Addım 3: Əlçatanlıq (Düymə Təyinatı) ilə Əsas Ekran Düyməsini Düzəlt"</string>
     <string name="text_step_4_open_android_system_home_settings">"Addım 4: Android Sistem Əsas Ekran Tənzimləmələrini Aç"</string>
@@ -1517,8 +1491,6 @@
     <string name="text_switch_between_secure_auto_setup_persist">"Təhlükəsiz Avtomatik Quraşdırma, Daimi ADB və ya Əl ilə Quraşdırma arasında keçid et"</string>
     <string name="text_switch_profile">"Profili Dəyiş"</string>
     <string name="text_switch_tv_hdmi_inputs_on_screen_even_if">"Google TV Launcher deaktiv olsa belə, ekranda TV / HDMI girişlərini dəyişin"</string>
-    <string name="text_sync_with_weather">"Hava Proqnozu ilə sinxronlaşdır"</string>
-    <string name="text_sync_with_weather_location">"Hava Proqnozu məkanı ilə sinxronlaşdır"</string>
     <string name="text_system_home_launcher_detected_on_this_tv">"Bu TV-də sistem əsas başladıcısı aşkarlandı"</string>
     <string name="text_system_launchers_83a49b">"Sistem Başladıcıları"</string>
     <string name="text_system_launchers_d659b5">"Sistem Başladıcıları"</string>
@@ -1533,8 +1505,8 @@
     <string name="text_teal">"Firuzəyi"</string>
     <string name="text_temperature">"Temperatur"</string>
     <string name="text_that_pin_doesn_t_match_the_one_on_the_tv">"Bu PIN TV-dəki PIN ilə uyğun gəlmir."</string>
-    <string name="text_the_home_button_on_the_remote_will_open">"Pultdakı Əsas Ekran düyməsi tvOS Launcher-i açacaq."</string>
-    <string name="text_the_home_button_opens_tvos_launcher">"Əsas Ekran düyməsi tvOS Launcher-i açır"</string>
+    <string name="text_the_home_button_on_the_remote_will_open">"Pultdakı Əsas Ekran düyməsi 4TreesTV-i açacaq."</string>
+    <string name="text_the_home_button_opens_tvos_launcher">"Əsas Ekran düyməsi 4TreesTV-i açır"</string>
     <string name="text_this_resets_look_scenes_clock_and_langua">"Bu, görünüş, səhnələr, saat və dil tənzimləmələrini ilkin vəziyyətə qaytarır."</string>
     <string name="text_this_tv_does_not_have_a_built_in_accessi">"Bu TV-də daxili Əlçatanlıq Tənzimləmələri ekranı yoxdur. Düymə Təyinatı və İdarəetmə Paneli xidmətini Yerli ADB vasitəsilə avtomatik aktivləşdirə bilərsiniz."</string>
     <string name="text_this_tv_s_settings_have_no_switch_for_th">"Bu TV-nin tənzimləmələrində bu icazə üçün açar yoxdur. TV-ni quraşdıran şəxs eyni şəbəkədəki kompüterdən bunu bir dəfə aktivləşdirə bilər:\\n\\n"</string>
@@ -1568,8 +1540,8 @@
     <string name="text_tv_input_source">"TV Girişi / Mənbə"</string>
     <string name="text_tv_model_matched">"TV modeli uyğunlaşdırıldı"</string>
     <string name="text_tv_speakers">"TV dinamikləri"</string>
-    <string name="text_tvos_launcher_will_launch_immediately_on">"tvOS Launcher sistem açıldıqda dərhal işə düşəcək."</string>
-    <string name="text_tvos_launcher_works_best_as_the_home_scr">"tvOS Launcher əsas ekran kimi ən yaxşı işləyir. Bunlara bir dəfə icazə verin; bu TV-nin dəstəkləmədiyi funksiyalar ötürüləcək."</string>
+    <string name="text_tvos_launcher_will_launch_immediately_on">"4TreesTV sistem açıldıqda dərhal işə düşəcək."</string>
+    <string name="text_tvos_launcher_works_best_as_the_home_scr">"4TreesTV əsas ekran kimi ən yaxşı işləyir. Bunlara bir dəfə icazə verin; bu TV-nin dəstəkləmədiyi funksiyalar ötürüləcək."</string>
     <string name="text_unexpected_server_error">"Gözlənilməz server xətası"</string>
     <string name="text_uninstall_3fd78c">"Sil"</string>
     <string name="text_universal_shortcut_actions">"ÜNİVERSAL QISAYOL ƏMƏLLƏRİ"</string>
@@ -1648,7 +1620,7 @@
     <string name="text_zoom">"Miqyas"</string>
     <string name="text_zoom_in">"Yaxınlaşdır"</string>
     <string name="text_zoom_out">"Uzaqlaşdır"</string>
-    <string name="uninstall_restore_permissions_explanation">"tvOS Launcher-i silməzdən əvvəl:\\n\\n1. TV-nizin işlək standart əsas ekranı olması üçün təmizlənmiş tətbiqləri və söndürülmüş sistem başlatıcılarını yenidən aktivləşdirin.\\n2. Android-in tətbiqi təmiz silə bilməsi üçün tvOS Launcher-in bütün xüsusi icazələrini (Əlçatanlıq, Aktiv saxlama, Defolt Əsas ekran rolu) avtomatik ləğv edin.\\n3. tvOS Launcher üçün Android tətbiq silmə ekranını açın.\\n\\nNecə davam etmək istəyirsiniz?"</string>
+    <string name="uninstall_restore_permissions_explanation">"4TreesTV-i silməzdən əvvəl:\\n\\n1. TV-nizin işlək standart əsas ekranı olması üçün təmizlənmiş tətbiqləri və söndürülmüş sistem başlatıcılarını yenidən aktivləşdirin.\\n2. Android-in tətbiqi təmiz silə bilməsi üçün 4TreesTV-in bütün xüsusi icazələrini (Əlçatanlıq, Aktiv saxlama, Defolt Əsas ekran rolu) avtomatik ləğv edin.\\n3. 4TreesTV üçün Android tətbiq silmə ekranını açın.\\n\\nNecə davam etmək istəyirsiniz?"</string>
     <string name="unit_hour_one">"saat"</string>
     <string name="unit_hour_other">"saat"</string>
     <string name="unit_row_one">"sətir"</string>
@@ -1690,13 +1662,6 @@
     <string name="text_wallpaper_quality_compressed">"Standart (Sıxılmış)"</string>
     <string name="text_wallpaper_quality_max">"Maksimum (Orijinal Çözünürlük)"</string>
     <string name="text_wallpaper_quality_hint">"Maksimum seçim yerli və Reddit divar kağızlarını sıxmadan orijinal keyfiyyətdə saxlayır; Gecə Səhnələrini, Kilid Ekranını və saatı tam orijinal çözünürlükdə ARGB_8888 formatında göstərir. 1 GB TV qutularında daha çox RAM istifadə edir."</string>
-    <string name="widget_bible_fallback_ref">"İncil"</string>
-    <string name="widget_bible_load_failed">"Ayə yüklənə bilmədi. İnternet bağlantınızı yoxlayıb Yenilə düyməsinə basın."</string>
-    <string name="widget_bible_loading">"Günün ayəsi yüklənir..."</string>
-    <string name="widget_bible_offline">"Bağlantı yoxdur. Yenidən cəhd etmək üçün OK düyməsinə basın."</string>
-    <string name="widget_bible_refreshing">"Günün ayəsi yenilənir..."</string>
-    <string name="widget_bible_source">"Mənbə: %1$s"</string>
-    <string name="widget_bible_title">"Günün Ayəsi"</string>
 
     <string name="bm_open_all_apps">"Bütün Tətbiqləri Aç"</string>
     <string name="bm_reboot_device">"Cihazı Yenidən Başlat"</string>

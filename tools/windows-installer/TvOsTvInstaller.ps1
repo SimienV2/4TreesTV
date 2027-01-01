@@ -9,11 +9,11 @@ Add-Type -AssemblyName System.Drawing
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
-$AppDataDir = Join-Path $env:LOCALAPPDATA "tvOS-TV-Installer"
+$AppDataDir = Join-Path $env:LOCALAPPDATA "4TreesTV-Installer"
 New-Item -ItemType Directory -Force -Path $AppDataDir | Out-Null
 
-$PkgName = "com.techgenius.tvoslauncher"
-$GitHubReleaseApi = "https://api.github.com/repos/techgenius1/tvOS-Launcher/releases/latest"
+$PkgName = "com.fourtrees.tv"
+$GitHubReleaseApi = "https://api.github.com/repos/SimienV2/tvOS-Launcher/releases/latest"
 $PlatformToolsUrl = "https://dl.google.com/android/repository/platform-tools-latest-windows.zip"
 
 $StockLaunchers = @(
@@ -72,13 +72,13 @@ $State = [hashtable]::Synchronized(@{
 
 function Find-LocalApk([string]$baseDir) {
     $candidates = @(
-        (Join-Path $baseDir "tvos-home.apk"),
-        (Join-Path $baseDir "..\..\build\tvos-home.apk")
+        (Join-Path $baseDir "4TreesTV.apk"),
+        (Join-Path $baseDir "..\..\build\4TreesTV.apk")
     )
     foreach ($c in $candidates) {
         if (Test-Path $c) { return (Resolve-Path $c).Path }
     }
-    $any = Get-ChildItem -Path $baseDir -Filter "tvos*.apk" -File -ErrorAction SilentlyContinue | Select-Object -First 1
+    $any = Get-ChildItem -Path $baseDir -Filter "4TreesTV*.apk" -File -ErrorAction SilentlyContinue | Select-Object -First 1
     if ($any) { return $any.FullName }
     return $null
 }
@@ -87,13 +87,13 @@ $localApk = Find-LocalApk $ScriptDir
 $State.ApkLabel = if ($localApk) {
     "APK source: Local build (" + (Split-Path -Leaf $localApk) + ")"
 } else {
-    "APK source: Auto-download latest release from GitHub (techgenius1/tvOS-Launcher)"
+    "APK source: Auto-download latest release from GitHub (SimienV2/tvOS-Launcher)"
 }
 
 # Build WinForms UI
 [System.Windows.Forms.Application]::EnableVisualStyles()
 $form = New-Object System.Windows.Forms.Form
-$form.Text = if ($IsUninstallMode) { "tvOS Launcher - Uninstall & Restore TV" } else { "tvOS Launcher - TV Setup & Uninstaller" }
+$form.Text = if ($IsUninstallMode) { "4TreesTV - Uninstall & Restore TV" } else { "4TreesTV - TV Setup & Uninstaller" }
 $form.Size = New-Object System.Drawing.Size(660, 695)
 $form.MinimumSize = New-Object System.Drawing.Size(620, 635)
 $form.StartPosition = [System.Windows.Forms.FormStartPosition]::CenterScreen
@@ -126,9 +126,9 @@ function New-Chk([string]$text, [bool]$chk, [int]$x, [int]$y) {
 
 $lblTitle = New-Object System.Windows.Forms.Label
 $lblTitle.Text = if ($IsUninstallMode) {
-    "Uninstall tvOS Launcher & Restore Original TV"
+    "Uninstall 4TreesTV & Restore Original TV"
 } else {
-    "tvOS Launcher - Setup & Manage on Android TV"
+    "4TreesTV - Setup & Manage on Android TV"
 }
 $lblTitle.Font = New-Object System.Drawing.Font("Segoe UI Semibold", 14)
 $lblTitle.Location = New-Object System.Drawing.Point(22, 16)
@@ -248,7 +248,7 @@ $cmbLang.SelectedIndex = 0
 $form.Controls.Add($cmbLang)
 
 $chkPermissions = New-Chk "Grant recommended permissions (Location, Continue Watching, Accessibility)" $true 24 294
-$chkDefaultHome = New-Chk "Set tvOS Launcher as the default Home screen" $true 24 320
+$chkDefaultHome = New-Chk "Set 4TreesTV as the default Home screen" $true 24 320
 $chkSkipSetup = New-Chk "Skip initial setup wizard and open Home screen directly" $false 24 346
 $chkDisableStock = New-Chk "Disable stock Google TV launcher (use only if Home button reverts)" $false 24 372
 $form.Controls.AddRange(@($chkPermissions, $chkDefaultHome, $chkSkipSetup, $chkDisableStock))
@@ -281,7 +281,7 @@ $lblRestoreInfo = New-Object System.Windows.Forms.Label
 $lblRestoreInfo.Location = New-Object System.Drawing.Point(24, 214)
 $lblRestoreInfo.Size = New-Object System.Drawing.Size(598, 36)
 $lblRestoreInfo.ForeColor = [System.Drawing.Color]::FromArgb(209, 213, 219)
-$lblRestoreInfo.Text = "Uninstall removes tvOS Launcher cleanly, restores Accessibility & Notification settings, re-enables any disabled stock TV launchers, and returns your TV to its original Home screen."
+$lblRestoreInfo.Text = "Uninstall removes 4TreesTV cleanly, restores Accessibility & Notification settings, re-enables any disabled stock TV launchers, and returns your TV to its original Home screen."
 $lblRestoreInfo.Visible = $IsUninstallMode
 $form.Controls.Add($lblRestoreInfo)
 
@@ -393,7 +393,7 @@ $WorkerFuncs = {
         $zipPath = Join-Path $appDataDir "platform-tools.zip"
         try {
             $wc = New-Object System.Net.WebClient
-            $wc.Headers.Add("User-Agent", "tvOS-TV-Installer/1.0")
+            $wc.Headers.Add("User-Agent", "4TreesTV-Installer/1.0")
             $wc.DownloadFile($PlatformToolsUrl, $zipPath)
             $ptDir = Join-Path $appDataDir "platform-tools"
             if (Test-Path $ptDir) { Remove-Item -Recurse -Force $ptDir }
@@ -523,7 +523,7 @@ $WorkerFuncs = {
         if (-not [int]::TryParse($sdkRaw, [ref]$sdk) -or $sdk -lt 23) {
             return @{
                 Level = "FAIL"; Blocked = $true
-                Reason = "tvOS Launcher requires Android 6.0+ (API 23+). Device reported Android $relRaw (API $sdkRaw)."
+                Reason = "4TreesTV requires Android 6.0+ (API 23+). Device reported Android $relRaw (API $sdkRaw)."
                 Text = "Compatibility: INCOMPATIBLE - Android $relRaw (API $sdkRaw) < minimum API 23."
             }
         }
@@ -574,7 +574,7 @@ $WorkerFuncs = {
             Log "Preflight WARNING: Phone/Tablet features detected (telephony=true, no TV Leanback), Android $relRaw (API $sdk), $resText."
             return @{
                 Level = "WARN_PHONE"; Blocked = $false
-                Reason = "This device looks like a Phone or Tablet (telephony present, no Android TV Leanback feature; Android $relRaw, $resText). tvOS Launcher is designed for TVs."
+                Reason = "This device looks like a Phone or Tablet (telephony present, no Android TV Leanback feature; Android $relRaw, $resText). 4TreesTV is designed for TVs."
                 Text = "Compatibility: WARNING - Phone/Tablet detected (no TV Leanback; confirmation required)"
             }
         }
@@ -886,20 +886,20 @@ $btnInstall.Add_Click({
 
             $apk = $null
             foreach ($cand in @(
-                (Join-Path $ScriptDir "tvos-home.apk"),
-                (Join-Path $ScriptDir "..\..\build\tvos-home.apk")
+                (Join-Path $ScriptDir "4TreesTV.apk"),
+                (Join-Path $ScriptDir "..\..\build\4TreesTV.apk")
             )) {
                 if (Test-Path $cand) { $apk = (Resolve-Path $cand).Path; break }
             }
             if (-not $apk) {
-                $any = Get-ChildItem -Path $ScriptDir -Filter "tvos*.apk" -File -ErrorAction SilentlyContinue | Select-Object -First 1
+                $any = Get-ChildItem -Path $ScriptDir -Filter "4TreesTV*.apk" -File -ErrorAction SilentlyContinue | Select-Object -First 1
                 if ($any) { $apk = $any.FullName }
             }
             if (-not $apk) {
                 Log "Fetching latest release from GitHub..."
                 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
                 $wc = New-Object System.Net.WebClient
-                $wc.Headers.Add("User-Agent", "tvOS-TV-Installer/1.0")
+                $wc.Headers.Add("User-Agent", "4TreesTV-Installer/1.0")
                 $wc.Encoding = [System.Text.Encoding]::UTF8
                 $rel = $wc.DownloadString($GitHubReleaseApi) | ConvertFrom-Json
                 $asset = $rel.assets | Where-Object { $_.name -like "*.apk" } | Select-Object -First 1
@@ -917,12 +917,12 @@ $btnInstall.Add_Click({
             Log "Using APK: $apk"
 
             $State.Progress = 45
-            $State.StatusText = "Installing tvOS Launcher onto TV..."
+            $State.StatusText = "Installing 4TreesTV onto TV..."
             $instOut = (Invoke-Adb $adb "-s $ser install -r `"$apk`"" 120000).Trim()
             Log $instOut
 
             if ($instOut -match "INSTALL_FAILED_UPDATE_INCOMPATIBLE|SIGNATURES") {
-                $ans = Ask-Ui "Reinstall Required" "An older tvOS Launcher build with a different signing key is already installed (e.g. Release vs Debug).`nUninstall the old build and install the new one?" "YesNo"
+                $ans = Ask-Ui "Reinstall Required" "An older 4TreesTV build with a different signing key is already installed (e.g. Release vs Debug).`nUninstall the old build and install the new one?" "YesNo"
                 if ($ans -eq [System.Windows.Forms.DialogResult]::Yes) {
                     Log (Invoke-Adb $adb "-s $ser uninstall $PkgName" 20000).Trim()
                     $instOut = (Invoke-Adb $adb "-s $ser install -r `"$apk`"" 120000).Trim()
@@ -965,7 +965,7 @@ $btnInstall.Add_Click({
 
             if ($State.OptHome) {
                 $State.Progress = 82
-                $State.StatusText = "Setting tvOS Launcher as default Home screen..."
+                $State.StatusText = "Setting 4TreesTV as default Home screen..."
                 foreach ($cmd in @(
                     "cmd role add-role-holder --user 0 android.app.role.HOME $PkgName 1",
                     "cmd role add-role-holder --user 0 android.app.role.HOME $PkgName",
@@ -1001,10 +1001,10 @@ $btnInstall.Add_Click({
 
             Check-LauncherStatus $adb $ser
             $State.Progress = 100
-            $State.StatusText = "Done! tvOS Launcher is installed on your TV."
+            $State.StatusText = "Done! 4TreesTV is installed on your TV."
             $State.StatusColor = [System.Drawing.Color]::FromArgb(134, 239, 172)
             Log "=== INSTALL COMPLETE ==="
-            [void](Ask-Ui "Success" "tvOS Launcher has been installed and configured on your TV!`nPress the Home button on your TV remote to enjoy." "Info")
+            [void](Ask-Ui "Success" "4TreesTV has been installed and configured on your TV!`nPress the Home button on your TV remote to enjoy." "Info")
         } catch {
             Log "Error: $($_.Exception.Message)"
             $State.StatusText = "Error: $($_.Exception.Message)"
@@ -1022,11 +1022,11 @@ $btnUninstall.Add_Click({
 
     $confirm = [System.Windows.Forms.MessageBox]::Show(
         $form,
-        "Uninstall tvOS Launcher and restore $($sel.Display) to its original state?`n`n" +
+        "Uninstall 4TreesTV and restore $($sel.Display) to its original state?`n`n" +
         "This will:`n" +
         "1. Re-enable any disabled stock TV launchers.`n" +
-        "2. Clear tvOS Launcher as default Home & restore Accessibility / Notification listeners.`n" +
-        "3. Uninstall tvOS Launcher and open the stock Home screen.",
+        "2. Clear 4TreesTV as default Home & restore Accessibility / Notification listeners.`n" +
+        "3. Uninstall 4TreesTV and open the stock Home screen.",
         "Confirm Uninstall & Restore",
         [System.Windows.Forms.MessageBoxButtons]::YesNo,
         [System.Windows.Forms.MessageBoxIcon]::Question)
@@ -1114,9 +1114,9 @@ $btnUninstall.Add_Click({
                 }
             }
 
-            # 5. Remove Device Admin if active & uninstall tvOS Launcher
+            # 5. Remove Device Admin if active & uninstall 4TreesTV
             $State.Progress = 80
-            $State.StatusText = "Uninstalling tvOS Launcher..."
+            $State.StatusText = "Uninstalling 4TreesTV..."
             [void](Invoke-Adb $adb "-s $ser shell dpm remove-active-admin $PkgName/.SleepReceiver\`$Admin" 4000)
             $unOut = (Invoke-Adb $adb "-s $ser uninstall $PkgName" 20000).Trim()
             Log "Uninstall output: $unOut"
@@ -1130,7 +1130,7 @@ $btnUninstall.Add_Click({
             $State.StatusText = "TV restored to its original state!"
             $State.StatusColor = [System.Drawing.Color]::FromArgb(134, 239, 172)
             Log "=== UNINSTALL & RESTORE COMPLETE ==="
-            [void](Ask-Ui "Restored" "tvOS Launcher has been uninstalled and your TV has been restored to its original Home screen." "Info")
+            [void](Ask-Ui "Restored" "4TreesTV has been uninstalled and your TV has been restored to its original Home screen." "Info")
         } catch {
             Log "Error during restore: $($_.Exception.Message)"
             $State.StatusText = "Error: $($_.Exception.Message)"

@@ -3,7 +3,7 @@
 | List | Queued |
 |---|---|
 | [Features](#features) | 14 |
-| [Wish List](#wish-list) | 3 |
+| [Wish List](#wish-list) | 4 |
 | [Parked Items](#parked-items) | 0 |
 
 A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for the process.
@@ -34,6 +34,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | W1 | Custom RSS feed on the Home Screen |
 | W2 | The home is aware when someone comes into the room |
 | W3 | The home app is a notification hub for the User: text messages, Plex Manager Messages, cell Phone calls, google meet calls, AI Summary of email inboxes, and upcoming google calendar events. Overlaps F5 (Plex Manager unread messages, calendar), F6 (linking content to a user) and F7 (calendar sign-in). Note: on a shared TV, private notifications should show only for the person they belong to |
+| W4 | Plex Manager Hub: messages, requests, library, user admin. Read as: a place in 4TreesTV to use Plex Manager from the TV. Related to F6 (Account Links) and W3 (Plex Manager Messages). Note: user admin should be for the Admin only |
 
 ## Parked Items
 
@@ -81,6 +82,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 22:56 | F16 | Changed from Needs an answer to Ready |
 | 2027-01-01 23:00 | W2 | Added to Wish List |
 | 2027-01-01 23:00 | W3 | Added to Wish List |
+| 2027-01-01 23:01 | W4 | Added to Wish List |
 
 ## Built
 

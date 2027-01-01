@@ -120,32 +120,40 @@ Feature F9, was P1. Planned. The owner's words:
 Settled:
 - Decided: F9 is the next build after 1.0.001 has an APK.
 - Decided: it installs over ADB, to one TV. ADB already works on that TV from another device on the home network.
+- Decided: **for now, a home server pushes each build to the TV.** The TV does not fetch builds itself.
+- Decided: the push is temporary. The owner's words: "later we will have an auto update feature that you can enable/disable in settings". The TV would then fetch each version from GitHub itself, with no server needed. It is not a list item yet.
+- For that later feature: the app already has an Automatic updates switch in Settings, Updates, but it only controls the popup. Someone still has to press Install.
 
-How the build gets there. GitHub's servers can't reach a TV on a home network, so something at home has to do the last step:
-- Recommended, not decided: **the app on the TV fetches the new version from GitHub and installs it over its own ADB connection.** No computer is needed.
-- Alternative: a computer at home pushes each build to the TV. It has to be on. Running it as a self-hosted GitHub runner is a security risk, because this repo is public and a pull request from a stranger could run code on that computer.
+Recommended design, not decided: a small script on the home server.
+- It checks GitHub for a new release on a timer, downloads the APK, checks that it has the permanent key's fingerprint (see Signing), and installs it over ADB. It skips a version the TV already has.
+- The server only makes outgoing requests. Don't use a self-hosted GitHub runner: this repo is public, and a pull request from a stranger could run code on the server.
+- The script can live in this repo. The server and TV addresses and the server's ADB key can't. They stay in a local settings file on the server.
+- After an install it opens Home again if Home was on screen.
 
 What 1.0.001 does already, from the code:
 - It looks for a newer GitHub release when Home opens, at most once every 15 minutes, if Automatic Updates is on (the default).
 - It shows a popup with Install already selected. One press installs the update over ADB and reopens Home. It never installs without that press.
 - It refuses an update that is signed with a different key.
 
+The popup and the push:
+- They can compete. Both use the same release, so the popup appears if Home opens before the push has finished, or while a push waits for the TV to be idle. Pressing Install then does no harm, because it installs the same APK, but the popup is in the way.
+- Recommended, not decided: turn off Automatic Updates on the TV while the server does the pushing. Checking by hand in Settings, Updates still works as a fallback. Restoring a settings backup can turn it on again.
+
 To build:
-- The GitHub build publishes a release with the signed APK. It doesn't today, so the app never finds an update. The repo is public, so each APK will be a public download.
-- To install with no press, the app skips the popup when ADB is ready. This only works from a version that already has the change, so the build that adds it still takes one press.
+- The GitHub build publishes a release with the signed APK. It doesn't today. The repo is public, so each APK will be a public download.
+- The script, its timer, and setup steps in docs/.
+- No change to the app is needed for the push itself.
 
 One-time setup on the TV:
 - 1.0.0 was signed with a one-time key, so 1.0.001 can't install over it. Uninstall 1.0.0 first. Every later build installs in place.
 - The settings backup goes to the TV's Download folder and survives the uninstall. It doesn't include custom icon and wallpaper files, or the app's ADB key.
 - ADB operating mode must be Persistent. The default, Secure, closes ADB after setup, which also cuts off other ADB tools. Persistent leaves the ADB port open on the home network.
-- Pair once: approve "Allow USB debugging?" with "Always allow". Pair again after restoring a backup, because the backup says paired but the new install has a new ADB key.
+- Approve "Allow USB debugging?" once for the server, with "Always allow". The app has its own ADB key, so it needs its own approval, and again after an uninstall. Use Pair / Repair, because a restored backup says paired when the new install is not.
 
 Without ADB, Android's own installer asks for confirmation. Android 12 or newer can let an app update itself silently, but it is not needed while ADB is used.
 
 Open:
-- Which of the two ways above.
-- Whether updates install with no press at all, or after one press of Install.
-- If with no press, when. Home closes and reopens during an install. Recommended, not decided: only while the TV is idle, never while something is playing.
+- Whether a push waits until the TV is idle. Home closes and reopens during an install. Recommended, not decided: yes, and never while something is playing.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.

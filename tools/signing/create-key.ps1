@@ -18,8 +18,8 @@ if ((Test-Path $keyFile) -and (Test-Path $passFile)) {
     $raw = New-Object byte[] 24
     $rng.GetBytes($raw)
     $pass = -join ($raw | ForEach-Object { $_.ToString('x2') })
-    $rsa = New-Object System.Security.Cryptography.RSACng 4096 -ErrorAction SilentlyContinue
-    if (-not $rsa) { $rsa = [System.Security.Cryptography.RSA]::Create(); $rsa.KeySize = 4096 }
+    try { $rsa = New-Object System.Security.Cryptography.RSACng 4096 }
+    catch { $rsa = [System.Security.Cryptography.RSA]::Create(); $rsa.KeySize = 4096 }
     $req = New-Object System.Security.Cryptography.X509Certificates.CertificateRequest(
         'CN=4TreesTV', $rsa,
         [System.Security.Cryptography.HashAlgorithmName]::SHA256,

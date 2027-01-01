@@ -585,7 +585,7 @@ public class SettingsActivity extends Activity {
             TextView label = sideLabels.get(key);
 
             if (focused) {
-                pillBg.setColor(Color.WHITE);
+                pillBg.setColor(Look.ACCENT);
                 iconBg.setColor(0x14000000);
                 iconIv.setImageBitmap(Glyphs.get(glyph, iconGlyphSz, Look.ON_ACCENT));
                 label.setTextColor(Look.ON_ACCENT);

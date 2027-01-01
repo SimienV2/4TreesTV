@@ -496,7 +496,7 @@ final class SearchPanel {
 
     void updateQueryPillStyle(boolean active) {
         queryPillBg.setColor(active ? 0x2EFFFFFF : 0x1CFFFFFF);
-        queryPillBg.setStroke(Math.max(1, dp(active ? 2f : 1.2f)), active ? 0xF2FFFFFF : 0x33FFFFFF);
+        queryPillBg.setStroke(Math.max(1, dp(active ? 2f : 1.2f)), active ? Look.ACCENT : 0x33FFFFFF);
         queryPill.animate().scaleX(active ? 1.015f : 1f).scaleY(active ? 1.015f : 1f)
                 .setDuration(150).setInterpolator(MainActivity.LIFT).start();
     }
@@ -1087,7 +1087,8 @@ final class SearchPanel {
         Map<String, MainActivity.AppEntry> allApps = host.apps();
         if (allApps != null) {
             for (MainActivity.AppEntry e : allApps.values()) {
-                if (e.key.equals(MainActivity.FOLDER_KEY) || e.key.equals(MainActivity.INPUTS_KEY)) continue;
+                if (e.key.equals(MainActivity.FOLDER_KEY) || e.key.equals(MainActivity.INPUTS_KEY)
+                        || MainActivity.isSettingsEntry(e)) continue;  // both Settings are added below
                 int s = Search.score(e.label, null, q);
                 if (s >= 0) hits.add(new Object[]{s, appCard(e)});
             }

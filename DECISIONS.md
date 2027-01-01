@@ -415,10 +415,13 @@ Open:
 - Which of the three later ones to use: motion sensor, USB camera or USB microphone.
 
 ## Always awake and blank screen
-Applies to W2 and F17. The owner's words:
+Features F19, F20 and F21. Also applies to W2 and F17. The owner's words:
 - "we want 4TreesTV to constantly be awake and on screen"
 - "the home screen launcher needs to include a blank screen or screen off option"
-- Open: which list the blank screen option goes in. It has no item number yet.
+- "add these to features"
+- F19: "go blank after N minutes with no button pressed and nothing playing"
+- F20: "Shift the clock slightly now and then, because nothing protects against burn-in today"
+- F21: "add a blank screen option in the notifications menu options; it can enabled there"
 
 What the app does today:
 
@@ -431,7 +434,33 @@ What the app does today:
 - So always awake plus a black picture suits W2: the app keeps running, and can remove the black picture itself when it gets a signal. Nothing in the app listens for a sensor today.
 - A black picture is not the same as off. On many TVs the backlight stays on, so the room may still see a faint glow, and the TV uses more power than in standby.
 - Burn-in: nothing in the app is made to prevent it. Caffeine also blocks Android's screensaver, so the clock, dock and widgets would stay in one place for hours.
-- Recommended, not decided: go to the black picture after a set time with no button pressed and nothing playing, and move the clock a little now and then while Home is showing.
+
+F19, go blank after N minutes:
+- N is a setting. Recommended, not decided: 15 minutes, with choices Off, 5, 10, 15, 30 and 60.
+- It uses the same black picture as Screen off, so any button brings the picture back.
+- Build note: Android reports whether sound is playing. A silent video or a photo slideshow counts as nothing playing.
+- Build note: Settings can already open the Lock Screen after some idle minutes. Going blank must still work from the Lock Screen.
+- Recommended, not decided: only while 4TreesTV is on screen, so it never covers another app.
+- Open: the default for N, and whether it works only on Home or over other apps too.
+
+F20, shift the clock. Ready:
+- Build note: move the clock, and the date and greeting with it, a few pixels every few minutes, slowly enough not to be noticed. Do it on Home and on the Lock Screen.
+- The dock and widgets stay where they are. F19 covers them, by going blank.
+
+F21, Blank screen in the notifications menu. The Notifications panel opens from Home together with Control Center, and sits on the left. Today it has a title with a count, a gear button, Clear All, and the list of notifications. Proposed layout, not decided:
+
+```
+Notifications (3)  [gear]            Clear All
+  Blank screen now
+  Go blank when idle             After 15 min
+  ------------------------------------------
+  (notifications, as today)
+```
+
+- "Blank screen now" shows the black picture right away. "Go blank when idle" steps through Off and the minutes (F19).
+- Build note: both rows show even with no notifications, or without notification access.
+- Build note: Power Off in Control Center keeps its own Screen off, as today. The Notifications panel can be hidden in Settings, and these rows go with it, so put "Go blank when idle" in Settings too.
+- Open: the layout.
 
 ## Two modes and profile PIN
 Features F17 and F18. Planned, and best built together. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:

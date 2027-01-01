@@ -2,7 +2,7 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 16 |
+| [Features](#features) | 19 |
 | [Wish List](#wish-list) | 4 |
 | [Parked Items](#parked-items) | 0 |
 
@@ -28,6 +28,9 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F16 | About screen: replace the Original project line with "Inspired by: tvOS by Apple Inc.", and put the license and credits files in the APK | Ready. [Spec](DECISIONS.md#about-text) |
 | F17 | Unknown User and Known User modes, and picking a profile with the remote. The TV starts as Unknown User, with apps and anonymous information only, and 4TreesTV stays awake and on screen. From W2. Related to F5, F6, F13 and F18 | Needs an answer: agree a mockup, and when the TV goes back to Unknown User. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
 | F18 | Security PIN on the User Profile, asked every time the profile is opened from Unknown User. From W2. Related to F17 | Needs an answer: agree a mockup. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
+| F19 | Go blank after N minutes with no button pressed and nothing playing. Related to F17, F21 and W2 | Needs an answer: the default for N, and whether it works only on Home or over other apps too. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
+| F20 | Shift the clock slightly now and then, to protect against burn-in | Ready. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
+| F21 | Blank screen option in the notifications menu, where automatic blanking can also be switched on. Related to F19 | Needs an answer: agree the layout. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
 
 ## Wish List
 
@@ -90,6 +93,9 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 23:22 | F18 | Moved from Wish List (part of W2) to Features |
 | 2027-01-01 23:22 | W2 | Sensing and choosing a profile by speaking stay on the Wish List |
 | 2027-01-01 23:24 | W2, F17 | Decision added: 4TreesTV stays awake and on screen |
+| 2027-01-01 23:27 | F19 | Added to Features |
+| 2027-01-01 23:27 | F20 | Added to Features |
+| 2027-01-01 23:27 | F21 | Added to Features |
 
 ## Built
 

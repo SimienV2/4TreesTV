@@ -348,6 +348,68 @@ What stays, because the license (Apache 2.0, section 4) requires it when the app
 
 Build note: the APK contains neither LICENSE nor NOTICE today. Add both as files inside the APK in this change, before F9 publishes APKs as public downloads. Keep both in the repo.
 
+## Room awareness
+Wish List item W2. Not planned for a build yet. Related to W3 (notification hub), F4, F5, F6 and F13. The owner's words, with the profile name replaced by [name] because this repo is public:
+
+> Room Awareness
+> two real modes - Unknown User and Known User
+>
+> Default Mode is Unknown User
+> when an Unknown User access the TV via the Home Launcher
+> then the Home Launcher provides access to any anonymous features
+> all apps and displayed anonymous information via like weather and news
+>
+> Then Everything else is Known User
+> this will present via the Home Launcher User specific information
+>
+> - text messages
+> - Plex Manager Messages
+> - cell Phone calls
+> - google meet calls
+> - AI Summary of email inboxes
+> - upcoming google calendar events
+>
+> the User Story is
+> TV is on, screen is off or blank
+> a User walks in the room and the TV either hears the user or sees the user
+> the TV screen is turned on and non user specific information is displayed
+>
+> - see the home screen desktop which shows the current time
+> - and widgets that show weather and news
+>
+> the user picks up the remote or presses a button
+> the home screen makes the user select a user profile
+>
+> - or keep in anonymous mode and interact with apps
+>
+> OR (Wish List Item)
+> the user tells the TV to use the '[name]' profile ("TV, use the [name] profile")
+> and the home screen launcher selects the profile for [name] and enables all the User specific information
+>
+> so, multiple things here
+> anonymous person recognition or awareness
+> user profile selection when using the remote
+> user profile selection by speaking to the TV (not voice recognition)
+> and continued anonymous usage if the issue warrants
+
+Four parts, which can be built at different times:
+1. Noticing that someone is in the room, and turning the screen on with the time, weather and news.
+2. Choosing a profile with the remote.
+3. Choosing a profile by speaking. This is a spoken command. It doesn't recognize whose voice it is.
+4. Carrying on anonymously, with all apps.
+
+What the app does today:
+- Profiles: a "Who's watching" screen, opened from the name bar on Home. It can also open when the TV wakes, if that is switched on and there are two or more profiles.
+- PIN: each profile can have its own 4-digit PIN, asked when switching to it and after a restart. It isn't asked when the TV wakes on the same profile.
+- Guest: there is no guest or anonymous mode. One profile is always active, and the TV wakes on the last one used.
+- Screen: the app can turn the screen off and keep it on, but has nothing that turns it on.
+- Senses: the app doesn't use a microphone or a camera.
+
+Open:
+- What senses the person.
+- When a TV goes back to Unknown User.
+- Whether a profile with private information needs a PIN.
+
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.
 - Keep: LICENSE, his copyright in NOTICE, and the line in README. The license requires the first two, in the repo and with every APK.

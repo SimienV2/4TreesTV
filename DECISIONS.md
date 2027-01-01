@@ -15,19 +15,19 @@ What the owner decided, and why. Read the entry before changing something, and u
 - Agree the layout with the owner before writing code.
 
 ## Settings access
-Feature F1. Planned.
+Feature F1. Built in 1.0.001.
 - Decided: Settings access is removed from the Dock.
 - Decided: the names are **Home Settings** (the launcher's own) and **TV Settings** (the device's), everywhere.
 - Why: they are more user friendly than "Launcher Settings".
 - Decided: the folder called Other Apps is renamed **Apps**, including in messages and menus such as "Move to Other Apps".
 - Decided: Home Settings and TV Settings can both be found in the Apps folder.
-- Applies to both Home looks, Night Scenes and Classic.
+- Applies to both Home looks, Scenic and App Grid.
 - Decided: keep the small settings icon on the notifications page for now. It shows both options, Home Settings and TV Settings. Keep that for now too.
-- Watch for: the Apps Folder hides itself when it is empty. It must always show, or there is no way to Settings from Home.
-- Code: `SceneHome` adds the gear to the dock (`GEAR_KEY`) and skips Settings when it fills Other Apps. `MainActivity.isSettings()` covers the Classic look.
+- The Apps folder is always in the dock, because it is the way to Settings from Home.
+- Code: `settingsEntries`, `homeSettingsEntry()` and `settingsArt()` in `MainActivity`. `SceneHome` puts the Apps folder in the dock and the two Settings last in `showOtherAppsSheet()`. App Grid adds them in `buildGrid()`.
 
 ## Look and style
-Feature F3. Planned.
+Feature F3. Built in 1.0.001.
 - Decided: the interface matches Plex Manager in style and iconography.
 - Decided: the color scheme is green and white, matching the app icon.
 - Decided: buttons, highlights and callouts are the yellow-orange color, exactly like Plex Manager.
@@ -36,15 +36,33 @@ Feature F3. Planned.
 - Plex Manager's shapes: flat panels, thin borders, 8 to 12 px corners. Only the main button and the selected item are yellow-orange. Other buttons are dark.
 - Decided: the background is dark green, `#12352B`.
 - Decided: only the main button and the selected item are yellow-orange. Other buttons are dark green.
-- Decided: Night Scenes is the default Home style, 100%. It needs a new name.
-- Decided: the Classic app grid stays as an alternative the owner can select.
+- Decided: Night Scenes, now Scenic, is the default Home style, 100%.
+- Decided: the Classic app grid, now App Grid, stays as an alternative the owner can select.
 - Decided: menus and panels are 30% transparent (70% solid), not fully solid.
 - Decided: **the Home Screen keeps its look.** Don't change the open landscape, the large clock, the greeting and date, or the dock's shape and place.
 - Decided: for now the UI updates cover the font, the color scheme, the menu overlays, the settings and setup screens, and the renaming of objects.
 - On Home itself, only these change: Settings leaves the dock (F1), the folder is called Apps, and the selected item's outline and label use the new colors.
 - Font: the app already uses Inter. Plex Manager uses the device's own font. The large clock keeps its own fonts.
-- Open: the new name for Night Scenes, and the icon style. Mockups shown.
-- Code: colors are written directly in about 1,100 places, so put them in one file first.
+- Decided: Night Scenes is called **Scenic**, and Classic is called **App Grid**. Other languages keep their own words for now.
+- Decided: the font is Inter for everything except the large clock.
+- Decided: white line icons replace emoji. Apps keep their own icons, and people keep their emoji avatars.
+- Where two buttons are side by side, yellow-orange marks the one the remote is on, so there is never any doubt about what OK will do.
+- The large clock's default font is Bahnschrift Condensed. It belongs to Microsoft and came with the original project. **Open:** whether to replace it with a free font that looks close.
+- Code: every shared color is in `Look.java`. `Look.icons()` draws line icons in place of emoji, and new icons go in `Glyphs.java`. Dialogs use the `TreesDialog` style. Home widgets still have their original colors, because the owner is sending separate ideas for them. In App Grid, the Apps tile and the selected app also keep their original look.
+
+## Live Home Screen
+Feature F4. Planned. The owner's words:
+- "The Home Screen is live and is constantly pulling information from Plex Manager, News Headlines, Sports News, Local Weather (multiple zip codes)."
+- "The Home Screen should feel like its constantly checking and receiving new information."
+- "We can fine tune how often as we see it in action, but I want to see transitions and updates real time, with the constantly and frequently updating backgrounds and wallpapers."
+- "As the clock moves around the screen based on its rotation and layout, this will feel like its live and in constant updates."
+- A custom RSS feed may come later. It is on the Wish List.
+- Keep: the Home Screen's open landscape and large clock, as decided in Look and style.
+- Open: where the information goes, which Plex Manager information to show, how the TV signs in to Plex Manager, and which teams, leagues, news sources and zip codes.
+
+## Credits
+- Decided: the original author is credited, and other references to him are removed.
+- Keep: LICENSE, his copyright in NOTICE, the line in README, and Original project on the About screen. The license requires the first two.
 
 ## Builds
 - Decided: ideas are queued, and a build starts only on "build it". One build takes every Ready Feature.

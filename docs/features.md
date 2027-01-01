@@ -248,7 +248,7 @@ Back, at 60% of the normal level. Settings → Home → Navigation sounds.
 
 ## Settings
 
-Opened from the gear in Control Center. A main list opens a page per section (Back returns):
+Opened from **Home Settings** in the Apps folder, or from the gear in Control Center. A main list opens a page per section (Back returns):
 Profiles, Top Shelf, Presentation, Inputs, Weather, Continue Watching, Home, Permissions, About, and
 the TV's own settings.
 

@@ -23,7 +23,7 @@ The feature list below comes from the original project.
 ## ✨ Highlights & Features
 
 - **Native Liquid Glass Universal Search & Home Screen Search Shortcut**
-  - Redesigned **Search** in a centered macOS 26–style Liquid Glass modal matching the *Other Apps* UI, complete with voice dictation and keyboard support.
+  - Redesigned **Search** in a centered macOS 26–style Liquid Glass modal matching the *Apps* UI, complete with voice dictation and keyboard support.
   - Filters **Movies & TV** results to your actually installed streaming apps and active region, plus **Search in Apps** quick launchers and **In-App Results** from installed TV apps' search providers.
   - Toggleable **Search shortcut** button next to the Weather & Control Panel buttons on the Home Screen (**Settings → Home Dashboard / Quick & Home**).
 
@@ -38,16 +38,16 @@ The feature list below comes from the original project.
     - 🏏 **Live Cricket Scores**: Real-time international and league cricket match scores and updates.
     - 📰 **Live News**: Curated breaking headlines and top news stories with a **Country selector** (including Vietnam `VN:vi` edition, auto-synced with UI language by default).
     - 🍿 **Top Movies & Series**: Highest-rated trending movies and series recommendations.
-  - Fully available and configurable on both **Night Scenes** and **Classic Appearance**.
+  - Fully available and configurable on both **Scenic** and **App Grid**.
 
 - **App Lock, Profile PIN & Post-Boot Lock (Liquid Glass Keypad)**
-  - **App Lock (`Settings → Apps → App Lock`)**: Set a 4-digit PIN and protect individual apps across Home, Classic Grid, Dock, Recent Apps, All Apps Overlay, Search, and Notifications.
-  - **Profile PIN & Boot Lock**: Optional 4-digit PIN per user profile during Initial Setup or in **Settings → People**. Profiles with a PIN require unlocking after boot/reboot and when switching profiles across both Classic and Night Scenes (without re-prompting during normal use or after sleep), rendered on a blurred **Liquid Glass** TV number keypad.
+  - **App Lock (`Settings → Apps → App Lock`)**: Set a 4-digit PIN and protect individual apps across Home, App Grid, Dock, Recent Apps, All Apps Overlay, Search, and Notifications.
+  - **Profile PIN & Boot Lock**: Optional 4-digit PIN per user profile during Initial Setup or in **Settings → People**. Profiles with a PIN require unlocking after boot/reboot and when switching profiles across both Classic and Scenic (without re-prompting during normal use or after sleep), rendered on a blurred **Liquid Glass** TV number keypad.
 
-- **Dual Appearance Modes (`Night Scenes` & `Classic`) + Multi-Row Dock**
-  - **Night Scenes**: Layered foreground/background depth scenes (*Night*, *Golden Hour*, *Waterline*, *Fog*, *Rainforest Dawn*) or custom wallpapers (including **Custom Foreground PNG Depth Cutouts**) with a giant glass clock (*iPhone Duo*, *iPhone Rounded*, *Tall Glass*) or optional **Small Clock**, personalized greeting, date, live weather, and a dynamically resizing **Liquid Glass Dock (`50%` to `150%`, `1 to 3 rows`)** with smooth squircle icons.
-  - **macOS 26 Applications Popup (`Other Apps`), System-Wide All Apps Overlay & Hidden Apps Vault**: Centered frosted-glass Applications modal (also assignable to any remote button via **Button Mapper** as a transparent/blurry **All Apps Overlay** showing all non-hidden apps). Hold **OK** on any app to **Rename**, **Change app icon**, **Move**, **Move to Other Apps**, or **Hide**.
-  - **Classic Appearance (tvOS 26 Clear Liquid Glass Dock)**: Crisp `15dp` rounded app tiles, `24dp` spacing, concentric `29dp` translucent optical Liquid Glass dock with specular rim, optional **Compact Square Dock** layout, **Big Clock** with `Left / Center / Right` alignment, and dynamic clock positioning.
+- **Dual Appearance Modes (`Scenic` & `App Grid`) + Multi-Row Dock**
+  - **Scenic**: Layered foreground/background depth scenes (*Night*, *Golden Hour*, *Waterline*, *Fog*, *Rainforest Dawn*) or custom wallpapers (including **Custom Foreground PNG Depth Cutouts**) with a giant glass clock (*iPhone Duo*, *iPhone Rounded*, *Tall Glass*) or optional **Small Clock**, personalized greeting, date, live weather, and a dynamically resizing **Liquid Glass Dock (`50%` to `150%`, `1 to 3 rows`)** with smooth squircle icons.
+  - **macOS 26 Applications Popup (`Apps`), System-Wide All Apps Overlay & Hidden Apps Vault**: Centered frosted-glass Applications modal (also assignable to any remote button via **Button Mapper** as a transparent/blurry **All Apps Overlay** showing all non-hidden apps). Hold **OK** on any app to **Rename**, **Change app icon**, **Move**, **Move to Apps**, or **Hide**.
+  - **App Grid (tvOS 26 Clear Liquid Glass Dock)**: Crisp `15dp` rounded app tiles, `24dp` spacing, concentric `29dp` translucent optical Liquid Glass dock with specular rim, optional **Compact Square Dock** layout, **Big Clock** with `Left / Center / Right` alignment, and dynamic clock positioning.
 
 - **Expanded Custom Wallpaper Engine (`1–60 Min Intervals` & Max Resolution Option)**
   - **Single & Multi-Wallpaper**: Unlimited wallpaper selection from internal storage or USB drives, custom foreground PNG cutouts, and an optional **Max Native Resolution** mode (`Settings → Appearance & Scenes`) for local and Reddit wallpapers.
@@ -167,7 +167,7 @@ adb shell am start -n com.fourtrees.tv/.MainActivity
 Special thanks to the open-source projects that inspired and contributed to the original **tvOS Launcher**:
 
 - **[Hume Launcher](https://github.com/petrobot-admin/hume-launcher)** by [@petrobot-admin](https://github.com/petrobot-admin) — Foundation for the zero-dependency Android TV Java architecture, Classic home layout, and system integrations.
-- **[Couch TV](https://github.com/Seagey/couch-tv)** by [@Seagey](https://github.com/Seagey) — Design and inspiration for the Night Scenes depth wallpapers, giant glass clock, and glassmorphic Home Settings UI.
+- **[Couch TV](https://github.com/Seagey/couch-tv)** by [@Seagey](https://github.com/Seagey) — Design and inspiration for the Scenic depth wallpapers, giant glass clock, and glassmorphic Home Settings UI.
 - **[CleanYourTV](https://github.com/Gathin23/cleanyourtv)** by [@Gathin23](https://github.com/Gathin23) — Community-curated Android TV / Google TV debloat profiles (`examples/`) and safety guidelines powering the built-in CleanYourTV (Beta) debloater.
 - **Inter Typeface** (SIL Open Font License 1.1) & **Project Nayuki QR Code Generator** (MIT License).
 - Weather data powered by **Open-Meteo**, **MET Norway**, and **wttr.in**.

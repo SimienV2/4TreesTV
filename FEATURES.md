@@ -2,8 +2,8 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 3 |
-| [Wish List](#wish-list) | 0 |
+| [Features](#features) | 2 |
+| [Wish List](#wish-list) | 1 |
 | [Parked Items](#parked-items) | 1 |
 
 A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for the process.
@@ -12,13 +12,14 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 
 | # | Feature | Status |
 |---|---|---|
-| F1 | Remove Settings from the Dock. Home Settings and TV Settings both go in the folder, which is renamed from Other Apps to Apps | **Ready**. [Spec](DECISIONS.md#settings-access) |
 | F2 | Simpler menus and navigation, so nothing is confusing | Needs an answer: agree the new layout first |
-| F3 | User interface matches Plex Manager in style and iconography, in green and white with yellow-orange highlights | Needs an answer: a name for Night Scenes, and icons. The Home Screen keeps its look. [Spec](DECISIONS.md#look-and-style) |
+| F4 | Live Home Screen: always pulling in new information from Plex Manager, news, sports and weather for several zip codes, with visible updates and transitions | Needs an answer: where the information goes on the screen, and how to reach Plex Manager. [Spec](DECISIONS.md#live-home-screen) |
 
 ## Wish List
 
-Nothing yet.
+| # | Item |
+|---|---|
+| W1 | Custom RSS feed on the Home Screen |
 
 ## Parked Items
 
@@ -32,6 +33,16 @@ Nothing yet.
 
 | Version | Change |
 |---|---|
+| 1.0.001 | **Settings access (F1).** Settings is no longer in the dock. Home Settings and TV Settings are always the last two items in the Apps folder |
+| 1.0.001 | The Other Apps folder is now called Apps, and is always in the dock |
+| 1.0.001 | **New look (F3).** Dark green settings, setup and pop-up dialogs, with the selected item in yellow-orange |
+| 1.0.001 | Menus that open over Home or an app are dark green and 30% see-through |
+| 1.0.001 | White line icons replace emoji in menus and settings |
+| 1.0.001 | Night Scenes is now called Scenic, and Classic is now App Grid. Scenic is the default |
+| 1.0.001 | The Home Screen keeps its landscape, clock and dock. Only the selection color and the app label changed |
+| 1.0.001 | Search lists TV Settings once instead of twice |
+| 1.0.001 | The original author is credited on the About screen and in NOTICE and README. Other references are removed |
+| 1.0.001 | First version signed with the permanent key |
 | 1.0.0 | 4TreesTV name, tree icon and banner |
 | 1.0.0 | Own application ID, so it installs beside the original |
 | 1.0.0 | Prayer Times and Bible Verse widgets removed |
@@ -43,9 +54,9 @@ Nothing yet.
 Taken from the original project's documentation and the app's settings screens. Details are in [docs/features.md](docs/features.md) and the [README](README.md).
 
 **Home**
-- Two looks: Night Scenes (layered scenes with a large clock) and Classic (app grid)
+- Two looks: Scenic (layered scenes with a large clock) and App Grid
 - Dock with 1 to 3 rows, sizes from 50% to 150%, and optional app names
-- Hold OK on an app to rename it, change its icon, move it, move it to Other Apps, or hide it
+- Hold OK on an app to rename it, change its icon, move it, move it to the Apps folder, or hide it
 - Top Shelf and Continue Watching from installed streaming apps
 - Wallpapers: single, several, a folder, or Reddit, with timed changes
 

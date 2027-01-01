@@ -162,8 +162,15 @@ One shared list of TVs. The owner's words:
 - What that means: Plex Manager holds the one list, the push reads from it, and both Plex Manager and 4TreesTV can add and update TVs.
 - For now: Plex Manager has no such list yet, so `tvs.json` in the home server's private folder holds it, for Plex Manager to take over later. Nothing about a TV is written in the script or the job.
 - The Plex Manager side is work for the Plex Manager project.
-- Open: what each entry holds. It has an id, name, address and port now. Installed version and last push are suggestions.
-- Open: how 4TreesTV proves to Plex Manager that it may update an entry, and which side wins if both change it.
+- The format of `tvs.json` is in tools/deploy/README.md. Plex Manager is built to match it, so change both together.
+
+How the two share the list. Proposed, not decided:
+- Pairing: the TV shows a short code, the owner approves it in Plex Manager, and Plex Manager gives that TV its own key.
+- A small API in Plex Manager, with a version number, on the home network only. Each TV can read its own entry and update its own name, address, ADB port, installed version and last-seen time. It can't change another TV, or whether pushes are allowed.
+- Plex Manager rewrites `tvs.json` on the home server.
+- For the app, this means a pairing screen in Settings, a private place for the key, and an update to Plex Manager when something changes. Agree the screen as a mockup first. Keep the key out of the settings backup, which is a plain file in the TV's Download folder and copies every stored setting.
+- To build in the script: check whether pushes are allowed, and record each result in a file that Plex Manager can read. It does neither yet.
+- Open: whether the owner agrees to this, and which side wins if both change the same entry.
 
 To build:
 - The GitHub build publishes a release with the signed APK. It doesn't today. The repo is public, so each APK will be a public download.
@@ -171,7 +178,7 @@ To build:
 
 Open:
 - The TV's address and ADB port, which go in the server's TV list and not in this repo.
-- The two open points under One shared list of TVs. They don't hold up the first push.
+- The open point under How the two share the list. It doesn't hold up the first push.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.

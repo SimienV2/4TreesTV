@@ -54,6 +54,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 18:54 | F9 | Decided: for now, a home server pushes each build to the TV |
 | 2027-01-01 18:58 | F9 | Changed: Claude starts each push in Active Build Mode, nothing runs unattended |
 | 2027-01-01 19:07 | F9 | Spec added: one shared list of TVs, kept in Plex Manager |
+| 2027-01-01 19:17 | F9 | Proposed: how 4TreesTV and Plex Manager pair and share the TV list |
 
 ## Built
 

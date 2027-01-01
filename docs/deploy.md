@@ -13,7 +13,7 @@ It never uninstalls anything. If the TV has a version signed with a different ke
 ## On the home server, once
 - Install the Debian package `adb`. The script also needs `jq` and `wget`.
 - Make a private folder that only root can read, and put the script in it.
-- Add the TV list, `tvs.json`, to the same folder. It stays on the server, never in this repo. Each TV has an `id`, a `name`, an `address` and a `port`:
+- Add the TV list, `tvs.json`, to the same folder. It stays on the server, never in this repo. The full format is in [tools/deploy/README.md](../tools/deploy/README.md):
   `{"tvs": [{"id": "living-room", "name": "Living Room", "address": "", "port": ""}]}`
 - Add one job per TV that runs `push-to-tv.sh <id>`. The job holds only the id, and everything else comes from the list. Leave it switched off in the schedule, so it runs only when it is started.
 - Run `push-to-tv.sh <id> --check` to test the setup without contacting the TV.

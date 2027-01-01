@@ -16,3 +16,6 @@ screenshots-ru/
 release_notes_*.md
 tvOS-Launcher-*.apk
 
+*.p12
+*.pfx
+4TreesTV-release-password.txt

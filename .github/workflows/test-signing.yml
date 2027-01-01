@@ -1,0 +1,32 @@
+name: Test signing (temporary)
+on: { push: { branches: [permanent-signing] } }
+permissions: { contents: read }
+jobs:
+  key:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - shell: powershell
+        run: |
+          $PSVersionTable.PSVersion.ToString()
+          $s = Get-Content tools/signing/create-key.ps1 -Raw
+          & ([scriptblock]::Create($s)) -Folder "$PWD\k" -Test
+      - uses: actions/upload-artifact@v7
+        with: { name: throwaway, path: k, retention-days: 1 }
+  build:
+    needs: key
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: '17' }
+      - uses: actions/download-artifact@v7
+        with: { name: throwaway, path: k }
+      - run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-34" "build-tools;34.0.0" > /dev/null || true
+          export RELEASE_KEYSTORE_PASS="$(cat k/4TreesTV-release-password.txt)"
+          export RELEASE_KEYSTORE="$PWD/k/4TreesTV-release.p12"
+          export RELEASE_KEY_ALIAS="$(bash tools/signing/key-alias.sh "$RELEASE_KEYSTORE")"
+          bash build.sh
+          P="$("$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --print-certs build/4TreesTV.apk | sed -n 's/.*certificate SHA-256 digest: //p' | head -1)"
+          test -n "$P"; echo "APK fingerprint $P"

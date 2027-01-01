@@ -12,7 +12,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 
 | # | Feature | Status |
 |---|---|---|
-| F1 | Remove Settings from the Dock. Launcher Settings and TV Settings both go in the Apps Folder | Needs an answer: the names to use. [Spec](DECISIONS.md#settings-access) |
+| F1 | Remove Settings from the Dock. Home Settings and TV Settings both go in the folder, which is renamed from Other Apps to Apps | **Ready**. [Spec](DECISIONS.md#settings-access) |
 | F2 | Simpler menus and navigation, so nothing is confusing | Needs an answer: agree the new layout first |
 | F3 | User interface matches Plex Manager in style and iconography, in green and white with yellow-orange highlights | Needs an answer: the open questions in the [spec](DECISIONS.md#look-and-style) |
 

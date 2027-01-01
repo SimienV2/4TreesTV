@@ -17,8 +17,11 @@ What the owner decided, and why. Read the entry before changing something, and u
 ## Settings access
 Feature F1. Planned.
 - Decided: Settings access is removed from the Dock.
-- Decided: Launcher Settings can be found in the Apps Folder, currently called Other Apps.
-- Decided: Device Settings (TV Settings) can also be found in the Apps Folder.
+- Decided: the names are **Home Settings** (the launcher's own) and **TV Settings** (the device's), everywhere.
+- Why: they are more user friendly than "Launcher Settings".
+- Decided: the folder called Other Apps is renamed **Apps**, including in messages and menus such as "Move to Other Apps".
+- Decided: Home Settings and TV Settings can both be found in the Apps folder.
+- Applies to both Home looks, Night Scenes and Classic.
 - Decided: keep the small settings icon on the notifications page for now. It shows both options, Home Settings and TV Settings. Keep that for now too.
 - Watch for: the Apps Folder hides itself when it is empty. It must always show, or there is no way to Settings from Home.
 - Code: `SceneHome` adds the gear to the dock (`GEAR_KEY`) and skips Settings when it fills Other Apps. `MainActivity.isSettings()` covers the Classic look.

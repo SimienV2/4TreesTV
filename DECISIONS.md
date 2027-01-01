@@ -349,7 +349,7 @@ What stays, because the license (Apache 2.0, section 4) requires it when the app
 Build note: the APK contains neither LICENSE nor NOTICE today. Add both as files inside the APK in this change, before F9 publishes APKs as public downloads. Keep both in the repo.
 
 ## Room awareness
-Wish List item W2. Not planned for a build yet. Related to W3 (notification hub), F4, F5, F6 and F13. The owner's words, with the profile name replaced by [name] because this repo is public:
+Wish List item W2. Parts 2 and 4 moved to Features as F17 and F18: see Two modes and profile PIN. Parts 1 and 3 are not planned for a build yet. Related to W3 (notification hub), F4, F5, F6 and F13. The owner's words, with the profile name replaced by [name] because this repo is public:
 
 > Room Awareness
 > two real modes - Unknown User and Known User
@@ -401,14 +401,42 @@ Four parts, which can be built at different times:
 What the app does today:
 - Profiles: a "Who's watching" screen, opened from the name bar on Home. It can also open when the TV wakes, if that is switched on and there are two or more profiles.
 - PIN: each profile can have its own 4-digit PIN, asked when switching to it and after a restart. It isn't asked when the TV wakes on the same profile.
-- Guest: there is no guest or anonymous mode. One profile is always active, and the TV wakes on the last one used.
+- Unknown User: there is no guest or anonymous mode. One profile is always active, and the TV wakes on the last one used.
 - Screen: the app can turn the screen off and keep it on, but has nothing that turns it on.
 - Senses: the app doesn't use a microphone or a camera.
 
+What senses the person. The owner's words:
+- "awareness will be via someone pressing a button on the remote". This one is built, in F17.
+- "awareness can be via a motion sensor in the room (easiest)"
+- "is there a way we can add a USB camera to the TV and the home launcher can pick up any motion via the USB camera plugged into the TV"
+- "is there a way we can add a USB microphone to the TV and the home launcher can pick up any sounds via the USB microphone plugged into the TV"
+
 Open:
-- What senses the person.
-- When a TV goes back to Unknown User.
-- Whether a profile with private information needs a PIN.
+- Which of the three later ones to use: motion sensor, USB camera or USB microphone.
+
+## Two modes and profile PIN
+Features F17 and F18. Planned, and best built together. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:
+- "Move to Features - the Two Modes and Picking a Profile"
+- "add a Security Pin to the User Profile"
+- "awareness will be via someone pressing a button on the remote"
+- "for this User Privacy is a multi-tiered aspect": "a Pin will be added to the User Profile", and "don't setup messaging at all for that user"
+
+F17, what it does:
+- The default is Unknown User: all apps, and anonymous information such as the time, weather and news.
+- Pressing a button on the remote asks the person to select a profile, or to stay anonymous and use the apps.
+- Known User shows that person's own information. What that is comes with F5, F6, F7 and W3.
+
+F18, privacy in tiers:
+- A profile can have a PIN.
+- A profile can have messaging not set up at all, so there is nothing private to show.
+- What the app does today: each profile can already have a 4-digit PIN. It is asked when switching to the profile and after a restart, but not when the TV wakes on the same profile. F18 closes that gap: with F17 the TV starts as Unknown User, so opening a profile with a PIN always asks for it.
+
+- Build note: Unknown User is not one of the 4 profiles in F13. Decide which apps row and wallpaper it uses in the mockup.
+- Build note: apps such as streaming apps keep their own sign-ins, so an Unknown User sees whatever account is signed in there. App Lock can already put a PIN on an app.
+
+Open:
+- The screens. Agree a mockup before coding.
+- When the TV goes back to Unknown User.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.

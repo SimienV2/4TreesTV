@@ -2,7 +2,7 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 14 |
+| [Features](#features) | 16 |
 | [Wish List](#wish-list) | 4 |
 | [Parked Items](#parked-items) | 0 |
 
@@ -26,13 +26,15 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F14 | Remove CleanYourTV from Settings, Advanced. Keep Disable system launchers and Ad-blocking Private DNS. Related to F2 | Ready. [Spec](DECISIONS.md#remove-cleanyourtv) |
 | F15 | Network backup: save a settings backup to an SMB location (a network share), and restore from one. Related to F12 | Ready. [Spec](DECISIONS.md#network-backup) |
 | F16 | About screen: replace the Original project line with "Inspired by: tvOS by Apple Inc.", and put the license and credits files in the APK | Ready. [Spec](DECISIONS.md#about-text) |
+| F17 | Unknown User and Known User modes, and picking a profile with the remote. The TV starts as Unknown User, with apps and anonymous information only. From W2. Related to F5, F6, F13 and F18 | Needs an answer: agree a mockup, and when the TV goes back to Unknown User. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
+| F18 | Security PIN on the User Profile, asked every time the profile is opened from Unknown User. From W2. Related to F17 | Needs an answer: agree a mockup. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
 
 ## Wish List
 
 | # | Item |
 |---|---|
 | W1 | Custom RSS feed on the Home Screen |
-| W2 | Room Awareness: the home is aware when someone comes into the room. Two modes, Unknown User and Known User, in four parts that can be built separately. Related to W3, F4, F5, F6 and F13. [Spec](DECISIONS.md#room-awareness) |
+| W2 | Room Awareness: the home is aware when someone comes into the room, and a profile can be chosen by speaking to the TV. The two modes moved to F17, and the PIN to F18. Related to W3, F4, F5, F6 and F13. [Spec](DECISIONS.md#room-awareness) |
 | W3 | The home app is a notification hub for the User: text messages, Plex Manager Messages, cell Phone calls, google meet calls, AI Summary of email inboxes, and upcoming google calendar events. Overlaps F5 (Plex Manager unread messages, calendar), F6 (linking content to a user) and F7 (calendar sign-in). Note: on a shared TV, private notifications should show only for the person they belong to |
 | W4 | Plex Manager Hub: messages, requests, library, user admin. Read as: a place in 4TreesTV to use Plex Manager from the TV. Related to F6 (Account Links) and W3 (Plex Manager Messages). Note: user admin should be for the Admin only |
 
@@ -84,6 +86,9 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 23:00 | W3 | Added to Wish List |
 | 2027-01-01 23:01 | W4 | Added to Wish List |
 | 2027-01-01 23:15 | W2 | Spec added: Room Awareness |
+| 2027-01-01 23:22 | F17 | Moved from Wish List (part of W2) to Features |
+| 2027-01-01 23:22 | F18 | Moved from Wish List (part of W2) to Features |
+| 2027-01-01 23:22 | W2 | Sensing and choosing a profile by speaking stay on the Wish List |
 
 ## Built
 

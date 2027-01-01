@@ -37,6 +37,7 @@ Installing on the TV is by hand for now. Live deploy is a Parked Item.
 The owner works from a phone, a Windows PC and Macs, often on the same day.
 - GitHub is the only source of truth. Pull `main` before starting and push when done. Never leave work on one device.
 - Builds run on GitHub, so no device needs the Android tools or the signing key.
+- Never save anything to OneDrive. On Windows use the user's Downloads folder, because Documents and Desktop may be redirected to OneDrive.
 - Give steps that work on the device the owner is using. Ask if it matters.
 - The signing key is made once. Never run `tools/signing/create-key.ps1` on a second device: it would make a different key.
 

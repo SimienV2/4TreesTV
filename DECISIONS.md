@@ -22,6 +22,8 @@ What the owner decided, and why. Read the entry before changing something, and u
 ## Signing
 - Decided: one permanent key, made on the owner's computer by `tools/signing/create-key.ps1` and stored as GitHub secrets.
 - Why: new versions then install over the old one.
+- Public fingerprint of the permanent key (safe to share): `52fddedb17245e49dccadfd40992c04694fa1917f8dc0b03f58334863e6696c6`. Every signed build must show it.
+- Decided: the key folder, and any other file made for the owner, never goes in OneDrive.
 - The key is made once, on one computer, and backed up. Other devices never need it, because GitHub signs the builds.
 
 ## Java package name

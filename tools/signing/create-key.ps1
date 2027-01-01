@@ -3,7 +3,9 @@
 # -Test makes a key in the chosen folder without using the clipboard or the browser.
 param([string]$Folder, [switch]$Test)
 $ErrorActionPreference = 'Stop'
-if (-not $Folder) { $Folder = Join-Path ([Environment]::GetFolderPath('MyDocuments')) '4TreesTV-signing' }
+# Downloads, not Documents: Windows often redirects Documents to OneDrive, and a key must not sync to a cloud drive.
+if (-not $Folder) { $Folder = Join-Path (Join-Path ([Environment]::GetFolderPath('UserProfile')) 'Downloads') '4TreesTV-signing' }
+if ($Folder -like '*OneDrive*') { throw "Stopped: $Folder is in OneDrive. Choose a folder that is only on this computer." }
 $keyFile  = Join-Path $Folder '4TreesTV-release.p12'
 $passFile = Join-Path $Folder '4TreesTV-release-password.txt'
 

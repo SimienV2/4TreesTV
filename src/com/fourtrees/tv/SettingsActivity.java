@@ -432,9 +432,6 @@ public class SettingsActivity extends Activity {
     }
 
     public static void clearPrewarmCache() {
-        if (backdrop != null && !backdrop.isRecycled()) {
-            backdrop.recycle();
-        }
         for (Bitmap b : SCENE_THUMB_CACHE.values()) {
             if (b != null && !b.isRecycled()) b.recycle();
         }

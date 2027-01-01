@@ -6415,7 +6415,7 @@ public class MainActivity extends Activity {
         }
         cell.addView(picBox, new LinearLayout.LayoutParams(size, size));
         TextView label = text(big > 0 ? 15 : 12.5f, Ui.font(this, big > 0 ? "medium" : "regular"), 0.7f);
-        label.setText(name);
+        label.setText(Look.icons(name));
         label.setGravity(Gravity.CENTER);
         label.setSingleLine(true);
         label.setEllipsize(TextUtils.TruncateAt.END);

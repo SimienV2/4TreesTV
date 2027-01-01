@@ -90,6 +90,11 @@ Users and TVs, the end goal. Not part of the next build. The owner's words:
 - "a User can have a profile to many TVs"
 - "a TV will be shared by many Users"
 
+Where it starts. The owner's words:
+- "today, there is an Admin user"
+- "that Admin User has many TVs"
+- Recommended first step, not decided: link every TV to the Admin now, stored in Plex Manager as a link between a user and a TV. More users can then be added later without redoing it. The push to a TV doesn't read these links.
+
 Recommended, not decided:
 - Plex Manager holds the links between users and TVs.
 - Some settings belong to the TV (room name, address, version). Others belong to the user's profile (calendar, news choices, unread messages) and follow the user to each TV.

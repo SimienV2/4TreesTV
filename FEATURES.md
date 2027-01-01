@@ -63,6 +63,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 22:11 | F6 | Note added: linking content to a user comes later |
 | 2027-01-01 22:12 | F12 | Added to Features |
 | 2027-01-01 22:15 | F6 | Decision added: users and TVs are many to many |
+| 2027-01-01 22:15 | F6 | Starting point added: one Admin user with many TVs |
 
 ## Built
 

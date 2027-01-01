@@ -134,19 +134,19 @@ Settled:
 - Decided: the home server pushes over ADB. There can be more than one TV, and each build goes to the one the owner means. The first is the TV where ADB already works from another device.
 - Decided: this is temporary. Later, an auto update feature with an on/off switch in Settings replaces it. That is not a list item yet. The app already has an Automatic updates switch in Settings, Updates, but it only controls a popup, and someone still has to press Install.
 
-Recommended design, not decided. It copies how Plex Manager is deployed:
+Design. It copies how Plex Manager is deployed:
 - One on-demand job per TV on the home server. It is switched off in the schedule, so it runs only when Claude starts it.
 - The job downloads the APK of the newest release, checks the file against the SHA-256 that GitHub lists for it, installs it over ADB, opens Home, and prints the version now on the TV. Claude compares that with the version just built and reports it.
 - The permanent key is checked twice: the GitHub build checks the fingerprint (see Signing) before it publishes, and Android refuses an update signed with a different key. So the server needs no Java or signing tools.
 - Don't use a self-hosted GitHub runner: this repo is public, and a pull request from a stranger could run code on the server.
 - Claude can only start the job while the owner's computer, which has the connection to the home server, is on and connected.
 
-One-time setup on the home server:
+One-time setup on the home server. The owner said to add the job:
 - The `adb` package.
 - One folder, not shared on the network, with the script, a settings file with each TV's address, the server's ADB key, and the last APK and log.
 - One on-demand job for each TV.
 - It adds no service that keeps running, no open port and no GitHub key.
-- The script can live in this repo. Names, addresses and keys can't.
+- The script is `tools/deploy/push-to-tv.sh`, and the steps are in docs/deploy.md. Names, addresses and keys stay on the server.
 
 One-time setup on each TV:
 - 1.0.0 was signed with a one-time key, so 1.0.001 can't install over it. Uninstall 1.0.0 first. Every later build installs in place.
@@ -157,11 +157,10 @@ One-time setup on each TV:
 
 To build:
 - The GitHub build publishes a release with the signed APK. It doesn't today. The repo is public, so each APK will be a public download.
-- The script, and setup steps in docs/.
 - No change to the app is needed.
 
 Open:
-- The owner's OK for the one-time setup on the home server.
+- The TV's address and ADB port, which go in the server's settings file and not in this repo.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.

@@ -33,6 +33,13 @@ Only the owner moves an item between lists.
 
 Installing on the TV is by hand for now. Live deploy is a Parked Item.
 
+## Coding standards
+**Keep the documents and instructions up to date automatically. The owner should never have to remind you.** This applies to every chat and every device.
+- A change isn't finished until the documents match it. Update them in the same change, test branches included.
+- When the owner decides or agrees something in chat, such as a name, color or layout, record it right away, and remove the open question it answers.
+- Where it goes: list items and their status in FEATURES.md, decisions in DECISIONS.md, what a build changed in CHANGELOG.md, behaviour and code structure in docs/ and README.md, and how we work in this file.
+- Before you report that work is done, check these files against what changed, and check that the update is pushed.
+
 ## Working with the owner
 Aim for an intuitive, collaborative conversation. The owner describes ideas in two ways:
 - **High level** (most features and wishes): add it to the list, say back in a line or two what you think is meant, and offer one recommendation if you have a good one. Don't ask for details until the item is close to being built.

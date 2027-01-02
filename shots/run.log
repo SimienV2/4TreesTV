@@ -1,0 +1,230 @@
+FEED 200 13692 10 https://feeds.npr.org/1001/rss.xml
+FEED 200 25908 30 https://www.cbsnews.com/latest/rss/main
+FEED 200 46221 29 https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss
+FEED 200 60717 25 https://feeds.nbcnews.com/nbcnews/public/news
+FEED 200 44033 25 https://abcnews.com/abcnews/topstories
+FEED 200 30537 20 https://www.pbs.org/newshour/feeds/rss/headlines
+FEED 200 124047 100 https://news.google.com/rss/search?q=when:24h+site:reuters.com&ceid=US:en&hl=en-US&gl=US
+FEED 200 31202 41 https://feeds.bbci.co.uk/news/world/rss.xml
+FEED 200 13140 10 https://feeds.skynews.com/feeds/rss/world.xml
+FEED 200 17186 25 https://www.aljazeera.com/xml/rss/all.xml
+FEED 202 0 0 https://www.espn.com/espn/rss/news
+FEED 200 36628 36 https://www.cbssports.com/rss/headlines/
+FEED 200 15564 25 https://www.mlb.com/feeds/news/rss.xml
+FEED 200 18448 20 https://www.tmz.com/rss.xml
+FEED FAIL https://collider.com/feed/ Remote end closed connection without response
+FEED 200 27690 30 https://www.cbsnews.com/latest/rss/entertainment
+adbd cannot run as root in production builds
+### 1.0.002, then the update
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 1457 ms
+Success
+Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
+Result: Bundle[{result=restored}]
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 1 old-home
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 523 ms
+shot 2 new-home
+shot 3 new-home-widgets
+shot 4 new-home-widgets-right
+tap World News (1126 629)
+shot 5 news-list
+shot 6 news-story
+shot 7 news-back
+### settings
+shot 8 set-home
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 9 set-widgets
+shot 10 set-widgets-end
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 11 set-sources
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 12 set-weather
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 13 set-apps
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 14 set-people-none
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 15 set-remote
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 16 set-tv
+shot 17 set-tv-end
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 18 set-permissions
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 19 set-backup
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 20 set-about
+cmd: Can't find service: phone
+tap Features, Wish List and Parked Items (1178 221)
+shot 21 lists
+shot 22 lists-open
+shot 23 lists-wish
+shot 24 lists-built
+shot 25 lists-back
+cmd: Can't find service: phone
+### a person
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+tap Not set up (1253 265)
+shot 26 person-name
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+NOT FOUND: Add
+shot 27 person-menu
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+NOT FOUND: Set PIN
+shot 28 pin-set
+shot 29 pin-again
+shot 30 person-pin
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 31 set-people
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 32 set-widgets-person
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 33 home-known
+shot 34 home-known-top
+shot 35 who
+shot 36 who-pin
+shot 37 who-pin-back
+shot 38 who-anon
+shot 39 settings-asks
+shot 40 settings-open
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 41 settings-pin
+shot 42 settings-pin-back
+### network share
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 43 share-empty
+tap Server (1212 372)
+tap OK (600 637)
+NOT FOUND: User name
+tap OK (600 397)
+NOT FOUND: Password
+NOT FOUND: OK
+NOT FOUND: Folder
+shot 44 share-wrong
+NOT FOUND: OK
+NOT FOUND: Password
+NOT FOUND: OK
+NOT FOUND: Folder
+shot 45 share-shares
+shot 46 share-folder
+shot 47 share-deeper
+shot 48 share-up
+NOT FOUND: New folder…
+NOT FOUND: OK
+shot 49 share-new
+shot 50 share-saved
+/srv/share:
+other
+tv
+
+/srv/share/other:
+
+/srv/share/tv:
+bedroom
+old
+
+/srv/share/tv/bedroom:
+
+/srv/share/tv/old:
+Starting: Intent { cmp=com.fourtrees.tv/.MainActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 51 cc
+cat: /data/data/com.fourtrees.tv/shared_prefs/home_dashboard_prefs.xml: Permission denied
+cat: /data/data/com.fourtrees.tv/shared_prefs/profiles.xml: Permission denied

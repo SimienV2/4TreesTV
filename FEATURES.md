@@ -3,7 +3,7 @@
 | List | Queued |
 |---|---|
 | [Features](#features) | 9 |
-| [Wish List](#wish-list) | 5 |
+| [Wish List](#wish-list) | 6 |
 | [Parked Items](#parked-items) | 0 |
 
 A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for the process.
@@ -20,7 +20,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F8 | Lists in the app: Features, Wish List and Parked Items appear under Settings, About, and stay current as the project develops | Ready. View-only on the TV. [Spec](DECISIONS.md#lists-in-the-app) |
 | F17 | Unknown User and Known User modes, and picking a profile with the remote. The TV starts as Unknown User, with apps and anonymous information only, and 4TreesTV stays awake and on screen. From W2. Related to F5, F6, F13 and F18 | Ready. Build together with F18. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
 | F18 | Security PIN on the User Profile, asked when a profile that has a PIN set up is opened from Unknown User. Profiles without a PIN open right away. From W2. Related to F17 | Ready. Build together with F17. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
-| F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town (blank when unknown). Extends the Plex Manager widgets in F5. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet, and who may see the streaming widget. [Spec](DECISIONS.md#plex-manager-library-widgets) |
+| F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town (blank when unknown). Extends the Plex Manager widgets in F5. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet. The streaming widget shows only on the Admin profile. [Spec](DECISIONS.md#plex-manager-library-widgets) |
 
 ## Wish List
 
@@ -31,6 +31,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | W3 | The home app is a notification hub for the User: text messages, Plex Manager Messages, cell Phone calls, google meet calls, AI Summary of email inboxes, and upcoming google calendar events. Overlaps F5 (Plex Manager unread messages, calendar), F6 (linking content to a user) and F7 (calendar sign-in). Note: on a shared TV, private notifications should show only for the person they belong to |
 | W4 | Plex Manager Hub: messages, requests, library, user admin. Read as: a place in 4TreesTV to use Plex Manager from the TV. Related to F6 (Account Links) and W3 (Plex Manager Messages). Note: user admin should be for the Admin only |
 | W5 | MultiView with Multiple Apps: up to 2 running apps playing at the same time as mini players, with the Home Screen and its widgets still showing. Two layouts to try. Related to F4, F5 and F22. [Spec](DECISIONS.md#multiview) |
+| W6 | Profile photos: use people's photos from Plex Manager as their profile pictures, for a more adult look than the emoji icons. Related to F6, F13 and F17. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
 
 ## Parked Items
 
@@ -109,6 +110,8 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-02 00:15 | F17 | Decided: the sign-in flow, and back to Unknown User when the screen goes blank. Changed from Needs an answer to Ready |
 | 2027-01-02 00:15 | F18 | Decided: the PIN is asked only for a profile that has one. Changed from Needs an answer to Ready |
 | 2027-01-02 00:25 | W5 | Added to Wish List |
+| 2027-01-02 04:13 | F22 | Decided: the streaming widget shows only on the Admin profile |
+| 2027-01-02 04:13 | W6 | Added to Wish List |
 
 ## Built
 

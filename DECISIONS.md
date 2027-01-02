@@ -131,9 +131,9 @@ How it fits with F5, so nothing is built twice:
 - Decided: "Plex Manager Location - if its unknown, please leave it blank". The widget shows no town when the location is unknown.
 - The closest town comes from a location lookup in Plex Manager. The owner is adding it there now (2027-01-01: "I'll add the feature now to Plex Manager"). The widget includes the town once that is live. The other parts of the widget don't depend on it.
 - A town worked out from an internet address is approximate. It can show a nearby city, or be wrong on a mobile connection or a VPN.
-- Recommended, not decided: who is watching, and where they are, is personal. Show this widget only in Known User mode, for the Admin.
+- Decided (2027-01-02): the streaming widget, with the town, shows only on the Admin profile. Who is watching, and where they are, is personal. Other profiles and Unknown User never see it.
+- Build note: the app has no Admin profile today, so a profile has to be marked as the Admin. See Account Links.
 - Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
-- Open: whether only the Admin sees the streaming widget.
 
 ## Account Links
 Feature F6. Planned. Related to F4 and F5. The owner's words:
@@ -570,7 +570,7 @@ F18, privacy in tiers:
 
 Profile pictures. The owner's words (2027-01-02): "I like the user icons, nice touch", "I'll need to find a more adult way to do this", "we also have a feature option in Plex Manager for Photos", "icons for now is fine".
 - Decided: the emoji icons stay for now.
-- Open: whether using people's photos from Plex Manager goes in Features or the Wish List.
+- Decided: using people's photos from Plex Manager is on the Wish List, as W6.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.

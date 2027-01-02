@@ -92,7 +92,7 @@ final class NetworkBackup {
         }, "network-backup").start();
     }
 
-    /** What went wrong, in plain words, with the technical reason under it. */
+    /** What went wrong, in plain words. The technical reason is added only when it isn't a known one. */
     private static String explain(Context c, Throwable t) {
         String all = "";
         Throwable root = t;
@@ -111,6 +111,7 @@ final class NetworkBackup {
                 || all.contains("NoRouteToHost")) {
             what = R.string.share_error_server;
         }
+        if (what != R.string.share_error_other) return I18n.resourceString(c, what);
         String detail = root.getMessage() == null ? root.getClass().getSimpleName() : root.getMessage();
         return I18n.resourceString(c, what) + "\n\n" + detail;
     }

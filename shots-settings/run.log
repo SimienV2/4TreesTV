@@ -1,0 +1,46 @@
+adbd cannot run as root in production builds
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 3749 ms
+Success
+Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
+tap Not Now (910 641)
+Result: Bundle[{result=restored}]
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+### settings
+shot 1 set-home
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 2 set-widgets
+shot 3 set-widgets-end
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 4 set-sources
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 5 set-weather
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 6 set-apps
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 7 set-people-none
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 8 set-remote
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 9 set-tv
+shot 10 set-tv-end
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 11 set-permissions
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 12 set-backup
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 13 set-about
+cmd: Can't find service: phone
+tap Features, Wish List and Parked Items (1178 221)
+shot 14 lists
+shot 15 lists-open
+shot 16 lists-wish
+shot 17 lists-built
+shot 18 lists-back
+cmd: Can't find service: phone
+cat: /data/data/com.fourtrees.tv/shared_prefs/home_dashboard_prefs.xml: Permission denied
+cat: /data/data/com.fourtrees.tv/shared_prefs/profiles.xml: Permission denied

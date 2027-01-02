@@ -3,7 +3,7 @@ Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 2628 ms
+Install command complete in 3640 ms
 Success
 Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
 tap Not Now (910 641)
@@ -46,33 +46,33 @@ java.lang.SecurityException: Package com.fourtrees.tv has not requested permissi
 	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:6334)
 	at android.os.Binder.execTransactInternal(Binder.java:1344)
 	at android.os.Binder.execTransact(Binder.java:1275)
-shot 1 people-focus
-shot 2 person-menu
-shot 3 on-pin
-shot 4 pin-set
-shot 5 pin-again
-shot 6 person-pin
+shot 1 people-cold
+shot 2 people-focus
+shot 3 person-menu
+shot 4 on-pin
+shot 5 pin-set
+shot 6 pin-again
+shot 7 person-pin
 Warning: Activity not started, intent has been delivered to currently running top-most instance.
 tap Not Now (776 685)
-shot 7 home-known
-shot 8 home-top
-shot 9 home-who-button
-shot 10 who
-shot 11 who-pin
-shot 12 who-pin-back
-shot 13 who-anon
-shot 14 settings-asks
-shot 15 settings-asks-pin
-shot 16 settings-wrong-pin
-shot 17 settings-open
+shot 8 home-known
+shot 9 home-top
+shot 10 home-who-button
+shot 11 who
+shot 12 who-pin
+shot 13 who-pin-back
+shot 14 who-anon
+shot 15 settings-asks
+shot 16 settings-asks-pin
+shot 17 settings-wrong-pin
+shot 18 settings-open
+shot 19 settings-pin
+shot 20 settings-pin-back
+shot 21 signed-in
+shot 22 on-remove
+shot 23 remove
+shot 24 removed
 Warning: Activity not started, intent has been delivered to currently running top-most instance.
-shot 18 settings-pin
-shot 19 settings-pin-back
-shot 20 signed-in
-shot 21 on-remove
-shot 22 remove
-shot 23 removed
-Warning: Activity not started, intent has been delivered to currently running top-most instance.
-shot 24 home-after-remove
+shot 25 home-after-remove
 cat: /data/data/com.fourtrees.tv/shared_prefs/home_dashboard_prefs.xml: Permission denied
 cat: /data/data/com.fourtrees.tv/shared_prefs/profiles.xml: Permission denied

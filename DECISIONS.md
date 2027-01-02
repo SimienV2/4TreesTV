@@ -385,18 +385,19 @@ Decided: add a ready-made SMB library to the app. Android has no built-in way to
 - Build note: this is the project's first library. smbj 0.14.0 (Apache 2.0), with asn-one, mbassador, SLF4J and Bouncy Castle. All are credited in NOTICE. The build downloads them from Maven Central and checks each file, so the repo holds no library files. It speaks SMB 2 and 3, not the old SMB 1. Not tested on Android 6.0.
 
 ## Browse for the network share folder
-Feature F23. Planned. Changes the Network share screen from F15. The owner's words (2027-01-02):
+Feature F23. Ready. Changes the Network share screen from F15. The owner's words (2027-01-02):
 - "For the folder location on the network share, I want to be able to browser the server and then save a folder location"
 - "Can you change the workflow"
 
 What the app does today: the folder is typed, as the share name and then the folders, such as `backups/tv`. It sits above the user name and password.
 
-Proposed flow, not agreed yet:
+Decided: this flow. The owner's word on the pictures (2027-01-02): "Perfect".
 1. Enter the server, user name and password. [Picture](docs/images/mockups/share-1-sign-in-then-browse.jpg)
 2. Open Folder. The TV signs in and lists the shares on the server. [Picture](docs/images/mockups/share-2-shares-on-the-server.jpg)
 3. Open folders with OK, and go up one with Back. "Use this folder" saves the one that is open. [Picture](docs/images/mockups/share-3-use-this-folder.jpg)
 4. Back on Network share, the folder is filled in and the connection is tested. [Picture](docs/images/mockups/share-4-folder-saved.jpg)
 
+- "New folder…" in step 3 makes a folder inside the one that is open, then opens it. It was recommended together with the pictures the owner approved, and drawn in afterwards.
 - The pictures show the simpler menus (F2), where this screen is under This TV. Names in them are made up.
 - Build note: the note about sign-ins in a backup, and Forget this share, stay on the screen.
 - Build note: a share that is already set up keeps working, with the same stored settings.

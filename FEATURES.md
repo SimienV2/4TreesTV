@@ -21,7 +21,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F17 | Unknown User and Known User modes, and picking a profile with the remote. The TV starts as Unknown User, with apps and anonymous information only, and 4TreesTV stays awake and on screen. From W2. Related to F5, F6, F13 and F18 | Ready. Build together with F18. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
 | F18 | Security PIN on the User Profile, asked when a profile that has a PIN set up is opened from Unknown User. Profiles without a PIN open right away. From W2. Related to F17 | Ready. Build together with F17. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
 | F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town (blank when unknown). Extends the Plex Manager widgets in F5. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet. The streaming widget shows only on the Admin profile. [Spec](DECISIONS.md#plex-manager-library-widgets) |
-| F23 | Browse the server to choose the network share folder, instead of typing it, and save that location. Changes F15 | Needs an answer: agree the pictures. [Spec](DECISIONS.md#browse-for-the-network-share-folder) |
+| F23 | Browse the server to choose the network share folder, instead of typing it, and save that location. Changes F15 | Ready. [Spec](DECISIONS.md#browse-for-the-network-share-folder) |
 
 ## Wish List
 
@@ -114,6 +114,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-02 04:13 | F22 | Decided: the streaming widget shows only on the Admin profile |
 | 2027-01-02 04:13 | W6 | Added to Wish List |
 | 2027-01-02 08:41 | F23 | Added to Features |
+| 2027-01-02 08:45 | F23 | Decided: the flow in the pictures. Changed from Needs an answer to Ready |
 
 ## Built
 

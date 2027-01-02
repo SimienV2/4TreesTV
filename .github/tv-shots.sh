@@ -80,3 +80,4 @@ esac
 pref home_dashboard_prefs | cut -c1-3000 | head -40; pref profiles
 adb logcat -d -b crash > shots/crash.txt; adb logcat -d | grep -E 'FATAL| E .*(fourtrees|AndroidRuntime)' | head -60 >> shots/crash.txt
 exit 0
+# 1798884411

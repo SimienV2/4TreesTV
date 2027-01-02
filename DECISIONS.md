@@ -30,7 +30,7 @@ Simpler menus, feature F2. Ready. The owner's words on the pictures (2027-01-02)
 - Build note: every setting that exists today must still be there. List them all before moving any, including the ones the pictures don't show, such as Plex Manager, Keep Alive, Caffeine, the ADB settings, Disable system launchers, Ad-blocking Private DNS, network backup and Uninstall.
 - Build note: some settings are in two places today, such as backup (Quick settings and About) and the weather and search shortcuts. Each gets one place.
 - Build note: update messages and documents that name a menu path, such as "Settings › Advanced › ADB operating mode".
-- Build note: a row in the Widgets picture for a source that isn't built yet (F5, F22) is added with that source, not before.
+- Build note: a row in the Widgets picture for a source that isn't built yet (F22, F24) is added with that source, not before.
 
 ## Settings access
 Feature F1. Built in 1.0.001.
@@ -76,16 +76,16 @@ Feature F4. Planned. The owner's words:
 - "As the clock moves around the screen based on its rotation and layout, this will feel like its live and in constant updates."
 - A custom RSS feed may come later. It is on the Wish List.
 - Keep: the Home Screen's open landscape and large clock, as decided in Look and style.
-- Open: where the information goes, which Plex Manager information to show beyond the widget sources in F5, and which teams, leagues, news sources and zip codes.
+- Open: where the information goes, which Plex Manager information to show beyond the widget sources in F24, and which teams, leagues, news sources and zip codes.
 
 ## Connection to Plex Manager
-Used by F4, F5, F6, F9 and F22.
+Used by F4, F6, F9, F22 and F24.
 - Largely settled: 4TreesTV uses Plex Manager's own TV connection, a two-way API with pairing. The Plex Manager project reported it live on 2027-01-01. 4TreesTV pairs with it and keeps its own entry up to date since 1.0.002.
 - Still missing: the data for the widgets. The API was asked to leave room for it, and adding it is work for the Plex Manager project.
 - Check the API's current guide, in the Plex Manager project, before building.
 
 ## Home Screen Widgets
-Feature F5. Planned. Related to F4 (Live Home Screen), F6 and F7. The owner's words:
+Feature F5. Ready. Related to F4 (Live Home Screen), F7, F17 and F24. The Plex Manager sources in this list were split off as F24 ("Yes, Split the widgets", 2027-01-02): see [Plex Manager widgets](#plex-manager-widgets). The owner's words:
 - "Updates to Widgets on the Home Screen"
 - "transparency should be 20% and configurable as part of settings"
 - "Widget Sources are going to include":
@@ -134,21 +134,30 @@ Sources. The owner's words (2027-01-02): "Remove FOX News", "Sports is good", "E
 | World News | Al Jazeera | `https://www.aljazeera.com/xml/rss/all.xml` | Decided |
 
 - Decided: no Fox News.
-- Proposed, not decided: NPR, CBS News and ESPN are on at the start, and the rest can be turned on in Settings.
+- Suggested to the owner, not answered: NPR, CBS News and ESPN are on at the start, and the rest can be turned on in Settings.
 - Build note: try every feed from a TV before the build is finished, and leave out any that doesn't work. ESPN's terms ask for unchanged headlines, a credit to ESPN, a link to its article and no ads. The BBC's ask for unchanged headlines, a credit and a link.
+
+Picking widgets, decided 2027-01-02. The owner's words: "they select from the split widgets the ones they want on the home screen".
+- Each profile turns widgets on or off in Settings, Widgets, for its own Home Screen. [Picture](docs/images/mockups/pick-your-widgets.jpg), not yet approved.
+- Build note: opening a headline widget's row also lets the person choose its sources.
+
+## Plex Manager widgets
+Feature F24. Planned. Split from F5 on 2027-01-02. Related to F6 and F22.
+- Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages.
+- The look, the place on the screen and the choice per profile are the same as in [Home Screen Widgets](#home-screen-widgets).
 - Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
 
 ## Plex Manager library widgets
-Feature F22. Planned. Extends F5. Related to F6, F7 and F17. The owner's words:
+Feature F22. Planned. Extends F24. Related to F6, F7 and F17. The owner's words:
 - "add Plex Manager library information as a 4TreesTV widget"
   - "most watched TV Shows"
   - "most Watch Movies"
   - "recently added TV Shows and Movies"
   - "currently streaming widget that shows the User who is actively watching and what is being watch; include the physical location (closest town) of the user"
 
-How it fits with F5, so nothing is built twice:
+How it fits with F24, so nothing is built twice:
 
-| This Feature | Already in F5 as |
+| This Feature | Already in F24 as |
 |---|---|
 | Most watched TV Shows | Most Watched TV Shows. The same widget |
 | Most watched Movies | Most Popular Movies. Build one widget, unless the owner wants both |
@@ -611,6 +620,16 @@ F18, privacy in tiers:
 - A profile can have a PIN.
 - A profile can have messaging not set up at all, so there is nothing private to show.
 - What the app does today: each profile can already have a 4-digit PIN. It is asked when switching to the profile and after a restart, but not when the TV wakes on the same profile. F18 closes that gap: with F17 the TV starts as Unknown User, so opening a profile with a PIN asks for it. A profile without a PIN never asks.
+
+The 4 profiles, decided 2027-01-02. The owner's words:
+- "One of the 4 profiles is modified", "And they select from the split widgets the ones they want on the home screen"
+- "If a profile is not setup or edited, then it should not be selectable when a TV is woken up from sleep or when powered on."
+
+Read as: every TV has 4 places for a profile. A person sets one up, and only then does it show on "Who's Watching?". Pictures, not yet approved: [the 4 profiles in Settings, People](docs/images/mockups/people-four-profiles.jpg), [only the ones set up can be picked](docs/images/mockups/only-set-up-profiles.jpg).
+- "Who's Watching?" also shows when the TV is turned on, not only when it wakes.
+- Build note: a profile counts as set up once it has been given a name. The app's own first profile, "Person 1", doesn't count until it is edited. Keep its layout and settings.
+- Build note: while no profile is set up, skip "Who's Watching?" and let Settings open directly. Otherwise nobody could set up the first one.
+- Build note: Unknown User has its own widget choices, in Settings, People. It never offers Calendar or Notes.
 
 Settings, decided 2027-01-02. The owner's words: "PIN is required to enter settings if PIN is enabled for the User logged into the system."
 - Decided ("Yes, pick a profile works better"): opening Settings as an Unknown User shows "Who's Watching?" first. A profile with a PIN asks for it, once, and Settings then opens.

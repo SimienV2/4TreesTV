@@ -82,6 +82,7 @@ Feature F4. Planned. The owner's words:
 Used by F4, F6, F9, F22 and F24.
 - Largely settled: 4TreesTV uses Plex Manager's own TV connection, a two-way API with pairing. The Plex Manager project reported it live on 2027-01-01. 4TreesTV pairs with it and keeps its own entry up to date since 1.0.002.
 - Still missing: the data for the widgets. The API was asked to leave room for it, and adding it is work for the Plex Manager project.
+- Asked for on 2027-01-02, as a feature the owner can paste into the Plex Manager project: most watched, recently added, watching now and unread messages, as read-only calls, and linking a 4TreesTV profile to a Plex Manager user with a code that the user types in Plex Manager. Posters come through Plex Manager. Watching now works only for a profile linked to an Admin.
 - Check the API's current guide, in the Plex Manager project, before building.
 
 ## Home Screen Widgets
@@ -145,7 +146,8 @@ Picking widgets, decided 2027-01-02. The owner's words: "they select from the sp
 
 ## Remove Memory Cleanup
 Feature F25. Ready. The owner's words (2027-01-02): "Add to feature list - remove memory cleanup".
-- Read as: the Memory Cleanup widget goes from the Home Screen and from the widget choices in Settings. The Clean button in Control Panel stays.
+- The Memory Cleanup widget goes from the Home Screen and from the widget choices in Settings.
+- Decided (2027-01-02, "I'm not going to have any clean features"): the Memory button in Control Panel, which force-closes recent apps, goes too. Its place becomes Recent Apps, which was behind a long press on it. Closing an app from Recent Apps stays.
 - Build note: a TV that has it switched on, and a settings backup that includes it, must still load without an error or a gap.
 
 ## Cinema and Plex widgets

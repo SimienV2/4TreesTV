@@ -23,7 +23,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town (blank when unknown). Extends the Plex Manager widgets in F24. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet. The streaming widget shows only on the Admin profile. [Spec](DECISIONS.md#plex-manager-library-widgets) |
 | F23 | Browse the server to choose the network share folder, instead of typing it, and save that location. Changes F15 | Ready. [Spec](DECISIONS.md#browse-for-the-network-share-folder) |
 | F24 | Plex Manager widgets: Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages, picked per profile like the widgets in F5. Split from F5. Related to F6 and F22 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet. [Spec](DECISIONS.md#plex-manager-widgets) |
-| F25 | Remove Memory Cleanup from the widgets | Ready. [Spec](DECISIONS.md#remove-memory-cleanup) |
+| F25 | Remove Memory Cleanup from the widgets, and the Memory button from Control Panel | Ready. [Spec](DECISIONS.md#remove-memory-cleanup) |
 | F26 | A "Cinema and Plex widgets" heading in the Widgets menu, for Most Watched, Top Movies & Series and Now in Cinemas. They are off at the start, and the Plex Manager widgets join them later. Related to F5, F22 and F24 | Ready. [Spec](DECISIONS.md#cinema-and-plex-widgets) |
 
 ## Wish List
@@ -135,6 +135,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-02 09:26 | F26 | Added to Features, Ready |
 | 2027-01-02 09:26 | W7 | Added to Wish List |
 | 2027-01-02 09:26 | F5 | Decided: the widgets and sources that are on at the start, what OK does on a headline, and no Indian news sources for now |
+| 2027-01-02 09:30 | F25 | Decided: no clean features at all, so the Memory button in Control Panel goes too |
 
 ## Built
 

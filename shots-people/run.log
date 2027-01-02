@@ -3,7 +3,7 @@ Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 1933 ms
+Install command complete in 1204 ms
 Success
 Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
 tap Not Now (910 641)
@@ -13,58 +13,8 @@ Warning: Activity not started, intent has been delivered to currently running to
 ### a person
 tap Not set up (1253 265)
 shot 1 person-name
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'group'
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'group'
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'group'
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'group'
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'group'
-NOT FOUND: Add
+tap Add (600 445)
 shot 2 person-menu
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'group'
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'group'
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'group'
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'group'
-Traceback (most recent call last):
-  File "<string>", line 4, in <module>
-    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'group'
 NOT FOUND: Set PIN
 shot 3 pin-set
 shot 4 pin-again
@@ -89,9 +39,9 @@ shot 17 settings-pin-back
 Warning: Activity not started, intent has been delivered to currently running top-most instance.
 shot 18 share-empty
 tap Server (1212 372)
-tap OK (600 397)
+tap OK (600 637)
 NOT FOUND: User name
-NOT FOUND: OK
+tap OK (600 397)
 NOT FOUND: Password
 NOT FOUND: OK
 NOT FOUND: Folder

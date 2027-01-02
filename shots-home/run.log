@@ -4,7 +4,7 @@ FEED 200 46221 29 https://flipboard.com/@associatedpress/top-stories-u7govdf1z.r
 FEED 200 60717 25 https://feeds.nbcnews.com/nbcnews/public/news
 FEED 200 44033 25 https://abcnews.com/abcnews/topstories
 FEED 200 30537 20 https://www.pbs.org/newshour/feeds/rss/headlines
-FEED 200 124909 100 https://news.google.com/rss/search?q=when:24h+site:reuters.com&ceid=US:en&hl=en-US&gl=US
+FEED 200 124143 100 https://news.google.com/rss/search?q=when:24h+site:reuters.com&ceid=US:en&hl=en-US&gl=US
 FEED 200 31202 41 https://feeds.bbci.co.uk/news/world/rss.xml
 FEED 200 13140 10 https://feeds.skynews.com/feeds/rss/world.xml
 FEED 200 17186 25 https://www.aljazeera.com/xml/rss/all.xml
@@ -20,7 +20,7 @@ Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 1727 ms
+Install command complete in 1816 ms
 Success
 Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
 Result: Bundle[{result=restored}]
@@ -31,13 +31,13 @@ Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 510 ms
+Install command complete in 521 ms
 shot 2 new-home
 shot 3 new-home-widgets
 shot 4 new-home-widgets-right
-tap World News (1126 629)
-shot 5 news-list
-shot 6 news-story
-shot 7 news-back
+shot 5 news-focus
+shot 6 news-list
+shot 7 news-story
+shot 8 news-back
 cat: /data/data/com.fourtrees.tv/shared_prefs/home_dashboard_prefs.xml: Permission denied
 cat: /data/data/com.fourtrees.tv/shared_prefs/profiles.xml: Permission denied

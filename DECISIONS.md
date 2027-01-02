@@ -161,6 +161,11 @@ Feature F24. Planned. Split from F5 on 2027-01-02. Related to F6 and F22.
 - Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages.
 - The look, the place on the screen and the choice per profile are the same as in [Home Screen Widgets](#home-screen-widgets).
 - Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
+- Open: each title's Plex ID and its server's ID are probably needed from Plex Manager too, for F27.
+
+Opening Plex, feature F27. The owner's words (2027-01-02): "Clicking on a Plex widget launches the Plex app".
+- Decided (2027-01-02, "Yes, I would like that, if possible"): OK on a movie or show opens that title in Plex where the app allows it, and otherwise opens Plex.
+- It is built together with the Plex widgets (F22, F24).
 
 ## Plex Manager library widgets
 Feature F22. Planned. Extends F24. Related to F6, F7 and F17. The owner's words:

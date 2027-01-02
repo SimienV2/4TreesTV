@@ -2,7 +2,7 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 13 |
+| [Features](#features) | 14 |
 | [Wish List](#wish-list) | 7 |
 | [Parked Items](#parked-items) | 0 |
 
@@ -25,6 +25,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F24 | Plex Manager widgets: Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages, picked per profile like the widgets in F5. Split from F5. Related to F6 and F22 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet. [Spec](DECISIONS.md#plex-manager-widgets) |
 | F25 | Remove Memory Cleanup from the widgets, and the Memory button from Control Panel | Ready. [Spec](DECISIONS.md#remove-memory-cleanup) |
 | F26 | A "Cinema and Plex widgets" heading in the Widgets menu, for Most Watched, Top Movies & Series and Now in Cinemas. They are off at the start, and the Plex Manager widgets join them later. Related to F5, F22 and F24 | Ready. [Spec](DECISIONS.md#cinema-and-plex-widgets) |
+| F27 | Clicking on a Plex widget launches the Plex app. On a movie or show, it opens that title in Plex if possible, and otherwise just Plex. Related to F22 and F24 | Needs an answer: the widget data from F24, with each title's Plex ID and its server's ID. [Spec](DECISIONS.md#plex-manager-widgets) |
 
 ## Wish List
 
@@ -136,6 +137,8 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-02 09:26 | W7 | Added to Wish List |
 | 2027-01-02 09:26 | F5 | Decided: the widgets and sources that are on at the start, what OK does on a headline, and no Indian news sources for now |
 | 2027-01-02 09:30 | F25 | Decided: no clean features at all, so the Memory button in Control Panel goes too |
+| 2027-01-02 09:38 | F27 | Added to Features. It comes with the Plex widgets, after 1.0.003 |
+| 2027-01-02 09:39 | F27 | Decided: open the chosen title in Plex if possible, otherwise open Plex |
 
 ## Built
 

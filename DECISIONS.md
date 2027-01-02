@@ -90,6 +90,7 @@ Feature F5. Planned. Related to F4 (Live Home Screen), F6 and F7. The owner's wo
 - "transparency should be 20% and configurable as part of settings"
 - "Widget Sources are going to include":
   - US News Headlines
+  - World News Headlines (added 2027-01-02)
   - US Sports Headlines
   - Entertainment News
   - Weather
@@ -111,7 +112,7 @@ The owner's words on the pictures (2027-01-02):
 - Decided (2027-01-02): each profile has its own widgets, including its notes and calendar. The owner's words: "Yes, each profile has their own widgets".
 - Build note: today they are stored once per TV. Keep what is already there when this is built, so no one's notes or widget choices are lost in the update.
 
-Sources. The owner's words (2027-01-02): "Remove FOX News", "Sports is good", "Entertainment is good". All are free feeds that need no account, and each returned current headlines when checked, except where noted.
+Sources. The owner's words (2027-01-02): "Remove FOX News", "Sports is good", "Entertainment is good", "please add all five" (AP, Reuters, Sky News, BBC News and Al Jazeera), and "For international News, I actually want headlines from international sources about international News; not international sources for U. S. News." All are free feeds that need no account, and each returned current headlines when checked, except where noted.
 
 | Widget | Source | Feed | Status |
 |---|---|---|---|
@@ -126,15 +127,15 @@ Sources. The owner's words (2027-01-02): "Remove FOX News", "Sports is good", "E
 | Entertainment | TMZ | `https://www.tmz.com/rss.xml` | Decided |
 | Entertainment | Collider | `https://collider.com/feed/` | Decided |
 | Entertainment | CBS Entertainment | `https://www.cbsnews.com/latest/rss/entertainment` | Decided |
-| News | AP | `https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss` | Proposed. AP has no feed of its own now. This is its Flipboard page |
-| News | Reuters | `https://news.google.com/rss/search?q=when:24h+site:reuters.com&ceid=US:en&hl=en-US&gl=US` | Proposed, not checked. Reuters has no feed of its own now. This is Google News showing only Reuters |
-| International, about the U.S. | Sky News | `https://feeds.skynews.com/feeds/rss/us.xml` | Proposed |
-| International, about the U.S. | BBC News | `https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml` | Proposed, not checked |
-| International, world news | Al Jazeera | `https://www.aljazeera.com/xml/rss/all.xml` | Proposed |
+| News | AP | `https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss` | Decided. AP has no feed of its own now. This is its Flipboard page |
+| News | Reuters | `https://news.google.com/rss/search?q=when:24h+site:reuters.com&ceid=US:en&hl=en-US&gl=US` | Decided, not checked. Reuters has no feed of its own now. This is Google News showing only Reuters |
+| World News | Sky News | `https://feeds.skynews.com/feeds/rss/world.xml` | Decided |
+| World News | BBC News | `https://feeds.bbci.co.uk/news/world/rss.xml` | Decided, not checked |
+| World News | Al Jazeera | `https://www.aljazeera.com/xml/rss/all.xml` | Decided |
 
 - Decided: no Fox News.
 - Proposed, not decided: NPR, CBS News and ESPN are on at the start, and the rest can be turned on in Settings.
-- Build note: try every feed from a TV before the build is finished. ESPN's terms ask for unchanged headlines, a credit to ESPN, a link to its article and no ads. The BBC's ask for unchanged headlines, a credit and a link.
+- Build note: try every feed from a TV before the build is finished, and leave out any that doesn't work. ESPN's terms ask for unchanged headlines, a credit to ESPN, a link to its article and no ads. The BBC's ask for unchanged headlines, a credit and a link.
 - Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
 
 ## Plex Manager library widgets
@@ -612,7 +613,7 @@ F18, privacy in tiers:
 - What the app does today: each profile can already have a 4-digit PIN. It is asked when switching to the profile and after a restart, but not when the TV wakes on the same profile. F18 closes that gap: with F17 the TV starts as Unknown User, so opening a profile with a PIN asks for it. A profile without a PIN never asks.
 
 Settings, decided 2027-01-02. The owner's words: "PIN is required to enter settings if PIN is enabled for the User logged into the system."
-- To confirm before the build: an Unknown User isn't logged in, so this rule doesn't say what happens. Recommended: opening Settings as an Unknown User shows "Who's Watching?" first. A profile with a PIN asks for it, once, and Settings then opens.
+- Decided ("Yes, pick a profile works better"): opening Settings as an Unknown User shows "Who's Watching?" first. A profile with a PIN asks for it, once, and Settings then opens.
 - Build note: changing or removing a profile's PIN, and removing a profile that has one, already ask for that PIN today. Keep that.
 
 - Build note: Unknown User is not one of the 4 profiles in F13. In the pictures it uses the same Home Screen, apps and wallpaper, with no name in the greeting. The button at the top right opens the profile page at any time.

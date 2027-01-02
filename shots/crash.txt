@@ -1,0 +1,4 @@
+01-02 00:33:44.849  4680  4680 E om.fourtrees.tv: Not starting debugger since process cannot load the jdwp agent.
+01-02 00:44:04.738 10518 10518 E om.fourtrees.tv: Not starting debugger since process cannot load the jdwp agent.
+01-02 00:44:21.494 10670 10670 E om.fourtrees.tv: Not starting debugger since process cannot load the jdwp agent.
+01-02 00:44:38.146 10822 10822 E om.fourtrees.tv: Not starting debugger since process cannot load the jdwp agent.

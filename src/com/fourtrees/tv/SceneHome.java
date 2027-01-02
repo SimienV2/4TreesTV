@@ -469,6 +469,8 @@ final class SceneHome {
         overlay.addView(topRightRow, trlp);
     }
 
+    private static final int WHO_BAR_MAX = 160;
+
     void refreshWhoBar() {
         if (whoBar == null) return;
         whoBar.removeAllViews();
@@ -479,16 +481,26 @@ final class SceneHome {
         }
         whoBar.setVisibility(View.VISIBLE);
         String curId = Profiles.current(host).id;
+        // The bar must stay clear of the greeting and the date in the middle. When all the names don't
+        // fit, the others show only their icon.
+        android.text.TextPaint measure = new android.text.TextPaint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+        measure.setTypeface(Ui.font(host, "semibold"));
+        measure.setTextSize(dp(11));
+        float all = 0f;
+        for (Profiles.Profile p : ps) all += measure.measureText(I18n.profileName(host, p.name)) + dp(26);
+        boolean compact = all > dp(WHO_BAR_MAX);
         for (Profiles.Profile p : ps) {
             boolean active = p.id.equals(curId);
+            boolean iconOnly = compact && !active && !p.emoji.isEmpty();
             TextView pill = new TextView(host);
             Ui.textSize(pill, 11f);
             pill.setTypeface(Ui.font(host, "semibold"));
-            pill.setText(I18n.profileName(host, p.name));
-            pill.setPadding(dp(13), dp(6), dp(13), dp(6));
+            pill.setText(iconOnly ? p.emoji : I18n.profileName(host, p.name));
+            if (iconOnly) pill.setContentDescription(I18n.profileName(host, p.name));
+            int side = dp(iconOnly ? 5 : compact ? 9 : 13);
+            pill.setPadding(side, dp(6), side, dp(6));
             pill.setSingleLine(true);
-            // Four long names must not crowd the clock.
-            pill.setMaxWidth(dp(ps.size() > 3 ? 96 : 130));
+            pill.setMaxWidth(dp(compact ? WHO_BAR_MAX - 26 * (ps.size() - 1) : WHO_BAR_MAX));
             pill.setEllipsize(android.text.TextUtils.TruncateAt.END);
             if (active) {
                 GradientDrawable abg = new GradientDrawable();

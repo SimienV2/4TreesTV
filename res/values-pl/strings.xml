@@ -435,7 +435,7 @@
     <string name="text_you_can_also_configure_buttons_later_in" formatted="false">"Możesz również skonfigurować przyciski później w Ustawieniach"</string>
     <string name="text_you_re_all_set" formatted="false">"Jesteś gotowy"</string>
     <string name="text_your_name" formatted="false">"Twoje imię"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Twoje imię i awatar. Każdy profil przechowuje własne aplikacje, tło i ekran główny. Maksymalnie trzy osoby mogą mieć profil."</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Twoje imię i awatar. Każdy profil przechowuje własne aplikacje, tło i ekran główny. Maksymalnie cztery osoby mogą mieć profil."</string>
     <string name="weather_condition_sunny">"Słonecznie"</string>
     <string name="weather_condition_clear">"Bezchmurnie"</string>
     <string name="weather_condition_mostly_sunny">"Przeważnie słonecznie"</string>

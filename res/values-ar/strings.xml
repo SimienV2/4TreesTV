@@ -1398,7 +1398,7 @@
     <string name="text_you_need_the_adb_mode_enabled_for_this_t">"تحتاج إلى تفعيل وضع ADB لخطوة استكشاف الأخطاء هذه. يمكنك دائمًا تغيير وضع ADB من الإعدادات لاحقًا.\\n\\nهل تريد تفعيل ADB الآن أم تخطي هذه الخطوة؟"</string>
     <string name="text_your_home_screen">"شاشتك الرئيسية"</string>
     <string name="text_your_name">"اسمك"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee">"اسمك وصورة رمزية. يحتفظ كل ملف شخصي بتطبيقاته وخلفيته وشاشته الرئيسية. يمكن إنشاء ملف لثلاثة أشخاص كحد أقصى."</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee">"اسمك وصورة رمزية. يحتفظ كل ملف شخصي بتطبيقاته وخلفيته وشاشته الرئيسية. يمكن إنشاء ملف لأربعة أشخاص كحد أقصى."</string>
     <string name="text_zoom">"التكبير"</string>
     <string name="text_zoom_in">"تكبير"</string>
     <string name="text_zoom_out">"تصغير"</string>

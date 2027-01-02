@@ -1398,7 +1398,7 @@
     <string name="text_you_need_the_adb_mode_enabled_for_this_t">"इस समस्या निवारण चरण के लिए ADB मोड चालू होना आवश्यक है। आप बाद में कभी भी सेटिंग्स से ADB मोड बदल सकते हैं।\\n\\nक्या आप अभी ADB चालू करना चाहेंगे या यह चरण छोड़ना चाहेंगे?"</string>
     <string name="text_your_home_screen">"आपकी होम स्क्रीन"</string>
     <string name="text_your_name">"आपका नाम"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee">"आपका नाम और एक अवतार। प्रत्येक प्रोफ़ाइल में उसके अपने ऐप्स, बैकग्राउंड और होम स्क्रीन होते हैं। अधिकतम तीन लोगों की प्रोफ़ाइल हो सकती है।"</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee">"आपका नाम और एक अवतार। प्रत्येक प्रोफ़ाइल में उसके अपने ऐप्स, बैकग्राउंड और होम स्क्रीन होते हैं। अधिकतम चार लोगों की प्रोफ़ाइल हो सकती है।"</string>
     <string name="text_zoom">"ज़ूम"</string>
     <string name="text_zoom_in">"ज़ूम इन करें"</string>
     <string name="text_zoom_out">"ज़ूम आउट करें"</string>

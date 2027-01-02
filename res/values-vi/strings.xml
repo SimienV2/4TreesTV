@@ -1077,7 +1077,7 @@
     <string name="text_you_re_all_set" formatted="false">"Mọi thứ đã sẵn sàng"</string>
     <string name="text_your_home_screen" formatted="false">"Màn hình chính của bạn"</string>
     <string name="text_your_name" formatted="false">"Tên của bạn"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Tên và ảnh đại diện của bạn. Mỗi hồ sơ có ứng dụng, nền và màn hình chính riêng. Hỗ trợ tối đa ba người, mỗi người một hồ sơ."</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Tên và ảnh đại diện của bạn. Mỗi hồ sơ có ứng dụng, nền và màn hình chính riêng. Hỗ trợ tối đa bốn người, mỗi người một hồ sơ."</string>
     <string name="text_zoom" formatted="false">"Thu phóng"</string>
     <string name="text_zoom_in" formatted="false">"Phóng to"</string>
     <string name="text_zoom_out" formatted="false">"Thu nhỏ"</string>

@@ -1398,7 +1398,7 @@
     <string name="text_you_need_the_adb_mode_enabled_for_this_t">"Für diesen Schritt zur Fehlerbehebung muss der ADB-Modus aktiviert sein. Du kannst den ADB-Modus später jederzeit in den Einstellungen ändern.\\n\\nMöchtest du ADB jetzt aktivieren oder diesen Schritt überspringen?"</string>
     <string name="text_your_home_screen">"Dein Startbildschirm"</string>
     <string name="text_your_name">"Dein Name"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee">"Dein Name und ein Avatar. Jedes Profil behält eigene Apps, Hintergrund und Startbildschirm. Bis zu drei Personen können eines haben."</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee">"Dein Name und ein Avatar. Jedes Profil behält eigene Apps, Hintergrund und Startbildschirm. Bis zu vier Personen können eines haben."</string>
     <string name="text_zoom">"Zoom"</string>
     <string name="text_zoom_in">"Vergrößern"</string>
     <string name="text_zoom_out">"Verkleinern"</string>

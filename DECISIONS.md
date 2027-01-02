@@ -62,7 +62,7 @@ Feature F4. Planned. The owner's words:
 
 ## Connection to Plex Manager
 Used by F4, F5, F6, F9 and F22.
-- Largely settled: 4TreesTV uses Plex Manager's own TV connection, a two-way API with pairing. The Plex Manager project reported it live on 2027-01-01. 4TreesTV has no code for it yet.
+- Largely settled: 4TreesTV uses Plex Manager's own TV connection, a two-way API with pairing. The Plex Manager project reported it live on 2027-01-01. 4TreesTV pairs with it and keeps its own entry up to date since 1.0.002.
 - Still missing: the data for the widgets. The API was asked to leave room for it, and adding it is work for the Plex Manager project.
 - Check the API's current guide, in the Plex Manager project, before building.
 
@@ -147,13 +147,13 @@ Feature F7. Planned. Related to F4 and F5. The owner's words:
 - Open: which news and sports resources to offer, and whether "input" means the owner can also type in their own source. W1 (custom RSS feed) is related.
 
 ## Remove Football and Cricket
-Feature F10. Ready. Related to F5. The owner's words:
+Feature F10. Built in 1.0.002. Related to F5. The owner's words:
 - "Remove Football Matches, Cricket from Widget content"
 - Build note: both widgets go from the Home Screen and from the widget choices in Settings. The other widgets stay. US Sports Headlines (F5) is a separate source and is still wanted.
 - Build note: a TV that already has them switched on, and a settings backup that includes them, must still load without an error or a gap on the Home Screen.
 
 ## Room name
-Feature F11. Ready. Related to F9 (the shared list of TVs). The owner's words:
+Feature F11. Built in 1.0.002. Related to F9 (the shared list of TVs). The owner's words:
 - "when installing 4TreesTV you need to get the name of the Room the TV is going into"
 - "this is displayed on the Home Screen, but that we'll change later on"
 - What the app does today: first-time setup asks for a profile name and avatar, not a room. The name in the Home Screen greeting ("Good evening, ...") is that profile name, so the room name is a new, separate setting.
@@ -161,7 +161,7 @@ Feature F11. Ready. Related to F9 (the shared list of TVs). The owner's words:
 - Build note: the room name belongs to the TV, not to a profile. Restoring one TV's backup on another TV must not give both the same room name without asking.
 - Decided: for now, the room name is on its own small line above the greeting on Home.
 - Build note: the greeting can be switched off in Settings. The room name still shows in the same place.
-- Recommended, not decided: make it editable in Settings, and later use the same name as the TV's entry in Plex Manager.
+- Built: it can be changed in Settings, Quick and Home, This TV. On a TV that is connected to Plex Manager, both sides use the same name, and the newest change wins. A restored backup never changes the name of a TV that has one.
 
 ## Lists in the app
 Feature F8. Planned. The owner's words:
@@ -184,7 +184,7 @@ Open and recommended:
 - For the build: the History table in FEATURES.md holds the dates. The Built table has no areas yet, so finished items need one before they can be grouped.
 
 ## Live deploy
-Feature F9, was P1. Planned. The owner's words:
+Feature F9, was P1. Built in 1.0.002. The owner's words:
 - "the next major update is the auto deploy feature"
 - "after the current build has been created and you have an APK the next deploy needs to be able to auto deploy straight to the TV"
 - "this can be done via ADB as I can push an APK to it today from atvtools"
@@ -237,24 +237,18 @@ One shared list of TVs. The owner's words:
 - The Plex Manager side is work for the Plex Manager project.
 - The format of `tvs.json` is in tools/deploy/README.md. Plex Manager is built to match it, so change both together.
 
-How the two share the list. Proposed, not decided:
+How the two share the list. Built in 1.0.002, the way Plex Manager offers it:
 - Pairing: the TV shows a short code, the owner approves it in Plex Manager, and Plex Manager gives that TV its own key.
 - A small API in Plex Manager, with a version number, on the home network only. Each TV can read its own entry and update its own name, address, ADB port, installed version and last-seen time. It can't change another TV, or whether pushes are allowed.
 - Plex Manager rewrites `tvs.json` on the home server.
-- For the app, this means a pairing screen in Settings, a private place for the key, and an update to Plex Manager when something changes. Agree the screen as a mockup first. Keep the key out of the settings backup, which is a plain file in the TV's Download folder and copies every stored setting.
-- To build in the script: check whether pushes are allowed, and record each result in a file that Plex Manager can read. It does neither yet.
-- Open: whether the owner agrees to this, and which side wins if both change the same entry.
+- For the app, this means a pairing screen in Settings, a private place for the key, and an update to Plex Manager when something changes. Keep the key out of the settings backup, which is a plain file in the TV's Download folder and copies every stored setting.
+- Built: Settings, Quick and Home, This TV, Plex Manager. The TV shows a code, and sends its name, address, ADB port and version when they change. The newest name wins. The key is stored encrypted on the TV and is never in a backup.
+- When pushes are off for a TV, Plex Manager leaves its address empty in `tvs.json`, so the script can't reach it. The script records each push in `log/<id>.log`, which Plex Manager reads today, and in `results/<id>.json`.
 
-To build:
-- The GitHub build publishes a release with the signed APK. It doesn't today. The repo is public, so each APK will be a public download.
-- No change to the app is needed.
-
-Open:
-- The TV's address and ADB port, which go in the server's TV list and not in this repo.
-- The open point under How the two share the list. It doesn't hold up the first push.
+Built: each build on `main` publishes a release with the signed APK, and only when it has the permanent key. The repo is public, so each APK is a public download. The app's own update check finds the same release.
 
 ## Backup before an update
-Feature F12. Ready. Related to F9 (Live deploy). The owner's words:
+Feature F12. Built in 1.0.002. Related to F9 (Live deploy). The owner's words:
 - "when deploying a new update, we need to make sure there is a backup created beforehand"
 - "backups and settings stored in JSON will be stored" on the home server, and "pushed from" it "when required"
 - "maybe not everytime there is a build but a centrally located backup would be help"
@@ -265,25 +259,24 @@ What the app does today:
 - It leaves out everything the app keeps as a file: custom icons, custom wallpapers, each profile's Continue Watching list, and the app's own ADB key.
 - The home server can't start a backup or a restore. Both need someone to press the row in Settings. The app gives ADB no command for it, Android's own backup is switched off for the app, and a release build doesn't let ADB read its private files.
 
-To build:
+Built:
 - In the app: a backup command and a restore command that work over ADB with nobody at the TV. Only ADB may use them, not other apps on the TV, because the backup holds sign-ins.
 - Keep the backup format, so older backups still restore.
-- In the push script: back up, check that the file is complete, and only then install. A separate job restores a chosen backup.
+- In the push script: back up, check that the file is complete, and only then install. The same script restores a chosen backup.
 - After a restore, the ADB pairing state must match the TV and not the backup. Today a restored backup can say paired when the app is not.
 - The version on the TV needs these commands before the server can use them. So before the first update that adds them, the owner makes the backup by hand in Settings.
 
 Decided: back up before every push, and keep the last 5 for each TV.
 
-Recommended, not decided:
-- Stop the push if the backup fails.
-- Restore only when the owner asks.
+Built this way:
+- The push stops if the backup fails.
+- A restore runs only when the owner asks, and first saves what is on the TV now.
 - Backups stay in the private folder on the home server, one set per TV, and never go in this repo.
-- Build it together with F9.
 
 Not in this build: custom icons and wallpapers stay out of the backup, as today. They aren't settings, and they make it bigger.
 
 ## Four profiles
-Feature F13. Ready. Related to F6. The owner's words:
+Feature F13. Built in 1.0.002. Related to F6. The owner's words:
 - "up that to 4 profiles per TV"
 - Build note: the limit is `MAX` in `Profiles.java`.
 - Build note: the profile picker already shows four items today (3 profiles and Add User), so 4 profiles take the same width and the remote moves along them in the same way. Settings, Profiles is a list and needs no layout change.
@@ -292,7 +285,7 @@ Feature F13. Ready. Related to F6. The owner's words:
 - The existing 3 profiles and older backups keep working.
 
 ## Remove CleanYourTV
-Feature F14. Ready. Related to F2. The owner's words:
+Feature F14. Built in 1.0.002. Related to F2. The owner's words:
 - "Feature Removal - Advanced-CleanYourTV"
 - "remove all the menu options to CleanYourTV"
 - "keep disable system launchers and ad-blocking private DNS"
@@ -335,7 +328,7 @@ SYSTEM LAUNCHERS & AD BLOCKING
 - Build note: "Turn apps back on" goes under these two rows when it shows.
 
 ## Network backup
-Feature F15. Ready. Related to F12. The owner's words:
+Feature F15. Built in 1.0.002. Related to F12. The owner's words:
 - "Backup Settings - add an option to save to an SMB location"
 - "Restore Settings - add an option to save to an SMB location". Read as: restore from an SMB location.
 
@@ -354,17 +347,17 @@ BACKUP & RESTORE
   Network share                          Not set up
 ```
 
-Recommended, not decided:
+Built this way:
 - Enter the share once (address, folder, user name, password) and use it for both. If it isn't set up, either row opens that screen first.
 - Put the room name (F11) and the date in the file name, so TVs don't overwrite each other.
 - Store the password encrypted on the TV. Never write it into a backup. Today's backup copies every stored setting, so it has to be left out on purpose, and a restore must not clear the share that is set up.
 - A backup holds sign-ins as readable text (see F12), so use a share that only the owner can open.
 
 Decided: add a ready-made SMB library to the app. Android has no built-in way to save to an SMB share.
-- Build note: this is the project's first library. Pick a well-known one whose license fits Apache 2.0, credit it in NOTICE, check that it works on the oldest Android the app supports (6.0), and update "no libraries" in CLAUDE.md.
+- Build note: this is the project's first library. smbj 0.14.0 (Apache 2.0), with asn-one, mbassador, SLF4J and Bouncy Castle. All are credited in NOTICE. The build downloads them from Maven Central and checks each file, so the repo holds no library files. It speaks SMB 2 and 3, not the old SMB 1. Not tested on Android 6.0.
 
 ## About text
-Feature F16. Ready. The owner's words:
+Feature F16. Built in 1.0.002. The owner's words:
 - "under About menu option update the Original Project text to tvOS by Apple, INC."
 - "remove reference to techgenius; include reference to Apple, INC"
 
@@ -377,7 +370,7 @@ What stays, because the license (Apache 2.0, section 4) requires it when the app
 - A notice that the files were changed.
 - None of this has to be on the About screen, as long as the files go with the app.
 
-Build note: the APK contains neither LICENSE nor NOTICE today. Add both as files inside the APK in this change, before F9 publishes APKs as public downloads. Keep both in the repo.
+Built: LICENSE and NOTICE are files inside the APK. Keep both in the repo.
 
 ## Room awareness
 Wish List item W2. Parts 2 and 4 moved to Features as F17 and F18: see Two modes and profile PIN. Parts 1 and 3 are not planned for a build yet. Related to W3 (notification hub), F4, F5, F6 and F13. The owner's words, with the profile name replaced by [name] because this repo is public:
@@ -467,18 +460,17 @@ What the app does today:
 - Burn-in: nothing in the app is made to prevent it. Caffeine also blocks Android's screensaver, so the clock, dock and widgets would stay in one place for hours.
 
 F19, go blank after N minutes:
-- N is a setting. Recommended, not decided: 15 minutes, with choices Off, 5, 10, 15, 30 and 60.
+- Built in 1.0.002. N is a setting: 15 minutes unless it is changed, with choices Off, 5, 10, 15, 30 and 60.
 - It uses the same black picture as Screen off, so any button brings the picture back.
 - Build note: Android reports whether sound is playing. A silent video or a photo slideshow counts as nothing playing.
 - Build note: Settings can already open the Lock Screen after some idle minutes. Going blank must still work from the Lock Screen.
-- Recommended, not decided: only while 4TreesTV is on screen, so it never covers another app.
-- Open: the default for N, and whether it works only on Home or over other apps too.
+- Decided: only while 4TreesTV is on screen, so it never covers another app.
 
-F20, shift the clock. Ready:
+F20, shift the clock. Built in 1.0.002: one small step every 3 minutes.
 - Build note: move the clock, and the date and greeting with it, a few pixels every few minutes, slowly enough not to be noticed. Do it on Home and on the Lock Screen.
 - The dock and widgets stay where they are. F19 covers them, by going blank.
 
-F21, Blank screen in the notifications menu. The Notifications panel opens from Home together with Control Center, and sits on the left. Today it has a title with a count, a gear button, Clear All, and the list of notifications. Proposed layout, not decided:
+F21, Blank screen in the notifications menu. The Notifications panel opens from Home together with Control Center, and sits on the left. Built in 1.0.002, with this layout:
 
 ```
 Notifications (3)  [gear]            Clear All
@@ -490,9 +482,8 @@ Notifications (3)  [gear]            Clear All
 
 - "Blank screen now" shows the black picture right away. "Go blank when idle" steps through Off and the minutes (F19).
 - Build note: both rows show even with no notifications, or without notification access.
-- Build note: Power Off in Control Center keeps its own Screen off, as today. The Notifications panel can be hidden in Settings, and these rows go with it, so put "Go blank when idle" in Settings too.
-- A picture of both screens was shown to the owner on 2027-01-01. In it, each new row is its own card above the notifications.
-- Open: the owner's OK on that picture.
+- Build note: Power Off in Control Center keeps its own Screen off, as today. The Notifications panel can be hidden in Settings, and these rows go with it, so "Go blank when idle" is also in Settings, Quick and Home.
+- Decided: as in the picture shown to the owner on 2027-01-01, where each new row is its own card above the notifications.
 
 ## Two modes and profile PIN
 Features F17 and F18. Planned, and best built together. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:
@@ -521,13 +512,13 @@ Open:
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.
 - Keep: LICENSE, his copyright in NOTICE, and the line in README. The license requires the first two, in the repo and with every APK.
-- Changed: the About screen no longer names the original project once F16 is built. See About text.
+- Changed: the About screen no longer names the original project since 1.0.002. See About text.
 
 ## Builds
 - Decided: ideas are queued, and a build starts only on "build it". One build takes every Ready Feature.
 - Decided: builds follow Active Build Mode, where the owner is present and Claude does each step in turn. See Live deploy for the owner's words.
 - How: GitHub builds only when `version.txt` changes on `main`, or when started by hand.
-- Decided: live deploy is the next major update. See Live deploy.
+- Each build on `main` also publishes a release with the APK. See Live deploy.
 
 ## Signing
 - Decided: one permanent key, made on the owner's computer by `tools/signing/create-key.ps1` and stored as GitHub secrets.

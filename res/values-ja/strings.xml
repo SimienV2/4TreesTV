@@ -1398,7 +1398,7 @@
     <string name="text_you_need_the_adb_mode_enabled_for_this_t">"このトラブルシューティング手順には ADB モードを有効にする必要があります。ADB モードは後からいつでも設定で変更できます。\\n\\n今すぐ ADB を有効にしますか、それともこの手順をスキップしますか？"</string>
     <string name="text_your_home_screen">"あなたのホーム画面"</string>
     <string name="text_your_name">"名前"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee">"名前とアバターを設定します。各プロフィールは独自のアプリ、背景、ホーム画面を保持します。最大3人まで作成できます。"</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee">"名前とアバターを設定します。各プロフィールは独自のアプリ、背景、ホーム画面を保持します。最大4人まで作成できます。"</string>
     <string name="text_zoom">"ズーム"</string>
     <string name="text_zoom_in">"拡大"</string>
     <string name="text_zoom_out">"縮小"</string>

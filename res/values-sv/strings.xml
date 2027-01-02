@@ -1400,7 +1400,7 @@
     <string name="text_you_need_the_adb_mode_enabled_for_this_t">"Du måste ha ADB-läget aktiverat för detta felsökningssteg. Du kan alltid ändra ADB-läget i Inställningar senare.\n\nVill du aktivera ADB nu eller hoppa över detta steg?"</string>
     <string name="text_your_home_screen">"Din startskärm"</string>
     <string name="text_your_name">"Ditt namn"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee">"Ditt namn och en avatar. Varje profil behåller sina egna appar, sin bakgrund och sin startskärm. Upp till tre personer kan ha en."</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee">"Ditt namn och en avatar. Varje profil behåller sina egna appar, sin bakgrund och sin startskärm. Upp till fyra personer kan ha en."</string>
     <string name="text_zoom">"Zoom"</string>
     <string name="uninstall_restore_permissions_explanation">"Innan du avinstallerar 4TreesTV:\n\n1. Läs in / aktivera eventuella borttagna appar och inaktiverade systemstartare igen så att din TV har en fungerande standardstartskärm.\n2. Återkalla automatiskt alla särskilda behörigheter för 4TreesTV (Tillgänglighet, Håll aktiv, rollen Standardstartapp) så att Android kan avinstallera utan problem.\n3. Öppna avinstallationsskärmen i Android för 4TreesTV.\n\nHur vill du fortsätta?"</string>
     <string name="unit_hour_one">"timme"</string>

@@ -1,6 +1,6 @@
 # 4TreesTV: how we work
 
-4TreesTV is an Android TV home screen: plain Java, no Gradle, no libraries, `com.fourtrees.tv`. It is a fork of tvOS Launcher, and this repo is public.
+4TreesTV is an Android TV home screen: plain Java, no Gradle, one library (smbj, for network shares), `com.fourtrees.tv`. It is a fork of tvOS Launcher, and this repo is public.
 
 ## The one rule
 **Don't build until the owner says "build it".** Until then, record ideas and answer briefly.
@@ -30,9 +30,9 @@ The owner is present during a build. Do each step in turn, in the same conversat
 4. Build the current set on a branch. Read each item's entry in DECISIONS.md first.
 5. Update the documents in the same change: FEATURES.md (move it to Built, with the version), CHANGELOG.md, DECISIONS.md, and docs/ if behaviour changed.
 6. Add 1 to the build number in `version.txt` (major.minor.build, build is 3 digits). Never reuse a number.
-7. Merge to `main` and push. **Only a change to `version.txt` starts the GitHub build**, so pushes that change only documents never build.
+7. Merge to `main` and push. GitHub builds the APK and publishes it as a release. **Only a change to `version.txt` starts the GitHub build**, so pushes that change only documents never build.
 8. Check that the **Build APK** run passed and says "permanent key". If it failed, fix it before reporting.
-9. Tell the home server to push the APK to the TV the owner means, and check the version it reports. **Not set up yet (Feature F9).** Until then, the owner installs by hand.
+9. Tell the home server to push the APK to the TV the owner means, and check the version it reports. The push saves a settings backup first. How: docs/deploy.md. Tell the owner just before, because a TV asks once to allow the server.
 10. Report the version, what changed, the link to the run, and what to check on the TV. Nothing else.
 
 ## Coding standards

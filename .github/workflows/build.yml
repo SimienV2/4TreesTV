@@ -10,6 +10,8 @@ permissions:
 jobs:
   apk:
     runs-on: ubuntu-latest
+    outputs:
+      permanent: ${{ steps.build.outputs.permanent }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-java@v6
@@ -20,6 +22,7 @@ jobs:
           test -f "$ANDROID_HOME/platforms/android-34/android.jar"
           test -x "$ANDROID_HOME/build-tools/34.0.0/aapt2"
       - name: Build
+        id: build
         env:
           KEYSTORE_B64: ${{ secrets.RELEASE_KEYSTORE_B64 }}
           RELEASE_KEYSTORE_PASS: ${{ secrets.RELEASE_KEYSTORE_PASS }}
@@ -42,6 +45,13 @@ jobs:
           bash build.sh
           PRINT="$("$ANDROID_HOME/build-tools/34.0.0/apksigner" verify --print-certs build/4TreesTV.apk | sed -n 's/.*certificate SHA-256 digest: //p' | head -1)"
           test -n "$PRINT"
+          if [ "$KIND" = "permanent key" ]; then
+            if [ "$PRINT" != 52fddedb17245e49dccadfd40992c04694fa1917f8dc0b03f58334863e6696c6 ]; then
+              echo "::error::This is not the permanent key from DECISIONS.md. Fingerprint: $PRINT"
+              exit 1
+            fi
+            echo "permanent=true" >> "$GITHUB_OUTPUT"
+          fi
           echo "::notice::Signed with the $KIND. Fingerprint: $PRINT"
       - name: Delete the key file
         if: always()
@@ -51,3 +61,22 @@ jobs:
           name: 4TreesTV-apk
           path: build/4TreesTV.apk
           if-no-files-found: error
+  # The release is what the home server pushes to a TV, and what the app's own update check finds.
+  release:
+    needs: apk
+    if: needs.apk.outputs.permanent == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with: { name: 4TreesTV-apk, path: apk }
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="$(tr -d '[:space:]' < version.txt)"
+          # What this build changed, from CHANGELOG.md.
+          awk -v v="## $VERSION " 'index($0, v) == 1 {on = 1; next} /^## / {on = 0} on' CHANGELOG.md > notes.md
+          gh release create "v$VERSION" apk/4TreesTV.apk --target "$GITHUB_SHA" --title "4TreesTV $VERSION" --notes-file notes.md

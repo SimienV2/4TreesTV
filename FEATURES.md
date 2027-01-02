@@ -2,7 +2,7 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 20 |
+| [Features](#features) | 9 |
 | [Wish List](#wish-list) | 4 |
 | [Parked Items](#parked-items) | 0 |
 
@@ -18,19 +18,8 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F6 | Account Links: link a Plex Manager user to a 4TreesTV user. End goal: a user can have a profile on many TVs, and a TV is shared by many users. Related to F4 and F5 | Needs an answer: how the link is made with a remote. [Spec](DECISIONS.md#account-links) |
 | F7 | Widget connections: connect to a Google or Apple Calendar, and choose from popular news and sports resources that are free to use. Related to F4 and F5 | Needs an answer: how to sign in to a calendar with a TV remote, and which resources to offer. [Spec](DECISIONS.md#widget-connections) |
 | F8 | Lists in the app: Features, Wish List and Parked Items appear under Settings, About, and stay current as the project develops | Needs an answer: whether the TV only shows the lists or can also add and edit them, and the layout (mockup first). [Spec](DECISIONS.md#lists-in-the-app) |
-| F9 | **Next major update, and the next build after 1.0.001 has an APK.** Live deploy in Active Build Mode: when the APK is done, Claude tells the owner's home server to push it to the chosen TV over ADB. Nothing runs unattended. The TVs are in one list that Plex Manager and 4TreesTV will share. Temporary: later, an auto update feature with an on/off switch in Settings replaces it. Was P1 | Needs an answer: the TV's address and ADB port, kept on the home server. [Spec](DECISIONS.md#live-deploy) |
-| F10 | Remove Football Matches and Cricket from the widget content | Ready. [Spec](DECISIONS.md#remove-football-and-cricket) |
-| F11 | Room name: when 4TreesTV is installed, ask for the name of the room the TV is going into, and show it on the Home Screen. Related to F9 | Ready. [Spec](DECISIONS.md#room-name) |
-| F12 | Backup before an update: save the TV's settings (JSON) to one central place on the owner's home server before a new version is pushed, and push them back to the TV when required. Related to F9 | Ready. [Spec](DECISIONS.md#backup-before-an-update) |
-| F13 | Allow 4 profiles on each TV, up from 3. Related to F6 | Ready. [Spec](DECISIONS.md#four-profiles) |
-| F14 | Remove CleanYourTV from Settings, Advanced. Keep Disable system launchers and Ad-blocking Private DNS. Related to F2 | Ready. [Spec](DECISIONS.md#remove-cleanyourtv) |
-| F15 | Network backup: save a settings backup to an SMB location (a network share), and restore from one. Related to F12 | Ready. [Spec](DECISIONS.md#network-backup) |
-| F16 | About screen: replace the Original project line with "Inspired by: tvOS by Apple Inc.", and put the license and credits files in the APK | Ready. [Spec](DECISIONS.md#about-text) |
 | F17 | Unknown User and Known User modes, and picking a profile with the remote. The TV starts as Unknown User, with apps and anonymous information only, and 4TreesTV stays awake and on screen. From W2. Related to F5, F6, F13 and F18 | Needs an answer: agree a mockup, and when the TV goes back to Unknown User. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
 | F18 | Security PIN on the User Profile, asked every time the profile is opened from Unknown User. From W2. Related to F17 | Needs an answer: agree a mockup. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
-| F19 | Go blank after N minutes with no button pressed and nothing playing. Related to F17, F21 and W2 | Needs an answer: the default for N, and whether it works only on Home or over other apps too. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
-| F20 | Shift the clock slightly now and then, to protect against burn-in | Ready. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
-| F21 | Blank screen option in the notifications menu, where automatic blanking can also be switched on. Related to F19 | Needs an answer: agree the layout. [Spec](DECISIONS.md#always-awake-and-blank-screen) |
 | F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town (blank when unknown). Extends the Plex Manager widgets in F5. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet, and who may see the streaming widget. [Spec](DECISIONS.md#plex-manager-library-widgets) |
 
 ## Wish List
@@ -100,6 +89,19 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-01 23:32 | F22 | Added to Features |
 | 2027-01-01 23:33 | F4, F5, F6, F22 | How the TV reaches Plex Manager is largely settled: its new TV connection. The widget data is still missing |
 | 2027-01-01 23:42 | F22 | Decided: the town stays blank when the location is unknown. The owner is adding the location lookup to Plex Manager |
+| 2027-01-02 00:11 | F19 | Decided: 15 minutes unless it is changed, and only while 4TreesTV is on screen |
+| 2027-01-02 00:11 | F21 | Decided: the layout in the picture |
+| 2027-01-02 00:11 | F9 | Built in version 1.0.002 |
+| 2027-01-02 00:11 | F10 | Built in version 1.0.002 |
+| 2027-01-02 00:11 | F11 | Built in version 1.0.002 |
+| 2027-01-02 00:11 | F12 | Built in version 1.0.002 |
+| 2027-01-02 00:11 | F13 | Built in version 1.0.002 |
+| 2027-01-02 00:11 | F14 | Built in version 1.0.002 |
+| 2027-01-02 00:11 | F15 | Built in version 1.0.002 |
+| 2027-01-02 00:11 | F16 | Built in version 1.0.002 |
+| 2027-01-02 00:11 | F19 | Built in version 1.0.002 |
+| 2027-01-02 00:11 | F20 | Built in version 1.0.002 |
+| 2027-01-02 00:11 | F21 | Built in version 1.0.002 |
 
 ## Built
 
@@ -107,6 +109,17 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 
 | Version | Change |
 |---|---|
+| 1.0.002 | **Live deploy (F9).** Each build is published as a release, and Claude tells the home server to push it to the chosen TV. Settings, This TV, Plex Manager connects the TV to its entry there with a code |
+| 1.0.002 | Football Matches and Cricket are removed (F10) |
+| 1.0.002 | **Room name (F11).** Asked at setup, and once after this update. It shows above the greeting on Home and can be changed in Settings |
+| 1.0.002 | **Backup before an update (F12).** The home server saves the settings before every push, keeps the last 5 for each TV, and can put one back |
+| 1.0.002 | 4 profiles on each TV (F13), and long names are shortened on Home |
+| 1.0.002 | CleanYourTV is removed from Advanced (F14). Disable system launchers and Ad-blocking Private DNS stay |
+| 1.0.002 | **Network backup (F15).** Back up settings to a network share, and restore from one |
+| 1.0.002 | About says "Inspired by: tvOS by Apple Inc." (F16), and the license and credits are in the APK |
+| 1.0.002 | **Go blank when idle (F19).** After 15 minutes with no button pressed and nothing playing, only while 4TreesTV is on screen. Off, 5, 10, 15, 30 or 60 |
+| 1.0.002 | The clock moves a few pixels every 3 minutes, against burn-in (F20) |
+| 1.0.002 | Blank screen now and Go blank when idle are in the notifications menu (F21) |
 | 1.0.001 | **Settings access (F1).** Settings is no longer in the dock. Home Settings and TV Settings are always the last two items in the Apps folder |
 | 1.0.001 | The Other Apps folder is now called Apps, and is always in the dock |
 | 1.0.001 | **New look (F3).** Dark green settings, setup and pop-up dialogs, with the selected item in yellow-orange |
@@ -135,7 +148,7 @@ Taken from the original project's documentation and the app's settings screens. 
 - Wallpapers: single, several, a folder, or Reddit, with timed changes
 
 **Widgets**
-- Memory Cleanup, Now in Cinemas, Notes, Calendar, Football, Most Watched, Weather, Cricket, News, Top Movies and Series
+- Memory Cleanup, Now in Cinemas, Notes, Calendar, Most Watched, Weather, News, Top Movies and Series
 - Hold OK on a widget to move it or turn it off
 
 **Search**
@@ -151,14 +164,14 @@ Taken from the original project's documentation and the app's settings screens. 
 - Home button fix and three volume button fixes
 
 **People and locks**
-- Up to 3 profiles, each with its own layout, and an optional PIN
+- Profiles, each with its own layout, and an optional PIN
 - App Lock with a PIN, and a lock screen
 
 **System**
 - Setup, permissions and local ADB connection
 - Settings backup and restore
 - Start at boot, Keep Alive and Caffeine
-- CleanYourTV (beta): turn off unwanted TV apps and restore them
+- Turn off system launchers and turn them back on, and Ad-blocking Private DNS
 - Presentation mode, controlled from a browser
 - 20 languages
 

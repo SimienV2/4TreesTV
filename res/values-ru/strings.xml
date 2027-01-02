@@ -956,7 +956,7 @@
     <string name="text_you_re_all_set" formatted="false">"Всё готово"</string>
     <string name="text_your_home_screen" formatted="false">"Ваш главный экран"</string>
     <string name="text_your_name" formatted="false">"Ваше имя"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Ваше имя и аватар. У каждого профиля свои приложения, фон и главный экран. Можно создать до трёх профилей."</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Ваше имя и аватар. У каждого профиля свои приложения, фон и главный экран. Можно создать до четырёх профилей."</string>
     <string name="text_zoom" formatted="false">"Масштаб"</string>
     <string name="text_zoom_in" formatted="false">"Увеличить"</string>
     <string name="text_zoom_out" formatted="false">"Уменьшить"</string>

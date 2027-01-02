@@ -1396,7 +1396,7 @@
     <string name="text_you_need_the_adb_mode_enabled_for_this_t">"Le mode ADB doit être activé pour cette étape de dépannage. Vous pourrez toujours modifier le mode ADB dans Réglages plus tard.\\n\\nSouhaitez-vous activer ADB maintenant ou ignorer cette étape ?"</string>
     <string name="text_your_home_screen">"Votre écran d\'accueil"</string>
     <string name="text_your_name">"Votre nom"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee">"Votre nom et un avatar. Chaque profil conserve ses propres applis, son arrière-plan et son écran d\'accueil. Jusqu\'à trois personnes peuvent en avoir un."</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee">"Votre nom et un avatar. Chaque profil conserve ses propres applis, son arrière-plan et son écran d\'accueil. Jusqu\'à quatre personnes peuvent en avoir un."</string>
     <string name="text_zoom">"Zoom"</string>
     <string name="text_zoom_in">"Zoom avant"</string>
     <string name="text_zoom_out">"Zoom arrière"</string>

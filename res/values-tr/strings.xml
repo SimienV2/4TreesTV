@@ -903,7 +903,7 @@
     <string name="text_you_re_all_set" formatted="false">"Her Şey Hazır"</string>
     <string name="text_your_home_screen" formatted="false">"Ana Ekranınız"</string>
     <string name="text_your_name" formatted="false">"Adınız"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Adınız ve bir avatar. Her profil kendi uygulamalarını, arka planını ve Ana Ekranını saklar. En fazla üç kişi kullanabilir."</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Adınız ve bir avatar. Her profil kendi uygulamalarını, arka planını ve Ana Ekranını saklar. En fazla dört kişi kullanabilir."</string>
     <string name="text_zoom" formatted="false">"Yakınlaştırma"</string>
     <string name="text_zoom_in" formatted="false">"Yakınlaştır"</string>
     <string name="text_zoom_out" formatted="false">"Uzaklaştır"</string>

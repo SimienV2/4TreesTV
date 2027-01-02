@@ -1398,7 +1398,7 @@
     <string name="text_you_need_the_adb_mode_enabled_for_this_t">"Per questo passaggio di risoluzione dei problemi è necessaria la modalità ADB attiva. Potrai sempre cambiarla dalle Impostazioni in seguito.\n\nVuoi attivare ADB ora o saltare questo passaggio?"</string>
     <string name="text_your_home_screen">"La tua schermata Home"</string>
     <string name="text_your_name">"Il tuo nome"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee">"Il tuo nome e un avatar. Ogni profilo mantiene le proprie app, lo sfondo e la schermata Home. Fino a tre profili disponibili."</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee">"Il tuo nome e un avatar. Ogni profilo mantiene le proprie app, lo sfondo e la schermata Home. Fino a quattro profili disponibili."</string>
     <string name="text_zoom">"Zoom"</string>
     <string name="text_zoom_in">"Ingrandisci"</string>
     <string name="text_zoom_out">"Rimpicciolisci"</string>

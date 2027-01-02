@@ -25,6 +25,7 @@ import android.view.KeyEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewOutlineProvider;
+import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
@@ -1733,6 +1734,7 @@ public class SettingsActivity extends Activity {
     }
 
     void pageQuickAndHome() {
+        thisTvRows();
         section(I18n.resourceString(SettingsActivity.this, R.string.text_home_permissions));
         row(I18n.resourceString(SettingsActivity.this, R.string.text_default_home_screen_57e442),
                 () -> Perms.isDefaultHome(this) ? I18n.resourceString(SettingsActivity.this, R.string.text_active_60b543) : I18n.resourceString(SettingsActivity.this, R.string.text_set_as_default),
@@ -1767,13 +1769,131 @@ public class SettingsActivity extends Activity {
                 () -> chev(),
                 () -> Suggestions.start(this, new Intent(Settings.ACTION_SETTINGS)));
 
+        backupRows();
+    }
+
+    /** Backup & restore: the same rows in Quick Settings and in About. */
+    private void backupRows() {
         section(I18n.resourceString(SettingsActivity.this, R.string.text_backup_restore));
         row(I18n.resourceString(SettingsActivity.this, R.string.text_backup_settings_to_download),
                 () -> "Download/" + CustomMedia.SETTINGS_BACKUP_FILENAME,
                 () -> CustomMedia.backupSettingsToDownload(this, this::refreshAll));
+        row(I18n.resourceString(this, R.string.share_backup_row), () -> chev(), () -> {
+            if (NetworkBackup.isSetUp(this)) NetworkBackup.backUp(this, this::refreshAll);
+            else openSubMenu("network_share");
+        });
         row(I18n.resourceString(SettingsActivity.this, R.string.text_restore_settings_from_folder),
                 () -> I18n.resourceString(SettingsActivity.this, R.string.text_choose_folder_840d4f),
                 () -> CustomMedia.showRestoreSettingsPicker(this, this::refreshAll));
+        row(I18n.resourceString(this, R.string.share_restore_row), () -> chev(), () -> {
+            if (NetworkBackup.isSetUp(this)) NetworkBackup.pickRestore(this, this::refreshAll);
+            else openSubMenu("network_share");
+        });
+        row(I18n.resourceString(this, R.string.share_title), () -> NetworkBackup.summary(this), () -> openSubMenu("network_share"));
+    }
+
+    private void subMenuPlexManager() {
+        mainHeadView.setText("Plex Manager");
+        backSubMenuRow();
+        infoNote(I18n.resourceString(this, R.string.pm_note));
+        row(I18n.resourceString(this, R.string.pm_server),
+                () -> PlexManager.server(this).isEmpty() ? I18n.resourceString(this, R.string.text_not_set) : PlexManager.server(this),
+                () -> askText(R.string.pm_server, R.string.pm_server_hint, PlexManager.server(this), false, 0, text -> {
+                    PlexManager.setServer(this, text);
+                    rebuildMainRows();
+                }));
+        if (!PlexManager.isConnected(this)) {
+            row(I18n.resourceString(this, R.string.pm_connect), () -> chev(), () -> PlexManager.pair(this, this::rebuildIfPlexManager));
+            return;
+        }
+        infoRow(I18n.resourceString(this, R.string.pm_connected_as), PlexManager.tvName(this), null);
+        infoRow(I18n.resourceString(this, R.string.pm_pushes), PlexManager.pushesAllowed(this) ? I18n.resourceString(this, R.string.pm_allowed) : I18n.resourceString(this, R.string.pm_not_allowed), null);
+        if (!PlexManager.lastPush(this).isEmpty()) {
+            infoRow(I18n.resourceString(this, R.string.pm_last_push), PlexManager.lastPush(this), null);
+        }
+        row(I18n.resourceString(this, R.string.pm_sync), () -> "", () -> PlexManager.syncAsync(this, this::rebuildIfPlexManager));
+        row(I18n.resourceString(this, R.string.pm_disconnect), () -> "", () -> {
+            PlexManager.forget(this);
+            rebuildMainRows();
+        });
+    }
+
+    private void rebuildIfPlexManager() {
+        if (!isFinishing() && !isDestroyed() && "plex_manager".equals(activeSubMenu)) rebuildMainRows();
+    }
+
+    private void subMenuNetworkShare() {
+        mainHeadView.setText(I18n.resourceString(this, R.string.share_title));
+        backSubMenuRow();
+        infoNote(I18n.resourceString(this, R.string.share_note));
+        shareField(R.string.share_server, NetworkBackup.KEY_HOST, R.string.share_server_hint, false);
+        shareField(R.string.share_folder, NetworkBackup.KEY_PATH, R.string.share_folder_hint, false);
+        shareField(R.string.share_user, NetworkBackup.KEY_USER, 0, false);
+        shareField(R.string.share_password, NetworkBackup.KEY_PASS, 0, true);
+        row(I18n.resourceString(this, R.string.share_test), () -> "", () -> NetworkBackup.test(this));
+        if (NetworkBackup.isSetUp(this)) {
+            row(I18n.resourceString(this, R.string.share_forget), () -> "", () -> {
+                NetworkBackup.forget(this);
+                rebuildMainRows();
+            });
+        }
+    }
+
+    private void shareField(int label, String key, int hint, boolean secret) {
+        row(I18n.resourceString(this, label), () -> {
+            String v = PrivateStore.get(this, key);
+            if (v.isEmpty()) return I18n.resourceString(this, R.string.text_not_set);
+            return secret ? "\u2022\u2022\u2022\u2022\u2022\u2022" : v;
+        }, () -> askText(label, hint, secret ? "" : PrivateStore.get(this, key), secret, 0, text -> {
+            NetworkBackup.set(this, key, text, secret);
+            rebuildMainRows();
+        }));
+    }
+
+    interface TextResult {
+        void onText(String text);
+    }
+
+    /** One text field in a dialog. {@code hint} is 0 for none, {@code maxLen} is 0 for no limit. */
+    private void askText(int title, int hint, String value, boolean secret, int maxLen, TextResult done) {
+        EditText in = new EditText(this);
+        in.setSingleLine(true);
+        if (secret) {
+            in.setInputType(android.text.InputType.TYPE_CLASS_TEXT | android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD);
+        } else {
+            in.setInputType(android.text.InputType.TYPE_CLASS_TEXT | android.text.InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
+        }
+        if (maxLen > 0) {
+            in.setFilters(new android.text.InputFilter[]{new android.text.InputFilter.LengthFilter(maxLen)});
+        }
+        if (hint != 0) in.setHint(I18n.resourceString(this, hint));
+        in.setText(value);
+        in.setSelection(in.getText().length());
+        int pad = u(14);
+        FrameLayout box = new FrameLayout(this);
+        box.setPaddingRelative(pad, pad / 2, pad, 0);
+        box.addView(in);
+        AlertDialog dlg = dialog(I18n.resourceString(this, title)).setView(box)
+                .setPositiveButton(I18n.resourceString(this, R.string.text_ok), (d, w) -> done.onText(in.getText().toString()))
+                .setNegativeButton(I18n.resourceString(this, R.string.text_cancel), null).show();
+        Ui.setupDialogEditText(in, dlg);
+        in.requestFocus();
+    }
+
+    /** Room name and the connection to Plex Manager. */
+    private void thisTvRows() {
+        section(I18n.resourceString(this, R.string.this_tv_section));
+        row(I18n.resourceString(this, R.string.room_name),
+                () -> ThisTv.room(this).isEmpty() ? I18n.resourceString(this, R.string.text_not_set) : ThisTv.room(this),
+                () -> askText(R.string.room_name, R.string.room_name_hint, ThisTv.room(this), false, ThisTv.MAX_LEN, text -> {
+                    ThisTv.setRoom(this, text);
+                    refreshAll();
+                }));
+        row(I18n.resourceString(this, R.string.blank_when_idle), () -> IdleBlank.label(this), () -> {
+            IdleBlank.cycle(this);
+            refreshAll();
+        });
+        row("Plex Manager", () -> PlexManager.summary(this), () -> openSubMenu("plex_manager"));
     }
 
     void pageAdvanced() {
@@ -2000,17 +2120,11 @@ public class SettingsActivity extends Activity {
         section(I18n.resourceString(SettingsActivity.this, R.string.text_application));
         infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_home_screen), "4TreesTV", null);
         infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_developer), "SimienV2", null);
-        infoRow("Original project", "tvOS Launcher by techgenius", null);
+        infoRow(I18n.resourceString(this, R.string.about_inspired_by), "tvOS by Apple Inc.", null);
         infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_version), version(), null);
         infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_settings_kept), I18n.resourceString(SettingsActivity.this, R.string.text_on_this_tv), null);
 
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_backup_restore));
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_backup_settings_to_download),
-                () -> "Download/" + CustomMedia.SETTINGS_BACKUP_FILENAME,
-                () -> CustomMedia.backupSettingsToDownload(this, this::refreshAll));
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_restore_settings_from_folder),
-                () -> I18n.resourceString(SettingsActivity.this, R.string.text_choose_folder_840d4f),
-                () -> CustomMedia.showRestoreSettingsPicker(this, this::refreshAll));
+        backupRows();
 
         section(I18n.resourceString(SettingsActivity.this, R.string.text_reset_043c3c));
         row(I18n.resourceString(SettingsActivity.this, R.string.text_reset_settings_to_defaults),
@@ -2413,7 +2527,11 @@ public class SettingsActivity extends Activity {
 
     private void renderSubMenu(String subId) {
         if (subId == null) return;
-        if ("dock_size".equals(subId)) {
+        if ("network_share".equals(subId)) {
+            subMenuNetworkShare();
+        } else if ("plex_manager".equals(subId)) {
+            subMenuPlexManager();
+        } else if ("dock_size".equals(subId)) {
             subMenuDockSize();
         } else if ("home_dashboard".equals(subId)) {
             subMenuHomeDashboard();
@@ -5378,6 +5496,7 @@ public class SettingsActivity extends Activity {
 
     @Override
     public boolean dispatchKeyEvent(KeyEvent ev) {
+        IdleBlank.touch();
         MainActivity.navSound(this, ev);
         int k = ev.getKeyCode();
         boolean down = ev.getAction() == KeyEvent.ACTION_DOWN;
@@ -5523,6 +5642,7 @@ public class SettingsActivity extends Activity {
     @Override
     protected void onResume() {
         super.onResume();
+        IdleBlank.onResume(this);
         sIsForeground = true;
         AdbWifi.dismissPairingOverlayIfReturned();
         if (BUTTON_MAPPER.equals(currentSection)) {
@@ -5538,6 +5658,7 @@ public class SettingsActivity extends Activity {
     @Override
     protected void onPause() {
         sIsForeground = false;
+        IdleBlank.onPause(this);
         super.onPause();
     }
 

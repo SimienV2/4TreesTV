@@ -473,6 +473,14 @@ public class SetupActivity extends Activity {
         });
         int nameId = View.generateViewId();
         nameRow.setId(nameId);
+        String room = ThisTv.room(this);
+        View roomRow = option(l, I18n.resourceString(this, R.string.room_name),
+                room.isEmpty() ? I18n.resourceString(this, R.string.room_name_hint) : room, false,
+                () -> ThisTv.ask(this, () -> show(index, 0)));
+        int roomId = View.generateViewId();
+        roomRow.setId(roomId);
+        nameRow.setNextFocusDownId(roomId);
+        roomRow.setNextFocusUpId(nameId);
 
         // Avatar: a row of emoji, the current one ringed.
         LinearLayout row = new LinearLayout(this);
@@ -516,7 +524,7 @@ public class SetupActivity extends Activity {
                     boolean sel = choices.get(j).equals(p.emoji);
                     emojiBgs[j].setColor(sel ? 0x59FFFFFF : 0x1FFFFFFF);
                 }
-                nameRow.setNextFocusDownId(emojiIds[idx]);
+                roomRow.setNextFocusDownId(emojiIds[idx]);
             });
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(u(46), u(46));
             lp.leftMargin = lp.rightMargin = u(5);
@@ -577,18 +585,18 @@ public class SetupActivity extends Activity {
         contRow.setId(contId);
 
         if (activeEmojiId != View.NO_ID) {
-            nameRow.setNextFocusDownId(activeEmojiId);
+            roomRow.setNextFocusDownId(activeEmojiId);
             pinRow.setNextFocusUpId(activeEmojiId);
             pinRow.setNextFocusDownId(contId);
             contRow.setNextFocusUpId(pinId);
             for (int i = 0; i < count; i++) {
-                emojiViews[i].setNextFocusUpId(nameId);
+                emojiViews[i].setNextFocusUpId(roomId);
                 emojiViews[i].setNextFocusDownId(pinId);
                 if (i > 0) emojiViews[i].setNextFocusLeftId(emojiIds[i - 1]);
                 if (i + 1 < count) emojiViews[i].setNextFocusRightId(emojiIds[i + 1]);
             }
         } else {
-            pinRow.setNextFocusUpId(nameId);
+            pinRow.setNextFocusUpId(roomId);
             pinRow.setNextFocusDownId(contId);
             contRow.setNextFocusUpId(pinId);
         }

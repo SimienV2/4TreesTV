@@ -487,6 +487,9 @@ final class SceneHome {
             pill.setText(I18n.profileName(host, p.name));
             pill.setPadding(dp(13), dp(6), dp(13), dp(6));
             pill.setSingleLine(true);
+            // Four long names must not crowd the clock.
+            pill.setMaxWidth(dp(ps.size() > 3 ? 96 : 130));
+            pill.setEllipsize(android.text.TextUtils.TruncateAt.END);
             if (active) {
                 GradientDrawable abg = new GradientDrawable();
                 abg.setCornerRadius(dp(18));

@@ -249,6 +249,28 @@ final class LocalAdb {
         return -1;
     }
 
+    /**
+     * After a settings restore: the choices come from the backup, but whether ADB is paired, and on
+     * which port and address, is a fact about this TV. A backup from before an uninstall, or from
+     * another TV, would otherwise say "paired" while this app's key is new.
+     */
+    static void keepOwnPairingAfterRestore(Context c, java.util.Map<String, ?> own) {
+        String[] facts = {"paired", "adb_port", "wifi_paired", "wifi_host", "wifi_connect_port", "wifi_guid",
+                "intentional_revoke", "accessibility_reconnect_pending"};
+        android.content.SharedPreferences.Editor ed = c.getSharedPreferences("adb_state", Context.MODE_PRIVATE).edit();
+        for (String k : facts) {
+            Object v = own.get(k);
+            if (v instanceof Boolean) ed.putBoolean(k, (Boolean) v);
+            else if (v instanceof Integer) ed.putInt(k, (Integer) v);
+            else if (v instanceof Long) ed.putLong(k, (Long) v);
+            else if (v instanceof String) ed.putString(k, (String) v);
+            else ed.remove(k);
+        }
+        // How ADB stays open on this TV: changing it from a backup could cut off the home server.
+        if (own.get("adb_mode") instanceof Integer) ed.putInt("adb_mode", (Integer) own.get("adb_mode"));
+        ed.commit();
+    }
+
     static boolean isPaired(Context c) {
         if (c == null) return false;
         if (getAdbMode(c) == ADB_MODE_WIFI) {

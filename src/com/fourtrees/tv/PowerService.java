@@ -1314,6 +1314,7 @@ public class PowerService extends AccessibilityService {
     @Override
     protected boolean onKeyEvent(KeyEvent event) {
         if (event == null) return false;
+        IdleBlank.touch();
         int code = event.getKeyCode();
         // Fast-bypass D-Pad arrow keys immediately so holding down arrow keys never stutters or gets stuck
         if (code == KeyEvent.KEYCODE_DPAD_UP

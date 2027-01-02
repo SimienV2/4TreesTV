@@ -969,7 +969,7 @@
     <string name="text_you_re_all_set" formatted="false">"You're All Set"</string>
     <string name="text_your_home_screen" formatted="false">"Your Home Screen"</string>
     <string name="text_your_name" formatted="false">"Your name"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Your name and an avatar. Each profile keeps its own apps, background and Home Screen. Up to three people can have one."</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Your name and an avatar. Each profile keeps its own apps, background and Home Screen. Up to four people can have one."</string>
     <string name="text_zoom" formatted="false">"Zoom"</string>
     <string name="text_zoom_in" formatted="false">"Zoom in"</string>
     <string name="text_zoom_out" formatted="false">"Zoom out"</string>
@@ -1542,4 +1542,66 @@
     <string name="text_all_apps_are_on" formatted="false">"All apps are on."</string>
     <string name="text_turn_all_back_on" formatted="false">"Turn all back on"</string>
     <string name="text_launchers_turned_off" formatted="false">"%1$s system launchers are off. 4TreesTV is now the home screen. You can turn them back on in Settings, Advanced."</string>
+    <string name="room_name" formatted="false">"Room name"</string>
+    <string name="room_name_hint" formatted="false">"Such as Living Room"</string>
+    <string name="room_name_question" formatted="false">"Which room is this TV in?"</string>
+    <string name="room_name_why" formatted="false">"The name shows on the Home Screen. You can change it later in Quick Settings."</string>
+    <string name="this_tv_section" formatted="false">"THIS TV"</string>
+    <string name="blank_now" formatted="false">"Blank screen now"</string>
+    <string name="blank_now_desc" formatted="false">"Press any button to bring the picture back"</string>
+    <string name="blank_when_idle" formatted="false">"Go blank when idle"</string>
+    <string name="blank_when_idle_desc" formatted="false">"No button pressed and nothing playing"</string>
+    <string name="blank_after_minutes" formatted="false">"After %1$s min"</string>
+    <string name="about_inspired_by" formatted="false">"Inspired by"</string>
+    <string name="share_title" formatted="false">"Network share"</string>
+    <string name="share_not_set_up" formatted="false">"Not set up"</string>
+    <string name="share_backup_row" formatted="false">"Back up settings to network share"</string>
+    <string name="share_restore_row" formatted="false">"Restore settings from network share…"</string>
+    <string name="share_note" formatted="false">"A folder on a computer or server on your home network. A backup holds sign-ins as readable text, so use a folder that only you can open. The password is stored encrypted on this TV and is never part of a backup."</string>
+    <string name="share_server" formatted="false">"Server"</string>
+    <string name="share_server_hint" formatted="false">"Name or address of the server"</string>
+    <string name="share_folder" formatted="false">"Folder"</string>
+    <string name="share_folder_hint" formatted="false">"Share name, then folders, such as backups/tv"</string>
+    <string name="share_user" formatted="false">"User name"</string>
+    <string name="share_password" formatted="false">"Password"</string>
+    <string name="share_password_failed" formatted="false">"This TV could not store the password safely, so it was not saved."</string>
+    <string name="share_test" formatted="false">"Test the connection"</string>
+    <string name="share_forget" formatted="false">"Forget this share"</string>
+    <string name="share_fill_in_first" formatted="false">"Fill in the server and the folder first."</string>
+    <string name="share_connecting" formatted="false">"Connecting to the network share…"</string>
+    <string name="share_saving" formatted="false">"Saving the backup…"</string>
+    <string name="share_restoring" formatted="false">"Restoring…"</string>
+    <string name="share_works" formatted="false">"It works. 4TreesTV can save backups in this folder."</string>
+    <string name="share_saved_as" formatted="false">"Saved as %1$s\nin %2$s"</string>
+    <string name="share_restore_title" formatted="false">"Choose a backup"</string>
+    <string name="share_no_backups" formatted="false">"There are no backups in this folder yet."</string>
+    <string name="share_restore_question" formatted="false">"Restore this backup?"</string>
+    <string name="share_restore_what" formatted="false">"%1$s\n\nIt replaces the settings on this TV. The room name, the network share and the connections of this TV stay as they are."</string>
+    <string name="share_restore_button" formatted="false">"Restore"</string>
+    <string name="share_not_a_backup" formatted="false">"This file is not a 4TreesTV backup."</string>
+    <string name="share_error_sign_in" formatted="false">"The server refused the user name or password."</string>
+    <string name="share_error_denied" formatted="false">"This user may not write or read in that folder."</string>
+    <string name="share_error_folder" formatted="false">"That folder does not exist on the server. The first part must be the name of the share."</string>
+    <string name="share_error_server" formatted="false">"The server did not answer. Check its name or address, and that it is on."</string>
+    <string name="share_error_other" formatted="false">"That did not work."</string>
+    <string name="pm_not_connected" formatted="false">"Not connected"</string>
+    <string name="pm_connected" formatted="false">"Connected"</string>
+    <string name="pm_connected_as" formatted="false">"Connected as"</string>
+    <string name="pm_note" formatted="false">"Connect this TV to its entry in Plex Manager, on your home network. Both sides then keep the name, address and version of this TV the same."</string>
+    <string name="pm_server" formatted="false">"Server"</string>
+    <string name="pm_server_hint" formatted="false">"Name or address of Plex Manager"</string>
+    <string name="pm_bad_server" formatted="false">"The server needs a name or address, and optionally a port."</string>
+    <string name="pm_fill_in_server" formatted="false">"Fill in the server first."</string>
+    <string name="pm_connect" formatted="false">"Connect this TV"</string>
+    <string name="pm_connecting" formatted="false">"Asking Plex Manager for a code…"</string>
+    <string name="pm_type_code" formatted="false">"%1$s\n\nIn Plex Manager, open Settings, TVs, Connect a TV, and type this code. It works once, for 10 minutes."</string>
+    <string name="pm_code_expired" formatted="false">"The code is no longer valid. Start again for a new one."</string>
+    <string name="pm_unexpected" formatted="false">"Plex Manager gave an unexpected answer (%1$s)."</string>
+    <string name="pm_paired" formatted="false">"This TV is connected."</string>
+    <string name="pm_pushes" formatted="false">"Updates from the home server"</string>
+    <string name="pm_allowed" formatted="false">"Allowed"</string>
+    <string name="pm_not_allowed" formatted="false">"Not allowed"</string>
+    <string name="pm_last_push" formatted="false">"Last update"</string>
+    <string name="pm_sync" formatted="false">"Check now"</string>
+    <string name="pm_disconnect" formatted="false">"Disconnect"</string>
 </resources>

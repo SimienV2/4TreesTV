@@ -1,0 +1,13 @@
+# R8 only leaves out what the app doesn't use from Bouncy Castle, which is large. Nothing is renamed or rewritten.
+-dontobfuscate
+-dontoptimize
+-keepattributes *
+-keep class com.fourtrees.tv.** { *; }
+-keep class com.hierynomus.** { *; }
+-keep class net.engio.** { *; }
+-keep class org.slf4j.** { *; }
+-dontwarn javax.el.**
+-dontwarn org.slf4j.**
+-dontwarn javax.naming.**
+-dontwarn org.ietf.jgss.**
+-dontwarn javax.security.**

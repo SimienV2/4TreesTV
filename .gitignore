@@ -19,3 +19,6 @@ tvOS-Launcher-*.apk
 *.p12
 *.pfx
 4TreesTV-release-password.txt
+
+# Downloaded by the build, see libs/libs.txt
+libs/*.jar

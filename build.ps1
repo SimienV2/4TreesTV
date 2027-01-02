@@ -28,6 +28,19 @@ $JAR = "$SDK\platforms\android-34\android.jar"
 if (Test-Path "build") { Get-ChildItem -Path "build" | Remove-Item -Recurse -Force }
 New-Item -ItemType Directory -Force -Path "build\gen", "build\classes", "build\dex" | Out-Null
 
+# Libraries: downloaded once, and used only if they match the SHA-256 in libs\libs.txt.
+$LIBS = @()
+foreach ($line in Get-Content "libs\libs.txt") {
+    if (-not $line.Trim() -or $line.StartsWith("#")) { continue }
+    $sum, $path = $line.Trim() -split " ", 2
+    $lib = "libs\" + ($path -split "/")[-1]
+    if (-not (Test-Path $lib) -or (Get-FileHash $lib -Algorithm SHA256).Hash -ne $sum) {
+        Invoke-WebRequest -UseBasicParsing -Uri "https://repo1.maven.org/maven2/$path" -OutFile $lib
+        if ((Get-FileHash $lib -Algorithm SHA256).Hash -ne $sum) { Remove-Item $lib; throw "$lib does not match libs\libs.txt" }
+    }
+    $LIBS += $lib
+}
+
 & "$BT\aapt2.exe" compile --dir res -o build\res.zip
 if ($LASTEXITCODE -ne 0) { throw "aapt2 compile failed" }
 
@@ -50,20 +63,28 @@ if ($LASTEXITCODE -ne 0) { throw "aapt2 optimize failed" }
 
 $javaFiles = Get-ChildItem -Recurse -Path src, build\gen -Filter "*.java" | Select-Object -ExpandProperty FullName
 $javaFiles | Out-File -Encoding ascii build\sources.txt
-& javac -encoding UTF-8 --release 11 -classpath "$JAR" -d build\classes "@build\sources.txt"
+& javac -encoding UTF-8 --release 11 -classpath "$JAR;$($LIBS -join ';')" -d build\classes "@build\sources.txt"
 if ($LASTEXITCODE -ne 0) { throw "javac failed" }
 
 & jar cf build\classes.jar -C build\classes .
 if ($LASTEXITCODE -ne 0) { throw "jar failed" }
 
-& "$BT\d8.bat" --release --min-api 23 --lib "$JAR" --output build\dex build\classes.jar
-if ($LASTEXITCODE -ne 0) { throw "d8 failed" }
+# R8 comes with build-tools, in the same file as d8.
+& java -cp "$BT\lib\d8.jar" com.android.tools.r8.R8 --release --min-api 23 --lib "$JAR" `
+    --pg-conf libs\r8.pro --output build\dex build\classes.jar @LIBS
+if ($LASTEXITCODE -ne 0) { throw "R8 failed" }
 
 Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $archive = [System.IO.Compression.ZipFile]::Open((Resolve-Path "build\unsigned.apk").Path, [System.IO.Compression.ZipArchiveMode]::Update)
 try {
-    [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, (Resolve-Path "build\dex\classes.dex").Path, "classes.dex", [System.IO.Compression.CompressionLevel]::Optimal) | Out-Null
+    Get-ChildItem "build\dex\classes*.dex" | ForEach-Object {
+        [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $_.FullName, $_.Name, [System.IO.Compression.CompressionLevel]::Optimal) | Out-Null
+    }
+    # The license and the credits go inside the APK, as the license asks.
+    foreach ($doc in "LICENSE", "NOTICE") {
+        [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, (Resolve-Path $doc).Path, "assets/$doc", [System.IO.Compression.CompressionLevel]::Optimal) | Out-Null
+    }
 
     # Package assets with POSIX forward slashes (Windows aapt2 -A writes backslashes which Android AssetManager cannot open)
     $assetsRoot = (Resolve-Path "assets").Path

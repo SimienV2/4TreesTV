@@ -2,7 +2,7 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 10 |
+| [Features](#features) | 11 |
 | [Wish List](#wish-list) | 6 |
 | [Parked Items](#parked-items) | 0 |
 
@@ -14,14 +14,15 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 |---|---|---|
 | F2 | Simpler menus and navigation, so nothing is confusing | Ready. [Spec](DECISIONS.md#menus) |
 | F4 | Live Home Screen: always pulling in new information from Plex Manager, news, sports and weather for several zip codes, with visible updates and transitions | Needs an answer: where the information goes on the screen, and the Plex Manager data, which its TV connection doesn't offer yet. [Spec](DECISIONS.md#live-home-screen) |
-| F5 | Home Screen Widgets: 20% transparency that can be changed in Settings, and ten widget sources: US News Headlines, World News Headlines, US Sports Headlines, Entertainment News, Weather, Calendar, and from Plex Manager Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages. Related to F4 | Needs an answer: the Plex Manager widget data, which its TV connection doesn't offer yet. The news, world, sports and entertainment sources, the look and the place on the screen are agreed, and each profile has its own widgets. [Spec](DECISIONS.md#home-screen-widgets) |
+| F5 | Home Screen Widgets: US News, World News, US Sports and Entertainment headlines, Weather and Calendar, with 20% transparency that can be changed in Settings. Each profile picks the widgets it wants on its Home Screen. Related to F4, F7, F17 and F24 | Ready. Calendar shows the calendar the app has today until F7 is built. [Spec](DECISIONS.md#home-screen-widgets) |
 | F6 | Account Links: link a Plex Manager user to a 4TreesTV user. End goal: a user can have a profile on many TVs, and a TV is shared by many users. Related to F4 and F5 | Needs an answer: how the link is made with a remote. [Spec](DECISIONS.md#account-links) |
 | F7 | Widget connections: connect to a Google or Apple Calendar, and choose from popular news and sports resources that are free to use. Related to F4 and F5 | Needs an answer: how to sign in to a calendar with a TV remote, and whether the owner can also type in their own source. The sources are listed in F5. [Spec](DECISIONS.md#widget-connections) |
 | F8 | Lists in the app: Features, Wish List and Parked Items appear under Settings, About, and stay current as the project develops | Ready. View-only on the TV. [Spec](DECISIONS.md#lists-in-the-app) |
-| F17 | Unknown User and Known User modes, and picking a profile with the remote. The TV starts as Unknown User, with apps and anonymous information only, and 4TreesTV stays awake and on screen. From W2. Related to F5, F6, F13 and F18 | Ready. Build together with F18. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
+| F17 | Unknown User and Known User modes, and picking a profile with the remote. The TV starts as Unknown User, with apps and anonymous information only, and 4TreesTV stays awake and on screen. Only profiles that are set up can be picked. From W2. Related to F5, F6, F13 and F18 | Ready. Build together with F18. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
 | F18 | Security PIN on the User Profile, asked when a profile that has a PIN set up is opened from Unknown User. Profiles without a PIN open right away. Settings asks for the PIN too, when the profile in use has one, and an Unknown User picks a profile first. From W2. Related to F17 | Ready. Build together with F17. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
-| F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town (blank when unknown). Extends the Plex Manager widgets in F5. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet. The streaming widget shows only on the Admin profile. [Spec](DECISIONS.md#plex-manager-library-widgets) |
+| F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town (blank when unknown). Extends the Plex Manager widgets in F24. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet. The streaming widget shows only on the Admin profile. [Spec](DECISIONS.md#plex-manager-library-widgets) |
 | F23 | Browse the server to choose the network share folder, instead of typing it, and save that location. Changes F15 | Ready. [Spec](DECISIONS.md#browse-for-the-network-share-folder) |
+| F24 | Plex Manager widgets: Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages, picked per profile like the widgets in F5. Split from F5. Related to F6 and F22 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet. [Spec](DECISIONS.md#plex-manager-widgets) |
 
 ## Wish List
 
@@ -29,7 +30,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 |---|---|
 | W1 | Custom RSS feed on the Home Screen |
 | W2 | Room Awareness: the home is aware when someone comes into the room, and a profile can be chosen by speaking to the TV. The two modes moved to F17, and the PIN to F18. 4TreesTV stays awake and on screen, so noticing someone only has to bring the picture back. Related to W3, F4, F5, F6 and F13. [Spec](DECISIONS.md#room-awareness) |
-| W3 | The home app is a notification hub for the User: text messages, Plex Manager Messages, cell Phone calls, google meet calls, AI Summary of email inboxes, and upcoming google calendar events. Overlaps F5 (Plex Manager unread messages, calendar), F6 (linking content to a user) and F7 (calendar sign-in). Note: on a shared TV, private notifications should show only for the person they belong to |
+| W3 | The home app is a notification hub for the User: text messages, Plex Manager Messages, cell Phone calls, google meet calls, AI Summary of email inboxes, and upcoming google calendar events. Overlaps F5 (calendar), F24 (Plex Manager unread messages), F6 (linking content to a user) and F7 (calendar sign-in). Note: on a shared TV, private notifications should show only for the person they belong to |
 | W4 | Plex Manager Hub: messages, requests, library, user admin. Read as: a place in 4TreesTV to use Plex Manager from the TV. Related to F6 (Account Links) and W3 (Plex Manager Messages). Note: user admin should be for the Admin only |
 | W5 | MultiView with Multiple Apps: up to 2 running apps playing at the same time as mini players, with the Home Screen and its widgets still showing. Two layouts to try. Related to F4, F5 and F22. [Spec](DECISIONS.md#multiview) |
 | W6 | Profile photos: use people's photos from Plex Manager as their profile pictures, for a more adult look than the emoji icons. Related to F6, F13 and F17. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
@@ -121,6 +122,10 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-02 09:05 | F5 | Added: World News Headlines, from international sources |
 | 2027-01-02 09:05 | F5, F7 | Decided: AP, Reuters, Sky News, BBC News and Al Jazeera are added |
 | 2027-01-02 09:05 | F18 | Decided: an Unknown User who opens Settings picks a profile first |
+| 2027-01-02 09:11 | F5 | Split: the Plex Manager widgets are now F24. The rest changed from Needs an answer to Ready |
+| 2027-01-02 09:11 | F24 | Added to Features, split from F5 |
+| 2027-01-02 09:11 | F5 | Decided: each profile picks the widgets it wants on its Home Screen |
+| 2027-01-02 09:11 | F17 | Decided: a profile that isn't set up can't be picked when the TV wakes or is turned on |
 
 ## Built
 

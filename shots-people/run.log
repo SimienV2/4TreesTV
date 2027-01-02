@@ -1,0 +1,128 @@
+adbd cannot run as root in production builds
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 1933 ms
+Success
+Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
+tap Not Now (910 641)
+Result: Bundle[{result=restored}]
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+### a person
+tap Not set up (1253 265)
+shot 1 person-name
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+NOT FOUND: Add
+shot 2 person-menu
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+NOT FOUND: Set PIN
+shot 3 pin-set
+shot 4 pin-again
+shot 5 person-pin
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 6 set-people
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 7 set-widgets-person
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 8 home-known
+shot 9 home-known-top
+shot 10 who
+shot 11 who-pin
+shot 12 who-pin-back
+shot 13 who-anon
+shot 14 settings-asks
+shot 15 settings-open
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 16 settings-pin
+shot 17 settings-pin-back
+### network share
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 18 share-empty
+tap Server (1212 372)
+tap OK (600 397)
+NOT FOUND: User name
+NOT FOUND: OK
+NOT FOUND: Password
+NOT FOUND: OK
+NOT FOUND: Folder
+shot 19 share-wrong
+NOT FOUND: OK
+NOT FOUND: Password
+NOT FOUND: OK
+NOT FOUND: Folder
+shot 20 share-shares
+shot 21 share-folder
+shot 22 share-deeper
+shot 23 share-up
+NOT FOUND: New folder…
+NOT FOUND: OK
+shot 24 share-new
+shot 25 share-saved
+/srv/share:
+other
+tv
+
+/srv/share/other:
+
+/srv/share/tv:
+bedroom
+old
+
+/srv/share/tv/bedroom:
+
+/srv/share/tv/old:
+Starting: Intent { cmp=com.fourtrees.tv/.MainActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 26 cc
+cat: /data/data/com.fourtrees.tv/shared_prefs/home_dashboard_prefs.xml: Permission denied
+cat: /data/data/com.fourtrees.tv/shared_prefs/profiles.xml: Permission denied

@@ -27,6 +27,7 @@ Installs over 1.0.002 and keeps the settings.
 - 7 menus: Home Screen, Widgets, Apps, People, Remote and Control Panel, This TV, About
 - About shows Features, Wish List and Parked Items, read from GitHub
 - Choose the network backup folder by browsing the server
+- A search result or button that opens one page of Settings opens that page, also when Settings wasn't open yet
 
 ## 1.0.002 (2027-01-02)
 

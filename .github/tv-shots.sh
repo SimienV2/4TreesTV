@@ -68,13 +68,13 @@ home 6
 fill(){ k DPAD_CENTER; sleep 2; adb shell input text "$1"; sleep 2; k ENTER; sleep 1; k DPAD_CENTER; sleep 2; }
 adb shell pm grant $P android.permission.READ_TV_LISTINGS; adb shell pm grant $P com.android.providers.tv.permission.READ_EPG_DATA; adb shell pm grant $P android.permission.POST_NOTIFICATIONS
 page people; k DPAD_RIGHT; shot people-focus 1; fill Alex; shot person-menu 1
-k DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN; shot on-pin 1; k DPAD_CENTER; shot pin-set 2; k 1 2 3 4; shot pin-again 2; k 1 2 3 4; shot person-pin 2
+k DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN; shot on-pin 1; k DPAD_CENTER; shot pin-set 2; k KEYCODE_1 KEYCODE_2 KEYCODE_3 KEYCODE_4; shot pin-again 2; k KEYCODE_1 KEYCODE_2 KEYCODE_3 KEYCODE_4; shot person-pin 2
 home 6; tap "Not Now"; k DPAD_DOWN DPAD_DOWN; shot home-known; k DPAD_UP DPAD_UP; shot home-top 1; k DPAD_LEFT DPAD_LEFT DPAD_LEFT; shot home-who-button 1
 k SLEEP; sleep 4; k WAKEUP; shot who 4; k DPAD_CENTER; shot who-pin 2; k BACK; shot who-pin-back 1; k BACK; shot who-anon 2
-page people; shot settings-asks 1; k DPAD_CENTER; shot settings-asks-pin 2; k 9 9 9 9; shot settings-wrong-pin 1; k 1 2 3 4; shot settings-open 3
+page people; shot settings-asks 1; k DPAD_CENTER; shot settings-asks-pin 2; k KEYCODE_9 KEYCODE_9 KEYCODE_9 KEYCODE_9; shot settings-wrong-pin 1; k KEYCODE_1 KEYCODE_2 KEYCODE_3 KEYCODE_4; shot settings-open 3
 k BACK; sleep 2; page look; shot settings-pin 2; k BACK; shot settings-pin-back 2
-k SLEEP; sleep 4; k WAKEUP; sleep 4; k DPAD_CENTER; sleep 2; k 1 2 3 4; shot signed-in 3
-page people; sleep 1; k 1 2 3 4; sleep 3; k DPAD_RIGHT DPAD_CENTER; sleep 1; k DPAD_UP DPAD_UP DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN; shot on-remove 1; k DPAD_CENTER; sleep 1; k 1 2 3 4; shot remove 2; k DPAD_CENTER; shot removed 2
+k SLEEP; sleep 4; k WAKEUP; sleep 4; k DPAD_CENTER; sleep 2; k KEYCODE_1 KEYCODE_2 KEYCODE_3 KEYCODE_4; shot signed-in 3
+page people; sleep 1; k KEYCODE_1 KEYCODE_2 KEYCODE_3 KEYCODE_4; sleep 3; k DPAD_RIGHT DPAD_CENTER; sleep 1; k DPAD_UP DPAD_UP DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN; shot on-remove 1; k DPAD_CENTER; sleep 1; k KEYCODE_1 KEYCODE_2 KEYCODE_3 KEYCODE_4; shot remove 2; k DPAD_CENTER; shot removed 2
 home 4; shot home-after-remove
 ;;
 share)

@@ -131,6 +131,14 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-02 09:30 | F25 | Decided: no clean features at all, so the Memory button in Control Panel goes too |
 | 2027-01-02 09:38 | F27 | Added to Features. It comes with the Plex widgets, after 1.0.003 |
 | 2027-01-02 09:39 | F27 | Decided: open the chosen title in Plex if possible, otherwise open Plex |
+| 2027-01-02 10:30 | F2 | Built in version 1.0.003 |
+| 2027-01-02 10:30 | F5 | Built in version 1.0.003 |
+| 2027-01-02 10:30 | F8 | Built in version 1.0.003 |
+| 2027-01-02 10:30 | F17 | Built in version 1.0.003 |
+| 2027-01-02 10:30 | F18 | Built in version 1.0.003 |
+| 2027-01-02 10:30 | F23 | Built in version 1.0.003 |
+| 2027-01-02 10:30 | F25 | Built in version 1.0.003 |
+| 2027-01-02 10:30 | F26 | Built in version 1.0.003 |
 
 ## Built
 
@@ -186,7 +194,7 @@ Taken from the original project's documentation and the app's settings screens. 
 - Wallpapers: single, several, a folder, or Reddit, with timed changes
 
 **Widgets**
-- Memory Cleanup, Now in Cinemas, Notes, Calendar, Most Watched, Weather, News, Top Movies and Series
+- Now in Cinemas, Notes, Calendar, Most Watched, Weather, Top Movies and Series
 - Hold OK on a widget to move it or turn it off
 
 **Search**
@@ -215,4 +223,4 @@ Taken from the original project's documentation and the app's settings screens. 
 
 ### Settings screens today
 
-The starting point for F2: Language, Weather, Look and scenes, Apps, Hidden apps, Profiles, Control Panel, Button Mapper, Quick and Home, Advanced, Updates, About.
+Home Screen, Widgets, Apps, People, Remote and Control Panel, This TV, About.

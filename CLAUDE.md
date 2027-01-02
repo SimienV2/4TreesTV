@@ -42,6 +42,7 @@ The owner is present during a build. Do each step in turn, in the same conversat
 - Where it goes: list items and their status in FEATURES.md, decisions in DECISIONS.md, what a build changed in CHANGELOG.md, behaviour and code structure in docs/ and README.md, and how we work in this file.
 - Features, Wish List and Parked Items are a standard part of the project, and the owner wants to see them in the app under Settings, About (Feature F8). Keep them current in FEATURES.md on GitHub as work happens, not only at a build.
 - Whenever an item is added, moved, changes status or is built, add a dated line to History in FEATURES.md and correct the counts at the top.
+- The TV reads FEATURES.md (Settings, About), so keep its tables and column names. Every item needs a Name of a few words, and a built item needs an Area. Reuse the areas that are there.
 - Before you report that work is done, check these files against what changed, and check that the update is pushed.
 
 ## Working with the owner

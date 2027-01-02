@@ -14,7 +14,7 @@ What the owner decided, and why. Read the entry before changing something, and u
 - Decided: the interface and menu navigation must not be confusing.
 - Agree the layout with the owner before writing code.
 
-Simpler menus, feature F2. Ready. The owner's words on the pictures (2027-01-02): "menu updates - good", "this TV - good".
+Simpler menus, feature F2. Built in 1.0.003. The owner's words on the pictures (2027-01-02): "menu updates - good", "this TV - good".
 - Decided: Home Settings goes from 11 menus to 7, in this order. Pictures: [today and simpler](docs/images/mockups/menus-today-and-simpler.jpg), [Widgets](docs/images/mockups/menu-widgets.jpg), [This TV](docs/images/mockups/menu-this-tv.jpg).
 
 | New menu | What is in it | Comes from |
@@ -86,7 +86,7 @@ Used by F4, F6, F9, F22 and F24.
 - Check the API's current guide, in the Plex Manager project, before building.
 
 ## Home Screen Widgets
-Feature F5. Ready. Related to F4 (Live Home Screen), F7, F17 and F24. The Plex Manager sources in this list were split off as F24 ("Yes, Split the widgets", 2027-01-02): see [Plex Manager widgets](#plex-manager-widgets). The owner's words:
+Feature F5. Built in 1.0.003. Related to F4 (Live Home Screen), F7, F17 and F24. The Plex Manager sources in this list were split off as F24 ("Yes, Split the widgets", 2027-01-02): see [Plex Manager widgets](#plex-manager-widgets). The owner's words:
 - "Updates to Widgets on the Home Screen"
 - "transparency should be 20% and configurable as part of settings"
 - "Widget Sources are going to include":
@@ -145,13 +145,13 @@ Picking widgets, decided 2027-01-02. The owner's words: "they select from the sp
 - Build note: opening a headline widget's row also lets the person choose its sources.
 
 ## Remove Memory Cleanup
-Feature F25. Ready. The owner's words (2027-01-02): "Add to feature list - remove memory cleanup".
+Feature F25. Built in 1.0.003. The owner's words (2027-01-02): "Add to feature list - remove memory cleanup".
 - The Memory Cleanup widget goes from the Home Screen and from the widget choices in Settings.
 - Decided (2027-01-02, "I'm not going to have any clean features"): the Memory button in Control Panel, which force-closes recent apps, goes too. Its place becomes Recent Apps, which was behind a long press on it. Closing an app from Recent Apps stays.
 - Build note: a TV that has it switched on, and a settings backup that includes it, must still load without an error or a gap.
 
 ## Cinema and Plex widgets
-Feature F26. Ready. Related to F5, F22 and F24. The owner's words (2027-01-02): "Change menu name to Cinema and Plex widgets" and "Keep them turned off for now".
+Feature F26. Built in 1.0.003. Related to F5, F22 and F24. The owner's words (2027-01-02): "Change menu name to Cinema and Plex widgets" and "Keep them turned off for now".
 - Most Watched, Top Movies & Series and Now in Cinemas are under this heading in the Widgets menu.
 - All three are off at the start, for every profile and the Unknown User. Each can be turned on.
 - The Plex Manager widgets (F22, F24) go under the same heading when they are built.
@@ -248,7 +248,7 @@ Feature F11. Built in 1.0.002. Related to F9 (the shared list of TVs). The owner
 - Built: it can be changed in Settings, Quick and Home, This TV. On a TV that is connected to Plex Manager, both sides use the same name, and the newest change wins. A restored backup never changes the name of a TV that has one.
 
 ## Lists in the app
-Feature F8. Planned. The owner's words:
+Feature F8. Built in 1.0.003. The owner's words:
 - "the Features, Wish List and Parked Item appear in the about menu option in settings"
 - "keep this as a standard concept in all projects"
 - "I want this constantly updated as the project is developed"
@@ -265,7 +265,8 @@ The owner's words on the pictures (2027-01-02): "features list in about - good".
 - Decided: the TV only shows the lists. It doesn't add or edit items.
 - Decided: one row in About, Features, Wish List and Parked Items, opens a full-screen page with the three lists side by side. OK opens and closes an item, Left and Right change list, and Back goes back. Pictures: [About](docs/images/mockups/about-menu.jpg), [the three lists](docs/images/mockups/about-three-lists.jpg), [an item open](docs/images/mockups/about-item-open.jpg).
 - Recommended: read the lists from this public GitHub repo, so they stay current between builds, and keep the last copy for when there is no internet. Editing from the TV would have needed a GitHub key stored on it.
-- For the build: the History table in FEATURES.md holds the dates. The Built table has no areas yet, so finished items need one before they can be grouped.
+- Built: the page reads the tables in FEATURES.md by their column names. Every item has a Name of a few words, which is the line on the TV, and every finished item has an Area. The History table holds the dates.
+- Built: a copy of FEATURES.md is in the APK, for a TV that has never reached GitHub.
 
 ## Live deploy
 Feature F9, was P1. Built in 1.0.002. The owner's words:
@@ -442,7 +443,7 @@ Decided: add a ready-made SMB library to the app. Android has no built-in way to
 - Build note: this is the project's first library. smbj 0.14.0 (Apache 2.0), with asn-one, mbassador, SLF4J and Bouncy Castle. All are credited in NOTICE. The build downloads them from Maven Central and checks each file, so the repo holds no library files. It speaks SMB 2 and 3, not the old SMB 1. Not tested on Android 6.0.
 
 ## Browse for the network share folder
-Feature F23. Ready. Changes the Network share screen from F15. The owner's words (2027-01-02):
+Feature F23. Built in 1.0.003. Changes the Network share screen from F15. The owner's words (2027-01-02):
 - "For the folder location on the network share, I want to be able to browser the server and then save a folder location"
 - "Can you change the workflow"
 
@@ -458,7 +459,7 @@ Decided: this flow. The owner's word on the pictures (2027-01-02): "Perfect".
 - The pictures show the simpler menus (F2), where this screen is under This TV. Names in them are made up.
 - Build note: the note about sign-ins in a backup, and Forget this share, stay on the screen.
 - Build note: a share that is already set up keeps working, with the same stored settings.
-- Build note: smbj lists folders inside a share, but not the shares on a server. That needs a server query on top of it, such as Rapid7's dcerpc library on Maven Central. Check its license, size and Android support before adding it.
+- Built: smbj lists folders inside a share, but not the shares on a server. The app asks for those itself with one small request (`ShareList.java`), so no library was added.
 - Build note: a server can refuse to list its shares. "Type a share name…" is there for that, so it is never a dead end.
 - Build note: if the sign-in fails, show the reason and stay on the Network share screen. An empty folder says so and can still be used.
 
@@ -611,7 +612,7 @@ Wish List item W5. Related to F4, F5 and F22. The owner's words:
 Note, not yet tested on the owner's TVs: Android normally allows one picture-in-picture window at a time, each app has to support it, and a home screen app can't place another app's video itself.
 
 ## Two modes and profile PIN
-Features F17 and F18. Ready, and best built together. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:
+Features F17 and F18. Built in 1.0.003. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:
 - "Move to Features - the Two Modes and Picking a Profile"
 - "add a Security Pin to the User Profile"
 - "awareness will be via someone pressing a button on the remote"

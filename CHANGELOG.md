@@ -2,6 +2,32 @@
 
 Newest first. Versions are major.minor.build. The build number goes up by 1 with every build, and the owner sets major and minor.
 
+## 1.0.003 (2027-01-02)
+
+Installs over 1.0.002 and keeps the settings.
+
+**After this update the TV starts as the Unknown User.** Calendar, Notes and Continue Watching stay hidden until a person is set up. Nothing is deleted: give the first place in Settings, People a name, and what was there comes back.
+
+**People**
+- Two modes. The Unknown User sees all apps, time, weather and news. Who's Watching? opens when the TV wakes, and lists only the profiles that are set up
+- The TV goes back to the Unknown User when the screen goes blank
+- With no profile set up, the TV stays anonymous: no question, no PIN and no profile button
+- The PIN is asked when a profile that has one is opened, and before Settings
+- Each profile has its own widgets, notes and calendar. The Unknown User has its own widgets
+
+**Widgets**
+- US News, World News, US Sports and Entertainment, with each source's own icon. OK opens the list, then a short summary and a QR code for the full story
+- Weather, US News, World News and US Sports are on at the start. Sources can be turned on and off for each one
+- Cards are 80% see-through. See-through amount in Settings, Widgets changes it
+- Most Watched, Top Movies & Series and Now in Cinemas are under Cinema and Plex widgets, and are off at the start
+- Memory Cleanup is removed. In Control Panel, Recent Apps has the place of the Memory button
+- The news in the Home Screen recommendations has no Indian sources
+
+**Settings**
+- 7 menus: Home Screen, Widgets, Apps, People, Remote and Control Panel, This TV, About
+- About shows Features, Wish List and Parked Items, read from GitHub
+- Choose the network backup folder by browsing the server
+
 ## 1.0.002 (2027-01-02)
 
 Installs over 1.0.001 and keeps the settings.

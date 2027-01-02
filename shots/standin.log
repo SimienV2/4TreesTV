@@ -1,0 +1,10 @@
+POST /api/tv/v1/pair noauth application/json {}
+POST /api/tv/v1/pair/collect noauth application/json {"secret":"s3"}
+POST /api/tv/v1/pair/collect noauth application/json {"secret":"s3"}
+POST /api/tv/v1/pair/collect noauth application/json {"secret":"s3"}
+POST /api/tv/v1/pair/collect noauth application/json {"secret":"s3"}
+GET /api/tv/v1/tv auth None 
+PATCH /api/tv/v1/tv auth application/json {"installed_version":"1.0.002","ip_address":"10.0.2.15"}
+GET /api/tv/v1/tv auth None 
+GET /api/tv/v1/tv auth None 
+GET /api/tv/v1/tv auth None 

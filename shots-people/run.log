@@ -3,7 +3,7 @@ Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 4875 ms
+Install command complete in 2628 ms
 Success
 Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
 tap Not Now (910 641)
@@ -52,7 +52,7 @@ shot 3 on-pin
 shot 4 pin-set
 shot 5 pin-again
 shot 6 person-pin
-Warning: Activity not started, its current task has been brought to the front
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
 tap Not Now (776 685)
 shot 7 home-known
 shot 8 home-top
@@ -72,7 +72,7 @@ shot 20 signed-in
 shot 21 on-remove
 shot 22 remove
 shot 23 removed
-Warning: Activity not started, its current task has been brought to the front
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
 shot 24 home-after-remove
 cat: /data/data/com.fourtrees.tv/shared_prefs/home_dashboard_prefs.xml: Permission denied
 cat: /data/data/com.fourtrees.tv/shared_prefs/profiles.xml: Permission denied

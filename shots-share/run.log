@@ -3,7 +3,7 @@ Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 2491 ms
+Install command complete in 3794 ms
 Success
 Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
 tap Not Now (910 641)
@@ -24,16 +24,16 @@ shot 11 s-saved
 shot 12 s-after
 /srv/share:
 total 8
-drwxr-xr-x 2 tvuser root 4096 Jan  2 10:21 other
-drwxr-xr-x 4 tvuser root 4096 Jan  2 10:21 tv
+drwxr-xr-x 2 tvuser root 4096 Jan  2 10:29 other
+drwxr-xr-x 4 tvuser root 4096 Jan  2 10:29 tv
 
 /srv/share/other:
 total 0
 
 /srv/share/tv:
 total 8
-drwxr-xr-x 2 tvuser root 4096 Jan  2 10:21 bedroom
-drwxr-xr-x 2 tvuser root 4096 Jan  2 10:21 old
+drwxr-xr-x 2 tvuser root 4096 Jan  2 10:29 bedroom
+drwxr-xr-x 2 tvuser root 4096 Jan  2 10:29 old
 
 /srv/share/tv/bedroom:
 total 0

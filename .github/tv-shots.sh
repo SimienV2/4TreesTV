@@ -3,11 +3,12 @@ shot(){ sleep "${2:-2}"; N=$((N+1)); adb exec-out screencap -p > "shots/$(printf
 k(){ for c in "$@"; do adb shell input keyevent "$c"; sleep 0.4; done; }
 find1(){ adb shell rm -f /sdcard/u.xml; adb shell uiautomator dump /sdcard/u.xml > /dev/null 2>&1; adb exec-out cat /sdcard/u.xml | python3 -I -c '
 import sys,re
-for n in re.findall(r"<node [^>]*>", sys.stdin.read()):
-    t=re.search(r" text=\"([^\"]*)\"",n).group(1)
-    if t.lower()==sys.argv[1].lower():
-        b=list(map(int,re.findall(r"\d+",re.search(r"bounds=\"([^\"]*)\"",n).group(1))))
-        print((b[0]+b[2])//2,(b[1]+b[3])//2); break' "$1"; }
+import xml.etree.ElementTree as E
+try: nodes=list(E.fromstring(sys.stdin.read()).iter("node"))
+except Exception: nodes=[]
+for n in nodes:
+    if n.get("text","").lower()==sys.argv[1].lower():
+        b=list(map(int,re.findall(r"\d+",n.get("bounds","")))); print((b[0]+b[2])//2,(b[1]+b[3])//2); break' "$1"; }
 tap(){ for i in 1 2 3 4 5; do X="$(find1 "$1")"; if [ -n "$X" ]; then adb shell input tap $X; sleep 1.5; echo "tap $1 ($X)"; return; fi; sleep 1; [ $i -gt 2 ] && k DPAD_DOWN DPAD_DOWN DPAD_DOWN; done; echo "NOT FOUND: $1"; }
 typ(){ tap "$1"; sleep 1; adb shell input text "$2"; sleep 3; [ -n "$3" ] && shot "$3" 1; tap OK; }
 page(){ adb shell am start -n $P/.SettingsActivity --es page "'$1'" ${2:+--es submenu "$2"} > /dev/null; sleep 3; }
@@ -35,7 +36,7 @@ seed '.prefs.this_tv={room_name:{t:"string",v:"Den"},room_asked:{t:"bool",v:true
 home 6; shot old-home
 adb install -r build/4TreesTV.apk; adb logcat -c
 home 14; shot new-home; k DPAD_UP DPAD_UP; shot new-home-widgets 2; k DPAD_RIGHT DPAD_RIGHT DPAD_RIGHT; shot new-home-widgets-right 2
-tap "World News"; shot news-list 2; k DPAD_DOWN DPAD_CENTER; shot news-story 3; k BACK; shot news-back 1; k BACK
+k DPAD_DOWN DPAD_DOWN DPAD_UP DPAD_RIGHT DPAD_RIGHT; shot news-focus 1; k DPAD_CENTER; shot news-list 2; k DPAD_DOWN DPAD_CENTER; shot news-story 3; k BACK; shot news-back 1; k BACK
 ;;
 settings)
 adb root; sleep 3; adb wait-for-device

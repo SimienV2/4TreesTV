@@ -1481,7 +1481,7 @@
     <string name="room_name" formatted="false">"Room name"</string>
     <string name="room_name_hint" formatted="false">"Such as Living Room"</string>
     <string name="room_name_question" formatted="false">"Which room is this TV in?"</string>
-    <string name="room_name_why" formatted="false">"The name shows on the Home Screen. You can change it later in Quick Settings."</string>
+    <string name="room_name_why" formatted="false">"The name shows on the Home Screen. You can change it later in Home Settings, This TV."</string>
     <string name="blank_now" formatted="false">"Blank screen now"</string>
     <string name="blank_now_desc" formatted="false">"Press any button to bring the picture back"</string>
     <string name="blank_when_idle" formatted="false">"Go blank when idle"</string>
@@ -1567,7 +1567,7 @@
     <string name="widget_show">"Show on the Home Screen"</string>
     <string name="widget_show_weather">"Show the weather widget"</string>
     <string name="widget_sources">"Sources"</string>
-    <string name="widget_sources_note">"Headlines from every source that is turned on, newest first. Each one shows where it came from."</string>
+    <string name="widget_sources_note">"The sources that are turned on take turns, each with its newest headlines first."</string>
     <string name="people_on_this_tv">"People on this TV"</string>
     <string name="people_signed_in">"Signed in"</string>
     <string name="people_pin_on">"PIN on"</string>

@@ -1902,7 +1902,7 @@ public final class HomeDashboard {
         panel.setClipToPadding(false);
         panel.setClickable(true);
         MainActivity.LiquidGlass glass = new MainActivity.LiquidGlass(
-                dp(host, 24), 0xB8181A22, host.glassSource, host.screenW, host.screenH, host.unit);
+                dp(host, 24), 0xB812352B, host.glassSource, host.screenW, host.screenH, host.unit);
         glass.lens = dp(host, 10);
         glass.rimStrength = 0.45f;
         panel.setBackground(glass);

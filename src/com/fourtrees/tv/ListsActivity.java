@@ -260,7 +260,7 @@ public class ListsActivity extends Activity {
         LinearLayout box = new LinearLayout(this);
         box.setOrientation(LinearLayout.VERTICAL);
         box.setPadding(u(9), u(8), u(9), u(12));
-        if (!i.text.equals(i.name)) paragraph(box, i.text, 11.5f, 0xE6FFFFFF, 0);
+        paragraph(box, i.text, 11.5f, 0xE6FFFFFF, 0);
         // "Ready" alone is on the line already. What follows it, or the open question, isn't.
         if (!i.status.isEmpty() && !i.status.matches("(?i)ready\\.?")) paragraph(box, i.status, 11.5f, 0xE6FFFFFF, u(7));
         for (Lists.Event e : i.history) {

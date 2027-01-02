@@ -5708,6 +5708,8 @@ public class MainActivity extends Activity {
     /** Shows the cached forecast (hidden when weather is off or nothing has loaded yet). */
     void updateWeather() {
         if (weatherCard == null) return;
+        HomeDashboard.refreshCardsInPlace(sceneHome != null && Scenes.isScenesLook(this)
+                ? sceneHome.dashboardCards : classicDashboardCards);
         Weather.Data d = Weather.enabled(this) ? Weather.cached(this) : null;
         if (sceneHome != null) {
             sceneHome.refreshWeatherBtn();

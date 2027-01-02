@@ -108,7 +108,33 @@ The owner's words on the pictures (2027-01-02):
 - Build note: name the setting so it can't be misread, because "20%" was. The number on the screen must match what the label says.
 - Decided: the widgets stay in the one row they have today, above the dock. Left and Right move along it. [Picture](docs/images/mockups/widgets-row-moved-along.jpg).
 - Decided: each headline shows its source's own real icon. Weather has a cloud, and the calendar has a calendar, beside the widget's name.
-- Open: which news sources to use. The owner wants to review the list. The sources in the pictures were examples, not checked for free headlines.
+- Decided (2027-01-02): each profile has its own widgets, including its notes and calendar. The owner's words: "Yes, each profile has their own widgets".
+- Build note: today they are stored once per TV. Keep what is already there when this is built, so no one's notes or widget choices are lost in the update.
+
+Sources. The owner's words (2027-01-02): "Remove FOX News", "Sports is good", "Entertainment is good". All are free feeds that need no account, and each returned current headlines when checked, except where noted.
+
+| Widget | Source | Feed | Status |
+|---|---|---|---|
+| News | NPR | `https://feeds.npr.org/1001/rss.xml` | Decided |
+| News | CBS News | `https://www.cbsnews.com/latest/rss/main` | Decided |
+| News | NBC News | `https://feeds.nbcnews.com/nbcnews/public/news` | Decided |
+| News | ABC News | `https://abcnews.com/abcnews/topstories` | Decided |
+| News | PBS News | `https://www.pbs.org/newshour/feeds/rss/headlines` | Decided |
+| Sports | ESPN | `https://www.espn.com/espn/rss/news` | Decided |
+| Sports | CBS Sports | `https://www.cbssports.com/rss/headlines/` | Decided |
+| Sports | MLB | `https://www.mlb.com/feeds/news/rss.xml` | Decided |
+| Entertainment | TMZ | `https://www.tmz.com/rss.xml` | Decided |
+| Entertainment | Collider | `https://collider.com/feed/` | Decided |
+| Entertainment | CBS Entertainment | `https://www.cbsnews.com/latest/rss/entertainment` | Decided |
+| News | AP | `https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss` | Proposed. AP has no feed of its own now. This is its Flipboard page |
+| News | Reuters | `https://news.google.com/rss/search?q=when:24h+site:reuters.com&ceid=US:en&hl=en-US&gl=US` | Proposed, not checked. Reuters has no feed of its own now. This is Google News showing only Reuters |
+| International, about the U.S. | Sky News | `https://feeds.skynews.com/feeds/rss/us.xml` | Proposed |
+| International, about the U.S. | BBC News | `https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml` | Proposed, not checked |
+| International, world news | Al Jazeera | `https://www.aljazeera.com/xml/rss/all.xml` | Proposed |
+
+- Decided: no Fox News.
+- Proposed, not decided: NPR, CBS News and ESPN are on at the start, and the rest can be turned on in Settings.
+- Build note: try every feed from a TV before the build is finished. ESPN's terms ask for unchanged headlines, a credit to ESPN, a link to its article and no ads. The BBC's ask for unchanged headlines, a credit and a link.
 - Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
 
 ## Plex Manager library widgets
@@ -164,14 +190,15 @@ Checked against the next build. Nothing has to change first:
 
 To change when this is built, and to keep in mind for F5 and F7:
 - The app allows 3 profiles on a TV today. F13 raises that to 4.
-- Widget choices, notes and calendar settings are stored once per TV today, so every profile shares them. New calendar and news choices (F5, F7) should be stored per profile from the start.
+- Widget choices, notes and calendar settings are stored once per TV today, so every profile shares them. Decided 2027-01-02: each profile has its own. See [Home Screen Widgets](#home-screen-widgets).
 
 ## Widget connections
 Feature F7. Planned. Related to F4 and F5. The owner's words:
 - "Widgets need to connect to a Google or Apple Calendar"
 - "Need to be able to select from popular news and sports resources that are free to use and input"
 - Open: how to sign in to a calendar with a TV remote.
-- Open: which news and sports resources to offer, and whether "input" means the owner can also type in their own source. W1 (custom RSS feed) is related.
+- Decided: the resources to offer are the ones listed under [Home Screen Widgets](#home-screen-widgets).
+- Open: whether "input" means the owner can also type in their own source. W1 (custom RSS feed) is related.
 
 ## Remove Football and Cricket
 Feature F10. Built in 1.0.002. Related to F5. The owner's words:
@@ -583,6 +610,10 @@ F18, privacy in tiers:
 - A profile can have a PIN.
 - A profile can have messaging not set up at all, so there is nothing private to show.
 - What the app does today: each profile can already have a 4-digit PIN. It is asked when switching to the profile and after a restart, but not when the TV wakes on the same profile. F18 closes that gap: with F17 the TV starts as Unknown User, so opening a profile with a PIN asks for it. A profile without a PIN never asks.
+
+Settings, decided 2027-01-02. The owner's words: "PIN is required to enter settings if PIN is enabled for the User logged into the system."
+- To confirm before the build: an Unknown User isn't logged in, so this rule doesn't say what happens. Recommended: opening Settings as an Unknown User shows "Who's Watching?" first. A profile with a PIN asks for it, once, and Settings then opens.
+- Build note: changing or removing a profile's PIN, and removing a profile that has one, already ask for that PIN today. Keep that.
 
 - Build note: Unknown User is not one of the 4 profiles in F13. In the pictures it uses the same Home Screen, apps and wallpaper, with no name in the greeting. The button at the top right opens the profile page at any time.
 - Build note: as Unknown User, hide what belongs to a person today: the Calendar and Notes widgets and Continue Watching.

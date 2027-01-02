@@ -14,6 +14,24 @@ What the owner decided, and why. Read the entry before changing something, and u
 - Decided: the interface and menu navigation must not be confusing.
 - Agree the layout with the owner before writing code.
 
+Simpler menus, feature F2. Ready. The owner's words on the pictures (2027-01-02): "menu updates - good", "this TV - good".
+- Decided: Home Settings goes from 11 menus to 7, in this order. Pictures: [today and simpler](docs/images/mockups/menus-today-and-simpler.jpg), [Widgets](docs/images/mockups/menu-widgets.jpg), [This TV](docs/images/mockups/menu-this-tv.jpg).
+
+| New menu | What is in it | Comes from |
+|---|---|---|
+| Home Screen | Scenes, clock, dock, wallpaper | Appearance and scenes |
+| Widgets | See-through amount, what to show, weather and location, calendar | Weather and location, and the widget settings in Appearance and scenes |
+| Apps | Hidden apps, App Lock, search, Continue Watching | Apps |
+| People | Profiles, PINs, Unknown User | People |
+| Remote and Control Panel | Button mapper, Control Panel, volume fixes, click sounds | Control Panel, Button mapper, and click sounds from Quick settings |
+| This TV | Room name, language, start when the TV turns on, go blank when idle, presentation mode, backup and restore, permissions and connection, first-time setup, reset | Quick settings, Language, Advanced, and backup and reset from About |
+| About | Version, updates, the three lists (F8) | Updates, About |
+
+- Build note: every setting that exists today must still be there. List them all before moving any, including the ones the pictures don't show, such as Plex Manager, Keep Alive, Caffeine, the ADB settings, Disable system launchers, Ad-blocking Private DNS, network backup and Uninstall.
+- Build note: some settings are in two places today, such as backup (Quick settings and About) and the weather and search shortcuts. Each gets one place.
+- Build note: update messages and documents that name a menu path, such as "Settings › Advanced › ADB operating mode".
+- Build note: a row in the Widgets picture for a source that isn't built yet (F5, F22) is added with that source, not before.
+
 ## Settings access
 Feature F1. Built in 1.0.001.
 - Decided: Settings access is removed from the Dock.
@@ -80,8 +98,17 @@ Feature F5. Planned. Related to F4 (Live Home Screen), F6 and F7. The owner's wo
   - Plex Manager - Most Popular Movies
   - Plex Manager - Watching Now
   - Plex Manager - Unread Messages
-- Open: whether 20% transparency means 20% see-through (80% solid) or 20% solid. Menus and panels are 30% see-through.
-- Open: where the widgets go on the screen. Agree a mockup before coding.
+
+The owner's words on the pictures (2027-01-02):
+- "mostly transparent widget transparency is good for now"
+- "I want to add an accurate icon for the news sources and a cloud for weather and a calendar for calendar"
+- "row moved along - good"
+
+- Decided, for now: 20% means mostly see-through, 80% see-through and 20% solid, in dark green. It can be changed in Settings. [Picture](docs/images/mockups/widgets-mostly-see-through.jpg).
+- Build note: name the setting so it can't be misread, because "20%" was. The number on the screen must match what the label says.
+- Decided: the widgets stay in the one row they have today, above the dock. Left and Right move along it. [Picture](docs/images/mockups/widgets-row-moved-along.jpg).
+- Decided: each headline shows its source's own real icon. Weather has a cloud, and the calendar has a calendar, beside the widget's name.
+- Open: which news sources to use. The owner wants to review the list. The sources in the pictures were examples, not checked for free headlines.
 - Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
 
 ## Plex Manager library widgets
@@ -177,10 +204,10 @@ Reference: the Features & Ideas page in Plex Manager, from the owner's screensho
 - Plex Manager can also add, edit, move and delete items on that page.
 - The list names here stay Features, Wish List and Parked Items.
 
-Open and recommended:
-- Open: whether the TV only shows the lists, or can also add and edit them.
-- Recommended, not decided: the TV only shows them, and reads them from this public GitHub repo. Editing from the TV would need a GitHub key stored on it.
-- Open: the layout. Agree a mockup before coding.
+The owner's words on the pictures (2027-01-02): "features list in about - good".
+- Decided: the TV only shows the lists. It doesn't add or edit items.
+- Decided: one row in About, Features, Wish List and Parked Items, opens a full-screen page with the three lists side by side. OK opens and closes an item, Left and Right change list, and Back goes back. Pictures: [About](docs/images/mockups/about-menu.jpg), [the three lists](docs/images/mockups/about-three-lists.jpg), [an item open](docs/images/mockups/about-item-open.jpg).
+- Recommended: read the lists from this public GitHub repo, so they stay current between builds, and keep the last copy for when there is no internet. Editing from the TV would have needed a GitHub key stored on it.
 - For the build: the History table in FEATURES.md holds the dates. The Built table has no areas yet, so finished items need one before they can be grouped.
 
 ## Live deploy
@@ -486,12 +513,45 @@ Notifications (3)  [gear]            Clear All
 - Build note: Power Off in Control Center keeps its own Screen off, as today. The Notifications panel can be hidden in Settings, and these rows go with it, so "Go blank when idle" is also in Settings, Quick and Home.
 - Decided: as in the picture shown to the owner on 2027-01-01, where each new row is its own card above the notifications.
 
+## MultiView
+Wish List item W5. Related to F4, F5 and F22. The owner's words:
+
+> MultiView with Multiple Apps
+> I want to be able to show multiple open apps and have them playing at the same time. With picture in picture modes setup a multiview option at the app layer or have multiple miniplayers running at the same time
+>
+> For example, my IPTV app is called Tivimate, my youtube player is called YouTube and Amazon, and whatever ...
+> I want to display up to 2 running apps at the same time
+> there are a couple of layouts I want to try and this is about taking advantage of the live information being fed into the Home Screen layout
+>
+> In multi-one, the picture in picture object is top left, so the user still has access to see all the widgets
+> with Multi-two the picture in picture objects are across the bottom of the screen
+>
+> - time display is smaller
+> - user information is smaller
+> - the widget row is right above the mini-players
+
+Note, not yet tested on the owner's TVs: Android normally allows one picture-in-picture window at a time, each app has to support it, and a home screen app can't place another app's video itself.
+
 ## Two modes and profile PIN
-Features F17 and F18. Planned, and best built together. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:
+Features F17 and F18. Ready, and best built together. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:
 - "Move to Features - the Two Modes and Picking a Profile"
 - "add a Security Pin to the User Profile"
 - "awareness will be via someone pressing a button on the remote"
 - "for this User Privacy is a multi-tiered aspect": "a Pin will be added to the User Profile", and "don't setup messaging at all for that user"
+
+The sign-in flow, decided 2027-01-02. The owner's words:
+
+> - Unknown and Known User modes: go back to Unknown User when the screen goes blank - Yes
+> - Profile PIN: ask every time a profile opens - No, only when enabled for that user
+>   - a screen goes blank
+>   - the user presses a button on the remote
+>   - the profile page is show
+>   - if the user selects the anonymous option or a user without a pin setup
+>   - the user is allowed in without a pin as the selected profile
+>   - or
+>   - if the user selected a profile with a pin setup, the user must correctly match that pin to logon as that user profile
+
+Pictures, shown to the owner on 2027-01-01: [Home as Unknown User](docs/images/mockups/home-unknown-user.jpg), [Home as a known user](docs/images/mockups/home-known-user.jpg), [choosing a profile](docs/images/mockups/choose-a-profile.jpg), [entering the PIN](docs/images/mockups/enter-pin.jpg). In them, widgets are drawn less see-through than was decided later in F5.
 
 F17, what it does:
 - The default is Unknown User: all apps, and anonymous information such as the time, weather and news.
@@ -501,14 +561,16 @@ F17, what it does:
 F18, privacy in tiers:
 - A profile can have a PIN.
 - A profile can have messaging not set up at all, so there is nothing private to show.
-- What the app does today: each profile can already have a 4-digit PIN. It is asked when switching to the profile and after a restart, but not when the TV wakes on the same profile. F18 closes that gap: with F17 the TV starts as Unknown User, so opening a profile with a PIN always asks for it.
+- What the app does today: each profile can already have a 4-digit PIN. It is asked when switching to the profile and after a restart, but not when the TV wakes on the same profile. F18 closes that gap: with F17 the TV starts as Unknown User, so opening a profile with a PIN asks for it. A profile without a PIN never asks.
 
-- Build note: Unknown User is not one of the 4 profiles in F13. Decide which apps row and wallpaper it uses in the mockup.
+- Build note: Unknown User is not one of the 4 profiles in F13. In the pictures it uses the same Home Screen, apps and wallpaper, with no name in the greeting. The button at the top right opens the profile page at any time.
+- Build note: as Unknown User, hide what belongs to a person today: the Calendar and Notes widgets and Continue Watching.
+- Build note: Back on the PIN page returns to the profiles, and Back on the profile page keeps the TV anonymous, so there is no dead end.
 - Build note: apps such as streaming apps keep their own sign-ins, so an Unknown User sees whatever account is signed in there. App Lock can already put a PIN on an app.
 
-Open:
-- The screens. Agree a mockup before coding.
-- When the TV goes back to Unknown User.
+Profile pictures. The owner's words (2027-01-02): "I like the user icons, nice touch", "I'll need to find a more adult way to do this", "we also have a feature option in Plex Manager for Photos", "icons for now is fine".
+- Decided: the emoji icons stay for now.
+- Open: whether using people's photos from Plex Manager goes in Features or the Wish List.
 
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.

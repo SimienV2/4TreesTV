@@ -1,0 +1,78 @@
+adbd cannot run as root in production builds
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 4875 ms
+Success
+Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
+tap Not Now (910 641)
+Result: Bundle[{result=restored}]
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+
+Exception occurred while executing 'grant':
+java.lang.SecurityException: Permission com.android.providers.tv.permission.READ_EPG_DATA requested by com.fourtrees.tv is not a changeable permission type
+	at com.android.server.pm.permission.PermissionManagerServiceImpl.grantRuntimePermissionInternal(PermissionManagerServiceImpl.java:1411)
+	at com.android.server.pm.permission.PermissionManagerServiceImpl.grantRuntimePermission(PermissionManagerServiceImpl.java:1337)
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermission(PermissionManagerService.java:551)
+	at android.permission.PermissionManager.grantRuntimePermission(PermissionManager.java:609)
+	at com.android.server.pm.PackageManagerShellCommand.runGrantRevokePermission(PackageManagerShellCommand.java:2672)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:291)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onShellCommand(PackageManagerService.java:6350)
+	at android.os.Binder.shellCommand(Binder.java:1068)
+	at android.os.Binder.onTransact(Binder.java:888)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4352)
+	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:6334)
+	at android.os.Binder.execTransactInternal(Binder.java:1344)
+	at android.os.Binder.execTransact(Binder.java:1275)
+
+Exception occurred while executing 'grant':
+java.lang.SecurityException: Package com.fourtrees.tv has not requested permission android.permission.POST_NOTIFICATIONS
+	at com.android.server.pm.permission.PermissionManagerServiceImpl.grantRuntimePermissionInternal(PermissionManagerServiceImpl.java:1423)
+	at com.android.server.pm.permission.PermissionManagerServiceImpl.grantRuntimePermission(PermissionManagerServiceImpl.java:1337)
+	at com.android.server.pm.permission.PermissionManagerService.grantRuntimePermission(PermissionManagerService.java:551)
+	at android.permission.PermissionManager.grantRuntimePermission(PermissionManager.java:609)
+	at com.android.server.pm.PackageManagerShellCommand.runGrantRevokePermission(PackageManagerShellCommand.java:2672)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:291)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onShellCommand(PackageManagerService.java:6350)
+	at android.os.Binder.shellCommand(Binder.java:1068)
+	at android.os.Binder.onTransact(Binder.java:888)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:4352)
+	at com.android.server.pm.PackageManagerService$IPackageManagerImpl.onTransact(PackageManagerService.java:6334)
+	at android.os.Binder.execTransactInternal(Binder.java:1344)
+	at android.os.Binder.execTransact(Binder.java:1275)
+shot 1 people-focus
+shot 2 person-menu
+shot 3 on-pin
+shot 4 pin-set
+shot 5 pin-again
+shot 6 person-pin
+Warning: Activity not started, its current task has been brought to the front
+tap Not Now (776 685)
+shot 7 home-known
+shot 8 home-top
+shot 9 home-who-button
+shot 10 who
+shot 11 who-pin
+shot 12 who-pin-back
+shot 13 who-anon
+shot 14 settings-asks
+shot 15 settings-asks-pin
+shot 16 settings-wrong-pin
+shot 17 settings-open
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 18 settings-pin
+shot 19 settings-pin-back
+shot 20 signed-in
+shot 21 on-remove
+shot 22 remove
+shot 23 removed
+Warning: Activity not started, its current task has been brought to the front
+shot 24 home-after-remove
+cat: /data/data/com.fourtrees.tv/shared_prefs/home_dashboard_prefs.xml: Permission denied
+cat: /data/data/com.fourtrees.tv/shared_prefs/profiles.xml: Permission denied

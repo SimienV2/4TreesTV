@@ -1,0 +1,21 @@
+adbd cannot run as root in production builds
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 3794 ms
+Success
+Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
+tap Not Now (910 641)
+Result: Bundle[{result=restored}]
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+### settings
+Result: Bundle[{result=restored}]
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+tap Features, Wish List and Parked Items (1178 221)
+shot 1 lists
+shot 2 lists-open
+shot 3 lists-built
+shot 4 lists-built-open
+shot 5 lists-wish

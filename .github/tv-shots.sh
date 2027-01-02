@@ -19,8 +19,12 @@ adb install -r build/4TreesTV.apk
 for g in ACCESS_FINE_LOCATION READ_CALENDAR RECORD_AUDIO READ_MEDIA_IMAGES; do adb shell pm grant $P android.permission.$g; done
 adb shell cmd package set-home-activity $P/.MainActivity; adb logcat -c
 adb shell am start -n $P/.SetupActivity --ez skip true; sleep 4; home 6
-seed '.prefs.this_tv={room_name:{t:"string",v:"Den"},room_asked:{t:"bool",v:true}}'
-home 6; k BACK; sleep 1; tap "Not Now"; shot home
-adb shell am start -n $P/.MainActivity --es panel cc; sleep 4; shot cc; k DPAD_LEFT; shot cc-left 1; k DPAD_UP; shot cc-up 1; k DPAD_UP; shot cc-up2 1; k DPAD_UP; shot cc-up3 1; k DPAD_DOWN; shot cc-down 1; k DPAD_DOWN; shot cc-down2 1; k DPAD_CENTER; shot cc-step 1; k DPAD_RIGHT; shot cc-right 1; k DPAD_LEFT DPAD_UP DPAD_UP DPAD_UP DPAD_DOWN DPAD_CENTER; shot cc-blank 2; k DPAD_UP; shot cc-unblank 2; k BACK
+home 6; k BACK; sleep 1; X="$(find1 'Not Now')"; [ -n "$X" ] && tap 'Not Now'; shot home
+cc(){ adb shell am start -n $P/.MainActivity --es panel cc; sleep 5; k DPAD_LEFT; shot $1-left 1; k DPAD_UP; shot $1-up 0; shot $1-up-later 2; k DPAD_DOWN; shot $1-down 0; k DPAD_DOWN; shot $1-down2 0; k DPAD_DOWN; shot $1-down3 0; k DPAD_UP; shot $1-back-up 0; k DPAD_CENTER; shot $1-ok 1; k BACK; sleep 1; k BACK; sleep 2; }
+sleep 20; cc new; cc again
+adb uninstall $P; adb install -r ../old/build/4TreesTV.apk
+for g in ACCESS_FINE_LOCATION READ_CALENDAR RECORD_AUDIO READ_MEDIA_IMAGES; do adb shell pm grant $P android.permission.$g; done
+adb shell cmd package set-home-activity $P/.MainActivity
+adb shell am start -n $P/.SetupActivity --ez skip true; sleep 4; home 6; sleep 20; cc old
 adb logcat -d -b crash > shots/crash.txt; adb logcat -d | grep -E 'FATAL| E .*(fourtrees|AndroidRuntime)' | head -60 >> shots/crash.txt
 kill $PM; exit 0

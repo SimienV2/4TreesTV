@@ -500,6 +500,20 @@ final class Glyphs {
                 r.set(s * 0.56f, s * 0.56f, s * 0.85f, s * 0.85f);
                 c.drawRoundRect(r, s * 0.08f, s * 0.08f, p);
                 break;
+            case "widgets":  // a wide card above two small ones
+                p.setStrokeWidth(s * 0.075f);
+                r.set(s * 0.14f, s * 0.16f, s * 0.86f, s * 0.46f);
+                c.drawRoundRect(r, s * 0.08f, s * 0.08f, p);
+                r.set(s * 0.14f, s * 0.58f, s * 0.45f, s * 0.84f);
+                c.drawRoundRect(r, s * 0.08f, s * 0.08f, p);
+                r.set(s * 0.55f, s * 0.58f, s * 0.86f, s * 0.84f);
+                c.drawRoundRect(r, s * 0.08f, s * 0.08f, p);
+                break;
+            case "tv":  // a screen on its stand
+                r.set(s * 0.1f, s * 0.18f, s * 0.9f, s * 0.72f);
+                c.drawRoundRect(r, s * 0.09f, s * 0.09f, p);
+                c.drawLine(s * 0.36f, s * 0.86f, s * 0.64f, s * 0.86f, p);
+                break;
             case "person":  // Person head and shoulders
                 p.setStrokeWidth(s * 0.075f);
                 c.drawCircle(m, s * 0.35f, s * 0.16f, p);

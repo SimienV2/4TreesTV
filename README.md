@@ -25,22 +25,21 @@ The feature list below comes from the original project.
 - **Native Liquid Glass Universal Search & Home Screen Search Shortcut**
   - Redesigned **Search** in a centered macOS 26–style Liquid Glass modal matching the *Apps* UI, complete with voice dictation and keyboard support.
   - Filters **Movies & TV** results to your actually installed streaming apps and active region, plus **Search in Apps** quick launchers and **In-App Results** from installed TV apps' search providers.
-  - Toggleable **Search shortcut** button next to the Weather & Control Panel buttons on the Home Screen (**Settings → Home Dashboard / Quick & Home**).
+  - Toggleable **Search shortcut** button next to the Weather & Control Panel buttons on the Home Screen (**Settings → Home Screen**).
 
-- **Home Dashboard (8 Interactive & Customizable Widgets)**
+- **Home Dashboard (Interactive & Customizable Widgets)**
   - Displays a horizontally scrollable row of Liquid Glass widget tiles with native Liquid Glass detail popups (**Hold OK** on any widget to **Move** or **Disable** directly from the Home Screen, and zero-flash Home button handling):
-    - 🧠 **Memory Cleanup**: Live circular usage gauge (`%` ring, used/total memory) with one-tap background app cleanup synchronized with Recent Apps.
     - 🎥 **Now in Cinemas**: Current cinema releases with posters, IMDb ratings, and built-in full-screen trailer playback.
     - 📝 **Notes & Calendar**: Quick TV notes and local / iCal / device Calendar events (with **Vietnamese Lunar Calendar** support when `vi` is active).
     - 🎬 **Most Watched (Çok İzlenenler)**: Popular and trending movies and TV series across streaming platforms synced with your UI language or custom countries.
     - ⛅ **Weather**: Current temperature, condition, location name, and today's & tomorrow's forecast.
-    - 📰 **Live News**: Curated breaking headlines and top news stories with a **Country selector** (including Vietnam `VN:vi` edition, auto-synced with UI language by default).
+    - 📰 **US News, World News, US Sports and Entertainment**: the newest headlines with each source's own icon. OK opens the list, then a short summary and a QR code for the full story. Each profile picks its widgets and sources.
     - 🍿 **Top Movies & Series**: Highest-rated trending movies and series recommendations.
   - Fully available and configurable on both **Scenic** and **App Grid**.
 
 - **App Lock, Profile PIN & Post-Boot Lock (Liquid Glass Keypad)**
   - **App Lock (`Settings → Apps → App Lock`)**: Set a 4-digit PIN and protect individual apps across Home, App Grid, Dock, Recent Apps, All Apps Overlay, Search, and Notifications.
-  - **Profile PIN & Boot Lock**: Optional 4-digit PIN per user profile during Initial Setup or in **Settings → People**. Profiles with a PIN require unlocking after boot/reboot and when switching profiles across both Classic and Scenic (without re-prompting during normal use or after sleep), rendered on a blurred **Liquid Glass** TV number keypad.
+  - **Profile PIN**: Optional 4-digit PIN per profile, set during Initial Setup or in **Settings → People**. It is asked when the profile is opened from **Who's Watching?**, and before Settings.
 
 - **Dual Appearance Modes (`Scenic` & `App Grid`) + Multi-Row Dock**
   - **Scenic**: Layered foreground/background depth scenes (*Night*, *Golden Hour*, *Waterline*, *Fog*, *Rainforest Dawn*) or custom wallpapers (including **Custom Foreground PNG Depth Cutouts**) with a giant glass clock (*iPhone Duo*, *iPhone Rounded*, *Tall Glass*) or optional **Small Clock**, personalized greeting, date, live weather, and a dynamically resizing **Liquid Glass Dock (`50%` to `150%`, `1 to 3 rows`)** with smooth squircle icons.
@@ -48,28 +47,28 @@ The feature list below comes from the original project.
   - **App Grid (tvOS 26 Clear Liquid Glass Dock)**: Crisp `15dp` rounded app tiles, `24dp` spacing, concentric `29dp` translucent optical Liquid Glass dock with specular rim, optional **Compact Square Dock** layout, **Big Clock** with `Left / Center / Right` alignment, and dynamic clock positioning.
 
 - **Expanded Custom Wallpaper Engine (`1–60 Min Intervals` & Max Resolution Option)**
-  - **Single & Multi-Wallpaper**: Unlimited wallpaper selection from internal storage or USB drives, custom foreground PNG cutouts, and an optional **Max Native Resolution** mode (`Settings → Appearance & Scenes`) for local and Reddit wallpapers.
+  - **Single & Multi-Wallpaper**: Unlimited wallpaper selection from internal storage or USB drives, custom foreground PNG cutouts, and an optional **Max Native Resolution** mode (`Settings → Home Screen`) for local and Reddit wallpapers.
   - **Folder Shuffle & Reddit Wallpapers**: Cycle through folders or high-res subreddits with `1–60 minute` intervals and instant "Next Wallpaper" skip.
 
 - **Universal Continue Watching (Enabled by Default)**
   - Enabled out-of-the-box for installed media apps (YouTube, SmartTube, Netflix, Prime Video, Disney+, Apple TV+, HBO Max, Stremio, Nuvio, Lampa, and TV channels) via `TvContract` EPG / Watch Next / Preview channels, `MediaSessionManager`, and notifications, with dock-linked filtering and Stremio/Nuvio popups.
 
-- **Standalone TV Inputs Overlay Panel & Input Manager (`Settings → Control Panel → Inputs`)**
+- **Standalone TV Inputs Overlay Panel & Input Manager (`Settings → Remote and Control Panel → Control Panel`)**
   - Instant input switching overlay with glass UI styling, assignable via Button Mapper or accessible from the Control Panel and Home Dock.
   - **Input Manager**: Hide unused TV/HDMI inputs or assign custom names/labels to any input directly from Settings.
 
-- **Caffeine Mode (`Settings → Advanced`)**
+- **Caffeine Mode (`Settings → This TV`)**
   - Denies Android's idle mode and prevents Android TV's automatic Ambient Mode / screensaver from turning on, keeping your TV awake during long sessions or presentations.
 
 - **Universal Glass Control Panel (`Quick Settings`), Notifications Panel & 1×4 Media Controls**
   - Accessible from the home screen or over **any running app** via Button Mapper with selectable **Blurry** or **Transparent** background modes, vertically centered layout, and top-row `UP` wrap-around to the bottom row.
   - **Notifications Panel (Home Quick Settings)**: View and manage active TV notifications on the left side of Quick Settings, press **Left** again on a focused notification to swipe-delete it, or click the header settings icon to **Hide Apps from Notifications**.
-  - **1×4 Media Controls Widget**: Automatically appears below Weather in both Home and Overlay Control Panels during active playback with album art, track info, and Play/Pause-first focus navigation (`|<`, `||`, `>|`). Both Notifications and Media Controls can be toggled in **Settings → Control Panel**.
-  - Authentic **Apple TV UI Sound Effects**, **Circular Memory Tile** (tap to clean RAM, hold for Recent Apps), **Configurable Power Tile**, **Extended Weather Panel**, **Inputs**, **Button Mapper**, **Settings**, and **Search**.
+  - **1×4 Media Controls Widget**: Automatically appears below Weather in both Home and Overlay Control Panels during active playback with album art, track info, and Play/Pause-first focus navigation (`|<`, `||`, `>|`). Both Notifications and Media Controls can be toggled in **Settings → Remote and Control Panel**.
+  - Authentic **Apple TV UI Sound Effects**, **Recent Apps Tile**, **Configurable Power Tile**, **Extended Weather Panel**, **Inputs**, **Button Mapper**, **Settings**, and **Search**.
 
-- **Recent Apps Switcher Overlay & RAM Cleaner**
-  - Open from any app via a mapped remote button or by holding the **RAM** tile in the Control Panel.
-  - Displays live memory usage (`RAM used / total`), synchronized custom app names and custom app icons, smooth stacked-deck cards, **DPAD UP** to close individual apps, **Close All**, and foreground app protection when cleaning memory over another app.
+- **Recent Apps Switcher Overlay**
+  - Open from any app via a mapped remote button, or with the **Recent Apps** tile in the Control Panel.
+  - Synchronized custom app names and custom app icons, smooth stacked-deck cards, **DPAD UP** to close individual apps, and **Close All**.
 
 - **Multi-Tap Remote Button Mapper, ScanCode Discrimination & 3-Mode Volume Button Hold Fix**
   - Accessibility Service available after user unlock that intercepts remote buttons with independent actions for **Single Tap (1x)**, **Double Tap (2x)**, and **Triple Tap (3x)**, plus **Send Key Code**. Keep Alive can reconnect an enabled service that has failed to bind.
@@ -80,25 +79,28 @@ The feature list below comes from the original project.
     - **Mode 2 (HY320 / Projector)**: Binder dump watcher with IR pulse-burst handling tailored for Magcubic HY320 and Android 9–12 projectors.
     - **Mode 3 (Onn TV Box)**: Optimized repeat speed and instant release handling specifically tuned for Onn Google TV streaming boxes.
 
-- **System launchers and ad blocking (`Settings → Advanced`)**
+- **System launchers and ad blocking (`Settings → This TV → Permissions and connection`)**
   - Turn off stock launchers (*Google TV Home / LauncherX, Android TV Home / Leanback, TCL, Philips, Xiaomi, Sony, Amlogic/Droidlogic*) with safety confirmations, and turn them back on.
   - Ad-blocking Private DNS (AdGuard), on or off in one row.
   - **Uninstall 4TreesTV** first offers to turn disabled apps and launchers back on.
 
-- **This TV: room name, blank screen and Plex Manager (`Settings → Quick & Home`)**
+- **This TV: room name, blank screen and Plex Manager (`Settings → This TV`)**
   - The name of the room is above the greeting on Home.
   - The picture goes black after some minutes with no button pressed and nothing playing (15 by default), only while 4TreesTV is on screen. Any button brings it back. Also in the notifications menu, with **Blank screen now**.
   - The clock moves a few pixels now and then, against burn-in.
   - Connect the TV to its entry in Plex Manager with a code. Both sides then keep its name, address and version the same.
 
-- **Settings Backup & Restore (`Settings → System / About / Quick & Home`)**
-  - Full backup of launcher preferences, dock order, custom app names, custom icons, button remapping, and scene settings to `Download/tvos-launcher-settings.json`, or to a folder on your network (SMB share), and back from either.
+- **Settings Backup & Restore (`Settings → This TV → Backup and restore`)**
+  - Full backup of launcher preferences, dock order, custom app names, custom icons, button remapping, and scene settings to `Download/tvos-launcher-settings.json`, or to a folder on your network (SMB share) that you choose by browsing the server, and back from either.
   - The same backup and restore over ADB, for the owner's home server. See [docs/deploy.md](docs/deploy.md).
 
 - **App Icon Changer & Interactive Icon Editor (`JPG / PNG / ICO`)**
   - Hold **OK** on any app to pick any `.jpg`, `.jpeg`, `.png`, or Windows `.ico` file from internal storage or USB drives with a built-in 14-color rounded-square **App Icon Editor** (live preview, auto edge-color sampling, zoom, and pan).
 
-- **Automatic & Manual GitHub Updates (`Settings → Updates`)**
+- **Features, Wish List and Parked Items on the TV (`Settings → About`)**
+  - The three lists from [FEATURES.md](FEATURES.md), read from GitHub, with the last copy kept for when there is no internet. View only.
+
+- **Automatic & Manual GitHub Updates (`Settings → About`)**
   - Downloads updates into `Download/4TreesTVUpdates` without re-downloading existing files, installs silently via Local ADB (`pm install -r`) in Persistent ADB Mode or via the system PackageInstaller in Secure Mode, and automatically cleans up the update folder on first launch after updating.
 
 - **Dual-Mode Secure Local ADB Setup (with Dynamic Port Discovery & ADB Wi-Fi TLS/SPAKE2)**
@@ -109,8 +111,9 @@ The feature list below comes from the original project.
 - **Languages (Full RTL Support for Hebrew & Arabic)**
   - Localized in **English, Turkish, Azerbaijani (Azərbaycan dili), Swedish, Hindi, Spanish, French, German, Italian, Russian, Polish, Portuguese, Brazilian Portuguese (Português do Brasil), Arabic, Japanese, Chinese, Korean (한국어), Hebrew (עברית), and Vietnamese (Tiếng Việt)** with right-to-left UI mirroring for both Hebrew and Arabic.
 
-- **Multi-User Profiles & Live Weather**
-  - Up to 4 profiles, each with its own app order, hidden apps, and Continue Watching list, plus a free 5-day weather forecast via Open-Meteo, MET Norway, or wttr.in (no API key required).
+- **Unknown User, Profiles & Live Weather**
+  - The TV starts as the **Unknown User**: all apps, time, weather and news, without Calendar, Notes or Continue Watching. **Who's Watching?** opens when the TV wakes and lists only the profiles that are set up. With none set up, the TV stays anonymous.
+  - Up to 4 profiles, each with its own app order, hidden apps, widgets, notes, calendar and Continue Watching list, plus a free 5-day weather forecast via Open-Meteo, MET Norway, or wttr.in (no API key required).
 
 - **Ultra-Lightweight, Fast & Legacy Android TV Ready (Android 6.0 – Android 14+)**
   - Pure Android SDK Java — no Gradle, no Kotlin runtime, no AndroidX bloat. One library, for network shares. Baked Liquid Glass surfaces, lazy Classic view creation, in-place widget refreshes, zero-flash Home presses, and full compatibility from **Android 6.0 (API 23)** up to **Android 14+** TV firmwares.

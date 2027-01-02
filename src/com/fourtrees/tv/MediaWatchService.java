@@ -850,6 +850,7 @@ public class MediaWatchService extends NotificationListenerService {
         }
 
         static synchronized JSONArray read(Context c) {
+            if (Profiles.isGuest(c)) return new JSONArray();
             try {
                 return new JSONArray(new String(Suggestions.readAll(new FileInputStream(file(c))), StandardCharsets.UTF_8));
             } catch (Exception e) {
@@ -858,6 +859,7 @@ public class MediaWatchService extends NotificationListenerService {
         }
 
         static synchronized void write(Context c, JSONArray a) {
+            if (Profiles.isGuest(c)) return;  // nothing is kept for the Unknown User
             try (OutputStream os = new FileOutputStream(file(c))) {
                 os.write(a.toString().getBytes(StandardCharsets.UTF_8));
             } catch (Exception ignored) {

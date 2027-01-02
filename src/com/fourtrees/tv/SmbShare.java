@@ -73,17 +73,26 @@ final class SmbShare {
         T run(DiskShare disk) throws IOException;
     }
 
+    private interface SessionWork<T> {
+        T run(Session session) throws IOException;
+    }
+
     private <T> T with(Work<T> work) throws IOException {
+        return signedIn(session -> {
+            try (Share s = session.connectShare(share)) {
+                if (!(s instanceof DiskShare)) throw new IOException("Not a file share: " + share);
+                return work.run((DiskShare) s);
+            }
+        });
+    }
+
+    private <T> T signedIn(SessionWork<T> work) throws IOException {
         SmbConfig config = SmbConfig.builder()
                 .withTimeout(15, TimeUnit.SECONDS)
                 .withSoTimeout(20, TimeUnit.SECONDS)
                 .build();
         try (SMBClient client = new SMBClient(config); Connection connection = client.connect(host)) {
-            Session session = connection.authenticate(credentials());
-            try (Share s = session.connectShare(share)) {
-                if (!(s instanceof DiskShare)) throw new IOException("Not a file share: " + share);
-                return work.run((DiskShare) s);
-            }
+            return work.run(connection.authenticate(credentials()));
         }
     }
 
@@ -109,6 +118,31 @@ final class SmbShare {
             }
             Collections.sort(out, Collections.reverseOrder());
             return out;
+        });
+    }
+
+    /** The shares on the server, or the folders in the folder that this was made for. */
+    List<String> listFolders() throws IOException {
+        if (share.isEmpty()) return signedIn(ShareList::read);
+        return with(disk -> {
+            List<String> out = new ArrayList<>();
+            for (FileIdBothDirectoryInformation f : disk.list(folder)) {
+                long a = f.getFileAttributes();
+                String n = f.getFileName();
+                boolean hidden = (a & (FileAttributes.FILE_ATTRIBUTE_HIDDEN.getValue()
+                        | FileAttributes.FILE_ATTRIBUTE_SYSTEM.getValue())) != 0;
+                if ((a & FileAttributes.FILE_ATTRIBUTE_DIRECTORY.getValue()) == 0 || hidden || n.startsWith(".")) continue;
+                out.add(n);
+            }
+            Collections.sort(out, String.CASE_INSENSITIVE_ORDER);
+            return out;
+        });
+    }
+
+    void makeFolder(String name) throws IOException {
+        with(disk -> {
+            if (!disk.folderExists(inFolder(name))) disk.mkdir(inFolder(name));
+            return null;
         });
     }
 

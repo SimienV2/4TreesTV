@@ -21,7 +21,6 @@
     <string name="text_add" formatted="false">"إضافة"</string>
     <string name="text_add_new_button_to_remap_7d8e68" formatted="false">"+ إضافة زر جديد لإعادة التعيين…"</string>
     <string name="text_add_new_button_to_remap_e322f7" formatted="false">"إضافة زر جديد لإعادة التعيين"</string>
-    <string name="text_advanced_e7d42a" formatted="false">"متقدم"</string>
     <string name="text_align_center" formatted="false">"وسط"</string>
     <string name="text_align_left" formatted="false">"يسار"</string>
     <string name="text_align_right" formatted="false">"يمين"</string>
@@ -31,7 +30,6 @@
     <string name="text_ambient_colour_themes_028289" formatted="false">"سمات الألوان المحيطة…"</string>
     <string name="text_ambient_mode" formatted="false">"الوضع المحيطي"</string>
     <string name="text_app_info_3cd62b" formatted="false">"معلومات التطبيق"</string>
-    <string name="text_appearance_and_scenes" formatted="false">"المظهر والمشاهد"</string>
     <string name="text_application" formatted="false">"التطبيق"</string>
     <string name="text_applications" formatted="false">"التطبيقات"</string>
     <string name="text_apps_825c0a" formatted="false">"التطبيقات"</string>
@@ -76,11 +74,9 @@
     <string name="text_control_panel" formatted="false">"لوحة التحكم"</string>
     <string name="text_control_panel_overlay" formatted="false">"لوحة التحكم (طبقة علوية)"</string>
     <string name="text_current_place" formatted="false">"الموقع الحالي"</string>
-    <string name="text_current_version" formatted="false">"الإصدار الحالي"</string>
     <string name="text_custom" formatted="false">"مخصص"</string>
     <string name="text_custom_label" formatted="false">"اسم مخصص"</string>
     <string name="text_dash_latest_releases" formatted="false">"الأكثر مشاهدة"</string>
-    <string name="text_dash_news" formatted="false">"الأخبار المباشرة"</string>
     <string name="text_dash_top_media" formatted="false">"أفضل الأفلام والمسلسلات"</string>
     <string name="text_debloat_complete" formatted="false">"اكتمل التنظيف"</string>
     <string name="text_default_home_screen_57e442" formatted="false">"الشاشة الرئيسية الافتراضية"</string>
@@ -124,7 +120,6 @@
     <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"اجعل 4TreesTV الشاشة الرئيسية"</string>
     <string name="text_manual_setup" formatted="false">"إعداد يدوي"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"عيّن أي زر في الريموت بضغطة واحدة (1x) أو مزدوجة (2x) أو ثلاثية (3x) لفتح لوحة التحكم أو مبدل التطبيقات الحديثة أو أي تطبيق."</string>
-    <string name="text_memory" formatted="false">"الذاكرة"</string>
     <string name="text_min_left" formatted="false">" min"</string>
     <string name="text_minutes" formatted="false">" دقائق"</string>
     <string name="text_move" formatted="false">"نقل"</string>
@@ -133,8 +128,6 @@
     <string name="text_name" formatted="false">"الاسم"</string>
     <string name="text_navigation_click_sounds" formatted="false">"أصوات نقرات التنقل"</string>
     <string name="text_news" formatted="false">"الأخبار"</string>
-    <string name="text_news_country_auto" formatted="false">"تلقائي (مزامنة مع لغة الواجهة)"</string>
-    <string name="text_news_country_setting" formatted="false">"بلد الأخبار المباشرة"</string>
     <string name="text_next_9f81b4" formatted="false">"التالي"</string>
     <string name="text_night_scenes_6b95bc" formatted="false">"مشاهد ليلية"</string>
     <string name="text_no_hidden_apps_hold_ok_on_any_app_on_the" formatted="false">"لا توجد تطبيقات مخفية. اضغط مطولاً على موافق فوق أي تطبيق في الشريط واختر إخفاء."</string>
@@ -167,7 +160,6 @@
     <string name="text_presentation_mode" formatted="false">"وضع العرض التقديمي"</string>
     <string name="text_press_on_an_app_to_close_it" formatted="false">"اضغط ▲ على أي تطبيق لإغلاقه"</string>
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"اضغط على الزر الذي تريد إعادة تعيينه في جهاز التحكم…\n\n(تظل أزرار الاتجاهات وموافق ورجوع للتنقل العادي.)"</string>
-    <string name="text_quick_settings" formatted="false">"الإعدادات السريعة"</string>
     <string name="text_recent_apps" formatted="false">"التطبيقات الحديثة"</string>
     <string name="text_recent_apps_switcher" formatted="false">"مبدل التطبيقات الحديثة"</string>
     <string name="text_recent_apps_switcher_overlay" formatted="false">"مبدل التطبيقات الحديثة (طبقة علوية)"</string>
@@ -181,7 +173,6 @@
     <string name="text_rename_app" formatted="false">"إعادة تسمية التطبيق"</string>
     <string name="text_rename_e8372b" formatted="false">"إعادة تسمية…"</string>
     <string name="text_rename_f9a6a6" formatted="false">"إعادة تسمية"</string>
-    <string name="text_rename_profile" formatted="false">"إعادة تسمية الملف الشخصي"</string>
     <string name="text_repair" formatted="false">"إصلاح"</string>
     <string name="text_reset_043c3c" formatted="false">"إعادة ضبط"</string>
     <string name="text_reset_a1f27d" formatted="false">"إعادة ضبط"</string>
@@ -218,12 +209,10 @@
     <string name="text_triple_tap_3x" formatted="false">"ثلاث ضغطات (3x)"</string>
     <string name="text_turn_off_custom_scene" formatted="false">"إيقاف المشهد المخصص"</string>
     <string name="text_turn_on_custom_scene" formatted="false">"تشغيل المشهد المخصص"</string>
-    <string name="text_turn_on_first" formatted="false">"قم بالتشغيل أولاً"</string>
     <string name="text_turn_the_tv_off_after" formatted="false">"إيقاف تشغيل التلفزيون بعد"</string>
     <string name="text_tv_settings_32ce87" formatted="false">"إعدادات التلفزيون"</string>
     <string name="text_tv_settings_95b137" formatted="false">"إعدادات التلفزيون"</string>
     <string name="text_uninstall_3fd78c" formatted="false">"إلغاء التثبيت"</string>
-    <string name="text_uninstall_f2f89e" formatted="false">"إلغاء التثبيت"</string>
     <string name="text_uninstall_tvos_launcher" formatted="false">"إلغاء تثبيت 4TreesTV"</string>
     <string name="text_universal_shortcut_actions" formatted="false">"إجراءات الاختصار الشاملة"</string>
     <string name="text_up_and_down_to_browse_ok_to_change_back" formatted="false">"لأعلى ولأسفل للتصفح، موافق للتغيير، رجوع للإغلاق"</string>
@@ -231,14 +220,12 @@
     <string name="text_update_available" formatted="false">"يتوفر تحديث"</string>
     <string name="text_update_every" formatted="false">"تحديث كل"</string>
     <string name="text_updates_22906d" formatted="false">"التحديثات"</string>
-    <string name="text_updates_3c957c" formatted="false">"التحديثات"</string>
     <string name="text_use_automatic_location" formatted="false">"استخدام الموقع التلقائي"</string>
     <string name="text_use_custom_background" formatted="false">"استخدام الخلفية المخصصة"</string>
     <string name="text_use_my_location" formatted="false">"استخدام موقعي"</string>
     <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"يُستخدم للطقس على الشاشة الرئيسية والأخبار المحلية."</string>
     <string name="text_used_recent_apps" formatted="false">"% · التطبيقات الحديثة"</string>
     <string name="text_version" formatted="false">"الإصدار"</string>
-    <string name="text_version_info" formatted="false">"معلومات الإصدار"</string>
     <string name="text_weather" formatted="false">"الطقس"</string>
     <string name="text_weather_a5c8c4" formatted="false">"الطقس"</string>
     <string name="text_weather_and_location" formatted="false">"الطقس والموقع"</string>
@@ -418,7 +405,7 @@
     <string name="text_dash_notes">"الملاحظات المشتركة"</string>
 
     <!-- Updater ADB-to-manual fallback strings -->
-    <string name="update_adb_fail_auth_required">"تفويض ADB مطلوب أو تم إلغاؤه. أعد إقران ADB من الإعدادات → متقدم → ADB المحلي، أو ثبّت يدويًا أدناه."</string>
+    <string name="update_adb_fail_auth_required">"تفويض ADB مطلوب أو تم إلغاؤه. أعد إقران ADB من الإعدادات → This TV → Permissions and connection → ADB المحلي، أو ثبّت يدويًا أدناه."</string>
     <string name="update_adb_fail_blocked">"حظر التلفزيون التثبيت التلقائي عبر ADB (%1$s)."</string>
     <string name="update_adb_fail_generic">"تعذّر إكمال التثبيت التلقائي عبر ADB (%1$s)."</string>
     <string name="update_adb_fail_port_closed">"لا يمكن الوصول إلى منفذ ADB على هذا التلفزيون."</string>
@@ -440,7 +427,6 @@
     <string name="control_item_audio">"مخرج الصوت"</string>
     <string name="control_item_inputs">"اختصار مداخل التلفاز"</string>
     <string name="control_item_mapper">"اختصار مخصّص الأزرار"</string>
-    <string name="control_item_memory">"الذاكرة / التطبيقات الأخيرة"</string>
     <string name="control_item_power">"إيقاف التشغيل / إطفاء الشاشة"</string>
     <string name="control_item_search">"اختصار البحث / المساعد"</string>
     <string name="control_item_settings">"اختصار الإعدادات"</string>
@@ -495,7 +481,6 @@
     <string name="message_cloud_unreachable">"تعذّر الوصول إلى %1$s"</string>
     <string name="message_cloud_unreachable_retry">"تعذّر الوصول إلى %1$s. حدّد المربع مجددًا لإعادة المحاولة."</string>
     <string name="message_connected_paired_port_1_s_open">"متصل ومقترن (المنفذ %1$s مفتوح)"</string>
-    <string name="message_delete_profile">"حذف “%1$s”؟"</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an">"يراقب Keep Alive خدمة إمكانية الوصول ويعيد تشغيلها تلقائيًا إذا أوقفها التلفاز.\\n\\n✓ نظرًا لمنح إذن WRITE_SECURE_SETTINGS على هذا التلفاز، يصلح Keep Alive إمكانية الوصول مباشرةً دون الحاجة لإبقاء ADB الشبكي (المنفذ 5555) مفتوحًا."</string>
     <string name="message_location_set">"تم تعيين الموقع إلى %1$s."</string>
     <string name="message_no_place_found">"لم يتم العثور على مكان لـ “%1$s”."</string>
@@ -770,13 +755,11 @@
     <string name="text_adb_operating_mode_1c02d4">"وضع تشغيل ADB"</string>
     <string name="text_adb_paired_and_all_permissions_granted">"تم إقران ADB ومنح جميع الأذونات!"</string>
     <string name="text_adb_security_mode">"ADB ووضع الأمان"</string>
-    <string name="text_add_a_person_ef7edb">"إضافة شخص…"</string>
     <string name="text_add_as_many_custom_wallpapers_as_you_wan">"أضف ما تشاء من الخلفيات المخصصة دون أي حد"</string>
     <string name="text_add_custom_subreddit">"إضافة Subreddit مخصص…"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho">"أضف صورًا أو مقاطع فيديو أو صفحات ويب من هاتف أو كمبيوتر على نفس شبكة Wi-Fi."</string>
     <string name="text_add_new_wallpaper">"إضافة خلفية جديدة…"</string>
     <string name="text_add_subreddit">"إضافة Subreddit"</string>
-    <string name="text_add_user">"إضافة مستخدم"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"تمت إضافة الخلفية المخصصة #%s."</string>
     <string name="text_adds_a_presentation_card_to_home">"يضيف بطاقة عرض تقديمي إلى الشاشة الرئيسية"</string>
     <string name="text_align_dynamic">"ديناميكي"</string>
@@ -798,7 +781,6 @@
     <string name="text_appearance">"المظهر"</string>
     <string name="text_apply">"تطبيق"</string>
     <string name="text_apps_settings">"التطبيقات والإعدادات"</string>
-    <string name="text_ask_who_is_watching_on_wake">"السؤال عمّن يشاهد عند التنبيه"</string>
     <string name="text_audio_track_222">"المسار الصوتي (222)"</string>
     <string name="text_auto">"تلقائي"</string>
     <string name="text_auto_change_interval">"الفاصل الزمني للتغيير التلقائي"</string>
@@ -816,7 +798,6 @@
     <string name="text_background_color">"لون الخلفية"</string>
     <string name="text_background_mode">"وضع الخلفية"</string>
     <string name="text_backup_failed">"فشل النسخ الاحتياطي"</string>
-    <string name="text_backup_restore">"النسخ الاحتياطي والاستعادة"</string>
     <string name="text_backup_settings_to_download">"نسخ الإعدادات احتياطيًا إلى مجلد Download"</string>
     <string name="text_big_clock_night_scene_style">"ساعة كبيرة (نمط المشهد الليلي)"</string>
     <string name="text_black">"أسود"</string>
@@ -829,9 +810,7 @@
     <string name="text_button_mapper_accessibility_service">"خدمة إمكانية الوصول لتعيين الأزرار"</string>
     <string name="text_button_mapper_control_panel_accessibilit">"تعيين الأزرار ولوحة التحكم (إمكانية الوصول)"</string>
     <string name="text_button_remapping">"إعادة تعيين الأزرار"</string>
-    <string name="text_by_default_live_news_automatically_syncs">"افتراضيًا، تتم مزامنة الأخبار المباشرة تلقائيًا مع لغة المشغّل المختارة. يؤدي اختيار بلد أعلاه إلى تجاوز ذلك لأداة الأخبار."</string>
     <string name="text_by_default_most_watched_automatically_sy">"افتراضيًا، تتم مزامنة الأكثر مشاهدة تلقائيًا مع لغة الواجهة المختارة. يؤدي اختيار أي بلد أعلاه إلى التبديل إلى الوضع المخصص متعدد البلدان."</string>
-    <string name="text_caffeine_desc">"يعطّل Caffeine وضع الخمول في Android ويمنع تشغيل الوضع المحيطي التلقائي في Android TV، مما يُبقي التلفاز نشطًا ويمنعه من الدخول في وضع السكون."</string>
     <string name="text_caffeine_disabled">"تم تعطيل Caffeine."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"تم تفعيل Caffeine — سيبقى التلفاز نشطًا ويحظر الوضع المحيطي / السكون التلقائي."</string>
     <string name="text_caffeine_title">"Caffeine (منع السكون والوضع المحيطي)"</string>
@@ -871,7 +850,6 @@
     <string name="text_close_adb_disable_port_5555">"إغلاق ADB (تعطيل المنفذ 5555)"</string>
     <string name="text_close_adb_now">"إغلاق ADB الآن"</string>
     <string name="text_closing_adb">"جارٍ إغلاق ADB…"</string>
-    <string name="text_colour">"اللون"</string>
     <string name="text_connecting_to_local_adb_on_port_5555_and">"جارٍ الاتصال بـ ADB المحلي على المنفذ 5555 ومنح الأذونات…\\n\\nإذا ظهرت رسالة \"هل تريد السماح بتصحيح أخطاء USB؟\"، حدد \"السماح دائمًا\" واضغط على سماح."</string>
     <string name="text_continue_watching_5df929">"متابعة المشاهدة"</string>
     <string name="text_continue_watching_cleared">"تم مسح متابعة المشاهدة."</string>
@@ -894,7 +872,6 @@
     <string name="text_could_not_start_installer">"تعذر بدء المثبّت."</string>
     <string name="text_couldn_t_search_check_the_internet_conne">"تعذر البحث. تحقق من الاتصال بالإنترنت."</string>
     <string name="text_countries_select_one_or_multiple">"البلدان (اختر بلدًا واحدًا أو أكثر)"</string>
-    <string name="text_country">"البلد"</string>
     <string name="text_cp_bg_blurry">"ضبابية (تمويه المحتوى الحالي)"</string>
     <string name="text_cp_bg_mode">"خلفية لوحة التحكم"</string>
     <string name="text_cp_bg_transparent">"شفافة"</string>
@@ -915,7 +892,6 @@
     <string name="text_custom_wallpaper_settings">"إعدادات الخلفية المخصصة…"</string>
     <string name="text_custom_wallpapers_unlimited">"خلفيات مخصصة (غير محدودة)"</string>
     <string name="text_dark">"داكن"</string>
-    <string name="text_dashboard_widgets">"أدوات لوحة المعلومات"</string>
     <string name="text_date_time">"التاريخ والوقت"</string>
     <string name="text_debloating_tv">"جارٍ تنظيف التلفاز…"</string>
     <string name="text_default">"افتراضي"</string>
@@ -948,17 +924,14 @@
     <string name="text_disabling_package">"جارٍ تعطيل الحزمة…"</string>
     <string name="text_disconnected_adb_off">"غير متصل (ADB متوقف)"</string>
     <string name="text_display">"العرض"</string>
-    <string name="text_displayed_when_no_app_is_focused_when_fo">"يُعرض عند عدم التركيز على أي تطبيق، أو عند التركيز على الإعدادات / عناصر غير تطبيقية، أو عندما لا يحتوي التطبيق المحدّد على عناصر متابعة المشاهدة."</string>
     <string name="text_dock">"الشريط"</string>
     <string name="text_dock_scale_50_to_50" formatted="false">"مقياس الشريط (-50% إلى +50%)"</string>
     <string name="text_dock_size">"حجم الشريط"</string>
     <string name="text_down">"أسفل"</string>
     <string name="text_download">"تنزيل"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input">"مثال: 85 (تشغيل/إيقاف مؤقت)، 164 (كتم الصوت)، 178 (إدخال التلفاز)"</string>
-    <string name="text_each_person_keeps_their_own_keep_watchin">"يحتفظ كل شخص بصف متابعة المشاهدة وترتيب التطبيقات الخاص به."</string>
     <string name="text_each_tv_brand_uses_different_package_and">"تستخدم كل علامة تجارية للتلفاز أسماء حزم وأنشطة مختلفة لشبكة Wi-Fi والبلوتوث والصوت والمداخل والوضع المحيطي. يمكنك أيضًا اختيار شاشة القفل للوضع المحيطي (لأجهزة التلفاز التي لا تتضمن وضعًا محيطيًا مدمجًا) وتبديل عناصر لوحة التحكم تشغيلًا أو إيقافًا."</string>
     <string name="text_each_wallpaper_stays">"تبقى كل خلفية"</string>
-    <string name="text_emoji">"الرموز التعبيرية"</string>
     <string name="text_enable_accessibility_service_in_settings">"فعّل خدمة إمكانية الوصول في الإعدادات لفتح قائمة طاقة Android"</string>
     <string name="text_enable_adb_for_persistent_mode">"تفعيل ADB للوضع الدائم؟"</string>
     <string name="text_enable_adb_now">"تفعيل ADB الآن"</string>
@@ -966,7 +939,6 @@
     <string name="text_enable_all">"تفعيل الكل ›"</string>
     <string name="text_enable_button_mapper_in_accessibility">"تفعيل Button Mapper في إمكانية الوصول…"</string>
     <string name="text_enable_home_button_fix_accessibility_rem">"تفعيل إصلاح زر الشاشة الرئيسية (إعادة تعيين عبر إمكانية الوصول)"</string>
-    <string name="text_enable_home_dashboard">"تفعيل لوحة الشاشة الرئيسية"</string>
     <string name="text_enable_keep_alive_348093">"تفعيل الإبقاء نشطًا"</string>
     <string name="text_enable_keep_alive_5ae818">"تفعيل الإبقاء نشطًا؟"</string>
     <string name="text_enable_usb_network_debugging_in_develope">"فعّل تصحيح أخطاء USB / الشبكة في خيارات المطور"</string>
@@ -982,7 +954,6 @@
     <string name="text_enter_android_key_code">"أدخل رمز مفتاح Android"</string>
     <string name="text_fast_forward">"تقديم سريع"</string>
     <string name="text_fetching_next_reddit_wallpaper">"جارٍ جلب خلفية Reddit التالية…"</string>
-    <string name="text_filter_b3bfd1">"تصفية"</string>
     <string name="text_fix_home_button_launch_tvos_launcher">"إصلاح زر الشاشة الرئيسية (تشغيل 4TreesTV)"</string>
     <string name="text_folder_shuffle">"تبديل عشوائي للمجلد"</string>
     <string name="text_forecast_provider">"مزوّد توقعات الطقس"</string>
@@ -1015,10 +986,6 @@
     <string name="text_home_button_fix_enabled_d7a9be">"تم تفعيل إصلاح زر الشاشة الرئيسية!"</string>
     <string name="text_home_button_fix_enabled_please_also_enab">"تم تفعيل إصلاح زر الشاشة الرئيسية — يُرجى أيضًا تفعيل خدمة إمكانية الوصول أعلاه لالتقاط ضغط زر الشاشة الرئيسية."</string>
     <string name="text_home_button_fix_enabled_pressing_home_wi">"تم تفعيل إصلاح زر الشاشة الرئيسية — سيؤدي الضغط على زر الرئيسية إلى تشغيل 4TreesTV."</string>
-    <string name="text_home_screen_search_shortcut">"اختصار البحث في الشاشة الرئيسية"</string>
-    <string name="text_home_screen_weather_shortcut">"اختصار الطقس في الشاشة الرئيسية"</string>
-    <string name="text_home_screen_widget_settings">"إعدادات ودجت الشاشة الرئيسية"</string>
-    <string name="text_home_screen_widgets">"ودجات الشاشة الرئيسية"</string>
     <string name="text_hourly_forecast">"التوقعات بالساعة"</string>
     <string name="text_how_to_watch">"كيفية المشاهدة"</string>
     <string name="text_humidity">"الرطوبة "</string>
@@ -1035,7 +1002,6 @@
     <string name="text_internal_storage">"التخزين الداخلي"</string>
     <string name="text_iphone_duo">"iPhone Duo"</string>
     <string name="text_iphone_rounded">"iPhone Rounded"</string>
-    <string name="text_its_layout_and_continue_watching_list_wi">"سيتم حذف تخطيطه وقائمة متابعة المشاهدة الخاصة به."</string>
     <string name="text_just_your_background_for_now">"خلفيتك فقط في الوقت الحالي"</string>
     <string name="text_keep_alive_auto_repair_accessibility">"الإبقاء نشطًا (إصلاح إمكانية الوصول تلقائيًا)"</string>
     <string name="text_keep_alive_disabled">"تم تعطيل الإبقاء نشطًا."</string>
@@ -1045,9 +1011,7 @@
     <string name="text_key">"المفتاح: "</string>
     <string name="text_l">"ص:"</string>
     <string name="text_last_channel">"القناة السابقة"</string>
-    <string name="text_launch_automatically_on_system_boot">"التشغيل تلقائيًا عند بدء النظام"</string>
     <string name="text_listening">"جارٍ الاستماع…"</string>
-    <string name="text_live_news_headlines">"عناوين الأخبار المباشرة"</string>
     <string name="text_loading_imdb_top">"جارٍ تحميل قائمة أفضل IMDb…"</string>
     <string name="text_loading_next_reddit_wallpaper">"جارٍ تحميل خلفية Reddit التالية…"</string>
     <string name="text_loading_top_headlines">"جارٍ تحميل أهم العناوين…"</string>
@@ -1082,15 +1046,12 @@
     <string name="text_movies_tv">"الأفلام والتلفاز"</string>
     <string name="text_mute_unmute_164">"كتم / إلغاء كتم الصوت (164)"</string>
     <string name="text_my_location">"موقعي"</string>
-    <string name="text_new_profile">"ملف شخصي جديد"</string>
-    <string name="text_next_b8f003">"التالي: "</string>
     <string name="text_next_track">"المقطع التالي"</string>
     <string name="text_next_wallpaper_b7a1c2">"الخلفية التالية"</string>
     <string name="text_next_wallpaper_f38b4f">"الخلفية التالية"</string>
     <string name="text_night_scenes_b6104d">"المشاهد الليلية"</string>
     <string name="text_night_scenes_clock">"ساعة المشاهد الليلية"</string>
     <string name="text_night_scenes_custom_wallpaper">"خلفية مخصّصة للمشاهد الليلية"</string>
-    <string name="text_no_apps_to_close">"لا توجد تطبيقات لإغلاقها"</string>
     <string name="text_no_changelog_text_provided_for_this_rele">"لم يتم توفير نص سجل التغييرات لهذا الإصدار."</string>
     <string name="text_no_enabled_slides_in_the_active_playlist">"لا توجد شرائح مفعّلة في قائمة التشغيل النشطة"</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde">"لا توجد صور في هذا المجلد (افتح مجلدًا فرعيًا أدناه)"</string>
@@ -1118,7 +1079,6 @@
     <string name="text_now">"الآن"</string>
     <string name="text_off_tap_to_enable_home_button_remap">"متوقف — انقر لتفعيل إعادة تعيين زر الرئيسية"</string>
     <string name="text_ok">"OK"</string>
-    <string name="text_ok_to_switch_or_edit">"OK للتبديل أو التعديل"</string>
     <string name="text_on_default">"مفعّل (الافتراضي)"</string>
     <string name="text_on_pressing_home_launches_tvos_launcher">"مفعّل — الضغط على الرئيسية يشغّل 4TreesTV"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"في أجهزة تلفاز TCL وPhilips بنظام Android 11/12، غالبًا ما يُخفي برنامج OEM الثابت واجهة الشاشة الرئيسية الافتراضية لـ Android ويفرض المشغّل الأساسي عند الضغط على الرئيسية. تعطيل المشغّل الأساسي (الخيار 2) أو تفعيل إصلاح زر الرئيسية (الخيار 3) يضمن فتح 4TreesTV دائمًا عند الضغط على الرئيسية."</string>
@@ -1136,7 +1096,6 @@
     <string name="text_open_system_file_picker">"فتح منتقي ملفات النظام…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"فتح محدد النظام (إذا كان التلفاز يدعمه) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"فتح الوضع المحيطي للتلفاز / شاشة التوقف (أو البديل المدمج)"</string>
-    <string name="text_options">"الخيارات"</string>
     <string name="text_or_open">"أو افتح "</string>
     <string name="text_orange">"برتقالي"</string>
     <string name="text_pair_repair_adb">"اقتران / إعادة اقتران ADB"</string>
@@ -1147,7 +1106,6 @@
     <string name="text_pairing_code_216a41">"رمز الاقتران"</string>
     <string name="text_pause">"إيقاف مؤقت"</string>
     <string name="text_paused">"متوقف مؤقتًا"</string>
-    <string name="text_people_c31d4d">"الأشخاص"</string>
     <string name="text_permission_status">"حالة الأذونات"</string>
     <string name="text_permissions_granted_adb_closed">"تم منح الأذونات وإغلاق ADB"</string>
     <string name="text_persistent_adb_mode_required">"وضع ADB الدائم مطلوب"</string>
@@ -1168,10 +1126,8 @@
     <string name="text_preparing_uninstall">"جارٍ التحضير لإلغاء التثبيت…"</string>
     <string name="text_presentation_isn_t_on_screen">"العرض غير ظاهر على الشاشة"</string>
     <string name="text_presentation_isn_t_on_screen_start_it_fr">"العرض غير ظاهر على الشاشة. ابدأه من التلفاز أو فعّل «البدء عند التشغيل»."</string>
-    <string name="text_presentation_system">"العرض والنظام"</string>
     <string name="text_press_back_again_to_exit">"اضغط رجوع مرة أخرى للخروج"</string>
     <string name="text_press_ok_to_include_releases_from_this_c">"اضغط OK لتضمين الإصدارات من هذه الدولة"</string>
-    <string name="text_press_ok_to_select_this_country">"اضغط OK لاختيار هذه الدولة"</string>
     <string name="text_preview">"معاينة"</string>
     <string name="text_preview_lock_screen_now">"معاينة شاشة القفل الآن"</string>
     <string name="text_previous_track">"المقطع السابق"</string>
@@ -1181,7 +1137,7 @@
     <string name="text_purple">"بنفسجي"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s مستخدمة من %s"</string>
     <string name="text_re_enable_all_stock_launchers">"إعادة تفعيل جميع المشغّلات الأساسية"</string>
-    <string name="text_recent_apps_manager_cannot_clear_apps_wh">"لا يمكن لمدير التطبيقات الحديثة مسح التطبيقات أثناء تفعيل وضع ADB الآمن.\\n\\nفعّل وضع ADB الدائم من الإعدادات › خيارات متقدمة › وضع تشغيل ADB لاستخدام ميزة التطبيقات الحديثة."</string>
+    <string name="text_recent_apps_manager_cannot_clear_apps_wh">"لا يمكن لمدير التطبيقات الحديثة مسح التطبيقات أثناء تفعيل وضع ADB الآمن.\\n\\nفعّل وضع ADB الدائم من الإعدادات › This TV › Permissions and connection › وضع تشغيل ADB لاستخدام ميزة التطبيقات الحديثة."</string>
     <string name="text_recent_searches">"عمليات البحث الأخيرة"</string>
     <string name="text_record_button">"زر التسجيل"</string>
     <string name="text_red">"أحمر"</string>
@@ -1329,8 +1285,6 @@
     <string name="text_today">"اليوم"</string>
     <string name="text_tomorrow_short">"غدًا"</string>
     <string name="text_top_movies_web_series">"أفضل الأفلام ومسلسلات الويب"</string>
-    <string name="text_top_right_search_shortcut">"اختصار البحث في الزاوية العلوية"</string>
-    <string name="text_top_right_weather_shortcut">"اختصار الطقس في الزاوية العلوية"</string>
     <string name="text_top_shelf_6_column_app_grid_and_custom_w">"الرف العلوي، وشبكة تطبيقات من 6 أعمدة وخلفيات مخصصة"</string>
     <string name="text_top_shelf_content">"محتوى الرف العلوي"</string>
     <string name="text_trending">"الرائج"</string>
@@ -1362,7 +1316,6 @@
     <string name="text_use_built_in_android_tv_shortcut">"استخدام اختصار Android TV المدمج"</string>
     <string name="text_use_folder_shuffle_background">"استخدام خلفية التبديل العشوائي للمجلد"</string>
     <string name="text_use_presentation">"استخدام العرض التقديمي"</string>
-    <string name="text_used_clean" formatted="false">"% مستخدم  ·  تنظيف"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and">"يستخدم ADB المحلي لمنح الأذونات ويبقي ADB مفتوحًا"</string>
     <string name="text_video_failed_1_s_2_s">"فشل الفيديو: %1$s\\n%2$s"</string>
     <string name="text_video_failed_1_s_media_error_2_d_3_d">"فشل الفيديو: %1$s\\nخطأ وسائط %2$d (%3$d)"</string>
@@ -1377,7 +1330,6 @@
     <string name="text_volume_up_24">"رفع الصوت (24)"</string>
     <string name="text_waiting_for_approval">"بانتظار الموافقة…"</string>
     <string name="text_wallpapers_in_folder_tap_to_enable_disab">"الخلفيات في المجلد (اضغط للتفعيل / التعطيل)"</string>
-    <string name="text_watching_now_ok_to_switch_or_rename">"قيد المشاهدة الآن · OK للتبديل أو إعادة التسمية"</string>
     <string name="text_weather_forecast_0d1601">"توقعات الطقس"</string>
     <string name="text_weather_forecast_1f637b">"توقعات الطقس"</string>
     <string name="text_weather_from">"الطقس من"</string>
@@ -1390,7 +1342,6 @@
     <string name="text_who_s_watching">"من يشاهد؟"</string>
     <string name="text_wi_fi">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location">"اسم Wi-Fi (الموقع)"</string>
-    <string name="text_widget_settings">"إعدادات الأدوات المصغّرة"</string>
     <string name="text_wind">"الرياح "</string>
     <string name="text_yellow">"أصفر"</string>
     <string name="text_yellow_button">"الزر الأصفر"</string>
@@ -1417,31 +1368,8 @@
     <string name="wallpaper_sunset">"غروب الشمس"</string>
     <string name="wallpaper_tessellated_pavement">"الرصيف الفسيفسائي"</string>
     <string name="wallpaper_vang_vieng_sunset">"غروب فانغ فينغ"</string>
-    <string name="widget_cleanup_cleaning">"جارٍ التنظيف…"</string>
-    <string name="widget_cleanup_free_short">"%1$s متاح"</string>
-    <string name="widget_cleanup_freed_mb">"تم تحرير %1$d MB"</string>
-    <string name="widget_cleanup_optimized">"تم تحسين الذاكرة"</string>
-    <string name="widget_cleanup_tap_clean">"اضغط OK لتنظيف الذاكرة"</string>
-    <string name="widget_cleanup_title">"تنظيف الذاكرة"</string>
-    <string name="widget_cleanup_used_of">"%1$s / %2$s"</string>
 
     <!-- Plurals -->
-    <plurals name="message_closed_apps">
-        <item quantity="zero">"تم إغلاق %1$s تطبيق"</item>
-        <item quantity="one">"تم إغلاق تطبيق واحد"</item>
-        <item quantity="two">"تم إغلاق تطبيقين"</item>
-        <item quantity="few">"تم إغلاق %1$s تطبيقات"</item>
-        <item quantity="many">"تم إغلاق %1$s تطبيقًا"</item>
-        <item quantity="other">"تم إغلاق %1$s تطبيق"</item>
-    </plurals>
-    <plurals name="message_closed_apps_freed">
-        <item quantity="zero">"تم إغلاق %1$s تطبيق · تم تحرير %2$s ميجابايت"</item>
-        <item quantity="one">"تم إغلاق تطبيق واحد · تم تحرير %2$s ميجابايت"</item>
-        <item quantity="two">"تم إغلاق تطبيقين · تم تحرير %2$s ميجابايت"</item>
-        <item quantity="few">"تم إغلاق %1$s تطبيقات · تم تحرير %2$s ميجابايت"</item>
-        <item quantity="many">"تم إغلاق %1$s تطبيقًا · تم تحرير %2$s ميجابايت"</item>
-        <item quantity="other">"تم إغلاق %1$s تطبيق · تم تحرير %2$s ميجابايت"</item>
-    </plurals>
     <plurals name="news_age_days">
         <item quantity="zero">"منذ %1$s يوم"</item>
         <item quantity="one">"منذ يوم واحد"</item>
@@ -1530,4 +1458,5 @@
     <string name="setup_profile_pin_title" formatted="false">"قفل الملف الشخصي برمز PIN"</string>
     <string name="setup_profile_pin_set" formatted="false">"تم تعيين رمز من 4 أرقام · اضغط للتغيير أو الإزالة"</string>
     <string name="setup_profile_pin_optional" formatted="false">"اختياري · حماية التبديل بين الملفات الشخصية برمز PIN"</string>
+    <string name="text_filter_b3bfd1">"تصفية"</string>
 </resources>

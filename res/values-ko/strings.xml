@@ -18,7 +18,6 @@
     <string name="text_ad_blocking_private_dns_adguard" formatted="false">"광고 차단 프라이빗 DNS (AdGuard)"</string>
     <string name="text_adb_connection_status" formatted="false">"ADB 연결 상태"</string>
     <string name="text_add_a_person_f14c89" formatted="false">"프로필 추가"</string>
-    <string name="text_advanced_e7d42a" formatted="false">"고급 설정"</string>
     <string name="text_align_center" formatted="false">"가운데"</string>
     <string name="text_align_left" formatted="false">"왼쪽"</string>
     <string name="text_align_right" formatted="false">"오른쪽"</string>
@@ -28,7 +27,6 @@
     <string name="text_app_icon_editor" formatted="false">"앱 아이콘 편집기"</string>
     <string name="text_app_icon_updated" formatted="false">"앱 아이콘이 업데이트되었습니다"</string>
     <string name="text_app_info_3cd62b" formatted="false">"앱 정보"</string>
-    <string name="text_appearance_and_scenes" formatted="false">"외관 및 장면"</string>
     <string name="text_application" formatted="false">"애플리케이션"</string>
     <string name="text_applications" formatted="false">"앱"</string>
     <string name="text_apply" formatted="false">"적용"</string>
@@ -42,7 +40,6 @@
     <string name="text_automatic_updates_enabled" formatted="false">"자동 업데이트가 활성화되었습니다."</string>
     <string name="text_back_to_apps" formatted="false">"앱으로 돌아가기"</string>
     <string name="text_background_color" formatted="false">"배경 색상"</string>
-    <string name="text_backup_restore" formatted="false">"백업 및 복원"</string>
     <string name="text_backup_settings_to_download" formatted="false">"Download 폴더에 설정 백업"</string>
     <string name="text_black" formatted="false">"검정"</string>
     <string name="text_blue" formatted="false">"파랑"</string>
@@ -84,14 +81,12 @@
     <string name="text_control_panel_overlay" formatted="false">"제어판 (오버레이)"</string>
     <string name="text_could_not_load_selected_image" formatted="false">"선택한 이미지를 불러올 수 없습니다."</string>
     <string name="text_current_place" formatted="false">"현재 위치"</string>
-    <string name="text_current_version" formatted="false">"현재 버전"</string>
     <string name="text_custom" formatted="false">"사용자 지정"</string>
     <string name="text_custom_background_updated" formatted="false">"사용자 지정 배경화면이 업데이트되었습니다."</string>
     <string name="text_custom_label" formatted="false">"사용자 지정 이름"</string>
     <string name="text_custom_scene_wallpaper_updated" formatted="false">"사용자 지정 장면 배경화면이 업데이트되었습니다."</string>
     <string name="text_dark" formatted="false">"다크"</string>
     <string name="text_dash_latest_releases" formatted="false">"인기 콘텐츠"</string>
-    <string name="text_dash_news" formatted="false">"실시간 뉴스"</string>
     <string name="text_dash_top_media" formatted="false">"인기 영화 및 시리즈"</string>
     <string name="text_detected_automatically" formatted="false">"자동 감지됨"</string>
     <string name="text_developer" formatted="false">"개발자"</string>
@@ -135,13 +130,11 @@
     <string name="text_look" formatted="false">"외관"</string>
     <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"4TreesTV를 기본 홈 화면으로 설정"</string>
     <string name="text_manual_setup" formatted="false">"수동 설정"</string>
-    <string name="text_memory" formatted="false">"메모리"</string>
     <string name="text_min_left" formatted="false">" min"</string>
     <string name="text_minutes" formatted="false">"분"</string>
     <string name="text_move" formatted="false">"이동"</string>
     <string name="text_move_icon" formatted="false">"아이콘 이동"</string>
     <string name="text_move_to_other_apps" formatted="false">"앱으로 이동"</string>
-    <string name="text_news_country_auto" formatted="false">"자동 (UI 언어와 동기화)"</string>
     <string name="text_next_9f81b4" formatted="false">"다음"</string>
     <string name="text_night_scenes_6b95bc" formatted="false">"야간 장면"</string>
     <string name="text_no_recent_apps_yet" formatted="false">"아직 최근 실행한 앱이 없습니다"</string>
@@ -171,7 +164,6 @@
     <string name="text_press_on_an_app_to_close_it" formatted="false">"앱에서 ▲ 버튼을 눌러 종료"</string>
     <string name="text_preview" formatted="false">"미리보기"</string>
     <string name="text_purple" formatted="false">"보라"</string>
-    <string name="text_quick_settings" formatted="false">"빠른 설정"</string>
     <string name="text_recent_apps" formatted="false">"최근 앱"</string>
     <string name="text_recent_apps_switcher" formatted="false">"최근 앱 전환기"</string>
     <string name="text_recent_apps_switcher_overlay" formatted="false">"최근 앱 전환기 (오버레이)"</string>
@@ -222,7 +214,6 @@
     <string name="text_tv_settings_32ce87" formatted="false">"TV 설정"</string>
     <string name="text_tv_settings_95b137" formatted="false">"TV 설정"</string>
     <string name="text_uninstall_3fd78c" formatted="false">"설치 삭제"</string>
-    <string name="text_uninstall_f2f89e" formatted="false">"설치 삭제"</string>
     <string name="text_uninstall_tvos_launcher" formatted="false">"4TreesTV 설치 삭제"</string>
     <string name="text_up_and_down_to_browse_ok_to_change_back" formatted="false">"위/아래로 탐색, 확인(OK)으로 변경, 뒤로 버튼으로 닫기"</string>
     <string name="text_up_and_down_to_move_ok_when_done" formatted="false">"위/아래로 이동, 완료되면 확인(OK)"</string>
@@ -230,14 +221,12 @@
     <string name="text_update_available" formatted="false">"업데이트 가능"</string>
     <string name="text_update_every" formatted="false">"업데이트 주기"</string>
     <string name="text_updates_22906d" formatted="false">"업데이트"</string>
-    <string name="text_updates_3c957c" formatted="false">"업데이트"</string>
     <string name="text_use_automatic_location" formatted="false">"자동 위치 사용"</string>
     <string name="text_use_custom_background" formatted="false">"사용자 지정 배경 사용"</string>
     <string name="text_use_my_location" formatted="false">"내 위치 사용"</string>
     <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"홈 화면의 날씨 및 지역 뉴스에 사용됩니다."</string>
     <string name="text_used_recent_apps" formatted="false">"% · 최근 앱"</string>
     <string name="text_version" formatted="false">"버전"</string>
-    <string name="text_version_info" formatted="false">"버전 정보"</string>
     <string name="text_weather" formatted="false">"날씨"</string>
     <string name="text_weather_a5c8c4" formatted="false">"날씨"</string>
     <string name="text_weather_and_location" formatted="false">"날씨 및 위치"</string>
@@ -424,7 +413,7 @@
     <string name="text_dash_notes">"공유 메모"</string>
 
     <!-- Updater ADB-to-manual fallback strings -->
-    <string name="update_adb_fail_auth_required">"ADB 인증이 필요하거나 취소되었습니다. 설정 → 고급 → 로컬 ADB에서 다시 페어링하거나 아래에서 수동으로 설치하세요."</string>
+    <string name="update_adb_fail_auth_required">"ADB 인증이 필요하거나 취소되었습니다. 설정 → This TV → Permissions and connection → 로컬 ADB에서 다시 페어링하거나 아래에서 수동으로 설치하세요."</string>
     <string name="update_adb_fail_blocked">"TV가 자동 ADB 설치를 차단했습니다 (%1$s)."</string>
     <string name="update_adb_fail_generic">"자동 ADB 설치를 완료할 수 없습니다 (%1$s)."</string>
     <string name="update_adb_fail_port_closed">"이 TV에서 ADB 포트에 연결할 수 없습니다."</string>
@@ -446,7 +435,6 @@
     <string name="control_item_audio">"오디오 출력"</string>
     <string name="control_item_inputs">"TV 외부입력 바로가기"</string>
     <string name="control_item_mapper">"버튼 매퍼 바로가기"</string>
-    <string name="control_item_memory">"메모리 / 최근 앱"</string>
     <string name="control_item_power">"전원 끄기 / 화면 끄기"</string>
     <string name="control_item_search">"검색 / 어시스턴트 바로가기"</string>
     <string name="control_item_settings">"설정 바로가기"</string>
@@ -501,7 +489,6 @@
     <string name="message_cloud_unreachable">"%1$s에 연결할 수 없습니다"</string>
     <string name="message_cloud_unreachable_retry">"%1$s에 연결할 수 없습니다. 다시 시도하려면 타일을 다시 선택하세요."</string>
     <string name="message_connected_paired_port_1_s_open">"연결 및 페어링됨 (포트 %1$s 열림)"</string>
-    <string name="message_delete_profile">"“%1$s”을(를) 삭제하시겠습니까?"</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an">"연결 유지(Keep Alive)는 접근성 서비스를 모니터링하여 TV가 이를 끄면 자동으로 복원합니다.\n\n✓ 이 TV에는 WRITE_SECURE_SETTINGS 권한이 부여되어 있으므로 네트워크 ADB(포트 5555)를 열어 두지 않고도 프로세스 내에서 직접 접근성 서비스를 복구합니다."</string>
     <string name="message_location_set">"위치가 %1$s(으)로 설정되었습니다."</string>
     <string name="message_no_place_found">"“%1$s”에 대한 장소를 찾을 수 없습니다."</string>
@@ -775,7 +762,6 @@
     <string name="text_adb_paired_and_all_permissions_granted">"ADB 페어링 및 모든 권한 허용이 완료되었습니다!"</string>
     <string name="text_adb_security_mode">"ADB 및 보안 모드"</string>
     <string name="text_add">"추가"</string>
-    <string name="text_add_a_person_ef7edb">"사용자 추가…"</string>
     <string name="text_add_as_many_custom_wallpapers_as_you_wan">"제한 없이 원하는 만큼 사용자 지정 배경화면을 추가하세요"</string>
     <string name="text_add_custom_subreddit">"사용자 지정 서브레딧 추가…"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho">"같은 Wi-Fi에 연결된 스마트폰이나 컴퓨터에서 이미지, 동영상 또는 웹페이지를 추가하세요."</string>
@@ -783,7 +769,6 @@
     <string name="text_add_new_button_to_remap_e322f7">"다시 매핑할 새 버튼 추가"</string>
     <string name="text_add_new_wallpaper">"새 배경화면 추가…"</string>
     <string name="text_add_subreddit">"서브레딧 추가"</string>
-    <string name="text_add_user">"사용자 추가"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"사용자 지정 배경화면 #%s번이 추가되었습니다."</string>
     <string name="text_adds_a_presentation_card_to_home">"홈 화면에 프레젠테이션 카드를 추가합니다"</string>
     <string name="text_align_dynamic">"동적"</string>
@@ -804,7 +789,6 @@
     <string name="text_app_switch_recents_187">"앱 전환 / 최근 앱 (187)"</string>
     <string name="text_appearance">"화면 스타일"</string>
     <string name="text_apps_settings">"앱 및 설정"</string>
-    <string name="text_ask_who_is_watching_on_wake">"화면 켜질 때 시청자 묻기"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_and_t">"리모컨의 각 버튼에 한 번 누르기(1x), 두 번 누르기(2x), 세 번 누르기(3x) 동작을 지정합니다 — 제어판 오버레이, 최근 앱 전환기 오버레이 또는 설치된 앱 열기 등."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl">"한 번(1x), 두 번(2x) 및 세 번(3x) 누르기 동작 지정"</string>
     <string name="text_audio_track_222">"오디오 트랙 (222)"</string>
@@ -829,9 +813,7 @@
     <string name="text_button_mapper_accessibility_service">"버튼 매퍼 접근성 서비스"</string>
     <string name="text_button_mapper_control_panel_accessibilit">"버튼 매퍼 및 제어판 (접근성)"</string>
     <string name="text_button_remapping">"버튼 다시 매핑"</string>
-    <string name="text_by_default_live_news_automatically_syncs">"기본적으로 실시간 뉴스는 선택한 런처 언어와 자동으로 동기화됩니다. 위에서 국가를 선택하면 뉴스 위젯에 우선 적용됩니다."</string>
     <string name="text_by_default_most_watched_automatically_sy">"기본적으로 인기 콘텐츠는 선택한 UI 언어와 자동으로 동기화됩니다. 위에서 국가를 선택하면 사용자 지정 다중 국가 모드로 전환됩니다."</string>
-    <string name="text_caffeine_desc">"카페인 모드는 Android의 유휴 모드를 차단하고 Android TV의 자동 앰비언트 모드 전환을 방지하여 TV가 절전 상태로 들어가지 않고 계속 켜져 있도록 합니다."</string>
     <string name="text_caffeine_disabled">"카페인 모드가 비활성화되었습니다."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"카페인 모드가 활성화되었습니다 — TV가 켜진 상태를 유지하며 자동 앰비언트 / 절전 모드를 차단합니다."</string>
     <string name="text_caffeine_title">"카페인 모드 (절전 및 앰비언트 모드 방지)"</string>
@@ -867,7 +849,6 @@
     <string name="text_close_adb_disable_port_5555">"ADB 닫기 (포트 5555 비활성화)"</string>
     <string name="text_close_adb_now">"지금 ADB 닫기"</string>
     <string name="text_closing_adb">"ADB 닫는 중…"</string>
-    <string name="text_colour">"색상"</string>
     <string name="text_connecting_to_local_adb_on_port_5555_and">"포트 5555의 로컬 ADB에 연결하여 권한을 부여하는 중…\\n\\n“USB 디버깅을 허용하시겠습니까?” 창이 나타나면 “항상 허용”을 선택하고 허용을 누르세요."</string>
     <string name="text_continue_watching_5df929">"이어보기"</string>
     <string name="text_continue_watching_cleared">"이어보기가 지워졌습니다."</string>
@@ -890,7 +871,6 @@
     <string name="text_could_not_start_installer">"설치 프로그램을 시작할 수 없습니다."</string>
     <string name="text_couldn_t_search_check_the_internet_conne">"검색할 수 없습니다. 인터넷 연결을 확인하세요."</string>
     <string name="text_countries_select_one_or_multiple">"국가 (하나 이상 선택)"</string>
-    <string name="text_country">"국가"</string>
     <string name="text_cp_bg_blurry">"흐리게 (현재 콘텐츠 흐림 효과)"</string>
     <string name="text_cp_bg_mode">"제어판 배경"</string>
     <string name="text_cp_bg_transparent">"투명"</string>
@@ -908,7 +888,6 @@
     <string name="text_custom_wallpaper_mode_f2890b">"사용자 지정 배경화면 모드"</string>
     <string name="text_custom_wallpaper_settings">"사용자 지정 배경화면 설정…"</string>
     <string name="text_custom_wallpapers_unlimited">"사용자 지정 배경화면 (무제한)"</string>
-    <string name="text_dashboard_widgets">"대시보드 위젯"</string>
     <string name="text_date_time">"날짜 및 시간"</string>
     <string name="text_debloat_complete">"디블로트 완료"</string>
     <string name="text_debloating_tv">"TV 디블로트 중…"</string>
@@ -943,16 +922,13 @@
     <string name="text_disabling_package">"패키지 사용 중지 중…"</string>
     <string name="text_disconnected_adb_off">"연결 해제됨 (ADB 꺼짐)"</string>
     <string name="text_display">"디스플레이"</string>
-    <string name="text_displayed_when_no_app_is_focused_when_fo">"포커스된 앱이 없거나, 설정 또는 앱 외 요소에 포커스가 있거나, 포커스된 앱에 이어보기 항목이 없을 때 표시됩니다."</string>
     <string name="text_dock">"독"</string>
     <string name="text_dock_scale_50_to_50" formatted="false">"독 크기 (-50% ~ +50%)"</string>
     <string name="text_dock_size">"독 크기"</string>
     <string name="text_download">"다운로드"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input">"예: 85 (재생/일시정지), 164 (음소거), 178 (TV 입력)"</string>
-    <string name="text_each_person_keeps_their_own_keep_watchin">"사용자마다 고유의 이어보기 줄과 앱 순서가 유지됩니다."</string>
     <string name="text_each_tv_brand_uses_different_package_and">"TV 브랜드마다 Wi-Fi, 블루투스, 사운드, 외부 입력, 대기 모드에 사용하는 패키지 및 액티비티 이름이 다릅니다. 대기 모드로 잠금 화면을 선택하거나(대기 모드가 내장되지 않은 TV용) 제어판 항목을 개별적으로 켜고 끌 수도 있습니다."</string>
     <string name="text_each_wallpaper_stays">"각 배경화면 표시 시간"</string>
-    <string name="text_emoji">"이모지"</string>
     <string name="text_enable_accessibility_service_in_settings">"Android 전원 메뉴를 열려면 설정에서 접근성 서비스를 활성화하세요"</string>
     <string name="text_enable_adb_for_persistent_mode">"지속 모드를 위해 ADB를 활성화할까요?"</string>
     <string name="text_enable_adb_now">"지금 ADB 활성화"</string>
@@ -960,7 +936,6 @@
     <string name="text_enable_all">"모두 사용 ›"</string>
     <string name="text_enable_button_mapper_in_accessibility">"접근성에서 버튼 매퍼 활성화…"</string>
     <string name="text_enable_home_button_fix_accessibility_rem">"홈 버튼 수정 사용 (접근성 재매핑)"</string>
-    <string name="text_enable_home_dashboard">"홈 대시보드 사용"</string>
     <string name="text_enable_keep_alive_348093">"Keep Alive 사용"</string>
     <string name="text_enable_keep_alive_5ae818">"Keep Alive를 활성화할까요?"</string>
     <string name="text_enable_usb_network_debugging_in_develope">"개발자 옵션에서 USB / 네트워크 디버깅 활성화"</string>
@@ -976,7 +951,6 @@
     <string name="text_enter_android_key_code">"Android 키 코드 입력"</string>
     <string name="text_fast_forward">"빨리 감기"</string>
     <string name="text_fetching_next_reddit_wallpaper">"다음 Reddit 배경화면 가져오는 중…"</string>
-    <string name="text_filter_b3bfd1">"필터"</string>
     <string name="text_fix_home_button_launch_tvos_launcher">"홈 버튼 수정 (4TreesTV 실행)"</string>
     <string name="text_folder_shuffle">"폴더 셔플"</string>
     <string name="text_forecast_provider">"일기예보 제공업체"</string>
@@ -1006,10 +980,6 @@
     <string name="text_home_button_fix_enabled_please_also_enab">"홈 버튼 수정이 활성화되었습니다 — 홈 키를 가로챌 수 있도록 위의 접근성 서비스도 활성화해 주세요."</string>
     <string name="text_home_button_fix_enabled_pressing_home_wi">"홈 버튼 수정이 활성화되었습니다 — 홈 버튼을 누르면 4TreesTV가 실행됩니다."</string>
     <string name="text_home_permissions">"홈 및 권한"</string>
-    <string name="text_home_screen_search_shortcut">"홈 화면 검색 바로가기"</string>
-    <string name="text_home_screen_weather_shortcut">"홈 화면 날씨 바로가기"</string>
-    <string name="text_home_screen_widget_settings">"홈 화면 위젯 설정"</string>
-    <string name="text_home_screen_widgets">"홈 화면 위젯"</string>
     <string name="text_hourly_forecast">"시간별 일기예보"</string>
     <string name="text_how_to_watch">"시청 방법"</string>
     <string name="text_humidity">"습도 "</string>
@@ -1027,7 +997,6 @@
     <string name="text_internal_storage">"내부 저장소"</string>
     <string name="text_iphone_duo">"iPhone 듀오"</string>
     <string name="text_iphone_rounded">"iPhone 라운드"</string>
-    <string name="text_its_layout_and_continue_watching_list_wi">"레이아웃과 이어보기 목록이 삭제됩니다."</string>
     <string name="text_just_your_background_for_now">"현재 배경만 표시"</string>
     <string name="text_keep_alive_auto_repair_accessibility">"Keep Alive (접근성 자동 복구)"</string>
     <string name="text_keep_alive_disabled">"Keep Alive가 비활성화되었습니다."</string>
@@ -1037,9 +1006,7 @@
     <string name="text_key">"키: "</string>
     <string name="text_l">"최저:"</string>
     <string name="text_last_channel">"이전 채널"</string>
-    <string name="text_launch_automatically_on_system_boot">"시스템 부팅 시 자동 실행"</string>
     <string name="text_listening">"듣는 중…"</string>
-    <string name="text_live_news_headlines">"실시간 뉴스 헤드라인"</string>
     <string name="text_loading_imdb_top">"IMDb 인기 순위 불러오는 중…"</string>
     <string name="text_loading_next_reddit_wallpaper">"다음 Reddit 배경화면 불러오는 중…"</string>
     <string name="text_loading_top_headlines">"주요 헤드라인 불러오는 중…"</string>
@@ -1077,17 +1044,13 @@
     <string name="text_my_location">"내 위치"</string>
     <string name="text_name">"이름"</string>
     <string name="text_navigation_click_sounds">"탐색 클릭음"</string>
-    <string name="text_new_profile">"새 프로필"</string>
     <string name="text_news">"뉴스"</string>
-    <string name="text_news_country_setting">"실시간 뉴스 국가"</string>
-    <string name="text_next_b8f003">"다음: "</string>
     <string name="text_next_track">"다음 트랙"</string>
     <string name="text_next_wallpaper_b7a1c2">"다음 배경화면"</string>
     <string name="text_next_wallpaper_f38b4f">"다음 배경화면"</string>
     <string name="text_night_scenes_b6104d">"야경"</string>
     <string name="text_night_scenes_clock">"야경 시계"</string>
     <string name="text_night_scenes_custom_wallpaper">"야경 사용자 지정 배경화면"</string>
-    <string name="text_no_apps_to_close">"닫을 앱이 없음"</string>
     <string name="text_no_changelog_text_provided_for_this_rele">"이 릴리스에 제공된 변경 내역이 없습니다."</string>
     <string name="text_no_enabled_slides_in_the_active_playlist">"활성 재생목록에 사용 중인 슬라이드가 없습니다"</string>
     <string name="text_no_hidden_apps_hold_ok_on_any_app_on_the">"숨긴 앱이 없습니다. 홈 화면 독의 앱에서 OK 버튼을 길게 눌러 숨기기를 선택하세요."</string>
@@ -1118,7 +1081,6 @@
     <string name="text_off_tap_to_enable_home_button_remap">"꺼짐 — 눌러서 홈 버튼 재매핑 사용"</string>
     <string name="text_ok">"OK"</string>
     <string name="text_ok_to_open_hold_ok_to_restore">"OK로 열기  ·  OK 길게 눌러 복원"</string>
-    <string name="text_ok_to_switch_or_edit">"OK로 전환 또는 편집"</string>
     <string name="text_on_default">"켜짐 (기본값)"</string>
     <string name="text_on_pressing_home_launches_tvos_launcher">"켜짐 — 홈 버튼을 누르면 4TreesTV 실행"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"TCL 및 Philips Android 11/12 TV에서는 OEM 펌웨어가 Android 기본 홈 UI를 숨기고 홈 버튼을 누를 때 기본 런처를 강제 실행하는 경우가 많습니다. 기본 런처 비활성화(옵션 2) 또는 홈 버튼 수정 활성화(옵션 3)를 사용하면 홈 버튼을 누를 때 항상 4TreesTV가 열립니다."</string>
@@ -1137,7 +1099,6 @@
     <string name="text_open_system_file_picker">"시스템 파일 선택기 열기…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"시스템 선택기 열기 (TV 지원 시) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"TV 대기 모드 / 화면 보호기 열기 (또는 기본 대체 화면)"</string>
-    <string name="text_options">"옵션"</string>
     <string name="text_or_open">"또는 열기: "</string>
     <string name="text_pair_repair_adb">"ADB 페어링 / 복구"</string>
     <string name="text_pair_with_the_tv_pin_first">"먼저 TV PIN으로 페어링하세요"</string>
@@ -1147,7 +1108,6 @@
     <string name="text_pairing_code_216a41">"페어링 코드"</string>
     <string name="text_pause">"일시정지"</string>
     <string name="text_paused">"일시정지됨"</string>
-    <string name="text_people_c31d4d">"인물"</string>
     <string name="text_permission_status">"권한 상태"</string>
     <string name="text_permissions_granted_adb_closed">"권한 부여 완료 및 ADB 종료됨"</string>
     <string name="text_persistent_adb_mode_required">"영구 ADB 모드 필요"</string>
@@ -1169,10 +1129,8 @@
     <string name="text_presentation_isn_t_on_screen">"화면에 프레젠테이션이 표시되지 않음"</string>
     <string name="text_presentation_isn_t_on_screen_start_it_fr">"화면에 프레젠테이션이 표시되지 않습니다. TV에서 시작하거나 “부팅 시 시작”을 켜세요."</string>
     <string name="text_presentation_mode">"프레젠테이션 모드"</string>
-    <string name="text_presentation_system">"프레젠테이션 및 시스템"</string>
     <string name="text_press_back_again_to_exit">"종료하려면 뒤로 버튼을 한 번 더 누르세요"</string>
     <string name="text_press_ok_to_include_releases_from_this_c">"이 국가의 콘텐츠를 포함하려면 OK를 누르세요"</string>
-    <string name="text_press_ok_to_select_this_country">"이 국가를 선택하려면 OK를 누르세요"</string>
     <string name="text_press_the_button_on_your_remote_that_you">"리모컨에서 재매핑할 버튼을 누르세요…\\n\\n(D-Pad 탐색, OK 및 뒤로 버튼은 기본 탐색용으로 유지됩니다.)"</string>
     <string name="text_preview_lock_screen_now">"지금 잠금 화면 미리 보기"</string>
     <string name="text_previous_track">"이전 트랙"</string>
@@ -1181,7 +1139,7 @@
     <string name="text_protected_core_package">"보호된 핵심 패키지"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s 사용 중 / %s"</string>
     <string name="text_re_enable_all_stock_launchers">"모든 기본 런처 다시 활성화"</string>
-    <string name="text_recent_apps_manager_cannot_clear_apps_wh">"보안 ADB 모드가 활성화된 상태에서는 최근 앱 관리자가 앱을 정리할 수 없습니다.\\n\\n최근 앱 기능을 사용하려면 설정 › 고급 › ADB 작동 모드에서 영구 ADB 모드를 활성화하세요."</string>
+    <string name="text_recent_apps_manager_cannot_clear_apps_wh">"보안 ADB 모드가 활성화된 상태에서는 최근 앱 관리자가 앱을 정리할 수 없습니다.\\n\\n최근 앱 기능을 사용하려면 설정 › This TV › Permissions and connection › ADB 작동 모드에서 영구 ADB 모드를 활성화하세요."</string>
     <string name="text_recent_searches">"최근 검색"</string>
     <string name="text_recommendations">"추천"</string>
     <string name="text_recommendations_news">"추천 및 뉴스"</string>
@@ -1206,7 +1164,6 @@
     <string name="text_remove_this_wallpaper">"이 배경화면 제거"</string>
     <string name="text_remove_wallpaper">"배경화면 제거 #"</string>
     <string name="text_rename_person">"인물 이름 변경"</string>
-    <string name="text_rename_profile">"프로필 이름 변경"</string>
     <string name="text_replace_wallpaper">"배경화면 교체 #"</string>
     <string name="text_required_so_mapped_buttons_work_over_eve">"매핑된 버튼이 모든 앱 위에서 작동하도록 하는 데 필요함"</string>
     <string name="text_reset_app_order_unhide_all">"앱 순서 초기화 및 모두 숨기기 해제"</string>
@@ -1333,8 +1290,6 @@
     <string name="text_today">"오늘"</string>
     <string name="text_tomorrow_short">"내일"</string>
     <string name="text_top_movies_web_series">"인기 영화 및 웹 시리즈"</string>
-    <string name="text_top_right_search_shortcut">"오른쪽 상단 검색 바로가기"</string>
-    <string name="text_top_right_weather_shortcut">"오른쪽 상단 날씨 바로가기"</string>
     <string name="text_top_shelf_6_column_app_grid_and_custom_w">"상단 선반, 6열 앱 그리드 및 사용자 지정 배경화면"</string>
     <string name="text_top_shelf_content">"상단 선반 콘텐츠"</string>
     <string name="text_trending">"인기 급상승"</string>
@@ -1343,7 +1298,6 @@
     <string name="text_turn_off_screen_put_tv_to_sleep">"화면 끄기 / TV 절전 모드"</string>
     <string name="text_turn_on_adb_debugging">"ADB 디버깅 켜기"</string>
     <string name="text_turn_on_custom_image">"사용자 지정 이미지 켜기"</string>
-    <string name="text_turn_on_first">"먼저 켜기"</string>
     <string name="text_turn_on_folder_shuffle">"폴더 무작위 재생 켜기"</string>
     <string name="text_turn_on_off_adb">"ADB 켜기 / 끄기"</string>
     <string name="text_turn_on_presentation_mode_first">"먼저 프레젠테이션 모드를 켜세요"</string>
@@ -1367,7 +1321,6 @@
     <string name="text_use_built_in_android_tv_shortcut">"기본 Android TV 바로가기 사용"</string>
     <string name="text_use_folder_shuffle_background">"폴더 무작위 재생 배경 사용"</string>
     <string name="text_use_presentation">"프레젠테이션 사용"</string>
-    <string name="text_used_clean" formatted="false">"% 사용됨  ·  정리"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and">"로컬 ADB를 사용하여 권한을 부여하고 ADB를 열어 둡니다"</string>
     <string name="text_video_failed_1_s_2_s">"동영상 재생 실패: %1$s\\n%2$s"</string>
     <string name="text_video_failed_1_s_media_error_2_d_3_d">"동영상 재생 실패: %1$s\\n미디어 오류 %2$d (%3$d)"</string>
@@ -1382,7 +1335,6 @@
     <string name="text_volume_up_24">"볼륨 크게 (24)"</string>
     <string name="text_waiting_for_approval">"승인 대기 중…"</string>
     <string name="text_wallpapers_in_folder_tap_to_enable_disab">"폴더 내 배경화면 (탭하여 켜기 / 끄기)"</string>
-    <string name="text_watching_now_ok_to_switch_or_rename">"지금 시청 중 · OK를 눌러 전환 또는 이름 변경"</string>
     <string name="text_weather_forecast_0d1601">"일기 예보"</string>
     <string name="text_weather_forecast_1f637b">"일기 예보"</string>
     <string name="text_weather_updating">"업데이트 중…"</string>
@@ -1394,7 +1346,6 @@
     <string name="text_who_s_watching">"누가 시청하고 있나요?"</string>
     <string name="text_wi_fi">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location">"Wi-Fi 이름 (위치)"</string>
-    <string name="text_widget_settings">"위젯 설정"</string>
     <string name="text_wind">"바람 "</string>
     <string name="text_yellow_button">"노란색 버튼"</string>
     <string name="text_you_can_also_configure_buttons_later_in">"나중에 설정에서 버튼을 구성할 수도 있습니다"</string>
@@ -1417,21 +1368,8 @@
     <string name="wallpaper_sunset">"선셋"</string>
     <string name="wallpaper_tessellated_pavement">"테셀레이티드 페이브먼트"</string>
     <string name="wallpaper_vang_vieng_sunset">"방비엥 일몰"</string>
-    <string name="widget_cleanup_cleaning">"정리 중…"</string>
-    <string name="widget_cleanup_free_short">"%1$s 남음"</string>
-    <string name="widget_cleanup_freed_mb">"%1$d MB 확보됨"</string>
-    <string name="widget_cleanup_optimized">"메모리 최적화됨"</string>
-    <string name="widget_cleanup_tap_clean">"OK를 눌러 메모리 정리"</string>
-    <string name="widget_cleanup_title">"메모리 정리"</string>
-    <string name="widget_cleanup_used_of">"%1$s / %2$s"</string>
 
     <!-- Plurals -->
-    <plurals name="message_closed_apps">
-        <item quantity="other">"앱 %1$s개 종료됨"</item>
-    </plurals>
-    <plurals name="message_closed_apps_freed">
-        <item quantity="other">"앱 %1$s개 종료됨 · %2$s MB 확보"</item>
-    </plurals>
     <plurals name="news_age_days">
         <item quantity="other">"%1$s일 전"</item>
     </plurals>
@@ -1515,4 +1453,5 @@
     <string name="setup_profile_pin_title" formatted="false">"프로필 PIN 잠금"</string>
     <string name="setup_profile_pin_set" formatted="false">"4자리 PIN 설정됨 · 변경하거나 삭제하려면 선택"</string>
     <string name="setup_profile_pin_optional" formatted="false">"선택 사항 · PIN으로 프로필 전환 보호"</string>
+    <string name="text_filter_b3bfd1">"필터"</string>
 </resources>

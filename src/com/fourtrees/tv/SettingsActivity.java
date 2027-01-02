@@ -45,8 +45,8 @@ import java.util.Set;
 /**
  * Couch-TV style "Home settings" screen (matching docs/screens/home-settings.jpg):
  * - Blurred scene backdrop with dark glass tint
- * - Left sidebar ("Home settings") with icon pills:
- *   Language, Location, Weather, Look and scenes, Apps, People, Quick buttons, About
+ * - Left sidebar ("Home Settings") with icon pills:
+ *   Home Screen, Widgets, Apps, People, Remote and Control Panel, This TV, About
  * - Right main pane with section header, rounded glass rows, scene thumbnails,
  *   green circular checkboxes, in-place hold-OK scene reordering, and bottom hint bar.
  */
@@ -74,19 +74,25 @@ public class SettingsActivity extends Activity {
             HOME = "Home",
             PERMS = "Permissions";
 
+    /** The menus of today. The names above that aren't here are older pages, which open where they are now. */
+    static final String WIDGETS = "Widgets", REMOTE = "Remote", THIS_TV = "This TV";
+
     private static final String[][] SIDEBAR_SECTIONS = {
         {LOOK_SCENES, "scene"},
-        {WEATHER, "cloud"},
+        {WIDGETS, "widgets"},
         {APPS, "apps"},
         {PROFILES, "person"},
-        {CONTROL_PANEL, "sliders"},
-        {BUTTON_MAPPER, "remote"},
-        {QUICK, "bolt"},
-        {LANGUAGE, "globe"},
-        {ADVANCED, "shield"},
-        {UPDATES, "update"},
+        {REMOTE, "remote"},
+        {THIS_TV, "tv"},
         {ABOUT, "info"}
     };
+
+    private static final int REQ_WHO = 7301;
+    private static final String STATE_SESSION = "session";
+    /** True while "Who's Watching?" or the PIN is open in front of an empty page. */
+    private boolean locked;
+    /** Who was signed in when Settings opened. It closes when that is over. */
+    private String openedSession = "";
 
     private TextView sideTitleView;
     private LinearLayout sideList;
@@ -131,32 +137,45 @@ public class SettingsActivity extends Activity {
     private Set<String> cytCachedEnabledPkgs = new HashSet<>();
     private boolean cytLaunchersSyncedAdb = false;
 
+    /** The menu that a page is in, also for the names that other screens and older versions use. */
     private String resolvePageExtra(String pg) {
         if (pg == null || pg.isEmpty()) return LOOK_SCENES;
-        if (INPUTS.equals(pg) || "cp".equalsIgnoreCase(pg) || "control_panel".equalsIgnoreCase(pg)) {
-            return CONTROL_PANEL;
-        } else if (LOCATION.equals(pg) || WEATHER.equals(pg) || "weather".equalsIgnoreCase(pg)) {
-            return WEATHER;
-        } else if (SHELF.equals(pg) || PRESENT.equals(pg) || WATCHING.equals(pg) || HOME.equals(pg) || PERMS.equals(pg) || "quick".equalsIgnoreCase(pg)) {
-            return QUICK;
-        } else if ("look".equalsIgnoreCase(pg) || "scenes".equalsIgnoreCase(pg)) {
-            return LOOK_SCENES;
-        } else if ("bm".equalsIgnoreCase(pg) || "button_mapper".equalsIgnoreCase(pg)) {
-            return BUTTON_MAPPER;
-        } else if ("advanced".equalsIgnoreCase(pg)) {
-            return ADVANCED;
-        } else if ("updates".equalsIgnoreCase(pg)) {
-            return UPDATES;
-        } else if ("about".equalsIgnoreCase(pg)) {
-            return ABOUT;
-        } else if ("apps".equalsIgnoreCase(pg)) {
-            return APPS;
-        } else if ("profiles".equalsIgnoreCase(pg) || "people".equalsIgnoreCase(pg)) {
-            return PROFILES;
-        } else if ("language".equalsIgnoreCase(pg)) {
-            return LANGUAGE;
+        switch (pg.toLowerCase(java.util.Locale.ROOT)) {
+            case "widgets": case "weather": case "location":
+                return WIDGETS;
+            case "apps": case "continue watching":
+                return APPS;
+            case "profiles": case "people":
+                return PROFILES;
+            case "remote": case "inputs": case "cp": case "control_panel": case "control panel":
+            case "bm": case "button_mapper": case "button mapper":
+                return REMOTE;
+            case "this tv": case "quick": case "quick buttons": case "language": case "advanced":
+            case "permissions": case "presentation": case "home":
+                return THIS_TV;
+            case "about": case "updates":
+                return ABOUT;
+            default:
+                return LOOK_SCENES;
         }
-        return pg;
+    }
+
+    /** The screen inside that menu, or null for the menu itself. */
+    private String resolvePageSub(String pg) {
+        switch (pg == null ? "" : pg.toLowerCase(java.util.Locale.ROOT)) {
+            case "weather": case "location":
+                return "widget:" + Profiles.current(this).id + ":" + HomeDashboard.WIDGET_WEATHER;
+            case "inputs": case "cp": case "control_panel": case "control panel":
+                return "control_panel";
+            case "bm": case "button_mapper": case "button mapper":
+                return "button_mapper";
+            case "language":
+                return "language";
+            case "advanced": case "permissions":
+                return "permissions";
+            default:
+                return null;
+        }
     }
 
     @Override
@@ -168,6 +187,29 @@ public class SettingsActivity extends Activity {
     protected void onCreate(Bundle b) {
         super.onCreate(b);
         Clicks.init(this);
+        // Rebuilt by Android for the same person, such as after a change of language: no second PIN.
+        String kept = b == null ? "" : b.getString(STATE_SESSION, "");
+        if (WhoActivity.settingsNeedPass(this) && (kept.isEmpty() || !kept.equals(Profiles.session(this)))) {
+            locked = true;
+            getWindow().setBackgroundDrawable(null);
+            View wait = new View(this);
+            wait.setBackgroundColor(Look.GREEN);
+            setContentView(wait);
+            if (b == null || !b.getBoolean("asking", false)) WhoActivity.openForSettings(this, REQ_WHO);
+            return;
+        }
+        openPage();
+    }
+
+    @Override
+    protected void onSaveInstanceState(Bundle out) {
+        super.onSaveInstanceState(out);
+        if (locked) out.putBoolean("asking", true);
+        else out.putString(STATE_SESSION, openedSession);
+    }
+
+    private void openPage() {
+        openedSession = Profiles.session(this);
         String lang = getIntent().getStringExtra("lang");
         if (lang != null && !lang.isEmpty()) {
             I18n.setLang(this, lang);
@@ -184,6 +226,8 @@ public class SettingsActivity extends Activity {
         }
         buildUi();
         selectSection(currentSection, false, 0);
+        String inside = resolvePageSub(pg);
+        if (inside != null) openSubMenu(inside);
         String sub = getIntent().getStringExtra("submenu");
         if (sub != null && !sub.isEmpty()) {
             openSubMenu(sub);
@@ -198,6 +242,7 @@ public class SettingsActivity extends Activity {
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         setIntent(intent);
+        if (locked) return;
         String lang = intent.getStringExtra("lang");
         if (lang != null && !lang.isEmpty()) {
             I18n.setLang(this, lang);
@@ -207,9 +252,10 @@ public class SettingsActivity extends Activity {
         if (pg != null && !pg.isEmpty()) {
             String resolved = resolvePageExtra(pg);
             boolean keepIfSame = intent.getBooleanExtra("keep_if_same", false);
-            if (keepIfSame && resolved.equals(currentSection) && activeSubMenu == null) {
+            String inside = resolvePageSub(pg);
+            if (keepIfSame && resolved.equals(currentSection) && java.util.Objects.equals(inside, activeSubMenu)) {
                 refreshAll();
-                if (ADVANCED.equals(currentSection)) {
+                if (PERMISSIONS.equals(activeSubMenu)) {
                     loadAdvancedSummariesAsync();
                 }
             } else {
@@ -217,6 +263,7 @@ public class SettingsActivity extends Activity {
                 subMenuStack.clear();
                 subMenuParentFocusIdx.clear();
                 selectSection(resolved, false, 0);
+                if (inside != null) openSubMenu(inside);
             }
         }
         String sub = intent.getStringExtra("submenu");
@@ -240,17 +287,12 @@ public class SettingsActivity extends Activity {
 
     private String sectionTitle(String sec) {
         switch (sec) {
-            case LOOK_SCENES: return I18n.resourceString(SettingsActivity.this, R.string.text_appearance_and_scenes);
-            case LOCATION:
-            case WEATHER: return I18n.resourceString(SettingsActivity.this, R.string.text_weather_and_location);
+            case LOOK_SCENES: return I18n.resourceString(SettingsActivity.this, R.string.menu_home_screen);
+            case WIDGETS: return I18n.resourceString(SettingsActivity.this, R.string.menu_widgets);
             case APPS: return I18n.resourceString(SettingsActivity.this, R.string.text_apps_825c0a);
             case PROFILES: return I18n.resourceString(SettingsActivity.this, R.string.text_people_3a2eb8);
-            case CONTROL_PANEL: return I18n.resourceString(SettingsActivity.this, R.string.text_control_panel);
-            case BUTTON_MAPPER: return I18n.resourceString(SettingsActivity.this, R.string.text_button_mapper_bed8af);
-            case QUICK: return I18n.resourceString(SettingsActivity.this, R.string.text_quick_settings);
-            case LANGUAGE: return I18n.resourceString(SettingsActivity.this, R.string.text_language);
-            case ADVANCED: return I18n.resourceString(SettingsActivity.this, R.string.text_advanced_e7d42a);
-            case UPDATES: return I18n.resourceString(SettingsActivity.this, R.string.text_updates_3c957c);
+            case REMOTE: return I18n.resourceString(SettingsActivity.this, R.string.menu_remote);
+            case THIS_TV: return I18n.resourceString(SettingsActivity.this, R.string.menu_this_tv);
             case ABOUT: return I18n.resourceString(SettingsActivity.this, R.string.text_about);
             default: return sec;
         }
@@ -512,7 +554,7 @@ public class SettingsActivity extends Activity {
                     showingHiddenApps = false;
                     activeSubMenu = null;
                     subMenuStack.clear();
-                    selectSection(secKey, true, ADVANCED.equals(secKey) ? 1 : 0);
+                    selectSection(secKey, true, 0);
                     updateHintText(false);
                 } else {
                     focusFirstRow();
@@ -613,7 +655,7 @@ public class SettingsActivity extends Activity {
     }
 
     private void focusFirstRow() {
-        focusRowAtIndex(ADVANCED.equals(currentSection) && activeSubMenu == null ? 1 : 0);
+        focusRowAtIndex(0);
     }
 
     private void focusRowAtIndex(int targetIdx) {
@@ -690,6 +732,10 @@ public class SettingsActivity extends Activity {
             focusFirstRow();
             return true;
         }
+        if (SHARE_BROWSE.equals(activeSubMenu) && !browsePath.isEmpty()) {
+            browseUp();
+            return true;
+        }
         if (activeSubMenu != null) {
             String prev = "";
             int parentIdx = 0;
@@ -738,15 +784,11 @@ public class SettingsActivity extends Activity {
                 renderSubMenu(activeSubMenu);
             } else {
                 switch (currentSection) {
-                    case LANGUAGE:
-                        pageLanguage();
-                        break;
-                    case LOCATION:
-                    case WEATHER:
-                        pageWeather();
-                        break;
                     case LOOK_SCENES:
                         pageLookAndScenes();
+                        break;
+                    case WIDGETS:
+                        pageWidgets();
                         break;
                     case APPS:
                         pageApps();
@@ -754,20 +796,11 @@ public class SettingsActivity extends Activity {
                     case PROFILES:
                         pageProfiles();
                         break;
-                    case CONTROL_PANEL:
-                        pageControlPanel();
+                    case REMOTE:
+                        pageRemote();
                         break;
-                    case BUTTON_MAPPER:
-                        pageButtonMapper();
-                        break;
-                    case QUICK:
-                        pageQuickAndHome();
-                        break;
-                    case ADVANCED:
-                        pageAdvanced();
-                        break;
-                    case UPDATES:
-                        pageUpdates();
+                    case THIS_TV:
+                        pageThisTv();
                         break;
                     case ABOUT:
                     default:
@@ -797,7 +830,6 @@ public class SettingsActivity extends Activity {
         String cur = I18n.getLang(this);
         I18n.LanguageOption[] languages = I18n.languageOptions(this);
         for (int i = 0; i < languages.length; i++) {
-            final int idx = i;
             final I18n.LanguageOption language = languages[i];
             final String code = language.code;
             choiceRow(
@@ -814,10 +846,86 @@ public class SettingsActivity extends Activity {
                             return;
                         }
                         updateSidebarTranslations();
-                        selectSection(LANGUAGE, true, idx);
+                        rebuildMainRows();
                     });
         }
         infoNote(I18n.resourceString(SettingsActivity.this, R.string.text_changes_the_words_on_the_home_screen_dat));
+    }
+
+    // ---------------------------------------------------------------- Widgets
+
+    /** The widgets of whoever is signed in, or of the Unknown User. */
+    void pageWidgets() {
+        Profiles.Profile p = Profiles.current(this);
+        boolean guest = Profiles.GUEST.equals(p.id);
+        mainHeadView.setText(I18n.resourceString(this, R.string.widgets_for,
+                guest ? I18n.resourceString(this, R.string.unknown_user) : I18n.profileName(this, p.name)));
+        section(I18n.resourceString(this, guest ? R.string.widgets_show_home : R.string.widgets_show_mine));
+        widgetRows(p.id);
+        section(I18n.resourceString(this, R.string.widgets_look));
+        row(I18n.resourceString(this, R.string.widgets_see_through), () -> HomeDashboard.seeThrough(this) + "%",
+                () -> HomeDashboard.cycleSeeThrough(this));
+        row(I18n.resourceString(this, R.string.widgets_row_on_home),
+                () -> HomeDashboard.isEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
+                () -> HomeDashboard.setEnabled(this, !HomeDashboard.isEnabled(this)));
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_show_widgets_when_selected_app_has_no_co),
+                () -> HomeDashboard.isShowWhenNoCw(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
+                () -> HomeDashboard.setShowWhenNoCw(this, !HomeDashboard.isShowWhenNoCw(this)));
+        cinemaRows(p.id);
+        infoNote(I18n.resourceString(SettingsActivity.this, R.string.text_tip_press_and_hold_ok_on_any_widget_on_t));
+    }
+
+    private void widgetRows(String who) {
+        widgetRow(who, HomeDashboard.WIDGET_WEATHER, R.string.text_weather_and_location);
+        for (String n : News.SECTIONS) widgetRow(who, n, News.titleRes(n));
+        if (!Profiles.GUEST.equals(who)) {
+            widgetRow(who, HomeDashboard.WIDGET_CALENDAR, R.string.text_dash_calendar);
+            widgetRow(who, HomeDashboard.WIDGET_NOTES, R.string.text_dash_notes);
+        }
+    }
+
+    private void cinemaRows(String who) {
+        section(I18n.resourceString(this, R.string.widgets_cinema_plex));
+        widgetRow(who, HomeDashboard.WIDGET_RELEASES, R.string.text_dash_latest_releases);
+        widgetRow(who, HomeDashboard.WIDGET_TOP_MEDIA, R.string.text_dash_top_media);
+        widgetRow(who, HomeDashboard.WIDGET_CINEMAS, R.string.text_dash_now_in_cinemas);
+    }
+
+    private void widgetRow(String who, String id, int title) {
+        row(I18n.resourceString(this, title),
+                () -> (HomeDashboard.isWidgetOn(this, who, id) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off)) + "  " + chev(),
+                () -> openSubMenu("widget:" + who + ":" + id));
+    }
+
+    private void subMenuWidget(String who, String id) {
+        boolean weather = HomeDashboard.WIDGET_WEATHER.equals(id);
+        mainHeadView.setText(weather ? I18n.resourceString(SettingsActivity.this, R.string.text_weather_and_location) : HomeDashboard.getWidgetTitleById(this, id));
+        backSubMenuRow();
+        row(I18n.resourceString(this, weather ? R.string.widget_show_weather : R.string.widget_show),
+                () -> HomeDashboard.isWidgetOn(this, who, id) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
+                () -> HomeDashboard.setWidgetOn(this, who, id, !HomeDashboard.isWidgetOn(this, who, id)));
+        if (weather) {
+            pageWeather();
+        } else if (Arrays.asList(News.SECTIONS).contains(id)) {
+            section(I18n.resourceString(this, R.string.widget_sources));
+            for (News.Source src : News.sources(id)) {
+                choiceRow(src.name, null, News.chosen(this, who, id).contains(src), () -> {
+                    News.toggle(this, who, src);
+                    rebuildMainRows();
+                });
+            }
+            infoNote(I18n.resourceString(this, R.string.widget_sources_note));
+        } else if (HomeDashboard.WIDGET_CALENDAR.equals(id)) {
+            row(I18n.resourceString(SettingsActivity.this, R.string.settings_calendar_ical_url),
+                    () -> NotesCalendarWidgets.getIcalUrl(this).isEmpty()
+                            ? I18n.resourceString(SettingsActivity.this, R.string.text_not_set)
+                            : I18n.resourceString(SettingsActivity.this, R.string.settings_configured_check),
+                    () -> NotesCalendarWidgets.promptIcalUrlDialog(this, this::refreshAll));
+        } else if (HomeDashboard.WIDGET_RELEASES.equals(id) || HomeDashboard.WIDGET_CINEMAS.equals(id)) {
+            row(I18n.resourceString(this, R.string.text_releases_country_setting),
+                    () -> HomeDashboard.getReleasesCountriesSummary(this),
+                    () -> openSubMenu("releases_countries"));
+        }
     }
 
     void pageWeather() {
@@ -905,11 +1013,6 @@ public class SettingsActivity extends Activity {
                     selectSection(LOOK_SCENES, true, 1);
                 });
 
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_home_screen_widgets));
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_home_screen_widget_settings),
-                () -> (HomeDashboard.isEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off)) + "  ›",
-                () -> openSubMenu("home_dashboard"));
-
         section(I18n.resourceString(SettingsActivity.this, R.string.text_dock));
         row(I18n.resourceString(SettingsActivity.this, R.string.text_dock_size),
                 () -> Scenes.dockScaleLabel(this),
@@ -926,6 +1029,14 @@ public class SettingsActivity extends Activity {
                     Scenes.setDockNamesShown(this, !Scenes.isDockNamesShown(this));
                     refreshAll();
                 });
+
+        section(I18n.resourceString(SettingsActivity.this, R.string.home_corner_buttons));
+        row(I18n.resourceString(SettingsActivity.this, R.string.home_corner_weather),
+                () -> SceneHome.isWeatherShortcutEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
+                () -> SceneHome.setWeatherShortcutEnabled(this, !SceneHome.isWeatherShortcutEnabled(this)));
+        row(I18n.resourceString(SettingsActivity.this, R.string.home_corner_search),
+                () -> SceneHome.isSearchShortcutEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
+                () -> SceneHome.setSearchShortcutEnabled(this, !SceneHome.isSearchShortcutEnabled(this)));
 
         if (scenesLook) {
             section(I18n.resourceString(SettingsActivity.this, R.string.text_night_scenes_clock));
@@ -1046,35 +1157,11 @@ public class SettingsActivity extends Activity {
                             refreshAll();
                         });
                 clockColorRow();
-                row(I18n.resourceString(SettingsActivity.this, R.string.text_top_right_weather_shortcut),
-                        () -> SceneHome.isWeatherShortcutEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                        () -> {
-                            SceneHome.setWeatherShortcutEnabled(this, !SceneHome.isWeatherShortcutEnabled(this));
-                            refreshAll();
-                        });
-                row(I18n.resourceString(SettingsActivity.this, R.string.text_top_right_search_shortcut),
-                        () -> SceneHome.isSearchShortcutEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                        () -> {
-                            SceneHome.setSearchShortcutEnabled(this, !SceneHome.isSearchShortcutEnabled(this));
-                            refreshAll();
-                        });
             } else {
                 row(I18n.resourceString(SettingsActivity.this, R.string.text_clock),
                         () -> Scenes.isClock24h(this) ? I18n.resourceString(SettingsActivity.this, R.string.text_24_hour) : I18n.resourceString(SettingsActivity.this, R.string.text_12_hour),
                         () -> {
                             Scenes.setClock24h(this, !Scenes.isClock24h(this));
-                            refreshAll();
-                        });
-                row(I18n.resourceString(SettingsActivity.this, R.string.text_home_screen_weather_shortcut),
-                        () -> SceneHome.isWeatherShortcutEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                        () -> {
-                            SceneHome.setWeatherShortcutEnabled(this, !SceneHome.isWeatherShortcutEnabled(this));
-                            refreshAll();
-                        });
-                row(I18n.resourceString(SettingsActivity.this, R.string.text_home_screen_search_shortcut),
-                        () -> SceneHome.isSearchShortcutEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                        () -> {
-                            SceneHome.setSearchShortcutEnabled(this, !SceneHome.isSearchShortcutEnabled(this));
                             refreshAll();
                         });
             }
@@ -1171,30 +1258,17 @@ public class SettingsActivity extends Activity {
                             .apply();
                     showStatusMsg(I18n.resourceString(SettingsActivity.this, R.string.text_app_layout_reset_to_default));
                 });
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_show_continue_watching_on_home),
+        boolean person = !Profiles.isGuest(this);
+        if (person) row(I18n.resourceString(SettingsActivity.this, R.string.text_show_continue_watching_on_home),
                 () -> Profiles.homePrefs(this).getBoolean("cw_enabled", true) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
                 () -> {
                     boolean on = !Profiles.homePrefs(this).getBoolean("cw_enabled", true);
                     Profiles.homePrefs(this).edit().putBoolean("cw_enabled", on).apply();
                 });
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_home_screen_weather_shortcut),
-                () -> SceneHome.isWeatherShortcutEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                () -> {
-                    boolean next = !SceneHome.isWeatherShortcutEnabled(this);
-                    SceneHome.setWeatherShortcutEnabled(this, next);
-                    refreshAll();
-                });
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_home_screen_search_shortcut),
-                () -> SceneHome.isSearchShortcutEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                () -> {
-                    boolean next = !SceneHome.isSearchShortcutEnabled(this);
-                    SceneHome.setSearchShortcutEnabled(this, next);
-                    refreshAll();
-                });
         twoLineRow(I18n.resourceString(SettingsActivity.this, R.string.settings_searchable_apps_title),
                 () -> I18n.resourceString(SettingsActivity.this, R.string.settings_searchable_apps_sub),
                 () -> openSubMenu("search_apps"));
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_clear_continue_watching_history),
+        if (person) row(I18n.resourceString(SettingsActivity.this, R.string.text_clear_continue_watching_history),
                 () -> "",
                 () -> {
                     MediaWatchService.Store.clear(this);
@@ -1205,6 +1279,7 @@ public class SettingsActivity extends Activity {
                 () -> Suggestions.start(this, new Intent(Settings.ACTION_APPLICATION_SETTINGS)));
         infoNote(I18n.resourceString(SettingsActivity.this, R.string.text_tip_hold_ok_on_any_app_on_the_home_scree));
 
+        if (!person) return;
         // One section per streaming app with a continue-watching popup on its dock tile.
         for (WatchCloud cloud : new WatchCloud[]{new NuvioCloud(this), new StremioCloud(this)}) {
             section(cloud.name().toUpperCase(java.util.Locale.ROOT));
@@ -1505,29 +1580,72 @@ public class SettingsActivity extends Activity {
         list.addView(r, lp);
     }
 
+    /** The four places for profiles on this TV, and what shows while nobody is signed in. */
     void pageProfiles() {
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_people_c31d4d));
-        List<Profiles.Profile> ps = Profiles.list(this);
-        String curId = Profiles.current(this).id;
-        for (int i = 0; i < ps.size(); i++) {
-            final Profiles.Profile p = ps.get(i);
-            boolean isActive = p.id.equals(curId);
-            boolean hasPin = PinLock.hasProfilePin(this, p.id);
-            choiceRow(
-                    (hasPin ? "\uD83D\uDD12 " : "") + I18n.profileName(this, p.name),
-                    isActive ? I18n.resourceString(SettingsActivity.this, R.string.text_watching_now_ok_to_switch_or_rename)
-                             : I18n.resourceString(SettingsActivity.this, R.string.text_ok_to_switch_or_edit),
-                    isActive,
+        section(I18n.resourceString(this, R.string.people_on_this_tv));
+        List<Profiles.Profile> ready = Profiles.ready(this);
+        String cur = Profiles.current(this).id;
+        for (Profiles.Profile p : ready) {
+            String sub = widgetCount(p.id);
+            if (p.id.equals(cur)) sub = I18n.resourceString(this, R.string.people_signed_in) + "  \u00b7  " + sub;
+            personRow(Profiles.avatar(this, p, u(30)), I18n.profileName(this, p.name), sub,
+                    I18n.resourceString(this, PinLock.hasProfilePin(this, p.id) ? R.string.people_pin_on : R.string.people_pin_off),
                     () -> openSubMenu("profile_actions:" + p.id));
         }
-        if (Profiles.canAdd(this)) {
-            row(I18n.resourceString(SettingsActivity.this, R.string.text_add_a_person_ef7edb), () -> chev(), this::promptAddPerson);
+        for (int i = ready.size(); i < Profiles.MAX; i++) {
+            personRow(null, I18n.resourceString(this, R.string.people_not_set_up), I18n.resourceString(this, R.string.people_not_shown),
+                    I18n.resourceString(this, R.string.people_set_up), this::promptAddPerson);
         }
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_options));
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_ask_who_is_watching_on_wake),
-                () -> Profiles.askOnWake(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                () -> Profiles.setAskOnWake(this, !Profiles.askOnWake(this)));
-        infoNote(I18n.resourceString(SettingsActivity.this, R.string.text_each_person_keeps_their_own_keep_watchin));
+        section(I18n.resourceString(this, R.string.people_nobody));
+        row(I18n.resourceString(this, R.string.unknown_user), () -> widgetCount(Profiles.GUEST) + "  " + chev(),
+                () -> openSubMenu("unknown_user"));
+        infoNote(I18n.resourceString(this, ready.isEmpty() ? R.string.people_note_none : R.string.people_note));
+    }
+
+    private String widgetCount(String who) {
+        int n = HomeDashboard.countOn(this, who);
+        return I18n.resourceQuantityString(this, R.plurals.people_widgets, n, n);
+    }
+
+    private void personRow(Bitmap face, String name, String sub, String value, Runnable action) {
+        LinearLayout r = (LinearLayout) twoLineRow(name, () -> sub, action);
+        ImageView pic = new ImageView(this);
+        int size = u(30);
+        if (face != null) {
+            pic.setImageBitmap(face);
+        } else {
+            pic.setScaleType(ImageView.ScaleType.CENTER);
+            pic.setImageBitmap(Glyphs.get("person", u(15), 0xCCFFFFFF));
+            GradientDrawable ring = new GradientDrawable();
+            ring.setShape(GradientDrawable.OVAL);
+            ring.setStroke(Math.max(1, u(1)), 0x99FFFFFF, u(3), u(3));
+            pic.setBackground(ring);
+        }
+        LinearLayout.LayoutParams plp = new LinearLayout.LayoutParams(size, size);
+        plp.setMarginEnd(u(12));
+        r.addView(pic, 0, plp);
+        TextView v = new TextView(this);
+        v.setText(value);
+        v.setTextColor(0x9EFFFFFF);
+        v.setTypeface(Ui.font(this, "medium"));
+        Ui.textSize(v, 14f);
+        v.setSingleLine(true);
+        r.addView(v, 2);
+        View.OnFocusChangeListener rest = r.getOnFocusChangeListener();
+        r.setOnFocusChangeListener((view, has) -> {
+            rest.onFocusChange(view, has);
+            v.setTextColor(has ? 0x99000000 : 0x9EFFFFFF);
+            if (face == null) pic.setImageBitmap(Glyphs.get("person", u(15), has ? Look.ON_ACCENT : 0xCCFFFFFF));
+        });
+    }
+
+    private void subMenuUnknownUser() {
+        mainHeadView.setText(I18n.resourceString(this, R.string.unknown_user));
+        backSubMenuRow();
+        infoNote(I18n.resourceString(this, R.string.unknown_user_note));
+        section(I18n.resourceString(this, R.string.widgets_show_home));
+        widgetRows(Profiles.GUEST);
+        cinemaRows(Profiles.GUEST);
     }
 
     private void promptRenamePerson(Profiles.Profile p, int rowIdx) {
@@ -1564,18 +1682,41 @@ public class SettingsActivity extends Activity {
         box.setPaddingRelative(pad, pad / 2, pad, 0);
         box.addView(in);
         AlertDialog dlg = dialog(I18n.resourceString(SettingsActivity.this, R.string.text_add_a_person_f14c89))
+                .setMessage(I18n.resourceString(this, R.string.people_name_why))
                 .setView(box)
                 .setPositiveButton(I18n.resourceString(SettingsActivity.this, R.string.text_add), (d, w) -> {
                     String n = in.getText().toString().trim();
                     if (!n.isEmpty()) {
-                        Profiles.add(this, n);
-                        selectSection(PROFILES, true, Profiles.list(this).size() - 1);
+                        boolean first = !Profiles.anyReady(this);
+                        Profiles.Profile p = Profiles.setUpNext(this, n);
+                        if (p == null) return;
+                        if (first) {  // whoever sets up the first profile is the one who is here
+                            Profiles.signIn(this, p.id);
+                            openedSession = Profiles.session(this);
+                        }
+                        rebuildMainRows();
+                        openSubMenu("profile_actions:" + p.id);
                     }
                 })
                 .setNegativeButton(I18n.resourceString(SettingsActivity.this, R.string.text_cancel), null)
                 .show();
         Ui.setupDialogEditText(in, dlg);
         in.requestFocus();
+    }
+
+    // ---------------------------------------------------------------- Remote and Control Panel
+
+    void pageRemote() {
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_button_mapper_bed8af),
+                () -> {
+                    int n = ButtonMapper.getMappedKeys(this).size();
+                    return (n > 0 ? n + "  " : "") + chev();
+                }, () -> openSubMenu("button_mapper"));
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_control_panel), this::chev, () -> openSubMenu("control_panel"));
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_navigation_click_sounds),
+                () -> Clicks.enabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
+                () -> Clicks.setEnabled(this, !Clicks.enabled(this)));
+        remoteFixRows();
     }
 
     void pageControlPanel() {
@@ -1662,7 +1803,8 @@ public class SettingsActivity extends Activity {
         infoNote(I18n.resourceString(SettingsActivity.this, R.string.text_each_tv_brand_uses_different_package_and));
     }
 
-    void pageButtonMapper() {
+    /** The accessibility switch that the remote needs, and the fixes for Home and volume buttons. */
+    private void remoteFixRows() {
         section(I18n.resourceString(SettingsActivity.this, R.string.text_accessibility_service_a268b7));
         row(I18n.resourceString(SettingsActivity.this, R.string.text_button_mapper_accessibility_service),
                 () -> ButtonMapper.isServiceEnabled(this)
@@ -1707,7 +1849,9 @@ public class SettingsActivity extends Activity {
         row(I18n.resourceString(SettingsActivity.this, R.string.text_volume_button_fix_mode_28c643),
                 () -> ButtonMapper.getVolumeHoldFixModeLabel(this),
                 this::showVolumeFixModeSelectorDialog);
+    }
 
+    void pageButtonMapper() {
         section(I18n.resourceString(SettingsActivity.this, R.string.text_button_remapping));
         row(I18n.resourceString(SettingsActivity.this, R.string.text_add_new_button_to_remap_e322f7),
                 () -> "＋",
@@ -1733,48 +1877,86 @@ public class SettingsActivity extends Activity {
         infoNote(I18n.resourceString(SettingsActivity.this, R.string.text_assign_single_tap_1x_double_tap_2x_and_t));
     }
 
-    void pageQuickAndHome() {
-        thisTvRows();
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_home_permissions));
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_default_home_screen_57e442),
-                () -> Perms.isDefaultHome(this) ? I18n.resourceString(SettingsActivity.this, R.string.text_active_60b543) : I18n.resourceString(SettingsActivity.this, R.string.text_set_as_default),
-                () -> Perms.requestDefaultHome(this));
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_continue_watching_dnd_permission),
-                () -> Perms.hasListener(this) ? I18n.resourceString(SettingsActivity.this, R.string.text_allowed)
-                        : Perms.listenerSupported(this) ? I18n.resourceString(SettingsActivity.this, R.string.text_allow) : I18n.resourceString(SettingsActivity.this, R.string.text_not_on_this_tv),
-                () -> Perms.requestListener(this));
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_navigation_click_sounds),
-                () -> Clicks.enabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                () -> Clicks.setEnabled(this, !Clicks.enabled(this)));
+    // ---------------------------------------------------------------- This TV
 
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_presentation_system));
+    void pageThisTv() {
+        row(I18n.resourceString(this, R.string.room_name),
+                () -> ThisTv.room(this).isEmpty() ? I18n.resourceString(this, R.string.text_not_set) : ThisTv.room(this),
+                () -> askText(R.string.room_name, R.string.room_name_hint, ThisTv.room(this), false, ThisTv.MAX_LEN, text -> {
+                    ThisTv.setRoom(this, text);
+                    refreshAll();
+                }));
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_language), () -> languageName() + "  " + chev(), () -> openSubMenu("language"));
+        row(I18n.resourceString(this, R.string.this_tv_start),
+                () -> com.fourtrees.tv.present.BootReceiver.isLaunchOnBootEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
+                () -> {
+                    boolean next = !com.fourtrees.tv.present.BootReceiver.isLaunchOnBootEnabled(this);
+                    com.fourtrees.tv.present.BootReceiver.setLaunchOnBootEnabled(this, next);
+                    refreshAll();
+                    showStatusMsg(next
+                            ? I18n.resourceString(SettingsActivity.this, R.string.text_tvos_launcher_will_launch_immediately_on)
+                            : I18n.resourceString(SettingsActivity.this, R.string.text_automatic_launch_on_boot_disabled));
+                });
+        row(I18n.resourceString(this, R.string.blank_when_idle), () -> IdleBlank.label(this), () -> IdleBlank.cycle(this));
+        row(I18n.resourceString(this, R.string.text_caffeine_title),
+                () -> PowerService.isCaffeineEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
+                () -> {
+                    boolean next = !PowerService.isCaffeineEnabled(this);
+                    PowerService.setCaffeineEnabled(this, next);
+                    refreshAll();
+                    showStatusMsg(next
+                            ? I18n.resourceString(SettingsActivity.this, R.string.text_caffeine_enabled_tv_will_stay_awake_and)
+                            : I18n.resourceString(SettingsActivity.this, R.string.text_caffeine_disabled));
+                });
         row(I18n.resourceString(SettingsActivity.this, R.string.text_presentation_mode),
                 () -> com.fourtrees.tv.present.Presenter.enabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
                 () -> {
                     boolean on = !com.fourtrees.tv.present.Presenter.enabled(this);
                     com.fourtrees.tv.present.Presenter.set(this, com.fourtrees.tv.present.Presenter.KEY_ENABLED, on);
+                    rebuildMainRows();
                 });
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_presentation_address_qr_code),
-                () -> com.fourtrees.tv.present.Presenter.enabled(this)
-                        ? com.fourtrees.tv.present.Presenter.address().replace("http://", "")
-                        : I18n.resourceString(SettingsActivity.this, R.string.text_turn_on_first),
-                this::showPresentInfo);
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_run_first_time_setup_again),
-                () -> chev(),
+        if (com.fourtrees.tv.present.Presenter.enabled(this)) {
+            row(I18n.resourceString(SettingsActivity.this, R.string.text_presentation_address_qr_code),
+                    () -> com.fourtrees.tv.present.Presenter.address().replace("http://", ""),
+                    this::showPresentInfo);
+        }
+        row("Plex Manager", () -> PlexManager.summary(this), () -> openSubMenu("plex_manager"));
+        row(I18n.resourceString(this, R.string.this_tv_backup), this::chev, () -> openSubMenu("backup"));
+        row(I18n.resourceString(this, R.string.this_tv_permissions), this::chev, () -> openSubMenu(PERMISSIONS));
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_open_android_tv_settings), this::chev,
+                () -> Suggestions.start(this, new Intent(Settings.ACTION_SETTINGS)));
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_run_first_time_setup_again), this::chev,
                 () -> {
                     getSharedPreferences("setup", MODE_PRIVATE).edit().putInt("cur_step", 0).apply();
                     startActivity(new Intent(this, SetupActivity.class).putExtra("step", 0));
                 });
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_open_android_tv_settings),
-                () -> chev(),
-                () -> Suggestions.start(this, new Intent(Settings.ACTION_SETTINGS)));
-
-        backupRows();
+        row(I18n.resourceString(this, R.string.this_tv_reset), this::chev, () -> openSubMenu("reset"));
     }
 
-    /** Backup & restore: the same rows in Quick Settings and in About. */
-    private void backupRows() {
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_backup_restore));
+    private String languageName() {
+        String cur = I18n.getLang(this);
+        for (I18n.LanguageOption l : I18n.languageOptions(this)) if (l.code.equals(cur)) return l.title;
+        return "";
+    }
+
+    private void subMenuReset() {
+        mainHeadView.setText(I18n.resourceString(this, R.string.this_tv_reset));
+        backSubMenuRow();
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_reset_settings_to_defaults),
+                () -> "",
+                () -> dialog(I18n.resourceString(SettingsActivity.this, R.string.text_reset_settings))
+                        .setMessage(I18n.resourceString(SettingsActivity.this, R.string.text_this_resets_look_scenes_clock_and_langua))
+                        .setPositiveButton(I18n.resourceString(SettingsActivity.this, R.string.text_reset_a1f27d), (d, w) -> resetAllAppDataAndReturnToSetup())
+                        .setNegativeButton(I18n.resourceString(SettingsActivity.this, R.string.text_cancel), null)
+                        .show());
+        twoLineRow(I18n.resourceString(SettingsActivity.this, R.string.text_uninstall_tvos_launcher),
+                () -> I18n.resourceString(SettingsActivity.this, R.string.text_restore_debloated_apps_disabled_launcher),
+                this::showUninstallLauncherFlow);
+    }
+
+    private void subMenuBackup() {
+        mainHeadView.setText(I18n.resourceString(this, R.string.this_tv_backup));
+        backSubMenuRow();
         row(I18n.resourceString(SettingsActivity.this, R.string.text_backup_settings_to_download),
                 () -> "Download/" + CustomMedia.SETTINGS_BACKUP_FILENAME,
                 () -> CustomMedia.backupSettingsToDownload(this, this::refreshAll));
@@ -1825,17 +2007,104 @@ public class SettingsActivity extends Activity {
     private void subMenuNetworkShare() {
         mainHeadView.setText(I18n.resourceString(this, R.string.share_title));
         backSubMenuRow();
-        infoNote(I18n.resourceString(this, R.string.share_note));
+        section(I18n.resourceString(this, R.string.share_step_sign_in));
         shareField(R.string.share_server, NetworkBackup.KEY_HOST, R.string.share_server_hint, false);
-        shareField(R.string.share_folder, NetworkBackup.KEY_PATH, R.string.share_folder_hint, false);
         shareField(R.string.share_user, NetworkBackup.KEY_USER, 0, false);
         shareField(R.string.share_password, NetworkBackup.KEY_PASS, 0, true);
+        section(I18n.resourceString(this, R.string.share_step_folder));
+        row(I18n.resourceString(this, R.string.share_folder), () -> {
+            String p = PrivateStore.get(this, NetworkBackup.KEY_PATH);
+            return (p.isEmpty() ? I18n.resourceString(this, R.string.text_not_set) : p) + "  " + chev();
+        }, () -> {
+            if (PrivateStore.get(this, NetworkBackup.KEY_HOST).isEmpty()) {
+                showStatusMsg(I18n.resourceString(this, R.string.share_server_first));
+            } else {
+                browseShare("", null);
+            }
+        });
         row(I18n.resourceString(this, R.string.share_test), () -> "", () -> NetworkBackup.test(this));
         if (NetworkBackup.isSetUp(this)) {
             row(I18n.resourceString(this, R.string.share_forget), () -> "", () -> {
                 NetworkBackup.forget(this);
                 rebuildMainRows();
             });
+        }
+        infoNote(I18n.resourceString(this, R.string.share_note));
+    }
+
+    private static final String SHARE_BROWSE = "share_browse";
+    /** What is open on the server, such as backups/tv, and empty for the list of shares. */
+    private String browsePath = "";
+    private List<String> browseNames = new ArrayList<>();
+    private boolean browseListed = true;
+
+    /** Opens a folder on the server. If that fails, the reason shows and the page stays as it is. */
+    private void browseShare(String path, String cameFrom) {
+        NetworkBackup.browse(this, path, (names, listed) -> {
+            browsePath = path;
+            browseNames = names;
+            browseListed = listed;
+            if (SHARE_BROWSE.equals(activeSubMenu)) rebuildMainRows();
+            else openSubMenu(SHARE_BROWSE);
+            // On the folder that was just left, or on the first choice: "Use this folder", or the first share.
+            int from = cameFrom == null ? -1 : names.indexOf(cameFrom);
+            int before = path.isEmpty() ? 1 : 2;
+            focusRowAtIndex(from >= 0 ? before + from : path.isEmpty() ? 1 : 0);
+        });
+    }
+
+    private void browseUp() {
+        int slash = browsePath.lastIndexOf('/');
+        browseShare(slash < 0 ? "" : browsePath.substring(0, slash), browsePath.substring(slash + 1));
+    }
+
+    private void subMenuShareBrowse() {
+        mainHeadView.setText(I18n.resourceString(this, R.string.share_choose_folder));
+        String host = PrivateStore.get(this, NetworkBackup.KEY_HOST);
+        infoNote(browsePath.isEmpty() ? host : host + "  \u203a  " + browsePath.replace("/", "  \u203a  "));
+        if (browsePath.isEmpty()) {
+            row("\u2190  " + I18n.resourceString(this, R.string.text_cancel), () -> "", this::closeSubMenu);
+            section(I18n.resourceString(this, R.string.share_shares));
+            if (browseNames.isEmpty()) {
+                infoNote(I18n.resourceString(this, browseListed ? R.string.share_no_shares : R.string.share_not_listed));
+            }
+        } else {
+            int slash = browsePath.lastIndexOf('/');
+            row("\u2713  " + I18n.resourceString(this, R.string.share_use_folder), () -> browsePath, () -> {
+                NetworkBackup.set(this, NetworkBackup.KEY_PATH, browsePath, false);
+                browsePath = "";
+                closeSubMenu();
+                NetworkBackup.test(this);
+            });
+            row("\u2190  " + (slash < 0 ? I18n.resourceString(this, R.string.share_up_to_shares)
+                    : I18n.resourceString(this, R.string.share_up_to,
+                            browsePath.substring(browsePath.lastIndexOf('/', slash - 1) + 1, slash))),
+                    () -> "", this::browseUp);
+            section(I18n.resourceString(this, R.string.share_folders_here));
+            if (browseNames.isEmpty()) infoNote(I18n.resourceString(this, R.string.share_empty_folder));
+        }
+        String before = browsePath.isEmpty() ? "" : browsePath + "/";
+        for (String n : browseNames) {
+            row("\uD83D\uDCC1  " + n, this::chev, () -> browseShare(before + n, null));
+        }
+        if (browsePath.isEmpty()) {
+            row(I18n.resourceString(this, R.string.share_type_name), () -> "",
+                    () -> askText(R.string.share_type_name, R.string.share_type_hint, "", false, 0, text -> {
+                        String p = SmbShare.cleanPath(text).replace('\\', '/');
+                        if (!p.isEmpty()) browseShare(p, null);
+                    }));
+        } else {
+            row(I18n.resourceString(this, R.string.share_new_folder), () -> "",
+                    () -> askText(R.string.share_new_folder, 0, "", false, 80, text -> {
+                        String n = text.trim();
+                        if (n.isEmpty()) return;
+                        if (n.matches(".*[\\\\/:*?\"<>|].*") || n.startsWith(".")) {
+                            showStatusMsg(I18n.resourceString(this, R.string.share_bad_name));
+                            return;
+                        }
+                        String parent = browsePath;
+                        NetworkBackup.makeFolder(this, parent, n, () -> browseShare(parent + "/" + n, null));
+                    }));
         }
     }
 
@@ -1880,27 +2149,20 @@ public class SettingsActivity extends Activity {
         in.requestFocus();
     }
 
-    /** Room name and the connection to Plex Manager. */
-    private void thisTvRows() {
-        section(I18n.resourceString(this, R.string.this_tv_section));
-        row(I18n.resourceString(this, R.string.room_name),
-                () -> ThisTv.room(this).isEmpty() ? I18n.resourceString(this, R.string.text_not_set) : ThisTv.room(this),
-                () -> askText(R.string.room_name, R.string.room_name_hint, ThisTv.room(this), false, ThisTv.MAX_LEN, text -> {
-                    ThisTv.setRoom(this, text);
-                    refreshAll();
-                }));
-        row(I18n.resourceString(this, R.string.blank_when_idle), () -> IdleBlank.label(this), () -> {
-            IdleBlank.cycle(this);
-            refreshAll();
-        });
-        row("Plex Manager", () -> PlexManager.summary(this), () -> openSubMenu("plex_manager"));
-    }
+    private static final String PERMISSIONS = "permissions";
 
-    void pageAdvanced() {
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_uninstall_f2f89e));
-        twoLineRow(I18n.resourceString(SettingsActivity.this, R.string.text_uninstall_tvos_launcher),
-                () -> I18n.resourceString(SettingsActivity.this, R.string.text_restore_debloated_apps_disabled_launcher),
-                this::showUninstallLauncherFlow);
+    /** What Android has allowed the app, its ADB connection, and what that connection keeps working. */
+    private void subMenuPermissions() {
+        mainHeadView.setText(I18n.resourceString(this, R.string.this_tv_permissions));
+        backSubMenuRow();
+        section(I18n.resourceString(SettingsActivity.this, R.string.text_home_permissions));
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_default_home_screen_57e442),
+                () -> Perms.isDefaultHome(this) ? I18n.resourceString(SettingsActivity.this, R.string.text_active_60b543) : I18n.resourceString(SettingsActivity.this, R.string.text_set_as_default),
+                () -> Perms.requestDefaultHome(this));
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_continue_watching_dnd_permission),
+                () -> Perms.hasListener(this) ? I18n.resourceString(SettingsActivity.this, R.string.text_allowed)
+                        : Perms.listenerSupported(this) ? I18n.resourceString(SettingsActivity.this, R.string.text_allow) : I18n.resourceString(SettingsActivity.this, R.string.text_not_on_this_tv),
+                () -> Perms.requestListener(this));
 
         section(I18n.resourceString(SettingsActivity.this, R.string.text_adb_security_mode));
         twoLineRow(I18n.resourceString(SettingsActivity.this, R.string.text_adb_operating_mode_01f44c),
@@ -1932,31 +2194,9 @@ public class SettingsActivity extends Activity {
                 this::confirmRevokeAllPermissions);
 
         section(I18n.resourceString(SettingsActivity.this, R.string.text_startup_keep_alive));
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_launch_automatically_on_system_boot),
-                () -> com.fourtrees.tv.present.BootReceiver.isLaunchOnBootEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                () -> {
-                    boolean next = !com.fourtrees.tv.present.BootReceiver.isLaunchOnBootEnabled(this);
-                    com.fourtrees.tv.present.BootReceiver.setLaunchOnBootEnabled(this, next);
-                    refreshAll();
-                    showStatusMsg(next
-                            ? I18n.resourceString(SettingsActivity.this, R.string.text_tvos_launcher_will_launch_immediately_on)
-                            : I18n.resourceString(SettingsActivity.this, R.string.text_automatic_launch_on_boot_disabled));
-                });
         row(I18n.resourceString(SettingsActivity.this, R.string.text_keep_alive_auto_repair_accessibility),
                 () -> LocalAdb.isKeepAliveEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.text_on_default) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
                 this::toggleKeepAliveWithWarning);
-        row(I18n.resourceString(this, R.string.text_caffeine_title),
-                () -> PowerService.isCaffeineEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                () -> {
-                    boolean next = !PowerService.isCaffeineEnabled(this);
-                    PowerService.setCaffeineEnabled(this, next);
-                    refreshAll();
-                    showStatusMsg(next
-                            ? I18n.resourceString(SettingsActivity.this, R.string.text_caffeine_enabled_tv_will_stay_awake_and)
-                            : I18n.resourceString(SettingsActivity.this, R.string.text_caffeine_disabled));
-                });
-        infoNote(I18n.resourceString(this, R.string.text_caffeine_desc));
-
         infoNote(I18n.resourceString(SettingsActivity.this, R.string.text_security_note_keep_alive_is_enabled_by_d));
 
         section(I18n.resourceString(SettingsActivity.this, R.string.text_system_launchers_ad_blocking));
@@ -1979,7 +2219,7 @@ public class SettingsActivity extends Activity {
         if (LocalAdb.getAdbMode(this) == LocalAdb.ADB_MODE_PERSISTENT
                 || LocalAdb.getAdbMode(this) == LocalAdb.ADB_MODE_WIFI) {
             LocalAdb.probePortAsync(getApplicationContext(), () -> runOnUiThread(() -> {
-                if (!isFinishing() && !isDestroyed() && ADVANCED.equals(currentSection) && activeSubMenu == null) {
+                if (!isFinishing() && !isDestroyed() && PERMISSIONS.equals(activeSubMenu)) {
                     refreshAll();
                 }
             }));
@@ -2020,7 +2260,7 @@ public class SettingsActivity extends Activity {
                 advLaunchersSummary = l;
                 advOtherDisabledCount = o;
                 if (changed && !isFinishing() && !isDestroyed()
-                        && ADVANCED.equals(currentSection) && activeSubMenu == null) {
+                        && PERMISSIONS.equals(activeSubMenu)) {
                     // The "Turn apps back on" row comes and goes with the count, so the rows are laid out again.
                     if ((o > 0) != advShownOthersRow) rebuildMainRows();
                     else refreshAll();
@@ -2031,7 +2271,7 @@ public class SettingsActivity extends Activity {
 
     private boolean checkingLatestRelease = false;
 
-    void pageUpdates() {
+    private void updateRows() {
         section(I18n.resourceString(SettingsActivity.this, R.string.text_updates_22906d));
         row(I18n.resourceString(SettingsActivity.this, R.string.text_automatic_updates),
                 () -> AppUpdater.isAutoUpdateEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
@@ -2050,8 +2290,6 @@ public class SettingsActivity extends Activity {
                 () -> I18n.resourceString(SettingsActivity.this, R.string.text_check_now),
                 () -> AppUpdater.manualCheckAndPrompt(this, this::refreshAll));
 
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_version_info));
-        infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_current_version), "v" + AppUpdater.getCurrentVersion(this), null);
         infoRowDynamic(I18n.resourceString(SettingsActivity.this, R.string.text_github_release_latest_version),
                 () -> {
                     String latest = AppUpdater.getCachedLatestVersion(this);
@@ -2073,10 +2311,6 @@ public class SettingsActivity extends Activity {
                 checkingLatestRelease = false;
                 if (!isFinishing()) {
                     refreshAll();
-                    if (success && updateAvailable) {
-                        AppUpdater.showUpdateAvailableDialog(this, latestVersion, downloadUrl,
-                                AppUpdater.getCachedChangelog(this), this::refreshAll);
-                    }
                 }
             });
         }
@@ -2117,24 +2351,16 @@ public class SettingsActivity extends Activity {
     }
 
     void pageAbout() {
+        row(I18n.resourceString(this, R.string.lists_title), () -> Lists.counts(this) + "  " + chev(),
+                () -> startActivity(new Intent(this, ListsActivity.class)));
+        Lists.refresh(this, this::refreshAll);
+        updateRows();
         section(I18n.resourceString(SettingsActivity.this, R.string.text_application));
         infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_home_screen), "4TreesTV", null);
+        infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_version), version(), null);
         infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_developer), "SimienV2", null);
         infoRow(I18n.resourceString(this, R.string.about_inspired_by), "tvOS by Apple Inc.", null);
-        infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_version), version(), null);
         infoRow(I18n.resourceString(SettingsActivity.this, R.string.text_settings_kept), I18n.resourceString(SettingsActivity.this, R.string.text_on_this_tv), null);
-
-        backupRows();
-
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_reset_043c3c));
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_reset_settings_to_defaults),
-                () -> "",
-                () -> new AlertDialog.Builder(this, R.style.TreesDialog)
-                        .setTitle(I18n.resourceString(SettingsActivity.this, R.string.text_reset_settings))
-                        .setMessage(I18n.resourceString(SettingsActivity.this, R.string.text_this_resets_look_scenes_clock_and_langua))
-                        .setPositiveButton(I18n.resourceString(SettingsActivity.this, R.string.text_reset_a1f27d), (d, w) -> resetAllAppDataAndReturnToSetup())
-                        .setNegativeButton(I18n.resourceString(SettingsActivity.this, R.string.text_cancel), null)
-                        .show());
     }
 
     /**
@@ -2529,16 +2755,37 @@ public class SettingsActivity extends Activity {
         if (subId == null) return;
         if ("network_share".equals(subId)) {
             subMenuNetworkShare();
+        } else if (SHARE_BROWSE.equals(subId)) {
+            subMenuShareBrowse();
         } else if ("plex_manager".equals(subId)) {
             subMenuPlexManager();
         } else if ("dock_size".equals(subId)) {
             subMenuDockSize();
-        } else if ("home_dashboard".equals(subId)) {
-            subMenuHomeDashboard();
+        } else if (subId.startsWith("widget:")) {
+            String[] w = subId.split(":", 3);
+            subMenuWidget(w[1], w[2]);
+        } else if ("unknown_user".equals(subId)) {
+            subMenuUnknownUser();
+        } else if ("button_mapper".equals(subId)) {
+            mainHeadView.setText(I18n.resourceString(SettingsActivity.this, R.string.text_button_mapper_bed8af));
+            backSubMenuRow();
+            pageButtonMapper();
+        } else if ("control_panel".equals(subId)) {
+            mainHeadView.setText(I18n.resourceString(SettingsActivity.this, R.string.text_control_panel));
+            backSubMenuRow();
+            pageControlPanel();
+        } else if ("language".equals(subId)) {
+            mainHeadView.setText(I18n.resourceString(SettingsActivity.this, R.string.text_language));
+            backSubMenuRow();
+            pageLanguage();
+        } else if ("backup".equals(subId)) {
+            subMenuBackup();
+        } else if (PERMISSIONS.equals(subId)) {
+            subMenuPermissions();
+        } else if ("reset".equals(subId)) {
+            subMenuReset();
         } else if ("releases_countries".equals(subId)) {
             subMenuReleasesCountries();
-        } else if ("news_country".equals(subId)) {
-            subMenuNewsCountry();
         } else if ("cp_inputs_mgr".equals(subId)) {
             subMenuControlPanelInputs();
         } else if ("cp_notif_hidden_apps".equals(subId)) {
@@ -2867,51 +3114,6 @@ public class SettingsActivity extends Activity {
                 });
     }
 
-    private void subMenuHomeDashboard() {
-        mainHeadView.setText(I18n.resourceString(SettingsActivity.this, R.string.text_home_screen_widget_settings));
-        backSubMenuRow();
-        infoNote(I18n.resourceString(SettingsActivity.this, R.string.text_tip_press_and_hold_ok_on_any_widget_on_t));
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_home_screen_widgets));
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_enable_home_dashboard),
-                () -> HomeDashboard.isEnabled(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                () -> {
-                    HomeDashboard.setEnabled(this, !HomeDashboard.isEnabled(this));
-                    rebuildMainRows();
-                });
-        row(I18n.resourceString(SettingsActivity.this, R.string.text_show_widgets_when_selected_app_has_no_co),
-                () -> HomeDashboard.isShowWhenNoCw(this) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                () -> {
-                    HomeDashboard.setShowWhenNoCw(this, !HomeDashboard.isShowWhenNoCw(this));
-                    refreshAll();
-                });
-
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_dashboard_widgets));
-        List<String> order = HomeDashboard.getWidgetOrder(this);
-        for (int i = 0; i < order.size(); i++) {
-            final String wid = order.get(i);
-            row(HomeDashboard.getWidgetEmojiById(wid) + HomeDashboard.getWidgetTitleById(this, wid),
-                    () -> HomeDashboard.isWidgetEnabledById(this, wid) ? I18n.resourceString(SettingsActivity.this, R.string.status_on) : I18n.resourceString(SettingsActivity.this, R.string.status_off),
-                    () -> {
-                        HomeDashboard.setWidgetEnabledById(this, wid, !HomeDashboard.isWidgetEnabledById(this, wid));
-                        refreshAll();
-                    });
-        }
-
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_widget_settings));
-        row("🌍  " + I18n.resourceString(this, R.string.text_releases_country_setting) + "…",
-                () -> HomeDashboard.getReleasesCountriesSummary(this),
-                () -> openSubMenu("releases_countries"));
-        row("📰  " + I18n.resourceString(this, R.string.text_news_country_setting) + "…",
-                () -> HomeDashboard.getNewsCountrySummary(this),
-                () -> openSubMenu("news_country"));
-        row("📅  " + I18n.resourceString(SettingsActivity.this, R.string.settings_calendar_ical_url),
-                () -> NotesCalendarWidgets.getIcalUrl(this).isEmpty()
-                        ? I18n.resourceString(SettingsActivity.this, R.string.text_not_set)
-                        : I18n.resourceString(SettingsActivity.this, R.string.settings_configured_check),
-                () -> NotesCalendarWidgets.promptIcalUrlDialog(this, this::refreshAll));
-        infoNote(I18n.resourceString(SettingsActivity.this, R.string.text_displayed_when_no_app_is_focused_when_fo));
-    }
-
     private void subMenuReleasesCountries() {
         mainHeadView.setText(I18n.resourceString(this, R.string.text_releases_country_setting));
         backSubMenuRow();
@@ -2953,43 +3155,6 @@ public class SettingsActivity extends Activity {
                     });
         }
         infoNote(I18n.resourceString(SettingsActivity.this, R.string.text_by_default_most_watched_automatically_sy));
-    }
-
-    private void subMenuNewsCountry() {
-        mainHeadView.setText(I18n.resourceString(this, R.string.text_news_country_setting));
-        backSubMenuRow();
-
-        boolean autoMode = HomeDashboard.isNewsCountryAuto(this);
-        String autoCode = HomeDashboard.defaultCountryForUiLang(this);
-        String autoLabel = HomeDashboard.getNewsCountryDisplayName(autoCode) + " (" + autoCode + ")";
-
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_region_mode));
-        choiceRow(I18n.resourceString(this, R.string.text_news_country_auto),
-                I18n.resourceString(SettingsActivity.this, R.string.text_currently_synced_to_d6cd7b) + autoLabel,
-                autoMode,
-                () -> {
-                    HomeDashboard.setNewsCountry(this, null);
-                    HomeDashboard.fetchLiveNews(this, true, null);
-                    rebuildMainRows();
-                });
-
-        section(I18n.resourceString(SettingsActivity.this, R.string.text_country));
-        String activeCode = HomeDashboard.getEffectiveNewsCountry(this);
-        for (int i = 0; i < HomeDashboard.NEWS_COUNTRIES.length; i++) {
-            final String code = HomeDashboard.NEWS_COUNTRIES[i][0];
-            final String name = HomeDashboard.NEWS_COUNTRIES[i][1];
-            boolean selected = !autoMode && code.equalsIgnoreCase(activeCode);
-            choiceRow(name + " (" + code + ")",
-                    selected ? I18n.resourceString(SettingsActivity.this, R.string.text_selected)
-                             : I18n.resourceString(SettingsActivity.this, R.string.text_press_ok_to_select_this_country),
-                    selected,
-                    () -> {
-                        HomeDashboard.setNewsCountry(this, code);
-                        HomeDashboard.fetchLiveNews(this, true, null);
-                        rebuildMainRows();
-                    });
-        }
-        infoNote(I18n.resourceString(SettingsActivity.this, R.string.text_by_default_live_news_automatically_syncs));
     }
 
     private void wallpaperQualityRow() {
@@ -3331,16 +3496,35 @@ public class SettingsActivity extends Activity {
         String dispName = I18n.profileName(this, p.name);
         mainHeadView.setText(dispName);
         backSubMenuRow();
-        section(dispName);
-        row(Profiles.switchLabel(this, dispName),
-                () -> Profiles.current(this).id.equals(p.id) ? I18n.resourceString(SettingsActivity.this, R.string.text_active_60b543) : chev(),
-                () -> PinLock.guardProfileSwitch(this, p, false, () -> {
-                    Profiles.setCurrent(this, p.id);
-                    closeSubMenu();
-                }));
+        if (!Profiles.current(this).id.equals(p.id)) {
+            row(Profiles.switchLabel(this, p.name), this::chev,
+                    () -> PinLock.guardProfile(this, p, () -> {
+                        Profiles.signIn(this, p.id);
+                        openedSession = Profiles.session(this);
+                        rebuildMainRows();
+                    }, null));
+        }
         row(I18n.resourceString(SettingsActivity.this, R.string.text_rename_e8372b),
                 () -> chev(),
                 () -> promptRenamePerson(p, rowIdx));
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_change_emoji), () -> p.emoji + "  " + chev(), () -> {
+            List<String> free = Profiles.freeEmojis(this, p.id);
+            String[] names = new String[free.size()];
+            for (int i = 0; i < names.length; i++) names[i] = free.get(i) + "   " + Profiles.emojiName(this, free.get(i));
+            dialog(I18n.resourceString(SettingsActivity.this, R.string.text_change_emoji)).setItems(names, (d, w) -> {
+                p.emoji = free.get(w);
+                Profiles.update(this, p);
+                rebuildMainRows();
+            }).setNegativeButton(I18n.resourceString(SettingsActivity.this, R.string.text_cancel), null).show();
+        });
+        String[] colors = Profiles.colorNames(this);
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_change_colour),
+                () -> colors[Math.max(0, Math.min(colors.length - 1, p.color))] + "  " + chev(),
+                () -> dialog(I18n.resourceString(SettingsActivity.this, R.string.text_change_colour)).setItems(colors, (d, w) -> {
+                    p.color = w;
+                    Profiles.update(this, p);
+                    rebuildMainRows();
+                }).setNegativeButton(I18n.resourceString(SettingsActivity.this, R.string.text_cancel), null).show());
         if (!PinLock.hasProfilePin(this, p.id)) {
             row(I18n.resourceString(SettingsActivity.this, R.string.profile_pin_set),
                     () -> I18n.resourceString(SettingsActivity.this, R.string.status_off),
@@ -3380,26 +3564,23 @@ public class SettingsActivity extends Activity {
                                 showStatusMsg(I18n.resourceString(SettingsActivity.this, R.string.profile_pin_removed));
                             }));
         }
-        if (all.size() > 1) {
-            row(I18n.resourceString(SettingsActivity.this, R.string.text_remove_person),
-                    () -> "",
-                    () -> {
-                        Runnable doDel = () -> {
-                            Profiles.delete(this, p.id);
-                            closeSubMenu();
-                        };
-                        if (PinLock.hasProfilePin(this, p.id)) {
-                            PinLock.promptVerifyPin(
-                                    this,
-                                    dispName,
-                                    I18n.resourceString(SettingsActivity.this, R.string.pin_enter_current_sub),
-                                    pin -> PinLock.verifyProfilePin(this, p.id, pin),
-                                    doDel);
-                        } else {
-                            doDel.run();
-                        }
-                    });
-        }
+        row(I18n.resourceString(SettingsActivity.this, R.string.text_remove_person), () -> "", () -> {
+            Runnable ask = () -> dialog(I18n.resourceString(this, R.string.people_remove, dispName))
+                    .setMessage(I18n.resourceString(this, R.string.people_remove_note))
+                    .setPositiveButton(I18n.resourceString(SettingsActivity.this, R.string.text_remove_person), (d, w) -> {
+                        Profiles.delete(this, p.id);
+                        openedSession = Profiles.session(this);
+                        closeSubMenu();
+                    })
+                    .setNegativeButton(I18n.resourceString(SettingsActivity.this, R.string.text_cancel), null)
+                    .show();
+            if (PinLock.hasProfilePin(this, p.id)) {
+                PinLock.promptVerifyPin(this, dispName, I18n.resourceString(SettingsActivity.this, R.string.pin_enter_current_sub),
+                        pin -> PinLock.verifyProfilePin(this, p.id, pin), ask);
+            } else {
+                ask.run();
+            }
+        });
     }
 
     private String controlPanelActionTitle(String actionKey) {
@@ -5498,6 +5679,7 @@ public class SettingsActivity extends Activity {
     public boolean dispatchKeyEvent(KeyEvent ev) {
         IdleBlank.touch();
         MainActivity.navSound(this, ev);
+        if (locked) return super.dispatchKeyEvent(ev);
         int k = ev.getKeyCode();
         boolean down = ev.getAction() == KeyEvent.ACTION_DOWN;
 
@@ -5643,13 +5825,18 @@ public class SettingsActivity extends Activity {
     protected void onResume() {
         super.onResume();
         IdleBlank.onResume(this);
+        if (locked) return;
         sIsForeground = true;
+        if (Profiles.anyReady(this) && !openedSession.equals(Profiles.session(this))) {
+            finish();  // the screen went blank, or someone else is here now
+            return;
+        }
         AdbWifi.dismissPairingOverlayIfReturned();
-        if (BUTTON_MAPPER.equals(currentSection)) {
+        if (REMOTE.equals(currentSection)) {
             rebuildMainRows();
         } else {
             refreshAll();
-            if (ADVANCED.equals(currentSection) && activeSubMenu == null) {
+            if (PERMISSIONS.equals(activeSubMenu)) {
                 loadAdvancedSummariesAsync();
             }
         }
@@ -5665,6 +5852,15 @@ public class SettingsActivity extends Activity {
     @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == REQ_WHO) {
+            if (resultCode != RESULT_OK) {
+                finish();
+            } else if (locked) {
+                locked = false;
+                openPage();
+            }
+            return;
+        }
         CustomMedia.onActivityResult(requestCode, resultCode, data);
     }
 

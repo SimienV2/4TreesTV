@@ -30,7 +30,6 @@
     <string name="message_app_hidden">"Ukryto %1$s (Ustawienia &gt; Aplikacje &gt; Ukryte aplikacje)"</string>
     <string name="message_app_back_home">"Przywrócono %1$s na ekran główny"</string>
     <string name="message_app_restored_home">"Przywrócono %1$s na ekran główny."</string>
-    <string name="message_delete_profile">"Usunąć „%1$s”?"</string>
     <string name="search_open_in">"▶  Otwórz w %1$s"</string>
     <string name="search_get_app">"Pobierz %1$s"</string>
     <string name="message_removed">"Usunięto %1$s"</string>
@@ -46,18 +45,6 @@
         <item quantity="few">"%1$s dni temu"</item>
         <item quantity="many">"%1$s dni temu"</item>
         <item quantity="other">"%1$s dnia temu"</item>
-    </plurals>
-    <plurals name="message_closed_apps">
-        <item quantity="one">"Zamknięto %1$s aplikację"</item>
-        <item quantity="few">"Zamknięto %1$s aplikacje"</item>
-        <item quantity="many">"Zamknięto %1$s aplikacji"</item>
-        <item quantity="other">"Zamknięto %1$s aplikacji"</item>
-    </plurals>
-    <plurals name="message_closed_apps_freed">
-        <item quantity="one">"Zamknięto %1$s aplikację · zwolniono %2$s MB"</item>
-        <item quantity="few">"Zamknięto %1$s aplikacje · zwolniono %2$s MB"</item>
-        <item quantity="many">"Zamknięto %1$s aplikacji · zwolniono %2$s MB"</item>
-        <item quantity="other">"Zamknięto %1$s aplikacji · zwolniono %2$s MB"</item>
     </plurals>
     <string name="text_12_hour" formatted="false">"12 godzin"</string>
     <string name="text_1_set_tvos_launcher_as_default_via_local" formatted="false">"1. Ustaw 4TreesTV jako domyślny za pomocą lokalnego ADB"</string>
@@ -78,7 +65,6 @@
     <string name="text_adb_enabled_not_paired" formatted="false">"ADB włączone · Nie sparowano"</string>
     <string name="text_adb_operating_mode_01f44c" formatted="false">"Tryb operacyjny ADB"</string>
     <string name="text_adb_security_mode" formatted="false">"TRYB ADB I BEZPIECZEŃSTWA"</string>
-    <string name="text_add_a_person_ef7edb" formatted="false">"Dodaj użytkownika..."</string>
     <string name="text_add_a_person_f14c89" formatted="false">"Dodaj użytkownika"</string>
     <string name="text_add" formatted="false">"Dodaj"</string>
     <string name="text_add_custom_subreddit" formatted="false">"Dodaj niestandardowy subreddit…"</string>
@@ -87,7 +73,6 @@
     <string name="text_add_new_wallpaper" formatted="false">"Dodaj nową tapetę…"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"Dodano niestandardową tapetę #%s."</string>
     <string name="text_adds_a_presentation_card_to_home" formatted="false">"Dodaje kartę Prezentacja do ekranu głównego"</string>
-    <string name="text_advanced_e7d42a" formatted="false">"Zaawansowane"</string>
     <string name="text_align_center" formatted="false">"Środek"</string>
     <string name="text_align_dynamic" formatted="false">"Dynamiczne"</string>
     <string name="text_align_left" formatted="false">"Lewo"</string>
@@ -100,10 +85,8 @@
     <string name="text_ambient_mode_standby" formatted="false">"Tryb ambientowy / Tryb gotowości"</string>
     <string name="text_app_info_c575c9" formatted="false">"Informacje o aplikacji"</string>
     <string name="text_appearance" formatted="false">"Wygląd"</string>
-    <string name="text_appearance_and_scenes" formatted="false">"Wygląd i sceny"</string>
     <string name="text_application" formatted="false">"APLIKACJA"</string>
     <string name="text_apps_825c0a" formatted="false">"Aplikacje"</string>
-    <string name="text_ask_who_is_watching_on_wake" formatted="false">"Zapytaj, kto ogląda po włączeniu"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"Przypisz akcje Pojedynczego naciśnięcia (1x), Podwójnego naciśnięcia (2x) i Potrójnego naciśnięcia (3x) dla każdego przycisku pilota - na przykład otwieranie nakładki Panelu sterowania, nakładki Przełącznika ostatnich aplikacji lub dowolnej zainstalowanej aplikacji."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"Przypisz akcje Pojedyncze stuknięcie (1x), Podwójne stuknięcie (2x) i Potrójne stuknięcie (3x)"</string>
     <string name="text_auto_change_interval" formatted="false">"Interwał automatycznej zmiany"</string>
@@ -113,7 +96,6 @@
     <string name="text_automatic_updates_enabled" formatted="false">"Automatyczne aktualizacje włączone."</string>
     <string name="text_back" formatted="false">"Wstecz"</string>
     <string name="text_back_to_apps" formatted="false">"Powrót do aplikacji"</string>
-    <string name="text_backup_restore" formatted="false">"KOPIA ZAPASOWA I PRZYWRACANIE"</string>
     <string name="text_backup_settings_to_download" formatted="false">"Kopia ustawień do Pobrania"</string>
     <string name="text_big_clock_night_scene_style" formatted="false">"Duży zegar (styl sceny nocnej)"</string>
     <string name="text_bm_inputs_overlay" formatted="false">"Nakładka wejść TV (Ekran nakładki)"</string>
@@ -123,7 +105,6 @@
     <string name="text_button_mapper_control_panel_accessibilit" formatted="false">"Mapowanie przycisków i panel sterowania (Dostępność)"</string>
     <string name="text_button_remapping" formatted="false">"MAPOWANIE PRZYCISKÓW"</string>
     <string name="text_by_default_most_watched_automatically_sy" formatted="false">"Domyślnie Most Watched automatycznie synchronizuje się z wybranym językiem interfejsu. Wybór dowolnego kraju powyżej przełącza na niestandardowy tryb wielokrajowy."</string>
-    <string name="text_caffeine_desc" formatted="false">"Caffeine odrzuca tryb bezczynności (idle) Androida i blokuje automatyczne włączanie trybu otoczenia na Android TV, utrzymując TV w stanie aktywnym i uniemożliwiając przejście w tryb uśpienia."</string>
     <string name="text_caffeine_disabled" formatted="false">"Caffeine wyłączona."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and" formatted="false">"Caffeine włączona — TV pozostanie aktywne i zablokuje automatyczny tryb Ambient / uśpienia."</string>
     <string name="text_caffeine_title" formatted="false">"Caffeine (Blokuj tryb uśpienia i tryb otoczenia)"</string>
@@ -167,7 +148,6 @@
     <string name="text_create_your_profile" formatted="false">"Utwórz swój profil"</string>
     <string name="text_critical_system_service" formatted="false">"Krytyczna usługa systemowa"</string>
     <string name="text_current_place" formatted="false">"Aktualne miejsce"</string>
-    <string name="text_current_version" formatted="false">"Aktualna wersja"</string>
     <string name="text_currently_synced_to_d6cd7b" formatted="false">"Aktualnie zsynchronizowano z: "</string>
     <string name="text_custom" formatted="false">"Niestandardowy"</string>
     <string name="text_custom_wallpaper_208136" formatted="false">"NIESTANDARDOWA TAPETA"</string>
@@ -192,22 +172,18 @@
     <string name="text_disabled_tap_to_enable_85233e" formatted="false">" [Wyłączone — Stuknij, aby włączyć]"</string>
     <string name="text_disabled_tap_to_enable_ad587c" formatted="false">" [Wyłączone — Stuknij, aby włączyć]"</string>
     <string name="text_disconnected_adb_off" formatted="false">"Rozłączono (ADB wyłączone)"</string>
-    <string name="text_displayed_when_no_app_is_focused_when_fo" formatted="false">"Wyświetlane, gdy żadna aplikacja nie jest aktywna, gdy fokus jest na ustawieniach / elementach niebędących aplikacjami lub gdy aktywna aplikacja nie ma elementów Kontynuuj oglądanie."</string>
     <string name="text_do_not_disturb" formatted="false">"Nie przeszkadzać"</string>
     <string name="text_dock_size" formatted="false">"Rozmiar docka"</string>
     <string name="text_don_t_show_weather" formatted="false">"Nie pokazuj pogody"</string>
     <string name="text_double_tap_2x" formatted="false">"Podwójne naciśnięcie (2x)"</string>
-    <string name="text_each_person_keeps_their_own_keep_watchin" formatted="false">"Każda osoba ma własny wiersz Kontynuuj oglądanie i kolejność aplikacji."</string>
     <string name="text_each_scene_stays" formatted="false">"Każda scena trwa"</string>
     <string name="text_each_tv_brand_uses_different_package_and" formatted="false">"Każda marka TV używa różnych nazw pakietów i aktywności dla Wi-Fi, Bluetooth, Dźwięku, Wejść i Trybu ambientowego. Możesz również wybrać Ekran blokady dla Trybu ambientowego (dla telewizorów bez wbudowanego Trybu ambientowego) i włączać lub wyłączać poszczególne elementy panelu sterowania."</string>
     <string name="text_enable_all" formatted="false">"Włącz wszystkie ›"</string>
     <string name="text_enable_button_mapper_in_accessibility" formatted="false">"Włącz Button Mapper w dostępności…"</string>
     <string name="text_enable_home_button_fix_accessibility_rem" formatted="false">"Włącz naprawę przycisku Home (Mapowanie dostępności)"</string>
-    <string name="text_enable_home_dashboard" formatted="false">"Włącz panel ekranu głównego"</string>
     <string name="text_enable_in_accessibility" formatted="false">"Włącz w Ułatwieniach dostępu…"</string>
     <string name="text_enabled_tap_to_disable_046b6f" formatted="false">" [Włączone — Stuknij, aby wyłączyć]"</string>
     <string name="text_enabled_tap_to_disable_fff589" formatted="false">" [Włączone — Stuknij, aby wyłączyć]"</string>
-    <string name="text_filter_b3bfd1" formatted="false">"Filtruj"</string>
     <string name="text_finish_setting_up" formatted="false">"Zakończ konfigurację"</string>
     <string name="text_fix_home_button_launch_tvos_launcher" formatted="false">"Napraw przycisk Home (Uruchom 4TreesTV)"</string>
     <string name="text_free_forecast_service_no_account_needed" formatted="false">"Bezpłatna prognoza, konto nie jest wymagane"</string>
@@ -228,9 +204,6 @@
     <string name="text_home_button_fix_enabled_5232e5" formatted="false">"Naprawa przycisku Home włączona."</string>
     <string name="text_home_permissions" formatted="false">"EKRAN GŁÓWNY I UPRAWNIENIA"</string>
     <string name="text_home_screen" formatted="false">"Ekran główny"</string>
-    <string name="text_home_screen_weather_shortcut" formatted="false">"Skrót pogody na ekranie głównym"</string>
-    <string name="text_home_screen_widget_settings" formatted="false">"Ustawienia widżetów ekranu głównego"</string>
-    <string name="text_home_screen_widgets" formatted="false">"WIDŻETY EKRANU GŁÓWNEGO"</string>
     <string name="text_home_settings_2f49b8" formatted="false">"Ustawienia ekranu głównego"</string>
     <string name="text_home_settings_c5e57e" formatted="false">"Ustawienia Ekranu Głównego"</string>
     <string name="text_hourly_forecast" formatted="false">"Prognoza godzinowa"</string>
@@ -246,7 +219,6 @@
     <string name="text_keeps_network_adb_enabled_for_cleanyourt" formatted="false">"Utrzymuje sieciowe ADB włączone dla odchudzania 4TreesTV (Uwaga: pozostawia port 5555 otwarty w LAN)"</string>
     <string name="text_language" formatted="false">"Język"</string>
     <string name="text_language_weather_scenes_apps_and_people" formatted="false">"Język, pogoda, sceny, aplikacje i profile"</string>
-    <string name="text_launch_automatically_on_system_boot" formatted="false">"Uruchamiaj automatycznie przy starcie systemu"</string>
     <string name="text_left" formatted="false">"Lewo"</string>
     <string name="text_let_s_set_up_tvos_launcher" formatted="false">"Skonfiguruj 4TreesTV."</string>
     <string name="text_location_873ca7" formatted="false">"LOKALIZACJA"</string>
@@ -259,7 +231,6 @@
     <string name="text_make_tvos_launcher_your_home_screen" formatted="false">"Ustaw 4TreesTV jako ekran główny?"</string>
     <string name="text_manage_system_apps_in_tv_settings" formatted="false">"Zarządzaj aplikacjami systemowymi w ustawieniach TV"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"Mapuj dowolny przycisk na pilocie za pomocą akcji Pojedyncze stuknięcie (1x), Podwójne stuknięcie (2x) i Potrójne stuknięcie (3x) — otwórz Panel sterowania, Przełącznik ostatnich aplikacji lub dowolną aplikację."</string>
-    <string name="text_memory" formatted="false">"Pamięć"</string>
     <string name="text_min_left" formatted="false">" min"</string>
     <string name="text_mode_1_standard_default" formatted="false">"Tryb 1 (Standardowy · Domyślny)"</string>
     <string name="text_mode_1_standard_default_for_most_android" formatted="false">"Tryb 1 - Standardowy (Domyślny, dla większości telewizorów Android i pilotów IR)"</string>
@@ -301,24 +272,20 @@
     <string name="text_open_android_default_home_settings" formatted="false">"Otwórz domyślne ustawienia ekranu głównego Androida"</string>
     <string name="text_open_android_tv_settings" formatted="false">"Otwórz ustawienia Android TV…"</string>
     <string name="text_open_system_selector_if_supported_by_tv" formatted="false">"Otwórz selektor systemu (jeśli TV go obsługuje) ›"</string>
-    <string name="text_options" formatted="false">"OPCJE"</string>
     <string name="text_other_apps_5ccac2" formatted="false">"Aplikacje"</string>
     <string name="text_pair_now" formatted="false">"Paruj teraz"</string>
     <string name="text_pair_repair_adb_connection" formatted="false">"Sparuj / Napraw połączenie ADB"</string>
     <string name="text_paired_adb_enabled" formatted="false">"Sparowano · ADB włączone"</string>
     <string name="text_people_3a2eb8" formatted="false">"Profile"</string>
-    <string name="text_people_c31d4d" formatted="false">"UŻYTKOWNICY"</string>
     <string name="text_play_as_soon_as_the_tv_turns_on_signage" formatted="false">"Odtwarzaj, gdy tylko telewizor się włączy (reklama)"</string>
     <string name="text_power_off" formatted="false">"Wyłącz"</string>
     <string name="text_power_off_screen_off" formatted="false">"Wyłącz (Ekran wyłączony)"</string>
     <string name="text_presentation" formatted="false">"Prezentacja"</string>
     <string name="text_presentation_address_qr_code" formatted="false">"Adres prezentacji i kod QR"</string>
     <string name="text_presentation_mode" formatted="false">"Tryb prezentacji"</string>
-    <string name="text_presentation_system" formatted="false">"PREZENTACJA I SYSTEM"</string>
     <string name="text_press_ok_to_include_releases_from_this_c" formatted="false">"Naciśnij OK, aby uwzględnić wydania z tego kraju"</string>
     <string name="text_press_on_an_app_to_close_it" formatted="false">"Naciśnij ▲ na aplikacji, aby ją zamknąć"</string>
     <string name="text_proceed_to_the_next_setup_step_when_you" formatted="false">"Przejdź do następnego kroku konfiguracji, gdy skończysz tutaj"</string>
-    <string name="text_quick_settings" formatted="false">"Szybkie ustawienia"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s używane z %s"</string>
     <string name="text_re_enable_all_stock_launchers" formatted="false">"Włącz wszystkie stockowe launchery"</string>
     <string name="text_recent_apps" formatted="false">"Ostatnie aplikacje"</string>
@@ -398,10 +365,8 @@
     <string name="text_tip_hold_ok_on_any_app_on_the_home_scree" formatted="false">"Wskazówka: Przytrzymaj OK na dowolnej aplikacji w docku ekranu głównego, aby ją przenieść lub ukryć."</string>
     <string name="text_today" formatted="false">"Dzisiaj"</string>
     <string name="text_tomorrow_short" formatted="false">"Jutro"</string>
-    <string name="text_top_right_weather_shortcut" formatted="false">"Skrót pogody w prawym górnym rogu"</string>
     <string name="text_top_shelf_6_column_app_grid_and_custom_w" formatted="false">"Górna półka, siatka aplikacji 6-kolumnowa i niestandardowe tapety"</string>
     <string name="text_triple_tap_3x" formatted="false">"Potrójne naciśnięcie (3x)"</string>
-    <string name="text_turn_on_first" formatted="false">"Włącz najpierw"</string>
     <string name="text_turn_on_off_adb" formatted="false">"Włącz / Wyłącz ADB"</string>
     <string name="text_tv_settings_32ce87" formatted="false">"Ustawienia TV"</string>
     <string name="text_tv_settings_95b137" formatted="false">"Ustawienia TV"</string>
@@ -411,16 +376,13 @@
     <string name="text_up_and_down_to_browse_ok_to_change_back" formatted="false">"Góra i dół, aby przeglądać, OK, aby zmienić, Wstecz, aby zamknąć"</string>
     <string name="text_update_every" formatted="false">"Aktualizuj co"</string>
     <string name="text_updates_22906d" formatted="false">"AKTUALIZACJE"</string>
-    <string name="text_updates_3c957c" formatted="false">"Aktualizacje"</string>
     <string name="text_use_my_location" formatted="false">"Użyj mojej lokalizacji"</string>
     <string name="text_use_presentation" formatted="false">"Użyj prezentacji"</string>
     <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"Używane do pogody na ekranie głównym i lokalnych nagłówków."</string>
     <string name="text_used_recent_apps" formatted="false">"% · Ostatnie aplikacje"</string>
     <string name="text_version" formatted="false">"Wersja"</string>
-    <string name="text_version_info" formatted="false">"INFORMACJE O WERSJI"</string>
     <string name="text_volume_button_fix_mode_28c643" formatted="false">"Tryb naprawy przycisku głośności"</string>
     <string name="text_volume_button_fix_mode_87cb31" formatted="false">"Tryb naprawy przycisku głośności"</string>
-    <string name="text_watching_now_ok_to_switch_or_rename" formatted="false">"Ogląda teraz · OK, aby przełączyć lub zmienić nazwę"</string>
     <string name="text_weather" formatted="false">"Pogoda"</string>
     <string name="text_weather_a5c8c4" formatted="false">"POGODA"</string>
     <string name="text_weather_and_location" formatted="false">"Pogoda i lokalizacja"</string>
@@ -450,7 +412,6 @@
     <string name="weather_condition_snow">"Śnieg"</string>
     <string name="weather_condition_thunderstorms">"Burze z piorunami"</string>
 
-    <string name="control_item_memory" formatted="false">"Pamięć / Ostatnie aplikacje"</string>
     <string name="control_item_audio" formatted="false">"Wyjście audio"</string>
     <string name="control_item_ambient" formatted="false">"Tryb ambientowy / Ekran blokady"</string>
     <string name="control_item_power" formatted="false">"Wyłączanie / Ekran wyłączony"</string>
@@ -490,7 +451,6 @@
     <string name="text_add_as_many_custom_wallpapers_as_you_wan" formatted="false">"Dodaj dowolną liczbę własnych tapet, bez ograniczeń"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho" formatted="false">"Dodaj obrazy, filmy lub strony internetowe z telefonu albo komputera w tej samej sieci Wi-Fi."</string>
     <string name="text_add_subreddit" formatted="false">"Dodaj subreddit"</string>
-    <string name="text_add_user" formatted="false">"Dodaj użytkownika"</string>
     <string name="text_ambient_colour_themes_930057" formatted="false">"Motywy kolorów otoczenia"</string>
     <string name="text_ambient_themes" formatted="false">"MOTYWY OTOCZENIA"</string>
     <string name="text_android_power_menu" formatted="false">"Menu zasilania Androida"</string>
@@ -502,7 +462,6 @@
     <string name="text_blue_button" formatted="false">"Niebieski przycisk"</string>
     <string name="text_built_in_actions" formatted="false">"WBUDOWANE DZIAŁANIA"</string>
     <string name="text_button_mapper_control_panel" formatted="false">"Mapowanie przycisków i panel sterowania"</string>
-    <string name="text_by_default_live_news_automatically_syncs" formatted="false">"Domyślnie wiadomości na żywo dostosowują się do wybranego języka launchera. Wybór kraju powyżej zastępuje to ustawienie dla widżetu wiadomości."</string>
     <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Zmienia język tekstów na ekranie głównym oraz język daty, pogody i ustawień."</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"Wybierz zdjęcie lub motyw kolorów otoczenia jako tło aplikacji."</string>
     <string name="text_choose_tvos_launcher_when_asked" formatted="false">"Gdy pojawi się pytanie, wybierz 4TreesTV"</string>
@@ -530,7 +489,6 @@
     <string name="text_custom_scene_wallpaper_updated" formatted="false">"Zaktualizowano własną tapetę sceny."</string>
     <string name="text_custom_wallpaper_1e4315" formatted="false">"Własna tapeta #"</string>
     <string name="text_custom_wallpaper_mode_9acb13" formatted="false">"TRYB WŁASNEJ TAPETY"</string>
-    <string name="text_dashboard_widgets" formatted="false">"WIDŻETY PANELU"</string>
     <string name="text_date_time" formatted="false">"Data i godzina"</string>
     <string name="text_debloating_tv" formatted="false">"Oczyszczanie TV…"</string>
     <string name="text_default_app_launch_main_activity" formatted="false">"Domyślne uruchomienie aplikacji (główna aktywność)"</string>
@@ -619,7 +577,6 @@
     <string name="text_clear_all_remapped_buttons" formatted="false">"Wyczyść wszystkie przypisane przyciski"</string>
     <string name="text_clock_position" formatted="false">"Położenie zegara"</string>
     <string name="text_close" formatted="false">"Zamknij"</string>
-    <string name="text_colour" formatted="false">"Kolor"</string>
     <string name="text_connecting_to_local_adb_on_port_5555_and" formatted="false">"Łączenie z lokalnym ADB na porcie 5555 i udzielanie uprawnień…\n\nJeśli pojawi się okno z pytaniem „Zezwól na debugowanie przez USB?”, zaznacz „Zawsze zezwalaj” i naciśnij Zezwalaj."</string>
     <string name="text_continue_watching_5df929" formatted="false">"Kontynuuj oglądanie"</string>
     <string name="text_control_panel_actions_and_items_reset_to" formatted="false">"Działania i elementy panelu sterowania zresetowane do domyślnych."</string>
@@ -628,11 +585,9 @@
     <string name="text_could_not_load_selected_image" formatted="false">"Nie można załadować wybranego obrazu."</string>
     <string name="text_could_not_start_installer" formatted="false">"Nie można uruchomić instalatora."</string>
     <string name="text_couldn_t_search_check_the_internet_conne" formatted="false">"Nie można wyszukać. Sprawdź połączenie z internetem."</string>
-    <string name="text_country" formatted="false">"KRAJ"</string>
     <string name="text_custom_label" formatted="false">"Niestandardowa etykieta"</string>
     <string name="text_custom_wallpapers_unlimited" formatted="false">"NIESTANDARDOWE TAPETY (BEZ LIMITU)"</string>
     <string name="text_dark" formatted="false">"Ciemny"</string>
-    <string name="text_dash_news" formatted="false">"Aktualności na żywo"</string>
     <string name="text_dash_top_media" formatted="false">"Najlepsze filmy i seriale"</string>
     <string name="text_debloat_complete" formatted="false">"Debloat ukończony"</string>
     <string name="text_default_ambient_mode" formatted="false">"Domyślny (Tryb otoczenia)"</string>
@@ -792,7 +747,6 @@
     <string name="presentation_web_s_s_07f67a15" formatted="false">"{s} s"</string>
     <string name="presentation_web_m_m_79989309" formatted="false">"{m} min"</string>
     <string name="presentation_web_m_m_s_s_53e20375" formatted="false">"{m} min {s} s"</string>
-    <string name="text_emoji" formatted="false">"Emoji"</string>
     <string name="text_enable_accessibility_service_in_settings" formatted="false">"Włącz usługę ułatwień dostępu w ustawieniach, aby otworzyć menu zasilania Androida"</string>
     <string name="text_enable_adb_debugging" formatted="false">"Włącz debugowanie ADB"</string>
     <string name="text_enable_adb_for_persistent_mode" formatted="false">"Włączyć ADB dla trybu stałego?"</string>
@@ -836,7 +790,6 @@
     <string name="text_home_button_fix_enabled_d7a9be" formatted="false">"Poprawka przycisku Home jest włączona!"</string>
     <string name="text_home_button_fix_enabled_please_also_enab" formatted="false">"Poprawka przycisku Home jest włączona — włącz również powyższą usługę ułatwień dostępu, aby można było przechwycić przycisk Home."</string>
     <string name="text_home_button_fix_enabled_pressing_home_wi" formatted="false">"Poprawka przycisku Home jest włączona — naciśnięcie Home uruchomi 4TreesTV."</string>
-    <string name="text_home_screen_search_shortcut" formatted="false">"Skrót wyszukiwania na ekranie głównym"</string>
     <string name="text_how_to_watch" formatted="false">"JAK OGLĄDAĆ"</string>
     <string name="text_images" formatted="false">"obrazy"</string>
     <string name="text_in_control_center_needs_location_access" formatted="false">"W centrum sterowania (wymaga dostępu do lokalizacji)"</string>
@@ -848,7 +801,6 @@
     <string name="text_internal_storage" formatted="false">"Pamięć wewnętrzna"</string>
     <string name="text_iphone_duo" formatted="false">"iPhone Duo"</string>
     <string name="text_iphone_rounded" formatted="false">"iPhone Rounded"</string>
-    <string name="text_its_layout_and_continue_watching_list_wi" formatted="false">"Jego układ i lista kontynuowania oglądania zostaną usunięte."</string>
     <string name="text_just_your_background_for_now" formatted="false">"Na razie tylko Twoje tło"</string>
     <string name="text_keep_alive_disabled" formatted="false">"Podtrzymywanie działania wyłączone."</string>
     <string name="text_keep_alive_enabled" formatted="false">"Podtrzymywanie działania włączone."</string>
@@ -857,7 +809,6 @@
     <string name="text_last_channel" formatted="false">"Ostatni kanał"</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"Połącz odmiany Nuvio (np. Nuvio Native Legacy), które logują się na to samo konto Nuvio. Ich kafelki w doku będą pokazywać listę kontynuowania oglądania Nuvio, a wyszukiwarka będzie w nich otwierać tytuły."</string>
     <string name="text_listening" formatted="false">"Nasłuchiwanie…"</string>
-    <string name="text_live_news_headlines" formatted="false">"Najnowsze wiadomości"</string>
     <string name="text_loading_imdb_top" formatted="false">"Wczytywanie rankingu IMDb…"</string>
     <string name="text_loading_next_reddit_wallpaper" formatted="false">"Wczytywanie kolejnej tapety z Reddita…"</string>
     <string name="text_loading_top_headlines" formatted="false">"Wczytywanie najważniejszych wiadomości…"</string>
@@ -883,16 +834,11 @@
     <string name="text_movie" formatted="false">"Film"</string>
     <string name="text_mute_unmute_164" formatted="false">"Wycisz / włącz dźwięk (164)"</string>
     <string name="text_my_location" formatted="false">"Moja lokalizacja"</string>
-    <string name="text_new_profile" formatted="false">"Nowy profil"</string>
     <string name="text_news" formatted="false">"Wiadomości"</string>
-    <string name="text_news_country_auto" formatted="false">"Automatycznie (zgodnie z językiem interfejsu)"</string>
-    <string name="text_news_country_setting" formatted="false">"Kraj wiadomości na żywo"</string>
-    <string name="text_next_b8f003" formatted="false">"Następny: "</string>
     <string name="text_next_track" formatted="false">"Następny utwór"</string>
     <string name="text_next_wallpaper_b7a1c2" formatted="false">"Następna tapeta"</string>
     <string name="text_night_scenes_b6104d" formatted="false">"SCENY NOCNE"</string>
     <string name="text_night_scenes_custom_wallpaper" formatted="false">"Własna tapeta scen nocnych"</string>
-    <string name="text_no_apps_to_close" formatted="false">"Brak aplikacji do zamknięcia"</string>
     <string name="text_no_changelog_text_provided_for_this_rele" formatted="false">"Nie podano listy zmian dla tej wersji."</string>
     <string name="text_no_enabled_slides_in_the_active_playlist" formatted="false">"Brak włączonych slajdów na aktywnej liście odtwarzania"</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde" formatted="false">"Brak obrazów w tym folderze (otwórz podfolder poniżej)"</string>
@@ -919,7 +865,6 @@
     <string name="text_ok" formatted="false">"OK"</string>
     <string name="text_ok_to_change_hold_ok_to_move_back_to_go" formatted="false">"OK — zmień, przytrzymaj OK — przesuń, Wstecz — wróć"</string>
     <string name="text_ok_to_open_hold_ok_to_restore" formatted="false">"OK — otwórz · Przytrzymaj OK — przywróć"</string>
-    <string name="text_ok_to_switch_or_edit" formatted="false">"OK — przełącz lub edytuj"</string>
     <string name="text_on_default" formatted="false">"Wł. (domyślnie)"</string>
     <string name="text_on_the_lock_screen_only_clock_date_and_g" formatted="false">"Na ekranie blokady nad wybranym tłem wyświetlane są tylko zegar, data i powitanie. Naciśnięcie dowolnego przycisku pilota przywraca poprzedni ekran."</string>
     <string name="text_one_scene_has_to_stay_on" formatted="false">"Co najmniej jedna scena musi pozostać włączona."</string>
@@ -957,7 +902,6 @@
     <string name="text_presentation_isn_t_on_screen" formatted="false">"Prezentacja nie jest wyświetlana"</string>
     <string name="text_presentation_isn_t_on_screen_start_it_fr" formatted="false">"Prezentacja nie jest wyświetlana. Uruchom ją na telewizorze lub włącz opcję „Uruchamiaj przy starcie”."</string>
     <string name="text_press_back_again_to_exit" formatted="false">"Naciśnij ponownie Wstecz, aby wyjść"</string>
-    <string name="text_press_ok_to_select_this_country" formatted="false">"Naciśnij OK, aby wybrać ten kraj"</string>
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"Naciśnij przycisk pilota, który chcesz przypisać ponownie…\n\n(Klawisze kierunkowe, OK i Wstecz pozostają dostępne do zwykłej nawigacji.)"</string>
     <string name="text_preview" formatted="false">"Podgląd"</string>
     <string name="text_preview_lock_screen_now" formatted="false">"Wyświetl teraz podgląd ekranu blokady"</string>
@@ -965,7 +909,7 @@
     <string name="text_profile" formatted="false">"Profil "</string>
     <string name="text_protected_core_package" formatted="false">"Chroniony pakiet systemowy"</string>
     <string name="text_purple" formatted="false">"Fioletowy"</string>
-    <string name="text_recent_apps_manager_cannot_clear_apps_wh" formatted="false">"Menedżer ostatnich aplikacji nie może ich czyścić, gdy aktywny jest bezpieczny tryb ADB.\n\nAby korzystać z ostatnich aplikacji, włącz stały tryb ADB w Ustawienia › Zaawansowane › Tryb działania ADB."</string>
+    <string name="text_recent_apps_manager_cannot_clear_apps_wh" formatted="false">"Menedżer ostatnich aplikacji nie może ich czyścić, gdy aktywny jest bezpieczny tryb ADB.\n\nAby korzystać z ostatnich aplikacji, włącz stały tryb ADB w Ustawienia › This TV › Permissions and connection › Tryb działania ADB."</string>
     <string name="text_recent_apps_switcher" formatted="false">"Przełączanie ostatnich aplikacji"</string>
     <string name="text_recent_searches" formatted="false">"Ostatnie wyszukiwania"</string>
     <string name="text_recommendations" formatted="false">"Rekomendacje"</string>
@@ -989,7 +933,6 @@
     <string name="text_remove_this_wallpaper" formatted="false">"Usuń tę tapetę"</string>
     <string name="text_remove_wallpaper" formatted="false">"Usuń tapetę #"</string>
     <string name="text_rename_app" formatted="false">"Zmień nazwę aplikacji"</string>
-    <string name="text_rename_profile" formatted="false">"Zmień nazwę profilu"</string>
     <string name="text_repair" formatted="false">"Napraw"</string>
     <string name="text_replace_wallpaper" formatted="false">"Zastąp tapetę #"</string>
     <string name="text_reset_043c3c" formatted="false">"RESETUJ"</string>
@@ -1083,7 +1026,6 @@
     <string name="text_tmdb_connected" formatted="false">"Połączono z TMDB"</string>
     <string name="text_to_see_what_you_watch_here_allow_it_in_s" formatted="false">"Aby zobaczyć tutaj oglądane materiały, zezwól na to w Ustawienia → Uprawnienia."</string>
     <string name="text_top_movies_web_series" formatted="false">"Najpopularniejsze filmy i seriale internetowe"</string>
-    <string name="text_top_right_search_shortcut" formatted="false">"Skrót wyszukiwania w prawym górnym rogu"</string>
     <string name="text_top_shelf_content" formatted="false">"ZAWARTOŚĆ GÓRNEJ PÓŁKI"</string>
     <string name="text_trending" formatted="false">"Popularne"</string>
     <string name="text_turn_off_custom_image" formatted="false">"Wyłącz własny obraz"</string>
@@ -1102,7 +1044,6 @@
     <string name="text_tvos_launcher_works_best_as_the_home_scr" formatted="false">"4TreesTV działa najlepiej jako ekran główny. Przyznaj te uprawnienia jednorazowo; funkcje nieobsługiwane przez telewizor zostaną pominięte."</string>
     <string name="text_unexpected_server_error" formatted="false">"Nieoczekiwany błąd serwera"</string>
     <string name="text_uninstall_3fd78c" formatted="false">"Odinstaluj"</string>
-    <string name="text_uninstall_f2f89e" formatted="false">"ODINSTALUJ"</string>
     <string name="text_uninstall_tvos_launcher" formatted="false">"Odinstaluj 4TreesTV"</string>
     <string name="text_unsupported_playback_command" formatted="false">"Nieobsługiwane polecenie odtwarzania"</string>
     <string name="text_up_and_down_to_move_ok_when_done" formatted="false">"Góra i dół — przesuń, OK — zakończ"</string>
@@ -1120,7 +1061,6 @@
     <string name="text_use_built_in_android_tv_shortcut" formatted="false">"Użyj wbudowanego skrótu Android TV"</string>
     <string name="text_use_custom_background" formatted="false">"Użyj własnego tła"</string>
     <string name="text_use_folder_shuffle_background" formatted="false">"Użyj losowego tła z folderu"</string>
-    <string name="text_used_clean" formatted="false">"% zajęte · Wyczyść"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and" formatted="false">"Używa lokalnego ADB do przyznania uprawnień i pozostawia ADB otwarte"</string>
     <string name="text_video_failed_1_s_2_s" formatted="false">"Błąd filmu: %1$s\n%2$s"</string>
     <string name="text_video_failed_1_s_media_error_2_d_3_d" formatted="false">"Błąd filmu: %1$s\nBłąd multimediów %2$d (%3$d)"</string>
@@ -1143,7 +1083,6 @@
     <string name="text_white" formatted="false">"Biały"</string>
     <string name="text_who_s_watching" formatted="false">"Kto ogląda?"</string>
     <string name="text_wi_fi" formatted="false">"Wi-Fi"</string>
-    <string name="text_widget_settings" formatted="false">"USTAWIENIA WIDŻETÓW"</string>
     <string name="text_yellow" formatted="false">"Żółty"</string>
     <string name="text_yellow_button" formatted="false">"Żółty przycisk"</string>
     <string name="text_you_need_the_adb_mode_enabled_for_this_t" formatted="false">"Do tego kroku diagnostyki wymagany jest włączony tryb ADB. Tryb ADB można później zmienić w ustawieniach.\n\nCzy chcesz teraz włączyć ADB, czy pominąć ten krok?"</string>
@@ -1419,7 +1358,7 @@
     <string name="text_dash_notes">"Wspólne notatki"</string>
 
     <!-- Updater ADB-to-manual fallback strings -->
-    <string name="update_adb_fail_auth_required">"Wymagana jest autoryzacja ADB lub została cofnięta. Sparuj ponownie w Ustawienia → Zaawansowane → Lokalny ADB lub zainstaluj ręcznie poniżej."</string>
+    <string name="update_adb_fail_auth_required">"Wymagana jest autoryzacja ADB lub została cofnięta. Sparuj ponownie w Ustawienia → This TV → Permissions and connection → Lokalny ADB lub zainstaluj ręcznie poniżej."</string>
     <string name="update_adb_fail_blocked">"Telewizor zablokował automatyczną instalację przez ADB (%1$s)."</string>
     <string name="update_adb_fail_generic">"Nie udało się ukończyć automatycznej instalacji ADB (%1$s)."</string>
     <string name="update_adb_fail_port_closed">"Port ADB jest nieosiągalny na tym telewizorze."</string>
@@ -1435,13 +1374,6 @@
     <string name="update_manual_title">"Instalacja ręczna — v%1$s"</string>
 
     <!-- Full 100% locale coverage strings -->
-    <string name="widget_cleanup_cleaning">"Czyszczenie…"</string>
-    <string name="widget_cleanup_free_short">"%1$s wolne"</string>
-    <string name="widget_cleanup_freed_mb">"Zwolniono %1$d MB"</string>
-    <string name="widget_cleanup_optimized">"Pamięć zoptymalizowana"</string>
-    <string name="widget_cleanup_tap_clean">"Naciśnij OK, aby wyczyścić pamięć"</string>
-    <string name="widget_cleanup_title">"Czyszczenie pamięci"</string>
-    <string name="widget_cleanup_used_of">"%1$s / %2$s"</string>
 
     <string name="cal_source_lunar">"Kalendarz księżycowy"</string>
     <string name="text_wallpaper_quality">"Jakość tapety"</string>
@@ -1522,4 +1454,5 @@
     <string name="setup_profile_pin_title" formatted="false">"Blokada PIN profilu"</string>
     <string name="setup_profile_pin_set" formatted="false">"Ustawiono 4-cyfrowy PIN · Naciśnij, aby zmienić/usunąć"</string>
     <string name="setup_profile_pin_optional" formatted="false">"Opcjonalne · Chroń zmianę profilu kodem PIN"</string>
+    <string name="text_filter_b3bfd1" formatted="false">"Filtruj"</string>
 </resources>

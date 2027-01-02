@@ -17,7 +17,8 @@ import java.util.List;
 
 /**
  * Launcher profiles (like Apple TV's "Who's watching?"). Each profile keeps its own home layout
- * (order, hidden apps), background, top-shelf tab and Continue Watching list. No lock.
+ * (order, hidden apps), background, widgets, notes, calendar and Continue Watching list, and can have a PIN.
+ * While nobody is signed in, the TV shows the Unknown User's Home Screen.
  * The first profile ("p1") uses the original storage, so nothing is lost when profiles are added.
  */
 final class Profiles {
@@ -26,8 +27,83 @@ final class Profiles {
     /** At most four profiles. */
     static final int MAX = 4;
 
-    static boolean canAdd(Context c) {
-        return list(c).size() < MAX;
+    /** The name the app gives its own first profile, which doesn't count until it is edited. */
+    static final String DEFAULT_NAME = "Person 1";
+
+    /** Nobody is signed in: all apps and the time, weather and news, and nothing that belongs to a person. */
+    static final String GUEST = "guest";
+
+    private static final String SESSION = "session";
+    static final String SESSION_PREFS = SESSION;
+
+    /** A profile can be picked once it has a name of its own. A PIN means that someone set it up, too. */
+    static boolean isSetUp(Context c, Profile p) {
+        String n = p.name == null ? "" : p.name.trim();
+        return !n.isEmpty() && (!n.equals(DEFAULT_NAME) || PinLock.hasProfilePin(c, p.id));
+    }
+
+    /** The profiles that are set up. While there are none, the TV is always anonymous. */
+    static List<Profile> ready(Context c) {
+        List<Profile> out = new ArrayList<>();
+        for (Profile p : list(c)) if (isSetUp(c, p)) out.add(p);
+        return out;
+    }
+
+    static boolean anyReady(Context c) {
+        return !ready(c).isEmpty();
+    }
+
+    // ---------------------------------------------------------------- who is signed in
+
+    /** Time the TV has spent asleep since it started. It grows only in standby. */
+    private static long slept() {
+        return android.os.SystemClock.elapsedRealtime() - android.os.SystemClock.uptimeMillis();
+    }
+
+    /**
+     * The signed-in profile's id, {@link #GUEST} when the person chose to stay anonymous, or empty
+     * when nobody has been asked yet. A restart or standby always ends the session, also when
+     * Android had closed the app in the meantime.
+     */
+    static String session(Context c) {
+        SharedPreferences sp = c.getSharedPreferences(SESSION, Context.MODE_PRIVATE);
+        String id = sp.getString("id", "");
+        if (id.isEmpty()) return "";
+        if (sp.getLong("boot", -1L) != PinLock.bootId(c) || slept() - sp.getLong("slept", 0L) > 60_000L) return "";
+        return id;
+    }
+
+    /** Signs a profile in, or records that the person stays anonymous ({@link #GUEST}). */
+    static void signIn(Context c, String id) {
+        c.getSharedPreferences(SESSION, Context.MODE_PRIVATE).edit()
+                .putString("id", id).putLong("boot", PinLock.bootId(c)).putLong("slept", slept()).apply();
+        if (!GUEST.equals(id)) store(c).edit().putString("current", id).apply();
+        MainActivity.onSessionChanged();
+    }
+
+    /** Back to the Unknown User, because the screen went blank or the TV went to sleep. */
+    static void signOut(Context c) {
+        c.getSharedPreferences(SESSION, Context.MODE_PRIVATE).edit().clear().apply();
+        MainActivity.onSessionChanged();
+    }
+
+    static boolean isGuest(Context c) {
+        String id = session(c);
+        if (id.isEmpty() || GUEST.equals(id)) return true;
+        for (Profile p : ready(c)) if (p.id.equals(id)) return false;
+        return true;
+    }
+
+    /** True when "Who's Watching?" has to be asked: a profile is set up, and nobody has answered yet. */
+    static boolean mustAsk(Context c) {
+        return session(c).isEmpty() && anyReady(c);
+    }
+
+    private static Profile guest() {
+        Profile p = new Profile();
+        p.id = GUEST;
+        p.name = "";
+        return p;
     }
 
     static String switchLabel(Context c, String name) {
@@ -116,7 +192,7 @@ final class Profiles {
         if (out.isEmpty()) {
             Profile p1 = new Profile();
             p1.id = "p1";
-            p1.name = "Person 1";
+            p1.name = DEFAULT_NAME;
             p1.color = 0;
             out.add(p1);
         }
@@ -161,15 +237,25 @@ final class Profiles {
         store(c).edit().putString("list", a.toString()).apply();
     }
 
+    /** The signed-in profile. The Unknown User has the id {@link #GUEST} and no name. */
     static Profile current(Context c) {
-        String id = store(c).getString("current", "p1");
-        List<Profile> ps = list(c);
-        for (Profile p : ps) if (p.id.equals(id)) return p;
-        return ps.get(0);
+        String id = session(c);
+        if (!id.isEmpty() && !GUEST.equals(id)) {
+            for (Profile p : ready(c)) if (p.id.equals(id)) return p;
+        }
+        return guest();
     }
 
-    static void setCurrent(Context c, String id) {
-        store(c).edit().putString("current", id).apply();
+    /** The place for a new profile: the app's own first one while it is unedited, which keeps its layout. */
+    static Profile setUpNext(Context c, String name) {
+        for (Profile p : list(c)) {
+            if (!isSetUp(c, p)) {
+                p.name = name;
+                update(c, p);
+                return p;
+            }
+        }
+        return add(c, name);
     }
 
     static Profile add(Context c, String name) {
@@ -211,38 +297,44 @@ final class Profiles {
         save(c, ps);
     }
 
-    /** Removes a profile and its layout and Continue Watching data (never the last profile). */
+    /**
+     * Removes a profile with everything that belongs to it. The first profile's layout is also the
+     * TV's own, which the Unknown User sees, so that stays and the place becomes "Not set up" again.
+     */
     static void delete(Context c, String id) {
-        List<Profile> ps = list(c);
-        if (ps.size() <= 1) return;
         List<Profile> keep = new ArrayList<>();
-        for (Profile p : ps) if (!p.id.equals(id)) keep.add(p);
-        save(c, keep);
+        for (Profile p : list(c)) if (!p.id.equals(id)) keep.add(p);
         PinLock.clearProfilePin(c, id);
-        c.getSharedPreferences(prefsName(id), Context.MODE_PRIVATE).edit().clear().apply();
+        if (id.equals("p1")) {
+            homePrefs(c, id).edit().remove(Search.K_RECENT).apply();
+            Profile p1 = new Profile();
+            p1.id = id;
+            p1.name = DEFAULT_NAME;
+            keep.add(0, p1);
+        } else {
+            homePrefs(c, id).edit().clear().apply();
+        }
+        save(c, keep);
+        HomeDashboard.forgetProfile(c, id);
         new java.io.File(c.getFilesDir(), continueFile(id)).delete();
-        if (current(c).id.equals(id) || store(c).getString("current", "p1").equals(id)) setCurrent(c, keep.get(0).id);
-    }
-
-    static boolean askOnWake(Context c) {
-        return store(c).getBoolean("ask_on_wake", false);
-    }
-
-    static void setAskOnWake(Context c, boolean on) {
-        store(c).edit().putBoolean("ask_on_wake", on).apply();
+        if (session(c).equals(id)) signIn(c, GUEST);
     }
 
     static String prefsName(String id) {
-        return id.equals("p1") ? "home" : "home_" + id;
+        return id.equals("p1") || id.equals(GUEST) ? "home" : "home_" + id;
     }
 
     static String continueFile(String id) {
         return id.equals("p1") ? "continue.json" : "continue_" + id + ".json";
     }
 
-    /** Layout/background preferences of the current profile. */
+    /** Layout/background preferences of the current profile. The Unknown User sees the TV's own, the first profile's. */
     static SharedPreferences homePrefs(Context c) {
-        return c.getSharedPreferences(prefsName(current(c).id), Context.MODE_PRIVATE);
+        return homePrefs(c, current(c).id);
+    }
+
+    private static SharedPreferences homePrefs(Context c, String id) {
+        return c.getSharedPreferences(prefsName(id), Context.MODE_PRIVATE);
     }
 
     static String initials(String name) {
@@ -258,6 +350,14 @@ final class Profiles {
     static Bitmap avatar(Context c, Profile p, int size) {
         Bitmap b = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888);
         Canvas cv = new Canvas(b);
+        if (GUEST.equals(p.id)) {
+            Paint disc = new Paint(Paint.ANTI_ALIAS_FLAG);
+            disc.setColor(0x33FFFFFF);
+            cv.drawCircle(size / 2f, size / 2f, size / 2f, disc);
+            Bitmap g = Glyphs.get("person", Math.round(size * 0.56f), Color.WHITE);
+            if (g != null) cv.drawBitmap(g, (size - g.getWidth()) / 2f, (size - g.getHeight()) / 2f, null);
+            return b;
+        }
         Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG | Paint.DITHER_FLAG);
         int[] g = COLORS[Math.max(0, Math.min(COLORS.length - 1, p.color))];
         paint.setColor(g[0]);

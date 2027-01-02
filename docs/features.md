@@ -16,7 +16,7 @@ The first time 4TreesTV opens it walks through Apple-style pages, one question e
 goes back):
 
 1. **Welcome**, fading through Indian and world languages, then *Get Started*.
-2. **Create Your Profile**: a name and an emoji avatar.
+2. **Create Your Profile**: a name and an emoji avatar. Without a name the TV stays anonymous.
 3. **Choose a look**: the background, previewed live behind the page.
 4. **Your Home Screen** (this profile): Recommendations, News and Continue Watching on/off.
 5. **Weather**: use my location (shows the detected city), choose a city, or don't show weather.
@@ -25,7 +25,7 @@ goes back):
    allow whatever else the TV supports (each ticks when done; unsupported ones are left out).
 8. **You're All Set** → Home.
 
-Settings → Home → **Run setup again** repeats it. If Home is pressed mid-way, setup resumes.
+Settings → This TV → **Run first-time setup again** repeats it. If Home is pressed mid-way, setup resumes.
 
 | | | |
 |---|---|---|
@@ -123,7 +123,7 @@ it, so it can't open 4TreesTV's Search.)
 - **Any service, no list**: 4TreesTV matches each service to its app itself — the app named in the
   service's Android TV link, an installed app that opens the service's website, or an installed
   app with the same name — so new services work without an update.
-- Settings → Home → Search: turn Movies & TV results off, or clear recent searches. Searches go
+- Settings → Apps: turn Movies & TV results off, or clear recent searches. Searches go
   only to JustWatch (and Stremio's catalogue when Stremio/Nuvio is installed); nothing is logged.
 
 | | |
@@ -151,15 +151,14 @@ Full-screen artwork behind the dock while a dock app is focused. One carousel ho
   Source; with Stremio chosen, *Opens in* shows which app will be used.
 
   ![Stremio as the source](images/settings-stremio.jpg)
-- **News**: India, local (your city, from the weather location) and world, from Indian newsrooms'
-  RSS feeds with large images: Times of India, Hindustan Times, The Indian Express, India Today and
-  News18 by default (NDTV and The Hindu optional). An editorial layout made for reading: headline,
-  summary, section, newsroom and age; no button. Updates every 30 minutes (15/30/60).
+- **News**: the US and World News sources that the profile has on, when a story has a large image. An
+  editorial layout made for reading: headline, summary, section, newsroom and age; no button. Updates
+  every 30 minutes.
 - Each profile chooses what it shows (Settings → Top Shelf / Continue Watching, or setup).
 
 ## Idle full-screen carousel
 
-After 20 seconds without input on Home (Settings → Home: Off, 10, 20, 30 or 60 s) the dock and grid
+After 20 seconds without input on Home (Off, 10, 20, 30 or 60 s) the dock and grid
 slide down, the weather pill fades, and the carousel keeps playing full screen with its title and
 summary at the bottom. The first key press only brings the Home Screen back.
 
@@ -186,7 +185,7 @@ tile turns solid white.
 | Tile | What it does |
 |---|---|
 | Power Off | Puts the TV to sleep (see [Permissions](#permissions)) |
-| Memory | Usage bar; OK closes the apps opened from Home since the last clean |
+| Recent Apps | Opens Recent Apps, where apps can be closed |
 | Wi-Fi | Network name; opens Wi-Fi settings |
 | Do Not Disturb | On / off |
 | Audio | Current output; opens sound settings |
@@ -197,12 +196,16 @@ tile turns solid white.
 
 ## Profiles
 
-- Up to **4 profiles**, each with a **unique emoji** on a pastel circle.
-- Each keeps its own app layout and hidden apps, background, carousel choices and Continue Watching.
-- The avatar opens a full-screen **Who's Watching?** switcher with large centred avatars over a
-  blurred Home Screen and **+ Add User**. Long-press OK (or Menu) on a profile: Rename, Change
-  Emoji, Change Colour, Delete.
-- With two or more profiles, the switcher can appear when the TV wakes (Settings → Profiles).
+- **Unknown User**: how the TV starts, and where it goes back to when the screen goes blank. All apps,
+  time, weather and news. Calendar, Notes, Continue Watching and names stay hidden.
+- **Who's Watching?** opens when the TV wakes or is turned on, and from the button at the top right of
+  Home. It lists only the profiles that are set up, and **Keep anonymous**. Back keeps the TV anonymous.
+- A profile is set up once it has a name of its own. With none set up, the TV never asks and shows no
+  profile button.
+- Up to **4 profiles** (Settings → People), each with a **unique emoji** on a pastel circle, and its own
+  app layout and hidden apps, background, widgets, notes, calendar, carousel choices and Continue Watching.
+- **PIN**, optional for each profile: asked when the profile is opened, and before Settings. From the
+  Unknown User, Settings asks who is watching first.
 
 ## Inputs
 
@@ -244,13 +247,21 @@ The receiver's name is set in the AirPlay app (e.g. "Mi Box").
 ## Navigation sounds
 
 Android TV's own system sounds: a focus sound per D-pad direction and the key click on select and
-Back, at 60% of the normal level. Settings → Home → Navigation sounds.
+Back, at 60% of the normal level. Settings → Remote and Control Panel.
 
 ## Settings
 
-Opened from **Home Settings** in the Apps folder, or from the gear in Control Center. A main list opens a page per section (Back returns):
-Profiles, Top Shelf, Presentation, Inputs, Weather, Continue Watching, Home, Permissions, About, and
-the TV's own settings.
+Opened from **Home Settings** in the Apps folder, or from the gear in Control Center. Seven menus (Back returns):
+
+| Menu | What is in it |
+|---|---|
+| Home Screen | Look, scenes and wallpapers, clock, dock, the top-right buttons |
+| Widgets | The widgets of whoever is signed in, their sources, how see-through they are, and the Cinema and Plex widgets |
+| Apps | Apps, hidden apps, App Lock, search, Continue Watching |
+| People | The four places for profiles, and the widgets of the Unknown User |
+| Remote and Control Panel | Button mapper, Control Panel, click sounds, the Home and volume button fixes |
+| This TV | Room name, language, start and blank screen, presentation, Plex Manager, backup, permissions and connection, reset |
+| About | Features, Wish List and Parked Items, updates, version |
 
 **Language**: Vietnamese is available alongside the other supported languages, including Hebrew. In Hebrew, Settings, first-time setup, dialogs and the
 Presentation web page are mirrored right to left; the Home screen keeps its layout (dock order, clock

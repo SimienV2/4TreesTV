@@ -2841,7 +2841,8 @@ public final class CustomMedia {
 
         org.json.JSONObject prefsObj = new org.json.JSONObject();
         for (String pName : prefNames) {
-            if (pName == null || pName.isEmpty() || PrivateStore.PREFS.equals(pName)) continue;
+            if (pName == null || pName.isEmpty() || PrivateStore.PREFS.equals(pName)
+                    || Profiles.SESSION_PREFS.equals(pName)) continue;
             SharedPreferences sp = c.getSharedPreferences(pName, Context.MODE_PRIVATE);
             Map<String, ?> all = sp.getAll();
             if (all == null || all.isEmpty()) continue;
@@ -2904,7 +2905,7 @@ public final class CustomMedia {
             org.json.JSONObject entriesObj = prefsObj.optJSONObject(pName);
             if (entriesObj == null) continue;
             // The network share and the Plex Manager key belong to this TV, whatever a file says.
-            if (PrivateStore.PREFS.equals(pName)) continue;
+            if (PrivateStore.PREFS.equals(pName) || Profiles.SESSION_PREFS.equals(pName)) continue;
 
             SharedPreferences.Editor ed = c.getSharedPreferences(pName, Context.MODE_PRIVATE).edit();
             ed.clear();
@@ -2940,6 +2941,8 @@ public final class CustomMedia {
         }
         ThisTv.keepOwnNameAfterRestore(c, ownRoom, ownRoomAt, ThisTv.room(c));
         LocalAdb.keepOwnPairingAfterRestore(c, ownAdb);
+        // The people in the backup may be others: start again as the Unknown User.
+        Profiles.signOut(c);
         I18n.resetCache();
         if (PowerService.instance != null) {
             PowerService.instance.syncVolumeHoldFix();

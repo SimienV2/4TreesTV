@@ -54,12 +54,9 @@ final class PinLock {
     private static final String KEY_APP_PIN = "app_lock_pin_hash";
     private static final String KEY_LOCKED_APPS = "app_lock_pkgs";
     private static final String KEY_PROFILE_PREFIX = "profile_pin_hash_";
-    private static final String KEY_BOOT_UNLOCKED_COUNT = "boot_unlocked_count";
-    private static final String KEY_BOOT_UNLOCKED_EPOCH = "boot_unlocked_epoch";
     private static final int PIN_LEN = 4;
 
     private static final Handler MAIN = new Handler(Looper.getMainLooper());
-    private static boolean inMemoryBootUnlocked = false;
     private static Dialog activeDialog;
     private static WindowManager activeWm;
     private static FrameLayout activeOverlayRoot;
@@ -177,7 +174,6 @@ final class PinLock {
     static void setProfilePin(Context c, String profileId, String pin) {
         if (c == null || profileId == null || profileId.isEmpty() || pin == null || pin.length() != PIN_LEN) return;
         prefs(c).edit().putString(KEY_PROFILE_PREFIX + profileId, hashPin("profile:" + profileId, pin)).apply();
-        markBootUnlocked(c);
     }
 
     static void clearProfilePin(Context c, String profileId) {
@@ -200,42 +196,12 @@ final class PinLock {
         return (System.currentTimeMillis() - SystemClock.elapsedRealtime()) / 60_000L;
     }
 
-    static boolean needsBootUnlock(Context c) {
-        if (c == null || inMemoryBootUnlocked) return false;
-        Profiles.Profile cur = Profiles.current(c);
-        if (cur == null || !hasProfilePin(c, cur.id)) {
-            markBootUnlocked(c);
-            return false;
-        }
-        SharedPreferences p = prefs(c);
-        int bc = currentBootCount(c);
-        if (bc >= 0) {
-            int saved = p.getInt(KEY_BOOT_UNLOCKED_COUNT, -1);
-            if (saved == bc) {
-                inMemoryBootUnlocked = true;
-                return false;
-            }
-            return true;
-        }
-        long savedEpoch = p.getLong(KEY_BOOT_UNLOCKED_EPOCH, Long.MIN_VALUE);
-        long curEpoch = currentBootEpochMin();
-        if (savedEpoch != Long.MIN_VALUE && Math.abs(curEpoch - savedEpoch) <= 2L) {
-            inMemoryBootUnlocked = true;
-            return false;
-        }
-        return true;
-    }
-
-    static void markBootUnlocked(Context c) {
-        inMemoryBootUnlocked = true;
-        if (c == null) return;
-        SharedPreferences.Editor ed = prefs(c).edit();
-        int bc = currentBootCount(c);
-        if (bc >= 0) {
-            ed.putInt(KEY_BOOT_UNLOCKED_COUNT, bc);
-        }
-        ed.putLong(KEY_BOOT_UNLOCKED_EPOCH, currentBootEpochMin());
-        ed.apply();
+    /** The same number until the TV restarts. */
+    static long bootId(Context c) {
+        int count = currentBootCount(c);
+        if (count >= 0) return count;
+        // Before Android 7: the hour the TV started. A session that ends early only asks once more.
+        return currentBootEpochMin() / 60L;
     }
 
     // ---------------------------------------------------------------- Guard Helpers
@@ -252,27 +218,16 @@ final class PinLock {
         promptVerifyPin(c, title, sub, pin -> verifyAppLockPin(c, pin), launchAction);
     }
 
-    static void guardProfileSwitch(
-            Context c,
-            Profiles.Profile target,
-            boolean requireEvenIfCurrent,
-            Runnable switchAction) {
-        if (switchAction == null) return;
-        if (target == null || !hasProfilePin(c, target.id)) {
-            switchAction.run();
+    /** Runs {@code then} right away for a profile without a PIN, and otherwise once the PIN is right. */
+    static void guardProfile(Context c, Profiles.Profile p, Runnable then, Runnable onCancel) {
+        if (!hasProfilePin(c, p.id)) {
+            then.run();
             return;
         }
-        if (!requireEvenIfCurrent && Profiles.current(c).id.equals(target.id)) {
-            switchAction.run();
-            return;
-        }
-        String name = I18n.profileName(c, target.name);
-        String title = I18n.resourceString(c, R.string.profile_unlock_title, name);
-        String sub = I18n.resourceString(c, R.string.pin_enter_to_switch_profile);
-        promptVerifyPin(c, title, sub, pin -> verifyProfilePin(c, target.id, pin), () -> {
-            markBootUnlocked(c);
-            switchAction.run();
-        });
+        String name = I18n.profileName(c, p.name);
+        promptVerifyPin(c, I18n.resourceString(c, R.string.profile_unlock_title, name),
+                I18n.resourceString(c, R.string.pin_enter_to_switch_profile), true,
+                pin -> verifyProfilePin(c, p.id, pin), then, onCancel);
     }
 
     // ---------------------------------------------------------------- TV Number Keypad UI

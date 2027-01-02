@@ -47,7 +47,7 @@ Press Home on the remote — 4TreesTV opens.
 
 ## One-time permissions
 
-4TreesTV asks for these **on screen** (setup's last page and Settings → Permissions): Android's prompts,
+4TreesTV asks for these **on screen** (setup's last page and Settings → This TV → Permissions and connection): Android's prompts,
 the system's own settings screens, or 4TreesTV's accessibility switch. The commands below are only a
 last resort for TVs that have no such screen.
 

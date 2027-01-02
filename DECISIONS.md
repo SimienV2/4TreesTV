@@ -14,7 +14,7 @@ What the owner decided, and why. Read the entry before changing something, and u
 - Decided: the interface and menu navigation must not be confusing.
 - Agree the layout with the owner before writing code.
 
-Simpler menus, feature F2. Ready. The owner's words on the pictures (2027-01-02): "menu updates - good", "this TV - good".
+Simpler menus, feature F2. Built in 1.0.003. The owner's words on the pictures (2027-01-02): "menu updates - good", "this TV - good".
 - Decided: Home Settings goes from 11 menus to 7, in this order. Pictures: [today and simpler](docs/images/mockups/menus-today-and-simpler.jpg), [Widgets](docs/images/mockups/menu-widgets.jpg), [This TV](docs/images/mockups/menu-this-tv.jpg).
 
 | New menu | What is in it | Comes from |
@@ -30,7 +30,7 @@ Simpler menus, feature F2. Ready. The owner's words on the pictures (2027-01-02)
 - Build note: every setting that exists today must still be there. List them all before moving any, including the ones the pictures don't show, such as Plex Manager, Keep Alive, Caffeine, the ADB settings, Disable system launchers, Ad-blocking Private DNS, network backup and Uninstall.
 - Build note: some settings are in two places today, such as backup (Quick settings and About) and the weather and search shortcuts. Each gets one place.
 - Build note: update messages and documents that name a menu path, such as "Settings › Advanced › ADB operating mode".
-- Build note: a row in the Widgets picture for a source that isn't built yet (F5, F22) is added with that source, not before.
+- Build note: a row in the Widgets picture for a source that isn't built yet (F22, F24) is added with that source, not before.
 
 ## Settings access
 Feature F1. Built in 1.0.001.
@@ -76,20 +76,22 @@ Feature F4. Planned. The owner's words:
 - "As the clock moves around the screen based on its rotation and layout, this will feel like its live and in constant updates."
 - A custom RSS feed may come later. It is on the Wish List.
 - Keep: the Home Screen's open landscape and large clock, as decided in Look and style.
-- Open: where the information goes, which Plex Manager information to show beyond the widget sources in F5, and which teams, leagues, news sources and zip codes.
+- Open: where the information goes, which Plex Manager information to show beyond the widget sources in F24, and which teams, leagues, news sources and zip codes.
 
 ## Connection to Plex Manager
-Used by F4, F5, F6, F9 and F22.
+Used by F4, F6, F9, F22 and F24.
 - Largely settled: 4TreesTV uses Plex Manager's own TV connection, a two-way API with pairing. The Plex Manager project reported it live on 2027-01-01. 4TreesTV pairs with it and keeps its own entry up to date since 1.0.002.
 - Still missing: the data for the widgets. The API was asked to leave room for it, and adding it is work for the Plex Manager project.
+- Asked for on 2027-01-02, as a feature the owner can paste into the Plex Manager project: most watched, recently added, watching now and unread messages, as read-only calls, and linking a 4TreesTV profile to a Plex Manager user with a code that the user types in Plex Manager. Posters come through Plex Manager. Watching now works only for a profile linked to an Admin.
 - Check the API's current guide, in the Plex Manager project, before building.
 
 ## Home Screen Widgets
-Feature F5. Planned. Related to F4 (Live Home Screen), F6 and F7. The owner's words:
+Feature F5. Built in 1.0.003. Related to F4 (Live Home Screen), F7, F17 and F24. The Plex Manager sources in this list were split off as F24 ("Yes, Split the widgets", 2027-01-02): see [Plex Manager widgets](#plex-manager-widgets). The owner's words:
 - "Updates to Widgets on the Home Screen"
 - "transparency should be 20% and configurable as part of settings"
 - "Widget Sources are going to include":
   - US News Headlines
+  - World News Headlines (added 2027-01-02)
   - US Sports Headlines
   - Entertainment News
   - Weather
@@ -108,20 +110,74 @@ The owner's words on the pictures (2027-01-02):
 - Build note: name the setting so it can't be misread, because "20%" was. The number on the screen must match what the label says.
 - Decided: the widgets stay in the one row they have today, above the dock. Left and Right move along it. [Picture](docs/images/mockups/widgets-row-moved-along.jpg).
 - Decided: each headline shows its source's own real icon. Weather has a cloud, and the calendar has a calendar, beside the widget's name.
-- Open: which news sources to use. The owner wants to review the list. The sources in the pictures were examples, not checked for free headlines.
+- Decided (2027-01-02): each profile has its own widgets, including its notes and calendar. The owner's words: "Yes, each profile has their own widgets".
+- Build note: today they are stored once per TV. Keep what is already there when this is built, so no one's notes or widget choices are lost in the update.
+
+Sources. The owner's words (2027-01-02): "Remove FOX News", "Sports is good", "Entertainment is good", "please add all five" (AP, Reuters, Sky News, BBC News and Al Jazeera), and "For international News, I actually want headlines from international sources about international News; not international sources for U. S. News." All are free feeds that need no account, and each returned current headlines when checked, except where noted.
+
+| Widget | Source | Feed | Status |
+|---|---|---|---|
+| News | NPR | `https://feeds.npr.org/1001/rss.xml` | Decided |
+| News | CBS News | `https://www.cbsnews.com/latest/rss/main` | Decided |
+| News | NBC News | `https://feeds.nbcnews.com/nbcnews/public/news` | Decided |
+| News | ABC News | `https://abcnews.com/abcnews/topstories` | Decided |
+| News | PBS News | `https://www.pbs.org/newshour/feeds/rss/headlines` | Decided |
+| Sports | ESPN | `https://www.espn.com/espn/rss/news` | Decided |
+| Sports | CBS Sports | `https://www.cbssports.com/rss/headlines/` | Decided |
+| Sports | MLB | `https://www.mlb.com/feeds/news/rss.xml` | Decided |
+| Entertainment | TMZ | `https://www.tmz.com/rss.xml` | Decided |
+| Entertainment | Collider | `https://collider.com/feed/` | Decided |
+| Entertainment | CBS Entertainment | `https://www.cbsnews.com/latest/rss/entertainment` | Decided |
+| News | AP | `https://flipboard.com/@associatedpress/top-stories-u7govdf1z.rss` | Decided. AP has no feed of its own now. This is its Flipboard page |
+| News | Reuters | `https://news.google.com/rss/search?q=when:24h+site:reuters.com&ceid=US:en&hl=en-US&gl=US` | Decided, not checked. Reuters has no feed of its own now. This is Google News showing only Reuters |
+| World News | Sky News | `https://feeds.skynews.com/feeds/rss/world.xml` | Decided |
+| World News | BBC News | `https://feeds.bbci.co.uk/news/world/rss.xml` | Decided, not checked |
+| World News | Al Jazeera | `https://www.aljazeera.com/xml/rss/all.xml` | Decided |
+
+- Decided: no Fox News.
+- Decided (2027-01-02, "Agreed for default start up widgets"): a new profile and the Unknown User start with Weather, US News, World News and US Sports. The sources on at the start are NPR, CBS News and AP; BBC News, Sky News and Al Jazeera; ESPN and CBS Sports. Everyone can change theirs.
+- Decided (2027-01-02, "Yes clicking on a headline did exactly that"): OK on a headline widget opens its list of headlines. Choosing one shows a short summary and a code to scan, which opens the full story on a phone.
+- Decided (2027-01-02, "you can drop Indian sources for now"): the Home Screen recommendations stop using the Indian news sources, and use the US and world sources above. Asian News sources are on the Wish List (W7).
+- Build note: try every feed from a TV before the build is finished, and leave out any that doesn't work. ESPN's terms ask for unchanged headlines, a credit to ESPN, a link to its article and no ads. The BBC's ask for unchanged headlines, a credit and a link.
+
+Picking widgets, decided 2027-01-02. The owner's words: "they select from the split widgets the ones they want on the home screen".
+- Each profile turns widgets on or off in Settings, Widgets, for its own Home Screen. [Picture](docs/images/mockups/pick-your-widgets.jpg).
+- Build note: opening a headline widget's row also lets the person choose its sources.
+
+## Remove Memory Cleanup
+Feature F25. Built in 1.0.003. The owner's words (2027-01-02): "Add to feature list - remove memory cleanup".
+- The Memory Cleanup widget goes from the Home Screen and from the widget choices in Settings.
+- Decided (2027-01-02, "I'm not going to have any clean features"): the Memory button in Control Panel, which force-closes recent apps, goes too. Its place becomes Recent Apps, which was behind a long press on it. Closing an app from Recent Apps stays.
+- Build note: a TV that has it switched on, and a settings backup that includes it, must still load without an error or a gap.
+
+## Cinema and Plex widgets
+Feature F26. Built in 1.0.003. Related to F5, F22 and F24. The owner's words (2027-01-02): "Change menu name to Cinema and Plex widgets" and "Keep them turned off for now".
+- Most Watched, Top Movies & Series and Now in Cinemas are under this heading in the Widgets menu.
+- All three are off at the start, for every profile and the Unknown User. Each can be turned on.
+- The Plex Manager widgets (F22, F24) go under the same heading when they are built.
+
+## Plex Manager widgets
+Feature F24. Planned. Split from F5 on 2027-01-02. Related to F6 and F22.
+- Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages.
+- The look, the place on the screen and the choice per profile are the same as in [Home Screen Widgets](#home-screen-widgets).
 - Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
+- Open: each title's Plex ID and its server's ID are probably needed from Plex Manager too, for F27.
+
+Opening Plex, feature F27. The owner's words (2027-01-02): "Clicking on a Plex widget launches the Plex app".
+- Decided (2027-01-02, "Yes, I would like that, if possible"): OK on a movie or show opens that title in Plex where the app allows it, and otherwise opens Plex.
+- It is built together with the Plex widgets (F22, F24).
 
 ## Plex Manager library widgets
-Feature F22. Planned. Extends F5. Related to F6, F7 and F17. The owner's words:
+Feature F22. Planned. Extends F24. Related to F6, F7 and F17. The owner's words:
 - "add Plex Manager library information as a 4TreesTV widget"
   - "most watched TV Shows"
   - "most Watch Movies"
   - "recently added TV Shows and Movies"
   - "currently streaming widget that shows the User who is actively watching and what is being watch; include the physical location (closest town) of the user"
 
-How it fits with F5, so nothing is built twice:
+How it fits with F24, so nothing is built twice:
 
-| This Feature | Already in F5 as |
+| This Feature | Already in F24 as |
 |---|---|
 | Most watched TV Shows | Most Watched TV Shows. The same widget |
 | Most watched Movies | Most Popular Movies. Build one widget, unless the owner wants both |
@@ -164,14 +220,15 @@ Checked against the next build. Nothing has to change first:
 
 To change when this is built, and to keep in mind for F5 and F7:
 - The app allows 3 profiles on a TV today. F13 raises that to 4.
-- Widget choices, notes and calendar settings are stored once per TV today, so every profile shares them. New calendar and news choices (F5, F7) should be stored per profile from the start.
+- Widget choices, notes and calendar settings are stored once per TV today, so every profile shares them. Decided 2027-01-02: each profile has its own. See [Home Screen Widgets](#home-screen-widgets).
 
 ## Widget connections
 Feature F7. Planned. Related to F4 and F5. The owner's words:
 - "Widgets need to connect to a Google or Apple Calendar"
 - "Need to be able to select from popular news and sports resources that are free to use and input"
 - Open: how to sign in to a calendar with a TV remote.
-- Open: which news and sports resources to offer, and whether "input" means the owner can also type in their own source. W1 (custom RSS feed) is related.
+- Decided: the resources to offer are the ones listed under [Home Screen Widgets](#home-screen-widgets).
+- Open: whether "input" means the owner can also type in their own source. W1 (custom RSS feed) is related.
 
 ## Remove Football and Cricket
 Feature F10. Built in 1.0.002. Related to F5. The owner's words:
@@ -191,7 +248,7 @@ Feature F11. Built in 1.0.002. Related to F9 (the shared list of TVs). The owner
 - Built: it can be changed in Settings, Quick and Home, This TV. On a TV that is connected to Plex Manager, both sides use the same name, and the newest change wins. A restored backup never changes the name of a TV that has one.
 
 ## Lists in the app
-Feature F8. Planned. The owner's words:
+Feature F8. Built in 1.0.003. The owner's words:
 - "the Features, Wish List and Parked Item appear in the about menu option in settings"
 - "keep this as a standard concept in all projects"
 - "I want this constantly updated as the project is developed"
@@ -208,7 +265,8 @@ The owner's words on the pictures (2027-01-02): "features list in about - good".
 - Decided: the TV only shows the lists. It doesn't add or edit items.
 - Decided: one row in About, Features, Wish List and Parked Items, opens a full-screen page with the three lists side by side. OK opens and closes an item, Left and Right change list, and Back goes back. Pictures: [About](docs/images/mockups/about-menu.jpg), [the three lists](docs/images/mockups/about-three-lists.jpg), [an item open](docs/images/mockups/about-item-open.jpg).
 - Recommended: read the lists from this public GitHub repo, so they stay current between builds, and keep the last copy for when there is no internet. Editing from the TV would have needed a GitHub key stored on it.
-- For the build: the History table in FEATURES.md holds the dates. The Built table has no areas yet, so finished items need one before they can be grouped.
+- Built: the page reads the tables in FEATURES.md by their column names. Every item has a Name of a few words, which is the line on the TV, and every finished item has an Area. The History table holds the dates.
+- Built: a copy of FEATURES.md is in the APK, for a TV that has never reached GitHub.
 
 ## Live deploy
 Feature F9, was P1. Built in 1.0.002. The owner's words:
@@ -385,7 +443,7 @@ Decided: add a ready-made SMB library to the app. Android has no built-in way to
 - Build note: this is the project's first library. smbj 0.14.0 (Apache 2.0), with asn-one, mbassador, SLF4J and Bouncy Castle. All are credited in NOTICE. The build downloads them from Maven Central and checks each file, so the repo holds no library files. It speaks SMB 2 and 3, not the old SMB 1. Not tested on Android 6.0.
 
 ## Browse for the network share folder
-Feature F23. Ready. Changes the Network share screen from F15. The owner's words (2027-01-02):
+Feature F23. Built in 1.0.003. Changes the Network share screen from F15. The owner's words (2027-01-02):
 - "For the folder location on the network share, I want to be able to browser the server and then save a folder location"
 - "Can you change the workflow"
 
@@ -401,7 +459,7 @@ Decided: this flow. The owner's word on the pictures (2027-01-02): "Perfect".
 - The pictures show the simpler menus (F2), where this screen is under This TV. Names in them are made up.
 - Build note: the note about sign-ins in a backup, and Forget this share, stay on the screen.
 - Build note: a share that is already set up keeps working, with the same stored settings.
-- Build note: smbj lists folders inside a share, but not the shares on a server. That needs a server query on top of it, such as Rapid7's dcerpc library on Maven Central. Check its license, size and Android support before adding it.
+- Built: smbj lists folders inside a share, but not the shares on a server. The app asks for those itself with one small request (`ShareList.java`), so no library was added.
 - Build note: a server can refuse to list its shares. "Type a share name…" is there for that, so it is never a dead end.
 - Build note: if the sign-in fails, show the reason and stay on the Network share screen. An empty folder says so and can still be used.
 
@@ -554,7 +612,7 @@ Wish List item W5. Related to F4, F5 and F22. The owner's words:
 Note, not yet tested on the owner's TVs: Android normally allows one picture-in-picture window at a time, each app has to support it, and a home screen app can't place another app's video itself.
 
 ## Two modes and profile PIN
-Features F17 and F18. Ready, and best built together. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:
+Features F17 and F18. Built in 1.0.003. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:
 - "Move to Features - the Two Modes and Picking a Profile"
 - "add a Security Pin to the User Profile"
 - "awareness will be via someone pressing a button on the remote"
@@ -583,6 +641,27 @@ F18, privacy in tiers:
 - A profile can have a PIN.
 - A profile can have messaging not set up at all, so there is nothing private to show.
 - What the app does today: each profile can already have a 4-digit PIN. It is asked when switching to the profile and after a restart, but not when the TV wakes on the same profile. F18 closes that gap: with F17 the TV starts as Unknown User, so opening a profile with a PIN asks for it. A profile without a PIN never asks.
+
+The 4 profiles, decided 2027-01-02. The owner's words:
+- "One of the 4 profiles is modified", "And they select from the split widgets the ones they want on the home screen"
+- "If a profile is not setup or edited, then it should not be selectable when a TV is woken up from sleep or when powered on."
+
+Read as: every TV has 4 places for a profile. A person sets one up, and only then does it show on "Who's Watching?". Pictures: [the 4 profiles in Settings, People](docs/images/mockups/people-four-profiles.jpg), [only the ones set up can be picked](docs/images/mockups/only-set-up-profiles.jpg).
+- "Who's Watching?" also shows when the TV is turned on, not only when it wakes.
+- Decided: every profile has a name, shown under its icon. The owner's words: "Each profile setup includes a name", "That helps the user decide quickly which profile to select for who's watching."
+- Build note: ask for the name first, and don't save a profile without one. A profile counts as set up once it has a name. The app's own first profile, "Person 1", doesn't count until it is edited. Keep its layout and settings.
+
+A TV that is always anonymous, decided 2027-01-02. The owner's words: "We need to add an option if anonymous is used all the time", "Profiles are only involved only if one or more profiles are setup", "Otherwise anonymous features are displayed".
+- There is no separate switch. While no profile is set up, the TV stays Unknown User: no "Who's Watching?", no PIN, and no profile button on Home. Settings opens directly, and its Widgets menu sets the Unknown User's widgets.
+- Setting up the first profile, in Settings, People, turns the profile steps on. Removing the last one turns them off again.
+- Build note: the app doesn't allow the last profile to be removed today. That has to change.
+- Build note: after the update, a TV whose only profile is still the unedited "Person 1" becomes anonymous, so Calendar, Notes and Continue Watching are hidden until a profile is set up. Keep their content, and say so in the release notes.
+
+- Build note: Unknown User has its own widget choices, in Settings, People. It never offers Calendar or Notes.
+
+Settings, decided 2027-01-02. The owner's words: "PIN is required to enter settings if PIN is enabled for the User logged into the system."
+- Decided ("Yes, pick a profile works better"): opening Settings as an Unknown User shows "Who's Watching?" first. A profile with a PIN asks for it, once, and Settings then opens.
+- Build note: changing or removing a profile's PIN, and removing a profile that has one, already ask for that PIN today. Keep that.
 
 - Build note: Unknown User is not one of the 4 profiles in F13. In the pictures it uses the same Home Screen, apps and wallpaper, with no name in the greeting. The button at the top right opens the profile page at any time.
 - Build note: as Unknown User, hide what belongs to a person today: the Calendar and Notes widgets and Continue Watching.

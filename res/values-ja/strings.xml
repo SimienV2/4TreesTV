@@ -21,7 +21,6 @@
     <string name="text_add" formatted="false">"追加"</string>
     <string name="text_add_new_button_to_remap_7d8e68" formatted="false">"+ 新しいボタンを割り当てる…"</string>
     <string name="text_add_new_button_to_remap_e322f7" formatted="false">"新しいボタンを割り当てる"</string>
-    <string name="text_advanced_e7d42a" formatted="false">"詳細設定"</string>
     <string name="text_align_center" formatted="false">"中央"</string>
     <string name="text_align_left" formatted="false">"左"</string>
     <string name="text_align_right" formatted="false">"右"</string>
@@ -31,7 +30,6 @@
     <string name="text_ambient_colour_themes_028289" formatted="false">"アンビエントカラーテーマ…"</string>
     <string name="text_ambient_mode" formatted="false">"アンビエントモード"</string>
     <string name="text_app_info_3cd62b" formatted="false">"アプリ情報"</string>
-    <string name="text_appearance_and_scenes" formatted="false">"外観とシーン"</string>
     <string name="text_application" formatted="false">"アプリケーション"</string>
     <string name="text_applications" formatted="false">"アプリ"</string>
     <string name="text_apps_825c0a" formatted="false">"アプリ"</string>
@@ -76,11 +74,9 @@
     <string name="text_control_panel" formatted="false">"コントロールパネル"</string>
     <string name="text_control_panel_overlay" formatted="false">"コントロールパネル (オーバーレイ)"</string>
     <string name="text_current_place" formatted="false">"現在の場所"</string>
-    <string name="text_current_version" formatted="false">"現在のバージョン"</string>
     <string name="text_custom" formatted="false">"カスタム"</string>
     <string name="text_custom_label" formatted="false">"カスタムラベル"</string>
     <string name="text_dash_latest_releases" formatted="false">"人気コンテンツ"</string>
-    <string name="text_dash_news" formatted="false">"ライブニュース"</string>
     <string name="text_dash_top_media" formatted="false">"トップ映画＆シリーズ"</string>
     <string name="text_debloat_complete" formatted="false">"無効化が完了しました"</string>
     <string name="text_default_home_screen_57e442" formatted="false">"デフォルトのホーム画面"</string>
@@ -124,7 +120,6 @@
     <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"4TreesTV をホーム画面にする"</string>
     <string name="text_manual_setup" formatted="false">"手動設定"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"リモコンの任意のボタンにシングル(1x)・ダブル(2x)・トリプルタップ(3x)を割り当てて、コントロールパネルや最近のアプリスイッチャー、任意のアプリを開けます。"</string>
-    <string name="text_memory" formatted="false">"メモリ"</string>
     <string name="text_min_left" formatted="false">" min"</string>
     <string name="text_minutes" formatted="false">" 分"</string>
     <string name="text_move" formatted="false">"移動"</string>
@@ -133,8 +128,6 @@
     <string name="text_name" formatted="false">"名前"</string>
     <string name="text_navigation_click_sounds" formatted="false">"ナビゲーション効果音"</string>
     <string name="text_news" formatted="false">"ニュース"</string>
-    <string name="text_news_country_auto" formatted="false">"自動（表示言語と同期）"</string>
-    <string name="text_news_country_setting" formatted="false">"ライブニュースの国"</string>
     <string name="text_next_9f81b4" formatted="false">"次へ"</string>
     <string name="text_night_scenes_6b95bc" formatted="false">"ナイトシーン"</string>
     <string name="text_no_hidden_apps_hold_ok_on_any_app_on_the" formatted="false">"非表示のアプリはありません。ホーム画面のドックでアプリをOK長押しして「非表示」を選択してください。"</string>
@@ -167,7 +160,6 @@
     <string name="text_presentation_mode" formatted="false">"プレゼンテーションモード"</string>
     <string name="text_press_on_an_app_to_close_it" formatted="false">"アプリ上で ▲ を押して終了"</string>
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"割り当てたいリモコンのボタンを押してください…\n\n（十字キー、決定、戻るボタンは通常操作のため維持されます）"</string>
-    <string name="text_quick_settings" formatted="false">"クイック設定"</string>
     <string name="text_recent_apps" formatted="false">"最近のアプリ"</string>
     <string name="text_recent_apps_switcher" formatted="false">"最近のアプリスイッチャー"</string>
     <string name="text_recent_apps_switcher_overlay" formatted="false">"最近のアプリスイッチャー (オーバーレイ)"</string>
@@ -181,7 +173,6 @@
     <string name="text_rename_app" formatted="false">"アプリの名前を変更"</string>
     <string name="text_rename_e8372b" formatted="false">"名前を変更…"</string>
     <string name="text_rename_f9a6a6" formatted="false">"名前を変更"</string>
-    <string name="text_rename_profile" formatted="false">"プロフィールの名前変更"</string>
     <string name="text_repair" formatted="false">"修復"</string>
     <string name="text_reset_043c3c" formatted="false">"リセット"</string>
     <string name="text_reset_a1f27d" formatted="false">"リセット"</string>
@@ -218,12 +209,10 @@
     <string name="text_triple_tap_3x" formatted="false">"トリプルタップ (3x)"</string>
     <string name="text_turn_off_custom_scene" formatted="false">"カスタムシーンをオフにする"</string>
     <string name="text_turn_on_custom_scene" formatted="false">"カスタムシーンをオンにする"</string>
-    <string name="text_turn_on_first" formatted="false">"先にオンにしてください"</string>
     <string name="text_turn_the_tv_off_after" formatted="false">"次の時間後にテレビをオフにする"</string>
     <string name="text_tv_settings_32ce87" formatted="false">"テレビ設定"</string>
     <string name="text_tv_settings_95b137" formatted="false">"テレビ設定"</string>
     <string name="text_uninstall_3fd78c" formatted="false">"アンインストール"</string>
-    <string name="text_uninstall_f2f89e" formatted="false">"アンインストール"</string>
     <string name="text_uninstall_tvos_launcher" formatted="false">"4TreesTV をアンインストール"</string>
     <string name="text_universal_shortcut_actions" formatted="false">"ユニバーサルショートカット"</string>
     <string name="text_up_and_down_to_browse_ok_to_change_back" formatted="false">"上下で選択、OKで変更、戻るで閉じる"</string>
@@ -231,14 +220,12 @@
     <string name="text_update_available" formatted="false">"アップデートがあります"</string>
     <string name="text_update_every" formatted="false">"更新間隔"</string>
     <string name="text_updates_22906d" formatted="false">"アップデート"</string>
-    <string name="text_updates_3c957c" formatted="false">"アップデート"</string>
     <string name="text_use_automatic_location" formatted="false">"自動位置情報を使用"</string>
     <string name="text_use_custom_background" formatted="false">"カスタム背景を使用"</string>
     <string name="text_use_my_location" formatted="false">"現在地を使用"</string>
     <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"ホーム画面の天気とローカルニュースに使用されます。"</string>
     <string name="text_used_recent_apps" formatted="false">"% · 最近のアプリ"</string>
     <string name="text_version" formatted="false">"バージョン"</string>
-    <string name="text_version_info" formatted="false">"バージョン情報"</string>
     <string name="text_weather" formatted="false">"天気"</string>
     <string name="text_weather_a5c8c4" formatted="false">"天気"</string>
     <string name="text_weather_and_location" formatted="false">"天気と場所"</string>
@@ -418,7 +405,7 @@
     <string name="text_dash_notes">"共有メモ"</string>
 
     <!-- Updater ADB-to-manual fallback strings -->
-    <string name="update_adb_fail_auth_required">"ADB の認証が必要または取り消されています。設定 → 詳細設定 → ローカル ADB で再ペアリングするか、下から手動インストールしてください。"</string>
+    <string name="update_adb_fail_auth_required">"ADB の認証が必要または取り消されています。設定 → This TV → Permissions and connection → ローカル ADB で再ペアリングするか、下から手動インストールしてください。"</string>
     <string name="update_adb_fail_blocked">"テレビが ADB 自動インストールをブロックしました（%1$s）。"</string>
     <string name="update_adb_fail_generic">"ADB 自動インストールを完了できませんでした（%1$s）。"</string>
     <string name="update_adb_fail_port_closed">"このテレビで ADB ポートに接続できません。"</string>
@@ -440,7 +427,6 @@
     <string name="control_item_audio">"音声出力"</string>
     <string name="control_item_inputs">"テレビ入力ショートカット"</string>
     <string name="control_item_mapper">"ボタンマッパー ショートカット"</string>
-    <string name="control_item_memory">"メモリ / 最近のアプリ"</string>
     <string name="control_item_power">"電源オフ / 画面オフ"</string>
     <string name="control_item_search">"検索 / アシスタント ショートカット"</string>
     <string name="control_item_settings">"設定ショートカット"</string>
@@ -495,7 +481,6 @@
     <string name="message_cloud_unreachable">"%1$s に接続できませんでした"</string>
     <string name="message_cloud_unreachable_retry">"%1$s に接続できませんでした。もう一度タイルにフォーカスして再試行してください。"</string>
     <string name="message_connected_paired_port_1_s_open">"接続・ペアリング済み（ポート %1$s 開放中）"</string>
-    <string name="message_delete_profile">"“%1$s” を削除しますか？"</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an">"常駐維持（Keep Alive）はユーザー補助サービスを監視し、テレビ側でオフにされた場合に自動で復元します。\\n\\n✓ このテレビでは WRITE_SECURE_SETTINGS が許可されているため、ネットワーク ADB（ポート 5555）を開いたままにせず、プロセス内で直接ユーザー補助を修復します。"</string>
     <string name="message_location_set">"地域を %1$s に設定しました。"</string>
     <string name="message_no_place_found">"“%1$s” に一致する場所が見つかりません。"</string>
@@ -770,13 +755,11 @@
     <string name="text_adb_operating_mode_1c02d4">"ADB 動作モード"</string>
     <string name="text_adb_paired_and_all_permissions_granted">"ADB のペアリングとすべての権限の付与が完了しました！"</string>
     <string name="text_adb_security_mode">"ADB とセキュリティモード"</string>
-    <string name="text_add_a_person_ef7edb">"メンバーを追加…"</string>
     <string name="text_add_as_many_custom_wallpapers_as_you_wan">"カスタム壁紙を無制限で好きなだけ追加できます"</string>
     <string name="text_add_custom_subreddit">"カスタム サブレディットを追加…"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho">"同じ Wi-Fi 上のスマートフォンやパソコンから画像、動画、ウェブページを追加します。"</string>
     <string name="text_add_new_wallpaper">"新しい壁紙を追加…"</string>
     <string name="text_add_subreddit">"サブレディットを追加"</string>
-    <string name="text_add_user">"ユーザーを追加"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"カスタム壁紙 #%s を追加しました。"</string>
     <string name="text_adds_a_presentation_card_to_home">"ホームにプレゼンテーションカードを追加します"</string>
     <string name="text_align_dynamic">"ダイナミック"</string>
@@ -798,7 +781,6 @@
     <string name="text_appearance">"外観"</string>
     <string name="text_apply">"適用"</string>
     <string name="text_apps_settings">"アプリと設定"</string>
-    <string name="text_ask_who_is_watching_on_wake">"スリープ解除時に視聴者を確認する"</string>
     <string name="text_audio_track_222">"音声トラック (222)"</string>
     <string name="text_auto">"自動"</string>
     <string name="text_auto_change_interval">"自動変更の間隔"</string>
@@ -816,7 +798,6 @@
     <string name="text_background_color">"背景色"</string>
     <string name="text_background_mode">"背景モード"</string>
     <string name="text_backup_failed">"バックアップに失敗しました"</string>
-    <string name="text_backup_restore">"バックアップと復元"</string>
     <string name="text_backup_settings_to_download">"設定を Download にバックアップ"</string>
     <string name="text_big_clock_night_scene_style">"大きな時計（夜景スタイル）"</string>
     <string name="text_black">"ブラック"</string>
@@ -829,9 +810,7 @@
     <string name="text_button_mapper_accessibility_service">"Button Mapper ユーザー補助サービス"</string>
     <string name="text_button_mapper_control_panel_accessibilit">"Button Mapper とコントロールパネル（ユーザー補助）"</string>
     <string name="text_button_remapping">"ボタン割り当て"</string>
-    <string name="text_by_default_live_news_automatically_syncs">"既定では、ライブニュースは選択したランチャーの言語と自動同期します。上で国を選択すると、ニュースウィジェットにその国が優先適用されます。"</string>
     <string name="text_by_default_most_watched_automatically_sy">"既定では、「人気の作品」は選択した UI 言語と自動同期します。上で国を選択すると、カスタム複数国モードに切り替わります。"</string>
-    <string name="text_caffeine_desc">"Caffeine は Android のアイドルモードを無効化し、Android TV の自動アンビエントモードが起動しないようにして、TV をスリープさせず常時起動状態に保ちます。"</string>
     <string name="text_caffeine_disabled">"Caffeine を無効にしました。"</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"Caffeine を有効にしました — TV はスリープせず、自動アンビエント / スリープモードをブロックします。"</string>
     <string name="text_caffeine_title">"Caffeine（スリープとアンビエントモードを防止）"</string>
@@ -871,7 +850,6 @@
     <string name="text_close_adb_disable_port_5555">"ADB を閉じる（ポート 5555 を無効化）"</string>
     <string name="text_close_adb_now">"今すぐ ADB を閉じる"</string>
     <string name="text_closing_adb">"ADB を終了中…"</string>
-    <string name="text_colour">"カラー"</string>
     <string name="text_connecting_to_local_adb_on_port_5555_and">"ポート 5555 でローカル ADB に接続し、権限を付与しています…\\n\\n「USB デバッグを許可しますか？」と表示されたら「常に許可する」にチェックを入れて「許可」を押してください。"</string>
     <string name="text_continue_watching_5df929">"視聴を続ける"</string>
     <string name="text_continue_watching_cleared">"「視聴を続ける」を消去しました。"</string>
@@ -894,7 +872,6 @@
     <string name="text_could_not_start_installer">"インストーラーを起動できませんでした。"</string>
     <string name="text_couldn_t_search_check_the_internet_conne">"検索できませんでした。インターネット接続を確認してください。"</string>
     <string name="text_countries_select_one_or_multiple">"国（1 つ以上選択）"</string>
-    <string name="text_country">"国"</string>
     <string name="text_cp_bg_blurry">"ぼかし（現在のコンテンツをぼかす）"</string>
     <string name="text_cp_bg_mode">"コントロールパネルの背景"</string>
     <string name="text_cp_bg_transparent">"透明"</string>
@@ -915,7 +892,6 @@
     <string name="text_custom_wallpaper_settings">"カスタム壁紙の設定…"</string>
     <string name="text_custom_wallpapers_unlimited">"カスタム壁紙（無制限）"</string>
     <string name="text_dark">"ダーク"</string>
-    <string name="text_dashboard_widgets">"ダッシュボードウィジェット"</string>
     <string name="text_date_time">"日付と時刻"</string>
     <string name="text_debloating_tv">"TV の不要アプリを削除中…"</string>
     <string name="text_default">"デフォルト"</string>
@@ -948,17 +924,14 @@
     <string name="text_disabling_package">"パッケージを無効化中…"</string>
     <string name="text_disconnected_adb_off">"切断済み (ADB オフ)"</string>
     <string name="text_display">"ディスプレイ"</string>
-    <string name="text_displayed_when_no_app_is_focused_when_fo">"アプリが選択されていないとき、設定やアプリ以外の項目にフォーカスがあるとき、または選択中のアプリに「視聴を続ける」項目がないときに表示されます。"</string>
     <string name="text_dock">"ドック"</string>
     <string name="text_dock_scale_50_to_50" formatted="false">"ドックの拡大率 (-50% 〜 +50%)"</string>
     <string name="text_dock_size">"ドックのサイズ"</string>
     <string name="text_down">"下"</string>
     <string name="text_download">"ダウンロード"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input">"例: 85 (再生/一時停止)、164 (消音)、178 (TV 入力)"</string>
-    <string name="text_each_person_keeps_their_own_keep_watchin">"各ユーザーが独自の「視聴を続ける」行とアプリの並び順を保持できます。"</string>
     <string name="text_each_tv_brand_uses_different_package_and">"Wi-Fi、Bluetooth、サウンド、入力、アンビエントモードのパッケージ名とアクティビティ名は TV メーカーごとに異なります。アンビエントモードにロック画面を選択したり（内蔵アンビエントモードがない TV 向け）、コントロールパネルの各項目のオン/オフを切り替えたりできます。"</string>
     <string name="text_each_wallpaper_stays">"各壁紙の表示時間"</string>
-    <string name="text_emoji">"絵文字"</string>
     <string name="text_enable_accessibility_service_in_settings">"Android の電源メニューを開くには、設定でユーザー補助サービスを有効にしてください"</string>
     <string name="text_enable_adb_for_persistent_mode">"常時接続モード用に ADB を有効にしますか？"</string>
     <string name="text_enable_adb_now">"今すぐ ADB を有効化"</string>
@@ -966,7 +939,6 @@
     <string name="text_enable_all">"すべて有効化 ›"</string>
     <string name="text_enable_button_mapper_in_accessibility">"ユーザー補助でボタンマッパーを有効化…"</string>
     <string name="text_enable_home_button_fix_accessibility_rem">"ホームボタン修正を有効化 (ユーザー補助リマップ)"</string>
-    <string name="text_enable_home_dashboard">"ホームダッシュボードを有効化"</string>
     <string name="text_enable_keep_alive_348093">"キープアライブを有効化"</string>
     <string name="text_enable_keep_alive_5ae818">"キープアライブを有効にしますか？"</string>
     <string name="text_enable_usb_network_debugging_in_develope">"開発者向けオプションで USB / ネットワークデバッグを有効にする"</string>
@@ -982,7 +954,6 @@
     <string name="text_enter_android_key_code">"Android キーコードを入力"</string>
     <string name="text_fast_forward">"早送り"</string>
     <string name="text_fetching_next_reddit_wallpaper">"次の Reddit 壁紙を取得中…"</string>
-    <string name="text_filter_b3bfd1">"フィルター"</string>
     <string name="text_fix_home_button_launch_tvos_launcher">"ホームボタンを修正 (4TreesTV を起動)"</string>
     <string name="text_folder_shuffle">"フォルダシャッフル"</string>
     <string name="text_forecast_provider">"天気予報プロバイダー"</string>
@@ -1015,10 +986,6 @@
     <string name="text_home_button_fix_enabled_d7a9be">"ホームボタン修正が有効になりました！"</string>
     <string name="text_home_button_fix_enabled_please_also_enab">"ホームボタン修正を有効にしました — ホームキーを検出できるよう、上のユーザー補助サービスも有効にしてください。"</string>
     <string name="text_home_button_fix_enabled_pressing_home_wi">"ホームボタン修正を有効にしました — ホームを押すと 4TreesTV が起動します。"</string>
-    <string name="text_home_screen_search_shortcut">"ホーム画面の検索ショートカット"</string>
-    <string name="text_home_screen_weather_shortcut">"ホーム画面の天気ショートカット"</string>
-    <string name="text_home_screen_widget_settings">"ホーム画面ウィジェット設定"</string>
-    <string name="text_home_screen_widgets">"ホーム画面ウィジェット"</string>
     <string name="text_hourly_forecast">"時間ごとの予報"</string>
     <string name="text_how_to_watch">"視聴方法"</string>
     <string name="text_humidity">"湿度 "</string>
@@ -1035,7 +1002,6 @@
     <string name="text_internal_storage">"内部ストレージ"</string>
     <string name="text_iphone_duo">"iPhone デュオ"</string>
     <string name="text_iphone_rounded">"iPhone ラウンド"</string>
-    <string name="text_its_layout_and_continue_watching_list_wi">"レイアウトと「視聴を続ける」リストが削除されます。"</string>
     <string name="text_just_your_background_for_now">"現在は背景のみ表示"</string>
     <string name="text_keep_alive_auto_repair_accessibility">"キープアライブ (ユーザー補助の自動修復)"</string>
     <string name="text_keep_alive_disabled">"キープアライブを無効にしました。"</string>
@@ -1045,9 +1011,7 @@
     <string name="text_key">"キー: "</string>
     <string name="text_l">"最低:"</string>
     <string name="text_last_channel">"前のチャンネル"</string>
-    <string name="text_launch_automatically_on_system_boot">"システム起動時に自動起動する"</string>
     <string name="text_listening">"聞き取り中…"</string>
-    <string name="text_live_news_headlines">"最新ニュースヘッドライン"</string>
     <string name="text_loading_imdb_top">"IMDb トップを読み込み中…"</string>
     <string name="text_loading_next_reddit_wallpaper">"次の Reddit 壁紙を読み込み中…"</string>
     <string name="text_loading_top_headlines">"トップニュースを読み込み中…"</string>
@@ -1082,15 +1046,12 @@
     <string name="text_movies_tv">"映画 &amp; テレビ"</string>
     <string name="text_mute_unmute_164">"消音 / 消音解除 (164)"</string>
     <string name="text_my_location">"現在地"</string>
-    <string name="text_new_profile">"新しいプロフィール"</string>
-    <string name="text_next_b8f003">"次: "</string>
     <string name="text_next_track">"次のトラック"</string>
     <string name="text_next_wallpaper_b7a1c2">"次の壁紙"</string>
     <string name="text_next_wallpaper_f38b4f">"次の壁紙"</string>
     <string name="text_night_scenes_b6104d">"夜景"</string>
     <string name="text_night_scenes_clock">"夜景時計"</string>
     <string name="text_night_scenes_custom_wallpaper">"夜景カスタム壁紙"</string>
-    <string name="text_no_apps_to_close">"終了するアプリはありません"</string>
     <string name="text_no_changelog_text_provided_for_this_rele">"このリリースの変更履歴はありません。"</string>
     <string name="text_no_enabled_slides_in_the_active_playlist">"現在のプレイリストに有効なスライドがありません"</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde">"このフォルダーに画像がありません（下のサブフォルダーを開いてください）"</string>
@@ -1118,7 +1079,6 @@
     <string name="text_now">"現在"</string>
     <string name="text_off_tap_to_enable_home_button_remap">"オフ — タップしてホームボタンのリマップを有効化"</string>
     <string name="text_ok">"OK"</string>
-    <string name="text_ok_to_switch_or_edit">"OK で切り替えまたは編集"</string>
     <string name="text_on_default">"オン（デフォルト）"</string>
     <string name="text_on_pressing_home_launches_tvos_launcher">"オン — ホームを押すと 4TreesTV が起動"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"TCL および Philips の Android 11/12 TV では、OEM ファームウェアが Android のデフォルトホーム UI を非表示にし、ホームボタンを押すと標準ランチャーを強制することがよくあります。標準ランチャーを無効化（オプション 2）またはホームボタン修正を有効化（オプション 3）すると、ホームボタンを押したときに常に 4TreesTV が開きます。"</string>
@@ -1136,7 +1096,6 @@
     <string name="text_open_system_file_picker">"システムファイルピッカーを開く…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"システムセレクターを開く（TVが対応している場合） ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"TV アンビエントモード / スクリーンセーバーを開く（または内蔵フォールバック）"</string>
-    <string name="text_options">"オプション"</string>
     <string name="text_or_open">"または次を開く: "</string>
     <string name="text_orange">"オレンジ"</string>
     <string name="text_pair_repair_adb">"ADB をペアリング / 再ペアリング"</string>
@@ -1147,7 +1106,6 @@
     <string name="text_pairing_code_216a41">"ペアリングコード"</string>
     <string name="text_pause">"一時停止"</string>
     <string name="text_paused">"一時停止中"</string>
-    <string name="text_people_c31d4d">"人物"</string>
     <string name="text_permission_status">"権限のステータス"</string>
     <string name="text_permissions_granted_adb_closed">"権限を付与済み・ADB 終了済み"</string>
     <string name="text_persistent_adb_mode_required">"永続 ADB モードが必要です"</string>
@@ -1168,10 +1126,8 @@
     <string name="text_preparing_uninstall">"アンインストールを準備中…"</string>
     <string name="text_presentation_isn_t_on_screen">"プレゼンテーションが画面に表示されていません"</string>
     <string name="text_presentation_isn_t_on_screen_start_it_fr">"プレゼンテーションが画面に表示されていません。TVから開始するか、「起動時に開始」をオンにしてください。"</string>
-    <string name="text_presentation_system">"プレゼンテーションとシステム"</string>
     <string name="text_press_back_again_to_exit">"終了するにはもう一度「戻る」を押してください"</string>
     <string name="text_press_ok_to_include_releases_from_this_c">"OK を押してこの国のリリースを含める"</string>
-    <string name="text_press_ok_to_select_this_country">"OK を押してこの国を選択"</string>
     <string name="text_preview">"プレビュー"</string>
     <string name="text_preview_lock_screen_now">"今すぐロック画面をプレビュー"</string>
     <string name="text_previous_track">"前のトラック"</string>
@@ -1181,7 +1137,7 @@
     <string name="text_purple">"パープル"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s / %s 使用中"</string>
     <string name="text_re_enable_all_stock_launchers">"すべての標準ランチャーを再有効化"</string>
-    <string name="text_recent_apps_manager_cannot_clear_apps_wh">"セキュア ADB モードが有効な間は、最近使ったアプリ管理でアプリを消去できません。\\n\\n最近使ったアプリ機能を使用するには、設定 › 詳細設定 › ADB 動作モード で永続 ADB モードを有効にしてください。"</string>
+    <string name="text_recent_apps_manager_cannot_clear_apps_wh">"セキュア ADB モードが有効な間は、最近使ったアプリ管理でアプリを消去できません。\\n\\n最近使ったアプリ機能を使用するには、設定 › This TV › Permissions and connection › ADB 動作モード で永続 ADB モードを有効にしてください。"</string>
     <string name="text_recent_searches">"最近の検索"</string>
     <string name="text_record_button">"録画ボタン"</string>
     <string name="text_red">"レッド"</string>
@@ -1329,8 +1285,6 @@
     <string name="text_today">"今日"</string>
     <string name="text_tomorrow_short">"明日"</string>
     <string name="text_top_movies_web_series">"人気映画・Web シリーズ"</string>
-    <string name="text_top_right_search_shortcut">"右上の検索ショートカット"</string>
-    <string name="text_top_right_weather_shortcut">"右上の天気ショートカット"</string>
     <string name="text_top_shelf_6_column_app_grid_and_custom_w">"トップシェルフ、6列アプリグリッド、カスタム壁紙"</string>
     <string name="text_top_shelf_content">"トップシェルフのコンテンツ"</string>
     <string name="text_trending">"トレンド"</string>
@@ -1362,7 +1316,6 @@
     <string name="text_use_built_in_android_tv_shortcut">"内蔵の Android TV ショートカットを使用"</string>
     <string name="text_use_folder_shuffle_background">"フォルダシャッフル背景を使用"</string>
     <string name="text_use_presentation">"プレゼンテーションを使用"</string>
-    <string name="text_used_clean" formatted="false">"% 使用済み  ·  クリーン"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and">"ローカル ADB で権限を付与し、ADB を開いたままにします"</string>
     <string name="text_video_failed_1_s_2_s">"動画エラー: %1$s\\n%2$s"</string>
     <string name="text_video_failed_1_s_media_error_2_d_3_d">"動画エラー: %1$s\\nメディアエラー %2$d (%3$d)"</string>
@@ -1377,7 +1330,6 @@
     <string name="text_volume_up_24">"音量を上げる (24)"</string>
     <string name="text_waiting_for_approval">"承認を待っています…"</string>
     <string name="text_wallpapers_in_folder_tap_to_enable_disab">"フォルダ内の壁紙（タップして有効 / 無効）"</string>
-    <string name="text_watching_now_ok_to_switch_or_rename">"視聴中 · OK で切り替えまたは名前変更"</string>
     <string name="text_weather_forecast_0d1601">"天気予報"</string>
     <string name="text_weather_forecast_1f637b">"天気予報"</string>
     <string name="text_weather_from">"天気情報提供:"</string>
@@ -1390,7 +1342,6 @@
     <string name="text_who_s_watching">"誰が視聴しますか？"</string>
     <string name="text_wi_fi">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location">"Wi-Fi 名（場所）"</string>
-    <string name="text_widget_settings">"ウィジェット設定"</string>
     <string name="text_wind">"風 "</string>
     <string name="text_yellow">"黄"</string>
     <string name="text_yellow_button">"黄ボタン"</string>
@@ -1417,21 +1368,8 @@
     <string name="wallpaper_sunset">"サンセット"</string>
     <string name="wallpaper_tessellated_pavement">"テッセレーテッド・ペイブメント"</string>
     <string name="wallpaper_vang_vieng_sunset">"バンビエンの夕焼け"</string>
-    <string name="widget_cleanup_cleaning">"クリーンアップ中…"</string>
-    <string name="widget_cleanup_free_short">"空き %1$s"</string>
-    <string name="widget_cleanup_freed_mb">"%1$d MB 解放済み"</string>
-    <string name="widget_cleanup_optimized">"メモリを最適化しました"</string>
-    <string name="widget_cleanup_tap_clean">"OK を押してメモリをクリーンアップ"</string>
-    <string name="widget_cleanup_title">"メモリクリーンアップ"</string>
-    <string name="widget_cleanup_used_of">"%1$s / %2$s"</string>
 
     <!-- Plurals -->
-    <plurals name="message_closed_apps">
-        <item quantity="other">"%1$s個のアプリを終了しました"</item>
-    </plurals>
-    <plurals name="message_closed_apps_freed">
-        <item quantity="other">"%1$s個のアプリを終了 · %2$s MB 解放"</item>
-    </plurals>
     <plurals name="news_age_days">
         <item quantity="other">"%1$s日前"</item>
     </plurals>
@@ -1515,4 +1453,5 @@
     <string name="setup_profile_pin_title" formatted="false">"プロフィールPINロック"</string>
     <string name="setup_profile_pin_set" formatted="false">"4桁のPIN設定済み · 決定キーで変更または削除"</string>
     <string name="setup_profile_pin_optional" formatted="false">"任意 · プロフィール切り替えをPINで保護"</string>
+    <string name="text_filter_b3bfd1">"フィルター"</string>
 </resources>

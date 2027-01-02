@@ -3,39 +3,44 @@ Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 3794 ms
+Install command complete in 4468 ms
 Success
 Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
 tap Not Now (910 641)
 Result: Bundle[{result=restored}]
 Warning: Activity not started, intent has been delivered to currently running top-most instance.
 Warning: Activity not started, intent has been delivered to currently running top-most instance.
-shot 1 s-server
-shot 2 s-on-folder
-shot 3 s-wrong
-shot 4 s-shares
-shot 5 s-share
-shot 6 s-on-tv
-shot 7 s-tv
-shot 8 s-up
-shot 9 s-on-new
-shot 10 s-new
-shot 11 s-saved
-shot 12 s-after
+shot 1 s-cold
+shot 2 s-server
+shot 3 s-on-folder
+shot 4 s-wrong
+shot 5 s-shares
+shot 6 s-share
+shot 7 s-on-tv
+shot 8 s-tv
+shot 9 s-up
+shot 10 s-on-new
+shot 11 s-new
+shot 12 s-saved
+shot 13 s-after
 /srv/share:
 total 8
-drwxr-xr-x 2 tvuser root 4096 Jan  2 10:29 other
-drwxr-xr-x 4 tvuser root 4096 Jan  2 10:29 tv
+drwxr-xr-x 2 tvuser root 4096 Jan  2 10:36 other
+drwxr-xr-x 5 tvuser root 4096 Jan  2 10:40 tv
 
 /srv/share/other:
 total 0
 
 /srv/share/tv:
-total 8
-drwxr-xr-x 2 tvuser root 4096 Jan  2 10:29 bedroom
-drwxr-xr-x 2 tvuser root 4096 Jan  2 10:29 old
+total 12
+drwxr-xr-x  2 tvuser root   4096 Jan  2 10:36 bedroom
+drwxr-xr-x+ 2 tvuser tvuser 4096 Jan  2 10:40 den
+drwxr-xr-x  2 tvuser root   4096 Jan  2 10:36 old
 
 /srv/share/tv/bedroom:
+total 0
+
+/srv/share/tv/den:
 total 0
 
 /srv/share/tv/old:

@@ -67,7 +67,7 @@ home 6
 
 fill(){ k DPAD_CENTER; sleep 2; adb shell input text "$1"; sleep 2; k ENTER; sleep 1; k DPAD_CENTER; sleep 2; }
 adb shell pm grant $P android.permission.READ_TV_LISTINGS; adb shell pm grant $P com.android.providers.tv.permission.READ_EPG_DATA; adb shell pm grant $P android.permission.POST_NOTIFICATIONS
-page people; k DPAD_RIGHT; shot people-focus 1; fill Alex; shot person-menu 1
+k DPAD_DOWN DPAD_UP; page people; shot people-cold 1; k DPAD_RIGHT; shot people-focus 1; fill Alex; shot person-menu 1
 k DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN; shot on-pin 1; k DPAD_CENTER; shot pin-set 2; k KEYCODE_1 KEYCODE_2 KEYCODE_3 KEYCODE_4; shot pin-again 2; k KEYCODE_1 KEYCODE_2 KEYCODE_3 KEYCODE_4; shot person-pin 2
 home 6; tap "Not Now"; k DPAD_DOWN DPAD_DOWN; shot home-known; k DPAD_UP DPAD_UP; shot home-top 1; k DPAD_LEFT DPAD_LEFT DPAD_LEFT; shot home-who-button 1
 k SLEEP; sleep 4; k WAKEUP; shot who 4; k DPAD_CENTER; shot who-pin 2; k BACK; shot who-pin-back 1; k BACK; shot who-anon 2
@@ -87,7 +87,7 @@ seed '.prefs.this_tv={room_name:{t:"string",v:"Den"},room_asked:{t:"bool",v:true
 home 6
 
 fill(){ k DPAD_CENTER; sleep 2; adb shell input text "$1"; sleep 2; k ENTER; sleep 1; k DPAD_CENTER; sleep 2; }
-page "this tv" network_share; k DPAD_DOWN; fill 10.0.2.2; shot s-server 1; k DPAD_DOWN; fill tvuser; k DPAD_DOWN; fill wrong; k DPAD_DOWN; shot s-on-folder 1; k DPAD_CENTER; shot s-wrong 5; k DPAD_CENTER; k DPAD_UP; fill testpass; k DPAD_DOWN DPAD_CENTER; shot s-shares 6
+k DPAD_DOWN DPAD_UP; page "this tv" network_share; shot s-cold 1; k DPAD_DOWN; fill 10.0.2.2; shot s-server 1; k DPAD_DOWN; fill tvuser; k DPAD_DOWN; fill wrong; k DPAD_DOWN; shot s-on-folder 1; k DPAD_CENTER; shot s-wrong 5; k DPAD_CENTER; k DPAD_UP; fill testpass; k DPAD_DOWN DPAD_CENTER; shot s-shares 6
 k DPAD_CENTER; shot s-share 5; k DPAD_DOWN DPAD_DOWN DPAD_DOWN; shot s-on-tv 1; k DPAD_CENTER; shot s-tv 5; k BACK; shot s-up 5; k DPAD_CENTER; sleep 5; k DPAD_DOWN DPAD_DOWN DPAD_DOWN DPAD_DOWN; shot s-on-new 1; fill den; shot s-new 5; k DPAD_CENTER; shot s-saved 7; k DPAD_CENTER; shot s-after 1
 sudo ls -lR /srv/share
 ;;

@@ -124,7 +124,6 @@ public class SettingsActivity extends Activity {
     private String currentSection = LOOK_SCENES;
     private boolean inRows = false;
     private boolean rebuilding = false;
-    private boolean opening = false;  // until the first focus is where the asked page wants it
     private String liftedSceneId = null;
     private boolean showingHiddenApps = false;
     private String activeSubMenu = null;
@@ -225,7 +224,6 @@ public class SettingsActivity extends Activity {
         if (pg != null && !pg.isEmpty()) {
             currentSection = resolvePageExtra(pg);
         }
-        opening = true;
         buildUi();
         selectSection(currentSection, false, 0);
         String inside = resolvePageSub(pg);
@@ -238,31 +236,6 @@ public class SettingsActivity extends Activity {
         if (scrollY > 0 && scroller != null) {
             scroller.postDelayed(() -> scroller.scrollTo(0, u(scrollY)), 200);
         }
-        if (hasWindowFocus()) sideList.post(this::settleFocus);
-    }
-
-    @Override
-    public void onWindowFocusChanged(boolean has) {
-        super.onWindowFocusChanged(has);
-        if (has && opening && sideList != null) sideList.post(this::settleFocus);
-    }
-
-    /**
-     * A new window gives its first focus to the first menu, which would open that menu instead of
-     * the page that was asked for. So that focus is ignored, and put right once the rows are there.
-     */
-    private void settleFocus() {
-        if (!opening || isFinishing()) return;
-        if (!sideList.isLaidOut()) {
-            sideList.postDelayed(this::settleFocus, 16);
-            return;
-        }
-        opening = false;
-        View sideRow = sideRowViews.get(currentSection);
-        if (inRows) focusFirstRow();
-        else if (sideRow != null) sideRow.requestFocus();
-        updateSidebarStyles();
-        updateHintText(false);
     }
 
     @Override
@@ -550,7 +523,7 @@ public class SettingsActivity extends Activity {
                     ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
             row.setOnFocusChangeListener((v, has) -> {
-                if (rebuilding || opening) return;
+                if (rebuilding) return;
                 if (has) {
                     inRows = false;
                     liftedSceneId = null;

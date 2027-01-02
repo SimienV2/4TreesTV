@@ -18,7 +18,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F6 | Account Links: link a Plex Manager user to a 4TreesTV user. End goal: a user can have a profile on many TVs, and a TV is shared by many users. Related to F4 and F5 | Needs an answer: how the link is made with a remote. [Spec](DECISIONS.md#account-links) |
 | F7 | Widget connections: connect to a Google or Apple Calendar, and choose from popular news and sports resources that are free to use. Related to F4 and F5 | Needs an answer: how to sign in to a calendar with a TV remote, and whether the owner can also type in their own source. The sources are listed in F5. [Spec](DECISIONS.md#widget-connections) |
 | F8 | Lists in the app: Features, Wish List and Parked Items appear under Settings, About, and stay current as the project develops | Ready. View-only on the TV. [Spec](DECISIONS.md#lists-in-the-app) |
-| F17 | Unknown User and Known User modes, and picking a profile with the remote. The TV starts as Unknown User, with apps and anonymous information only, and 4TreesTV stays awake and on screen. Only profiles that are set up can be picked. From W2. Related to F5, F6, F13 and F18 | Ready. Build together with F18. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
+| F17 | Unknown User and Known User modes, and picking a profile with the remote. The TV starts as Unknown User, with apps and anonymous information only, and 4TreesTV stays awake and on screen. Only profiles that are set up can be picked, and a TV with none set up stays anonymous all the time. From W2. Related to F5, F6, F13 and F18 | Ready. Build together with F18. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
 | F18 | Security PIN on the User Profile, asked when a profile that has a PIN set up is opened from Unknown User. Profiles without a PIN open right away. Settings asks for the PIN too, when the profile in use has one, and an Unknown User picks a profile first. From W2. Related to F17 | Ready. Build together with F17. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
 | F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town (blank when unknown). Extends the Plex Manager widgets in F24. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet. The streaming widget shows only on the Admin profile. [Spec](DECISIONS.md#plex-manager-library-widgets) |
 | F23 | Browse the server to choose the network share folder, instead of typing it, and save that location. Changes F15 | Ready. [Spec](DECISIONS.md#browse-for-the-network-share-folder) |
@@ -126,6 +126,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-02 09:11 | F24 | Added to Features, split from F5 |
 | 2027-01-02 09:11 | F5 | Decided: each profile picks the widgets it wants on its Home Screen |
 | 2027-01-02 09:11 | F17 | Decided: a profile that isn't set up can't be picked when the TV wakes or is turned on |
+| 2027-01-02 09:15 | F17 | Decided: a TV with no profile set up stays anonymous all the time |
 
 ## Built
 

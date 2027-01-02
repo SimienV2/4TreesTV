@@ -628,7 +628,13 @@ The 4 profiles, decided 2027-01-02. The owner's words:
 Read as: every TV has 4 places for a profile. A person sets one up, and only then does it show on "Who's Watching?". Pictures, not yet approved: [the 4 profiles in Settings, People](docs/images/mockups/people-four-profiles.jpg), [only the ones set up can be picked](docs/images/mockups/only-set-up-profiles.jpg).
 - "Who's Watching?" also shows when the TV is turned on, not only when it wakes.
 - Build note: a profile counts as set up once it has been given a name. The app's own first profile, "Person 1", doesn't count until it is edited. Keep its layout and settings.
-- Build note: while no profile is set up, skip "Who's Watching?" and let Settings open directly. Otherwise nobody could set up the first one.
+
+A TV that is always anonymous, decided 2027-01-02. The owner's words: "We need to add an option if anonymous is used all the time", "Profiles are only involved only if one or more profiles are setup", "Otherwise anonymous features are displayed".
+- There is no separate switch. While no profile is set up, the TV stays Unknown User: no "Who's Watching?", no PIN, and no profile button on Home. Settings opens directly, and its Widgets menu sets the Unknown User's widgets.
+- Setting up the first profile, in Settings, People, turns the profile steps on. Removing the last one turns them off again.
+- Build note: the app doesn't allow the last profile to be removed today. That has to change.
+- Build note: after the update, a TV whose only profile is still the unedited "Person 1" becomes anonymous, so Calendar, Notes and Continue Watching are hidden until a profile is set up. Keep their content, and say so in the release notes.
+
 - Build note: Unknown User has its own widget choices, in Settings, People. It never offers Calendar or Notes.
 
 Settings, decided 2027-01-02. The owner's words: "PIN is required to enter settings if PIN is enabled for the User logged into the system."

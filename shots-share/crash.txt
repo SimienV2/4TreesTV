@@ -1,3 +1,0 @@
-01-02 10:38:03.707  2686  2686 E om.fourtrees.tv: Not starting debugger since process cannot load the jdwp agent.
-01-02 10:38:25.168  3630  3630 E om.fourtrees.tv: Not starting debugger since process cannot load the jdwp agent.
-01-02 10:38:41.812  3881  3959 E Finsky  : [61] ItemStore: getItems RPC failed for item com.fourtrees.tv

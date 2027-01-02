@@ -131,14 +131,14 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-02 09:30 | F25 | Decided: no clean features at all, so the Memory button in Control Panel goes too |
 | 2027-01-02 09:38 | F27 | Added to Features. It comes with the Plex widgets, after 1.0.003 |
 | 2027-01-02 09:39 | F27 | Decided: open the chosen title in Plex if possible, otherwise open Plex |
-| 2027-01-02 10:30 | F2 | Built in version 1.0.003 |
-| 2027-01-02 10:30 | F5 | Built in version 1.0.003 |
-| 2027-01-02 10:30 | F8 | Built in version 1.0.003 |
-| 2027-01-02 10:30 | F17 | Built in version 1.0.003 |
-| 2027-01-02 10:30 | F18 | Built in version 1.0.003 |
-| 2027-01-02 10:30 | F23 | Built in version 1.0.003 |
-| 2027-01-02 10:30 | F25 | Built in version 1.0.003 |
-| 2027-01-02 10:30 | F26 | Built in version 1.0.003 |
+| 2027-01-02 10:47 | F2 | Built in version 1.0.003 |
+| 2027-01-02 10:47 | F5 | Built in version 1.0.003 |
+| 2027-01-02 10:47 | F8 | Built in version 1.0.003 |
+| 2027-01-02 10:47 | F17 | Built in version 1.0.003 |
+| 2027-01-02 10:47 | F18 | Built in version 1.0.003 |
+| 2027-01-02 10:47 | F23 | Built in version 1.0.003 |
+| 2027-01-02 10:47 | F25 | Built in version 1.0.003 |
+| 2027-01-02 10:47 | F26 | Built in version 1.0.003 |
 
 ## Built
 

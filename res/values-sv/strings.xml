@@ -18,7 +18,6 @@
     <string name="text_ad_blocking_private_dns_adguard" formatted="false">"Annonsblockerande privat DNS (AdGuard)"</string>
     <string name="text_adb_connection_status" formatted="false">"ADB-anslutningsstatus"</string>
     <string name="text_add_a_person_f14c89" formatted="false">"Lägg till en person"</string>
-    <string name="text_advanced_e7d42a" formatted="false">"Avancerat"</string>
     <string name="text_align_center" formatted="false">"Mitten"</string>
     <string name="text_align_left" formatted="false">"Vänster"</string>
     <string name="text_align_right" formatted="false">"Höger"</string>
@@ -28,7 +27,6 @@
     <string name="text_app_icon_editor" formatted="false">"Appikonredigerare"</string>
     <string name="text_app_icon_updated" formatted="false">"Appikon uppdaterad"</string>
     <string name="text_app_info_3cd62b" formatted="false">"Appinfo"</string>
-    <string name="text_appearance_and_scenes" formatted="false">"Utseende och scener"</string>
     <string name="text_application" formatted="false">"APPLIKATION"</string>
     <string name="text_applications" formatted="false">"Appar"</string>
     <string name="text_apply" formatted="false">"Tillämpa"</string>
@@ -41,7 +39,6 @@
     <string name="text_automatic_updates_enabled" formatted="false">"Automatiska uppdateringar aktiverade."</string>
     <string name="text_back_to_apps" formatted="false">"Tillbaka till Appar"</string>
     <string name="text_background_color" formatted="false">"Bakgrundsfärg"</string>
-    <string name="text_backup_restore" formatted="false">"SÄKERHETSKOPIERING OCH ÅTERSTÄLLNING"</string>
     <string name="text_backup_settings_to_download" formatted="false">"Säkerhetskopiera inställningar till Download"</string>
     <string name="text_black" formatted="false">"Svart"</string>
     <string name="text_blue" formatted="false">"Blå"</string>
@@ -83,14 +80,12 @@
     <string name="text_control_panel_overlay" formatted="false">"Kontrollpanel (överlägg)"</string>
     <string name="text_could_not_load_selected_image" formatted="false">"Kunde inte läsa in den valda bilden."</string>
     <string name="text_current_place" formatted="false">"Nuvarande plats"</string>
-    <string name="text_current_version" formatted="false">"Nuvarande version"</string>
     <string name="text_custom" formatted="false">"Anpassad"</string>
     <string name="text_custom_background_updated" formatted="false">"Anpassad bakgrund uppdaterad."</string>
     <string name="text_custom_label" formatted="false">"Anpassad etikett"</string>
     <string name="text_custom_scene_wallpaper_updated" formatted="false">"Anpassad scenbakgrund uppdaterad."</string>
     <string name="text_dark" formatted="false">"Mörk"</string>
     <string name="text_dash_latest_releases" formatted="false">"Mest sedda"</string>
-    <string name="text_dash_news" formatted="false">"Livenyheter"</string>
     <string name="text_dash_top_media" formatted="false">"Toppfilmer och serier"</string>
     <string name="text_detected_automatically" formatted="false">"Identifierad automatiskt"</string>
     <string name="text_developer" formatted="false">"Utvecklare"</string>
@@ -133,13 +128,11 @@
     <string name="text_look" formatted="false">"UTSEENDE"</string>
     <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"Gör 4TreesTV till hemskärm"</string>
     <string name="text_manual_setup" formatted="false">"Manuell inställning"</string>
-    <string name="text_memory" formatted="false">"Minne"</string>
     <string name="text_min_left" formatted="false">" min"</string>
     <string name="text_minutes" formatted="false">" minuter"</string>
     <string name="text_move" formatted="false">"Flytta"</string>
     <string name="text_move_icon" formatted="false">"Flytta ikon"</string>
     <string name="text_move_to_other_apps" formatted="false">"Flytta till Appar"</string>
-    <string name="text_news_country_auto" formatted="false">"Automatisk (synka med gränssnittsspråk)"</string>
     <string name="text_next_9f81b4" formatted="false">"Nästa"</string>
     <string name="text_night_scenes_6b95bc" formatted="false">"Nattscener"</string>
     <string name="text_no_recent_apps_yet" formatted="false">"Inga senaste appar ännu"</string>
@@ -167,7 +160,6 @@
     <string name="text_press_on_an_app_to_close_it" formatted="false">"Tryck ▲ på en app för att stänga den"</string>
     <string name="text_preview" formatted="false">"Förhandsgranskning"</string>
     <string name="text_purple" formatted="false">"Lila"</string>
-    <string name="text_quick_settings" formatted="false">"Snabbinställningar"</string>
     <string name="text_recent_apps" formatted="false">"Senaste appar"</string>
     <string name="text_recent_apps_switcher" formatted="false">"Senaste appväxlare"</string>
     <string name="text_recent_apps_switcher_overlay" formatted="false">"Senaste appväxlare (överlägg)"</string>
@@ -218,7 +210,6 @@
     <string name="text_tv_settings_32ce87" formatted="false">"TV-inställningar"</string>
     <string name="text_tv_settings_95b137" formatted="false">"TV-inställningar"</string>
     <string name="text_uninstall_3fd78c" formatted="false">"Avinstallera"</string>
-    <string name="text_uninstall_f2f89e" formatted="false">"AVINSTALLERA"</string>
     <string name="text_uninstall_tvos_launcher" formatted="false">"Avinstallera 4TreesTV"</string>
     <string name="text_up_and_down_to_browse_ok_to_change_back" formatted="false">"Upp och ner för att bläddra, OK för att ändra, Tillbaka för att stänga"</string>
     <string name="text_up_and_down_to_move_ok_when_done" formatted="false">"Upp och ner för att flytta, OK när du är klar"</string>
@@ -226,13 +217,11 @@
     <string name="text_update_available" formatted="false">"Uppdatering tillgänglig"</string>
     <string name="text_update_every" formatted="false">"Uppdatera var"</string>
     <string name="text_updates_22906d" formatted="false">"UPPDATERINGAR"</string>
-    <string name="text_updates_3c957c" formatted="false">"Uppdateringar"</string>
     <string name="text_use_automatic_location" formatted="false">"Använd automatisk plats"</string>
     <string name="text_use_custom_background" formatted="false">"Använd anpassad bakgrund"</string>
     <string name="text_use_my_location" formatted="false">"Använd min plats"</string>
     <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"Används för vädret på hemskärmen och lokala nyheter."</string>
     <string name="text_used_recent_apps" formatted="false">"% · Senaste appar"</string>
-    <string name="text_version_info" formatted="false">"VERSIONSINFORMATION"</string>
     <string name="text_weather" formatted="false">"Väder"</string>
     <string name="text_weather_a5c8c4" formatted="false">"VÄDER"</string>
     <string name="text_weather_and_location" formatted="false">"Väder och plats"</string>
@@ -418,7 +407,7 @@
     <string name="text_dash_notes">"Delade anteckningar"</string>
 
     <!-- Updater ADB-to-manual fallback strings -->
-    <string name="update_adb_fail_auth_required">"ADB-auktorisering krävs eller har återkallats. Para ihop ADB igen i Inställningar → Avancerat → Lokal ADB, eller installera manuellt nedan."</string>
+    <string name="update_adb_fail_auth_required">"ADB-auktorisering krävs eller har återkallats. Para ihop ADB igen i Inställningar → This TV → Permissions and connection → Lokal ADB, eller installera manuellt nedan."</string>
     <string name="update_adb_fail_blocked">"TV:n blockerade automatisk ADB-installation (%1$s)."</string>
     <string name="update_adb_fail_generic">"Automatisk ADB-installation kunde inte slutföras (%1$s)."</string>
     <string name="update_adb_fail_port_closed">"ADB-porten kan inte nås på den här TV:n."</string>
@@ -440,7 +429,6 @@
     <string name="control_item_audio">"Ljudutgång"</string>
     <string name="control_item_inputs">"Genväg till TV-ingångar"</string>
     <string name="control_item_mapper">"Genväg till Knappmappning"</string>
-    <string name="control_item_memory">"Minne / Senaste appar"</string>
     <string name="control_item_power">"Stäng av / Skärm av"</string>
     <string name="control_item_search">"Genväg till Sök / Assistent"</string>
     <string name="control_item_settings">"Genväg till Inställningar"</string>
@@ -495,7 +483,6 @@
     <string name="message_cloud_unreachable">"Kunde inte nå %1$s"</string>
     <string name="message_cloud_unreachable_retry">"Kunde inte nå %1$s. Markera rutan igen för att försöka igen."</string>
     <string name="message_connected_paired_port_1_s_open">"Ansluten &amp; parkopplad (Port %1$s öppen)"</string>
-    <string name="message_delete_profile">"Ta bort “%1$s”?"</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an">"Keep Alive övervakar tillgänglighetstjänsten och återställer den automatiskt om TV:n stänger av den.\\n\\n✓ Eftersom WRITE_SECURE_SETTINGS är beviljad på den här TV:n reparerar Keep Alive tillgängligheten direkt i processen utan att nätverks-ADB (port 5555) behöver hållas öppen."</string>
     <string name="message_location_set">"Plats inställd på %1$s."</string>
     <string name="message_no_place_found">"Ingen plats hittades för “%1$s”."</string>
@@ -769,7 +756,6 @@
     <string name="text_adb_paired_and_all_permissions_granted">"ADB parkopplad och alla behörigheter beviljade!"</string>
     <string name="text_adb_security_mode">"ADB &amp; SÄKERHETSLÄGE"</string>
     <string name="text_add">"Lägg till"</string>
-    <string name="text_add_a_person_ef7edb">"Lägg till en person…"</string>
     <string name="text_add_as_many_custom_wallpapers_as_you_wan">"Lägg till så många anpassade bakgrunder du vill utan begränsning"</string>
     <string name="text_add_custom_subreddit">"Lägg till anpassad subreddit…"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho">"Lägg till bilder, videor eller webbsidor från en telefon eller dator på samma Wi-Fi."</string>
@@ -777,7 +763,6 @@
     <string name="text_add_new_button_to_remap_e322f7">"Lägg till ny knapp att mappa om"</string>
     <string name="text_add_new_wallpaper">"Lägg till ny bakgrund…"</string>
     <string name="text_add_subreddit">"Lägg till subreddit"</string>
-    <string name="text_add_user">"Lägg till användare"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"Lade till anpassad bakgrund #%s."</string>
     <string name="text_adds_a_presentation_card_to_home">"Lägger till ett presentationskort på startskärmen"</string>
     <string name="text_align_dynamic">"Dynamisk"</string>
@@ -798,7 +783,6 @@
     <string name="text_app_switch_recents_187">"Appväxlare / Senaste (187)"</string>
     <string name="text_appearance">"Utseende"</string>
     <string name="text_apps_settings">"Appar &amp; Inställningar"</string>
-    <string name="text_ask_who_is_watching_on_wake">"Fråga vem som tittar vid uppvakning"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_and_t">"Tilldela åtgärder för enkeltryck (1x), dubbeltryck (2x) och trippeltryck (3x) för varje fjärrkontrollsknapp — till exempel att öppna Kontrollpanelen, växlaren för senaste appar eller valfri installerad app."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl">"Tilldela åtgärder för enkeltryck (1x), dubbeltryck (2x) &amp; trippeltryck (3x)"</string>
     <string name="text_audio_track_222">"Ljudspår (222)"</string>
@@ -824,9 +808,7 @@
     <string name="text_button_mapper_accessibility_service">"Tillgänglighetstjänst för knappmappning"</string>
     <string name="text_button_mapper_control_panel_accessibilit">"Knappmappning &amp; Kontrollpanel (Tillgänglighet)"</string>
     <string name="text_button_remapping">"OMMAPPNING AV KNAPPAR"</string>
-    <string name="text_by_default_live_news_automatically_syncs">"Som standard synkas Direktsända nyheter automatiskt med ditt valda språk för launchern. Om du väljer ett land ovan åsidosätts detta för nyhetswidgeten."</string>
     <string name="text_by_default_most_watched_automatically_sy">"Som standard synkas Mest sett automatiskt med ditt valda gränssnittsspråk. Om du väljer ett land ovan aktiveras anpassat flerlandsläge."</string>
-    <string name="text_caffeine_desc">"Caffeine blockerar Androids viloläge och förhindrar att Android TV:s automatiska Ambient-läge aktiveras, så att din TV hålls vaken och inte går i viloläge."</string>
     <string name="text_caffeine_disabled">"Caffeine inaktiverat."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"Caffeine aktiverat — TV:n hålls vaken och blockerar automatiskt Ambient- och viloläge."</string>
     <string name="text_caffeine_title">"Caffeine (Förhindra strömspar- &amp; Ambient-läge)"</string>
@@ -862,7 +844,6 @@
     <string name="text_close_adb_disable_port_5555">"Stäng ADB (Inaktivera port 5555)"</string>
     <string name="text_close_adb_now">"Stäng ADB nu"</string>
     <string name="text_closing_adb">"Stänger ADB…"</string>
-    <string name="text_colour">"Färg"</string>
     <string name="text_connecting_to_local_adb_on_port_5555_and">"Ansluter till lokal ADB på port 5555 och beviljar behörigheter…\\n\\nOm dialogrutan ”Tillåt USB-felsökning?” visas, markera ”Tillåt alltid” och tryck på Tillåt."</string>
     <string name="text_continue_watching_5df929">"Fortsätt titta"</string>
     <string name="text_continue_watching_cleared">"Fortsätt titta rensad."</string>
@@ -885,7 +866,6 @@
     <string name="text_could_not_start_installer">"Kunde inte starta installationsprogrammet."</string>
     <string name="text_couldn_t_search_check_the_internet_conne">"Kunde inte söka. Kontrollera internetanslutningen."</string>
     <string name="text_countries_select_one_or_multiple">"LÄNDER (VÄLJ ETT ELLER FLERA)"</string>
-    <string name="text_country">"LAND"</string>
     <string name="text_cp_bg_blurry">"Oskarp (Oskärpa på aktuellt innehåll)"</string>
     <string name="text_cp_bg_mode">"Bakgrund för Kontrollpanelen"</string>
     <string name="text_cp_bg_transparent">"Genomskinlig"</string>
@@ -903,7 +883,6 @@
     <string name="text_custom_wallpaper_mode_f2890b">"Läge för anpassad bakgrund"</string>
     <string name="text_custom_wallpaper_settings">"Inställningar för anpassad bakgrund…"</string>
     <string name="text_custom_wallpapers_unlimited">"ANPASSADE BAKGRUNDER (OBEGRÄNSAT)"</string>
-    <string name="text_dashboard_widgets">"DASHBOARD-WIDGETAR"</string>
     <string name="text_date_time">"Datum &amp; tid"</string>
     <string name="text_debloat_complete">"Debloat slutförd"</string>
     <string name="text_debloating_tv">"Debloatar TV…"</string>
@@ -938,16 +917,13 @@
     <string name="text_disabling_package">"Inaktiverar paket…"</string>
     <string name="text_disconnected_adb_off">"Frånkopplad (ADB av)"</string>
     <string name="text_display">"Skärm"</string>
-    <string name="text_displayed_when_no_app_is_focused_when_fo">"Visas när ingen app är markerad, när fokus är på Inställningar eller andra element, eller när den markerade appen saknar objekt i Fortsätt titta."</string>
     <string name="text_dock">"DOCKA"</string>
     <string name="text_dock_scale_50_to_50" formatted="false">"DOCKSKALA (-50% TILL +50%)"</string>
     <string name="text_dock_size">"Dockstorlek"</string>
     <string name="text_download">"Ladda ner"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input">"t.ex. 85 (Spela/Pausa), 164 (Ljud av), 178 (TV-ingång)"</string>
-    <string name="text_each_person_keeps_their_own_keep_watchin">"Varje person behåller sin egen Fortsätt titta-rad och appordning."</string>
     <string name="text_each_tv_brand_uses_different_package_and">"Varje TV-märke använder olika paket- och aktivitetsnamn för Wi-Fi, Bluetooth, Ljud, Ingångar och Ambient Mode. Du kan också välja Låsskärm som Ambient Mode (för TV-apparater utan inbyggt Ambient Mode) och slå på eller av enskilda objekt i Kontrollpanelen."</string>
     <string name="text_each_wallpaper_stays">"Varje bakgrund visas i"</string>
-    <string name="text_emoji">"Emoji"</string>
     <string name="text_enable_accessibility_service_in_settings">"Aktivera tillgänglighetstjänsten i Inställningar för att öppna Androids strömmeny"</string>
     <string name="text_enable_adb_for_persistent_mode">"Aktivera ADB för beständigt läge?"</string>
     <string name="text_enable_adb_now">"Aktivera ADB nu"</string>
@@ -955,7 +931,6 @@
     <string name="text_enable_all">"Aktivera alla ›"</string>
     <string name="text_enable_button_mapper_in_accessibility">"Aktivera knappmappning i Tillgänglighet…"</string>
     <string name="text_enable_home_button_fix_accessibility_rem">"Aktivera Hemknapp-fix (ommappning via Tillgänglighet)"</string>
-    <string name="text_enable_home_dashboard">"Aktivera Hemöversikt"</string>
     <string name="text_enable_keep_alive_348093">"Aktivera Håll aktiv"</string>
     <string name="text_enable_keep_alive_5ae818">"Aktivera Håll aktiv?"</string>
     <string name="text_enable_usb_network_debugging_in_develope">"Aktivera USB-/nätverksfelsökning i Utvecklaralternativ"</string>
@@ -971,7 +946,6 @@
     <string name="text_enter_android_key_code">"Ange Android-tangentkod"</string>
     <string name="text_fast_forward">"Snabbspola framåt"</string>
     <string name="text_fetching_next_reddit_wallpaper">"Hämtar nästa Reddit-bakgrund…"</string>
-    <string name="text_filter_b3bfd1">"Filtrera"</string>
     <string name="text_fix_home_button_launch_tvos_launcher">"Åtgärda Hemknapp (starta 4TreesTV)"</string>
     <string name="text_folder_shuffle">"Mappblandning"</string>
     <string name="text_forecast_provider">"PROGNOSLEVERANTÖR"</string>
@@ -1001,10 +975,6 @@
     <string name="text_home_button_fix_enabled_please_also_enab">"Hemknapp-fix aktiverad — aktivera även tillgänglighetstjänsten ovan så att Hemknappen kan fångas upp."</string>
     <string name="text_home_button_fix_enabled_pressing_home_wi">"Hemknapp-fix aktiverad — ett tryck på Hem startar 4TreesTV."</string>
     <string name="text_home_permissions">"HEM OCH BEHÖRIGHETER"</string>
-    <string name="text_home_screen_search_shortcut">"Sökgenväg på hemskärmen"</string>
-    <string name="text_home_screen_weather_shortcut">"Vädergenväg på hemskärmen"</string>
-    <string name="text_home_screen_widget_settings">"Widgetinställningar för hemskärmen"</string>
-    <string name="text_home_screen_widgets">"WIDGETAR PÅ HEMSKÄRMEN"</string>
     <string name="text_hourly_forecast">"TIMPROGNOS"</string>
     <string name="text_how_to_watch">"SÅ TITTAR DU"</string>
     <string name="text_humidity">"Luftfuktighet "</string>
@@ -1023,7 +993,6 @@
     <string name="text_internal_storage">"Internt lagringsutrymme"</string>
     <string name="text_iphone_duo">"iPhone Duo"</string>
     <string name="text_iphone_rounded">"iPhone Rundad"</string>
-    <string name="text_its_layout_and_continue_watching_list_wi">"Dess layout och listan Fortsätt titta tas bort."</string>
     <string name="text_just_your_background_for_now">"Bara din bakgrund just nu"</string>
     <string name="text_keep_alive_auto_repair_accessibility">"Håll aktiv (reparera tillgänglighet automatiskt)"</string>
     <string name="text_keep_alive_disabled">"Håll aktiv inaktiverad."</string>
@@ -1033,9 +1002,7 @@
     <string name="text_key">"Tangent: "</string>
     <string name="text_l">"L:"</string>
     <string name="text_last_channel">"Föregående kanal"</string>
-    <string name="text_launch_automatically_on_system_boot">"Starta automatiskt vid systemstart"</string>
     <string name="text_listening">"Lyssnar…"</string>
-    <string name="text_live_news_headlines">"Direktsända nyhetsrubriker"</string>
     <string name="text_loading_imdb_top">"Läser in IMDb Top…"</string>
     <string name="text_loading_next_reddit_wallpaper">"Läser in nästa Reddit-bakgrund…"</string>
     <string name="text_loading_top_headlines">"Läser in huvudrubriker…"</string>
@@ -1073,17 +1040,13 @@
     <string name="text_my_location">"Min plats"</string>
     <string name="text_name">"Namn"</string>
     <string name="text_navigation_click_sounds">"Klickljud vid navigering"</string>
-    <string name="text_new_profile">"Ny profil"</string>
     <string name="text_news">"Nyheter"</string>
-    <string name="text_news_country_setting">"Land för direktsända nyheter"</string>
-    <string name="text_next_b8f003">"Nästa: "</string>
     <string name="text_next_track">"Nästa spår"</string>
     <string name="text_next_wallpaper_b7a1c2">"Nästa bakgrund"</string>
     <string name="text_next_wallpaper_f38b4f">"Nästa bakgrund"</string>
     <string name="text_night_scenes_b6104d">"NATTSCENER"</string>
     <string name="text_night_scenes_clock">"KLOCKA FÖR NATTSCENER"</string>
     <string name="text_night_scenes_custom_wallpaper">"Anpassad bakgrund för Nattscener"</string>
-    <string name="text_no_apps_to_close">"Inga appar att stänga"</string>
     <string name="text_no_changelog_text_provided_for_this_rele">"Ingen ändringslogg angavs för den här versionen."</string>
     <string name="text_no_enabled_slides_in_the_active_playlist">"Inga aktiverade bilder i den aktiva spellistan"</string>
     <string name="text_no_hidden_apps_hold_ok_on_any_app_on_the">"Inga dolda appar. Håll OK på valfri app i hemskärmsdockan och välj Dölj."</string>
@@ -1114,7 +1077,6 @@
     <string name="text_off_tap_to_enable_home_button_remap">"Av — Tryck för att aktivera ommappning av Hem-knappen"</string>
     <string name="text_ok">"OK"</string>
     <string name="text_ok_to_open_hold_ok_to_restore">"OK för att öppna  ·  Håll OK för att återställa"</string>
-    <string name="text_ok_to_switch_or_edit">"OK för att byta eller redigera"</string>
     <string name="text_on_default">"På (standard)"</string>
     <string name="text_on_pressing_home_launches_tvos_launcher">"På — Tryck på Hem öppnar 4TreesTV"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"På TCL- och Philips-TV med Android 11/12 döljer OEM-programvaran ofta Androids standardgränssnitt för hemapp och tvingar fram standardlaunchern när du trycker på Hem. Om du inaktiverar standardlaunchern (alternativ 2) eller aktiverar Hemknapp-fixen (alternativ 3) öppnas alltid 4TreesTV när du trycker på Hem."</string>
@@ -1133,7 +1095,6 @@
     <string name="text_open_system_file_picker">"Öppna systemets filväljare…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"Öppna systemväljare (om TV:n stöder det) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"Öppna TV:ns Ambient Mode / Skärmsläckare (eller inbyggd reserv)"</string>
-    <string name="text_options">"ALTERNATIV"</string>
     <string name="text_or_open">"Eller öppna "</string>
     <string name="text_orange">"Orange"</string>
     <string name="text_pair_repair_adb">"Parkoppla / Reparera ADB"</string>
@@ -1144,7 +1105,6 @@
     <string name="text_pairing_code_216a41">"PARKOPPLINGSKOD"</string>
     <string name="text_pause">"Pausa"</string>
     <string name="text_paused">"Pausad"</string>
-    <string name="text_people_c31d4d">"PERSONER"</string>
     <string name="text_permission_status">"BEHÖRIGHETSSTATUS"</string>
     <string name="text_permissions_granted_adb_closed">"Behörigheter beviljade och ADB stängt"</string>
     <string name="text_persistent_adb_mode_required">"Beständigt ADB-läge krävs"</string>
@@ -1167,10 +1127,8 @@
     <string name="text_presentation_isn_t_on_screen">"Presentationen visas inte på skärmen"</string>
     <string name="text_presentation_isn_t_on_screen_start_it_fr">"Presentationen visas inte på skärmen. Starta den från TV:n eller aktivera ”Starta vid uppstart”."</string>
     <string name="text_presentation_mode">"Presentationsläge"</string>
-    <string name="text_presentation_system">"PRESENTATION &amp; SYSTEM"</string>
     <string name="text_press_back_again_to_exit">"Tryck på Tillbaka igen för att avsluta"</string>
     <string name="text_press_ok_to_include_releases_from_this_c">"Tryck på OK för att inkludera utgåvor från det här landet"</string>
-    <string name="text_press_ok_to_select_this_country">"Tryck på OK för att välja det här landet"</string>
     <string name="text_press_the_button_on_your_remote_that_you">"Tryck på knappen på fjärrkontrollen som du vill mappa om…\\n\\n(D-Pad-navigering, OK och Tillbaka behålls för vanlig navigering.)"</string>
     <string name="text_preview_lock_screen_now">"Förhandsgranska låsskärmen nu"</string>
     <string name="text_previous_track">"Föregående spår"</string>
@@ -1179,7 +1137,7 @@
     <string name="text_protected_core_package">"Skyddat kärnpaket"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s använt av %s"</string>
     <string name="text_re_enable_all_stock_launchers">"Återaktivera alla standardlaunchers"</string>
-    <string name="text_recent_apps_manager_cannot_clear_apps_wh">"Hanteraren för senaste appar kan inte rensa appar medan Säkert ADB-läge är aktivt.\\n\\nAktivera Beständigt ADB-läge i Inställningar › Avancerat › ADB-driftläge för att använda funktionen Senaste appar."</string>
+    <string name="text_recent_apps_manager_cannot_clear_apps_wh">"Hanteraren för senaste appar kan inte rensa appar medan Säkert ADB-läge är aktivt.\\n\\nAktivera Beständigt ADB-läge i Inställningar › This TV › Permissions and connection › ADB-driftläge för att använda funktionen Senaste appar."</string>
     <string name="text_recent_searches">"Senaste sökningar"</string>
     <string name="text_recommendations">"Rekommendationer"</string>
     <string name="text_recommendations_news">"Rekommendationer och nyheter"</string>
@@ -1204,7 +1162,6 @@
     <string name="text_remove_this_wallpaper">"Ta bort den här bakgrunden"</string>
     <string name="text_remove_wallpaper">"Ta bort bakgrund #"</string>
     <string name="text_rename_person">"Byt namn på person"</string>
-    <string name="text_rename_profile">"Byt namn på profil"</string>
     <string name="text_replace_wallpaper">"Ersätt bakgrund #"</string>
     <string name="text_required_so_mapped_buttons_work_over_eve">"Krävs för att mappade knappar ska fungera i alla appar"</string>
     <string name="text_reset_app_order_unhide_all">"Återställ appordning och visa alla"</string>
@@ -1331,8 +1288,6 @@
     <string name="text_today">"Idag"</string>
     <string name="text_tomorrow_short">"Imorgon"</string>
     <string name="text_top_movies_web_series">"Toppfilmer och webbserier"</string>
-    <string name="text_top_right_search_shortcut">"Sökgenväg uppe till höger"</string>
-    <string name="text_top_right_weather_shortcut">"Vädergenväg uppe till höger"</string>
     <string name="text_top_shelf_6_column_app_grid_and_custom_w">"Övre hylla, apprutnät med 6 kolumner och anpassade bakgrundsbilder"</string>
     <string name="text_top_shelf_content">"INNEHÅLL FÖR ÖVRE HYLLAN"</string>
     <string name="text_trending">"Trendar"</string>
@@ -1341,7 +1296,6 @@
     <string name="text_turn_off_screen_put_tv_to_sleep">"Stäng av skärmen / sätt TV:n i viloläge"</string>
     <string name="text_turn_on_adb_debugging">"Aktivera ADB-felsökning"</string>
     <string name="text_turn_on_custom_image">"Aktivera anpassad bild"</string>
-    <string name="text_turn_on_first">"Aktivera först"</string>
     <string name="text_turn_on_folder_shuffle">"Aktivera mappblandning"</string>
     <string name="text_turn_on_off_adb">"Slå på / av ADB"</string>
     <string name="text_turn_on_presentation_mode_first">"Aktivera presentationsläge först"</string>
@@ -1365,7 +1319,6 @@
     <string name="text_use_built_in_android_tv_shortcut">"Använd inbyggd Android TV-genväg"</string>
     <string name="text_use_folder_shuffle_background">"Använd bakgrund med mappblandning"</string>
     <string name="text_use_presentation">"Använd presentation"</string>
-    <string name="text_used_clean" formatted="false">"% använt  ·  Rensa"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and">"Använder lokal ADB för att bevilja behörigheter och håller ADB öppen"</string>
     <string name="text_version">"Version"</string>
     <string name="text_video_failed_1_s_2_s">"Videofel: %1$s\n%2$s"</string>
@@ -1381,7 +1334,6 @@
     <string name="text_volume_up_24">"Volym upp (24)"</string>
     <string name="text_waiting_for_approval">"Väntar på godkännande…"</string>
     <string name="text_wallpapers_in_folder_tap_to_enable_disab">"BAKGRUNDSBILDER I MAPP (TRYCK FÖR ATT AKTIVERA / INAKTIVERA)"</string>
-    <string name="text_watching_now_ok_to_switch_or_rename">"Tittar nu · OK för att byta eller byta namn"</string>
     <string name="text_weather_forecast_0d1601">"Väderprognos"</string>
     <string name="text_weather_forecast_1f637b">"Väderprognos"</string>
     <string name="text_weather_updating">"Uppdaterar…"</string>
@@ -1393,7 +1345,6 @@
     <string name="text_who_s_watching">"Vem tittar?"</string>
     <string name="text_wi_fi">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location">"Wi-Fi-namn (Plats)"</string>
-    <string name="text_widget_settings">"WIDGETINSTÄLLNINGAR"</string>
     <string name="text_wind">"Vind "</string>
     <string name="text_yellow_button">"Gul knapp"</string>
     <string name="text_you_can_also_configure_buttons_later_in">"Du kan också konfigurera knappar senare i Inställningar"</string>
@@ -1417,23 +1368,8 @@
     <string name="wallpaper_sunset">"Solnedgång"</string>
     <string name="wallpaper_tessellated_pavement">"Tessellated Pavement"</string>
     <string name="wallpaper_vang_vieng_sunset">"Solnedgång i Vang Vieng"</string>
-    <string name="widget_cleanup_cleaning">"Rensar…"</string>
-    <string name="widget_cleanup_free_short">"%1$s ledigt"</string>
-    <string name="widget_cleanup_freed_mb">"Frigjorde %1$d MB"</string>
-    <string name="widget_cleanup_optimized">"Minnet optimerat"</string>
-    <string name="widget_cleanup_tap_clean">"Tryck på OK för att rensa minnet"</string>
-    <string name="widget_cleanup_title">"Minnesrensning"</string>
-    <string name="widget_cleanup_used_of">"%1$s / %2$s"</string>
 
     <!-- Plurals -->
-    <plurals name="message_closed_apps">
-        <item quantity="one">"Stängde %1$s app"</item>
-        <item quantity="other">"Stängde %1$s appar"</item>
-    </plurals>
-    <plurals name="message_closed_apps_freed">
-        <item quantity="one">"Stängde %1$s app · frigjorde %2$s MB"</item>
-        <item quantity="other">"Stängde %1$s appar · frigjorde %2$s MB"</item>
-    </plurals>
     <plurals name="news_age_days">
         <item quantity="one">"%1$s dag sedan"</item>
         <item quantity="other">"%1$s dagar sedan"</item>

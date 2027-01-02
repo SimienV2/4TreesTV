@@ -92,6 +92,7 @@ final class Search {
     /** This profile's recent searches, newest first. */
     static List<String> recent(Context c) {
         List<String> out = new ArrayList<>();
+        if (Profiles.isGuest(c)) return out;
         try {
             JSONArray a = new JSONArray(Profiles.homePrefs(c).getString(K_RECENT, "[]"));
             for (int i = 0; i < a.length(); i++) out.add(a.getString(i));
@@ -102,7 +103,7 @@ final class Search {
 
     static void remember(Context c, String q) {
         q = q.trim();
-        if (q.length() < 2) return;
+        if (q.length() < 2 || Profiles.isGuest(c)) return;
         List<String> r = recent(c);
         for (int i = r.size() - 1; i >= 0; i--) if (r.get(i).equalsIgnoreCase(q)) r.remove(i);
         r.add(0, q);

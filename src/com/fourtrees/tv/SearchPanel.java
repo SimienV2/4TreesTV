@@ -101,7 +101,7 @@ final class SearchPanel {
         @Override public void toast(String msg) { a.toast(msg); }
         @Override public void openControlCenter() { a.showControlCenter(); }
         @Override public void openWeather() { a.showWeather(); }
-        @Override public void openProfilePicker() { a.showProfilePicker(false); }
+        @Override public void openProfilePicker() { WhoActivity.open(a); }
         @Override public void openHomeSettings() {
             a.returningFromSettings = true;
             a.startActivity(new Intent(a, SettingsActivity.class));

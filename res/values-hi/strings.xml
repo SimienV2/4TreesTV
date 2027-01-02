@@ -21,7 +21,6 @@
     <string name="text_add" formatted="false">"जोड़ें"</string>
     <string name="text_add_new_button_to_remap_7d8e68" formatted="false">"+ रीमैप करने के लिए नया बटन जोड़ें…"</string>
     <string name="text_add_new_button_to_remap_e322f7" formatted="false">"रीमैप करने के लिए नया बटन जोड़ें"</string>
-    <string name="text_advanced_e7d42a" formatted="false">"उन्नत"</string>
     <string name="text_align_center" formatted="false">"बीच में"</string>
     <string name="text_align_left" formatted="false">"बाएं"</string>
     <string name="text_align_right" formatted="false">"दाएं"</string>
@@ -31,7 +30,6 @@
     <string name="text_ambient_colour_themes_028289" formatted="false">"परिवेश रंग थीम…"</string>
     <string name="text_ambient_mode" formatted="false">"एम्बिएंट मोड"</string>
     <string name="text_app_info_3cd62b" formatted="false">"ऐप जानकारी"</string>
-    <string name="text_appearance_and_scenes" formatted="false">"रूप और दृश्य"</string>
     <string name="text_application" formatted="false">"ऐप्लिकेशन"</string>
     <string name="text_applications" formatted="false">"ऐप्स"</string>
     <string name="text_apps_825c0a" formatted="false">"ऐप्स"</string>
@@ -76,11 +74,9 @@
     <string name="text_control_panel" formatted="false">"कंट्रोल पैनल"</string>
     <string name="text_control_panel_overlay" formatted="false">"कंट्रोल पैनल (ओवरले)"</string>
     <string name="text_current_place" formatted="false">"वर्तमान स्थान"</string>
-    <string name="text_current_version" formatted="false">"वर्तमान संस्करण"</string>
     <string name="text_custom" formatted="false">"कस्टम"</string>
     <string name="text_custom_label" formatted="false">"कस्टम नाम"</string>
     <string name="text_dash_latest_releases" formatted="false">"सबसे ज़्यादा देखे गए"</string>
-    <string name="text_dash_news" formatted="false">"लाइव समाचार"</string>
     <string name="text_dash_top_media" formatted="false">"शीर्ष फ़िल्में और सीरीज़"</string>
     <string name="text_debloat_complete" formatted="false">"डीब्लोट पूर्ण हुआ"</string>
     <string name="text_default_home_screen_57e442" formatted="false">"डिफ़ॉल्ट होम स्क्रीन"</string>
@@ -124,7 +120,6 @@
     <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"4TreesTV को होम स्क्रीन बनाएं"</string>
     <string name="text_manual_setup" formatted="false">"मैन्युअल सेटअप"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"अपने रिमोट के किसी भी बटन पर सिंगल (1x), डबल (2x) और ट्रिपल टैप (3x) सेट करें — कंट्रोल पैनल, हाल के ऐप्स स्विचर या कोई भी ऐप खोलें।"</string>
-    <string name="text_memory" formatted="false">"मेमोरी"</string>
     <string name="text_min_left" formatted="false">" min"</string>
     <string name="text_minutes" formatted="false">" मिनट"</string>
     <string name="text_move" formatted="false">"स्थानांतरित करें"</string>
@@ -133,8 +128,6 @@
     <string name="text_name" formatted="false">"नाम"</string>
     <string name="text_navigation_click_sounds" formatted="false">"नेविगेशन क्लिक ध्वनि"</string>
     <string name="text_news" formatted="false">"समाचार"</string>
-    <string name="text_news_country_auto" formatted="false">"स्वचालित (UI भाषा के साथ सिंक)"</string>
-    <string name="text_news_country_setting" formatted="false">"लाइव समाचार देश"</string>
     <string name="text_next_9f81b4" formatted="false">"अगला"</string>
     <string name="text_night_scenes_6b95bc" formatted="false">"रात्रि दृश्य"</string>
     <string name="text_no_hidden_apps_hold_ok_on_any_app_on_the" formatted="false">"कोई छुपा हुआ ऐप नहीं है। होम स्क्रीन डॉक पर किसी भी ऐप पर OK दबाए रखें और छुपाएं चुनें।"</string>
@@ -167,7 +160,6 @@
     <string name="text_presentation_mode" formatted="false">"प्रेजेंटेशन मोड"</string>
     <string name="text_press_on_an_app_to_close_it" formatted="false">"बंद करने के लिए ऐप पर ▲ दबाएं"</string>
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"अपने रिमोट पर वह बटन दबाएं जिसे आप रीमैप करना चाहते हैं…\n\n(सामान्य नेविगेशन के लिए डी-पैड, OK और Back सुरक्षित हैं।)"</string>
-    <string name="text_quick_settings" formatted="false">"त्वरित सेटिंग्स"</string>
     <string name="text_recent_apps" formatted="false">"हाल के ऐप्स"</string>
     <string name="text_recent_apps_switcher" formatted="false">"हाल के ऐप्स स्विचर"</string>
     <string name="text_recent_apps_switcher_overlay" formatted="false">"हाल के ऐप्स स्विचर (ओवरले)"</string>
@@ -181,7 +173,6 @@
     <string name="text_rename_app" formatted="false">"ऐप का नाम बदलें"</string>
     <string name="text_rename_e8372b" formatted="false">"नाम बदलें…"</string>
     <string name="text_rename_f9a6a6" formatted="false">"नाम बदलें"</string>
-    <string name="text_rename_profile" formatted="false">"प्रोफ़ाइल का नाम बदलें"</string>
     <string name="text_repair" formatted="false">"रिपेयर करें"</string>
     <string name="text_reset_043c3c" formatted="false">"रीसेट"</string>
     <string name="text_reset_a1f27d" formatted="false">"रीसेट करें"</string>
@@ -218,12 +209,10 @@
     <string name="text_triple_tap_3x" formatted="false">"ट्रिपल टैप (3x)"</string>
     <string name="text_turn_off_custom_scene" formatted="false">"कस्टम दृश्य बंद करें"</string>
     <string name="text_turn_on_custom_scene" formatted="false">"कस्टम दृश्य चालू करें"</string>
-    <string name="text_turn_on_first" formatted="false">"पहले चालू करें"</string>
     <string name="text_turn_the_tv_off_after" formatted="false">"इतने समय बाद टीवी बंद करें:"</string>
     <string name="text_tv_settings_32ce87" formatted="false">"टीवी सेटिंग्स"</string>
     <string name="text_tv_settings_95b137" formatted="false">"टीवी सेटिंग्स"</string>
     <string name="text_uninstall_3fd78c" formatted="false">"अनइंस्टॉल करें"</string>
-    <string name="text_uninstall_f2f89e" formatted="false">"अनइंस्टॉल"</string>
     <string name="text_uninstall_tvos_launcher" formatted="false">"4TreesTV अनइंस्टॉल करें"</string>
     <string name="text_universal_shortcut_actions" formatted="false">"यूनिवर्सल शॉर्टकट क्रियाएं"</string>
     <string name="text_up_and_down_to_browse_ok_to_change_back" formatted="false">"ब्राउज़ करने के लिए ऊपर/नीचे, बदलने के लिए OK, बंद करने के लिए Back"</string>
@@ -231,14 +220,12 @@
     <string name="text_update_available" formatted="false">"अपडेट उपलब्ध है"</string>
     <string name="text_update_every" formatted="false">"अपडेट अंतराल"</string>
     <string name="text_updates_22906d" formatted="false">"अपडेट"</string>
-    <string name="text_updates_3c957c" formatted="false">"अपडेट"</string>
     <string name="text_use_automatic_location" formatted="false">"स्वचालित स्थान का उपयोग करें"</string>
     <string name="text_use_custom_background" formatted="false">"कस्टम पृष्ठभूमि का उपयोग करें"</string>
     <string name="text_use_my_location" formatted="false">"मेरा स्थान उपयोग करें"</string>
     <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"होम स्क्रीन पर मौसम और स्थानीय समाचारों के लिए उपयोग किया जाता है।"</string>
     <string name="text_used_recent_apps" formatted="false">"% · हाल के ऐप्स"</string>
     <string name="text_version" formatted="false">"संस्करण"</string>
-    <string name="text_version_info" formatted="false">"संस्करण जानकारी"</string>
     <string name="text_weather" formatted="false">"मौसम"</string>
     <string name="text_weather_a5c8c4" formatted="false">"मौसम"</string>
     <string name="text_weather_and_location" formatted="false">"मौसम और स्थान"</string>
@@ -418,7 +405,7 @@
     <string name="text_dash_notes">"साझा नोट्स"</string>
 
     <!-- Updater ADB-to-manual fallback strings -->
-    <string name="update_adb_fail_auth_required">"ADB अनुमति आवश्यक है या रद्द हो गई है। सेटिंग्स → उन्नत → लोकल ADB में फिर से पेयर करें, या नीचे से मैन्युअल रूप से इंस्टॉल करें।"</string>
+    <string name="update_adb_fail_auth_required">"ADB अनुमति आवश्यक है या रद्द हो गई है। सेटिंग्स → This TV → Permissions and connection → लोकल ADB में फिर से पेयर करें, या नीचे से मैन्युअल रूप से इंस्टॉल करें।"</string>
     <string name="update_adb_fail_blocked">"टीवी ने स्वचालित ADB इंस्टॉल को ब्लॉक कर दिया (%1$s)।"</string>
     <string name="update_adb_fail_generic">"स्वचालित ADB इंस्टॉल पूरा नहीं हो सका (%1$s)।"</string>
     <string name="update_adb_fail_port_closed">"इस टीवी पर ADB पोर्ट उपलब्ध नहीं है।"</string>
@@ -440,7 +427,6 @@
     <string name="control_item_audio">"ऑडियो आउटपुट"</string>
     <string name="control_item_inputs">"TV इनपुट शॉर्टकट"</string>
     <string name="control_item_mapper">"बटन मैपर शॉर्टकट"</string>
-    <string name="control_item_memory">"मेमोरी / हाल के ऐप्स"</string>
     <string name="control_item_power">"पावर ऑफ़ / स्क्रीन बंद"</string>
     <string name="control_item_search">"खोज / असिस्टेंट शॉर्टकट"</string>
     <string name="control_item_settings">"सेटिंग्स शॉर्टकट"</string>
@@ -495,7 +481,6 @@
     <string name="message_cloud_unreachable">"%1$s से कनेक्ट नहीं हो सका"</string>
     <string name="message_cloud_unreachable_retry">"%1$s से कनेक्ट नहीं हो सका। पुनः प्रयास करने के लिए टाइल पर फिर से फ़ोकस करें।"</string>
     <string name="message_connected_paired_port_1_s_open">"कनेक्टेड और पेयर्ड (पोर्ट %1$s खुला)"</string>
-    <string name="message_delete_profile">"“%1$s” हटाएँ?"</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an">"Keep Alive एक्सेसिबिलिटी सेवा की निगरानी करता है और यदि आपका TV इसे बंद कर दे तो स्वचालित रूप से इसे रीस्टोर करता है।\n\n✓ चूँकि इस TV पर WRITE_SECURE_SETTINGS की अनुमति दी गई है, Keep Alive नेटवर्क ADB (पोर्ट 5555) को खुला रखे बिना सीधे इन-प्रोसेस एक्सेसिबिलिटी की मरम्मत करता है।"</string>
     <string name="message_location_set">"स्थान %1$s पर सेट किया गया।"</string>
     <string name="message_no_place_found">"“%1$s” के लिए कोई स्थान नहीं मिला।"</string>
@@ -770,13 +755,11 @@
     <string name="text_adb_operating_mode_1c02d4">"ADB संचालन मोड"</string>
     <string name="text_adb_paired_and_all_permissions_granted">"ADB पेयर हो गया और सभी अनुमतियाँ मिल गईं!"</string>
     <string name="text_adb_security_mode">"ADB और सुरक्षा मोड"</string>
-    <string name="text_add_a_person_ef7edb">"व्यक्ति जोड़ें…"</string>
     <string name="text_add_as_many_custom_wallpapers_as_you_wan">"बिना किसी सीमा के जितने चाहें उतने कस्टम वॉलपेपर जोड़ें"</string>
     <string name="text_add_custom_subreddit">"कस्टम सबरेडिट जोड़ें…"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho">"उसी Wi-Fi से जुड़े फ़ोन या कंप्यूटर से इमेज, वीडियो या वेबपेज जोड़ें।"</string>
     <string name="text_add_new_wallpaper">"नया वॉलपेपर जोड़ें…"</string>
     <string name="text_add_subreddit">"सबरेडिट जोड़ें"</string>
-    <string name="text_add_user">"उपयोगकर्ता जोड़ें"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"कस्टम वॉलपेपर #%s जोड़ा गया।"</string>
     <string name="text_adds_a_presentation_card_to_home">"होम स्क्रीन पर प्रेज़ेंटेशन कार्ड जोड़ता है"</string>
     <string name="text_align_dynamic">"डायनामिक"</string>
@@ -798,7 +781,6 @@
     <string name="text_appearance">"रूप-रंग"</string>
     <string name="text_apply">"लागू करें"</string>
     <string name="text_apps_settings">"ऐप्स और सेटिंग्स"</string>
-    <string name="text_ask_who_is_watching_on_wake">"स्क्रीन चालू होने पर पूछें कि कौन देख रहा है"</string>
     <string name="text_audio_track_222">"ऑडियो ट्रैक (222)"</string>
     <string name="text_auto">"ऑटो"</string>
     <string name="text_auto_change_interval">"स्वतः बदलने का अंतराल"</string>
@@ -816,7 +798,6 @@
     <string name="text_background_color">"पृष्ठभूमि रंग"</string>
     <string name="text_background_mode">"पृष्ठभूमि मोड"</string>
     <string name="text_backup_failed">"बैकअप विफल रहा"</string>
-    <string name="text_backup_restore">"बैकअप और रीस्टोर"</string>
     <string name="text_backup_settings_to_download">"सेटिंग्स का Download फ़ोल्डर में बैकअप लें"</string>
     <string name="text_big_clock_night_scene_style">"बड़ी घड़ी (नाइट सीन शैली)"</string>
     <string name="text_black">"काला"</string>
@@ -829,9 +810,7 @@
     <string name="text_button_mapper_accessibility_service">"बटन मैपर एक्सेसिबिलिटी सेवा"</string>
     <string name="text_button_mapper_control_panel_accessibilit">"बटन मैपर और कंट्रोल पैनल (एक्सेसिबिलिटी)"</string>
     <string name="text_button_remapping">"बटन रीमैपिंग"</string>
-    <string name="text_by_default_live_news_automatically_syncs">"डिफ़ॉल्ट रूप से, लाइव समाचार आपके चुने हुए लॉन्चर की भाषा के साथ स्वतः सिंक होता है। ऊपर कोई देश चुनने पर समाचार विजेट के लिए यही प्राथमिकता लागू होगी।"</string>
     <string name="text_by_default_most_watched_automatically_sy">"डिफ़ॉल्ट रूप से, सर्वाधिक देखे गए आपकी चुनी हुई UI भाषा के साथ स्वतः सिंक होते हैं। ऊपर कोई भी देश चुनने पर कस्टम बहु-देश मोड चालू हो जाता है।"</string>
-    <string name="text_caffeine_desc">"कैफ़ीन Android के निष्क्रिय मोड को रोकता है और Android TV के स्वचालित एम्बिएंट मोड को चालू होने से बचाता है, जिससे आपका टीवी जागता रहता है और स्लीप मोड में नहीं जाता।"</string>
     <string name="text_caffeine_disabled">"कैफ़ीन अक्षम किया गया।"</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"कैफ़ीन सक्षम — टीवी जागता रहेगा और स्वचालित एम्बिएंट / स्लीप मोड को रोकेगा।"</string>
     <string name="text_caffeine_title">"कैफ़ीन (स्लीप और एम्बिएंट मोड रोकें)"</string>
@@ -871,7 +850,6 @@
     <string name="text_close_adb_disable_port_5555">"ADB बंद करें (पोर्ट 5555 अक्षम करें)"</string>
     <string name="text_close_adb_now">"ADB अभी बंद करें"</string>
     <string name="text_closing_adb">"ADB बंद हो रहा है…"</string>
-    <string name="text_colour">"रंग"</string>
     <string name="text_connecting_to_local_adb_on_port_5555_and">"पोर्ट 5555 पर स्थानीय ADB से कनेक्ट हो रहा है और अनुमतियाँ दी जा रही हैं…\\n\\nयदि “USB डीबगिंग की अनुमति दें?” प्रॉम्प्ट दिखे, तो “हमेशा अनुमति दें” चुनें और अनुमति दें दबाएँ।"</string>
     <string name="text_continue_watching_5df929">"देखना जारी रखें"</string>
     <string name="text_continue_watching_cleared">"देखना जारी रखें साफ़ किया गया।"</string>
@@ -894,7 +872,6 @@
     <string name="text_could_not_start_installer">"इंस्टॉलर शुरू नहीं हो सका।"</string>
     <string name="text_couldn_t_search_check_the_internet_conne">"खोज नहीं सका। इंटरनेट कनेक्शन जाँचें।"</string>
     <string name="text_countries_select_one_or_multiple">"देश (एक या अधिक चुनें)"</string>
-    <string name="text_country">"देश"</string>
     <string name="text_cp_bg_blurry">"धुंधला (वर्तमान सामग्री ब्लर)"</string>
     <string name="text_cp_bg_mode">"कंट्रोल पैनल पृष्ठभूमि"</string>
     <string name="text_cp_bg_transparent">"पारदर्शी"</string>
@@ -915,7 +892,6 @@
     <string name="text_custom_wallpaper_settings">"कस्टम वॉलपेपर सेटिंग्स…"</string>
     <string name="text_custom_wallpapers_unlimited">"कस्टम वॉलपेपर (असीमित)"</string>
     <string name="text_dark">"डार्क"</string>
-    <string name="text_dashboard_widgets">"डैशबोर्ड विजेट"</string>
     <string name="text_date_time">"दिनांक और समय"</string>
     <string name="text_debloating_tv">"टीवी डीब्लोट हो रहा है…"</string>
     <string name="text_default">"डिफ़ॉल्ट"</string>
@@ -948,17 +924,14 @@
     <string name="text_disabling_package">"पैकेज अक्षम किया जा रहा है…"</string>
     <string name="text_disconnected_adb_off">"डिस्कनेक्टेड (ADB बंद)"</string>
     <string name="text_display">"डिस्प्ले"</string>
-    <string name="text_displayed_when_no_app_is_focused_when_fo">"तब दिखता है जब कोई ऐप फ़ोकस में न हो, फ़ोकस सेटिंग्स / गैर-ऐप आइटम पर हो, या फ़ोकस किए गए ऐप में देखना जारी रखें आइटम न हों।"</string>
     <string name="text_dock">"डॉक"</string>
     <string name="text_dock_scale_50_to_50" formatted="false">"डॉक स्केल (-50% से +50%)"</string>
     <string name="text_dock_size">"डॉक का आकार"</string>
     <string name="text_down">"नीचे"</string>
     <string name="text_download">"डाउनलोड"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input">"जैसे 85 (चलाएं/रोकें), 164 (म्यूट), 178 (TV इनपुट)"</string>
-    <string name="text_each_person_keeps_their_own_keep_watchin">"हर व्यक्ति की अपनी देखना जारी रखें पंक्ति और ऐप क्रम सुरक्षित रहता है।"</string>
     <string name="text_each_tv_brand_uses_different_package_and">"प्रत्येक TV ब्रांड Wi-Fi, Bluetooth, ध्वनि, इनपुट और एम्बिएंट मोड के लिए अलग पैकेज और गतिविधि नाम उपयोग करता है। आप एम्बिएंट मोड के लिए लॉक स्क्रीन भी चुन सकते हैं (बिना बिल्ट-इन एम्बिएंट मोड वाले TV के लिए) और नियंत्रण पैनल के अलग-अलग आइटम चालू या बंद कर सकते हैं।"</string>
     <string name="text_each_wallpaper_stays">"प्रत्येक वॉलपेपर रुकता है"</string>
-    <string name="text_emoji">"इमोजी"</string>
     <string name="text_enable_accessibility_service_in_settings">"Android पावर मेनू खोलने के लिए सेटिंग्स में एक्सेसिबिलिटी सेवा सक्षम करें"</string>
     <string name="text_enable_adb_for_persistent_mode">"स्थायी मोड के लिए ADB सक्षम करें?"</string>
     <string name="text_enable_adb_now">"ADB अभी सक्षम करें"</string>
@@ -966,7 +939,6 @@
     <string name="text_enable_all">"सभी सक्षम करें ›"</string>
     <string name="text_enable_button_mapper_in_accessibility">"एक्सेसिबिलिटी में बटन मैपर सक्षम करें…"</string>
     <string name="text_enable_home_button_fix_accessibility_rem">"होम बटन फ़िक्स सक्षम करें (एक्सेसिबिलिटी रीमैप)"</string>
-    <string name="text_enable_home_dashboard">"होम डैशबोर्ड सक्षम करें"</string>
     <string name="text_enable_keep_alive_348093">"Keep Alive सक्षम करें"</string>
     <string name="text_enable_keep_alive_5ae818">"Keep Alive सक्षम करें?"</string>
     <string name="text_enable_usb_network_debugging_in_develope">"डेवलपर विकल्प में USB / नेटवर्क डीबगिंग सक्षम करें"</string>
@@ -982,7 +954,6 @@
     <string name="text_enter_android_key_code">"Android की कोड दर्ज करें"</string>
     <string name="text_fast_forward">"तेज़ी से आगे बढ़ाएं"</string>
     <string name="text_fetching_next_reddit_wallpaper">"अगला Reddit वॉलपेपर लाया जा रहा है…"</string>
-    <string name="text_filter_b3bfd1">"फ़िल्टर"</string>
     <string name="text_fix_home_button_launch_tvos_launcher">"होम बटन फ़िक्स करें (4TreesTV लॉन्च करें)"</string>
     <string name="text_folder_shuffle">"फ़ोल्डर शफ़ल"</string>
     <string name="text_forecast_provider">"पूर्वानुमान प्रदाता"</string>
@@ -1015,10 +986,6 @@
     <string name="text_home_button_fix_enabled_d7a9be">"होम बटन फ़िक्स सक्षम!"</string>
     <string name="text_home_button_fix_enabled_please_also_enab">"होम बटन फ़िक्स सक्षम — कृपया ऊपर एक्सेसिबिलिटी सेवा भी सक्षम करें ताकि होम कुंजी को इंटरसेप्ट किया जा सके।"</string>
     <string name="text_home_button_fix_enabled_pressing_home_wi">"होम बटन फ़िक्स सक्षम — होम दबाने पर 4TreesTV लॉन्च होगा।"</string>
-    <string name="text_home_screen_search_shortcut">"होम स्क्रीन खोज शॉर्टकट"</string>
-    <string name="text_home_screen_weather_shortcut">"होम स्क्रीन मौसम शॉर्टकट"</string>
-    <string name="text_home_screen_widget_settings">"होम स्क्रीन विजेट सेटिंग्स"</string>
-    <string name="text_home_screen_widgets">"होम स्क्रीन विजेट्स"</string>
     <string name="text_hourly_forecast">"प्रति घंटा पूर्वानुमान"</string>
     <string name="text_how_to_watch">"कैसे देखें"</string>
     <string name="text_humidity">"नमी "</string>
@@ -1035,7 +1002,6 @@
     <string name="text_internal_storage">"आंतरिक स्टोरेज"</string>
     <string name="text_iphone_duo">"iPhone डुओ"</string>
     <string name="text_iphone_rounded">"iPhone राउंडेड"</string>
-    <string name="text_its_layout_and_continue_watching_list_wi">"इसका लेआउट और देखना जारी रखें सूची हटा दी जाएगी।"</string>
     <string name="text_just_your_background_for_now">"फिलहाल केवल आपका बैकग्राउंड"</string>
     <string name="text_keep_alive_auto_repair_accessibility">"Keep Alive (एक्सेसिबिलिटी स्वतः-मरम्मत)"</string>
     <string name="text_keep_alive_disabled">"Keep Alive अक्षम।"</string>
@@ -1045,9 +1011,7 @@
     <string name="text_key">"कुंजी: "</string>
     <string name="text_l">"निम्न:"</string>
     <string name="text_last_channel">"पिछला चैनल"</string>
-    <string name="text_launch_automatically_on_system_boot">"सिस्टम बूट पर अपने आप लॉन्च करें"</string>
     <string name="text_listening">"सुन रहा है…"</string>
-    <string name="text_live_news_headlines">"लाइव समाचार सुर्खियाँ"</string>
     <string name="text_loading_imdb_top">"IMDb टॉप लोड हो रहा है…"</string>
     <string name="text_loading_next_reddit_wallpaper">"अगला Reddit वॉलपेपर लोड हो रहा है…"</string>
     <string name="text_loading_top_headlines">"मुख्य सुर्खियाँ लोड हो रही हैं…"</string>
@@ -1082,15 +1046,12 @@
     <string name="text_movies_tv">"फ़िल्में और TV"</string>
     <string name="text_mute_unmute_164">"म्यूट / अनम्यूट (164)"</string>
     <string name="text_my_location">"मेरा स्थान"</string>
-    <string name="text_new_profile">"नई प्रोफ़ाइल"</string>
-    <string name="text_next_b8f003">"अगला: "</string>
     <string name="text_next_track">"अगला ट्रैक"</string>
     <string name="text_next_wallpaper_b7a1c2">"अगला वॉलपेपर"</string>
     <string name="text_next_wallpaper_f38b4f">"अगला वॉलपेपर"</string>
     <string name="text_night_scenes_b6104d">"रात्रि दृश्य"</string>
     <string name="text_night_scenes_clock">"रात्रि दृश्य घड़ी"</string>
     <string name="text_night_scenes_custom_wallpaper">"रात्रि दृश्य कस्टम वॉलपेपर"</string>
-    <string name="text_no_apps_to_close">"बंद करने के लिए कोई ऐप नहीं"</string>
     <string name="text_no_changelog_text_provided_for_this_rele">"इस रिलीज़ के लिए कोई चेंजलॉग टेक्स्ट प्रदान नहीं किया गया है।"</string>
     <string name="text_no_enabled_slides_in_the_active_playlist">"सक्रिय प्लेलिस्ट में कोई सक्षम स्लाइड नहीं है"</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde">"इस फ़ोल्डर में कोई इमेज नहीं है (नीचे कोई सबफ़ोल्डर खोलें)"</string>
@@ -1118,7 +1079,6 @@
     <string name="text_now">"अभी"</string>
     <string name="text_off_tap_to_enable_home_button_remap">"बंद — होम बटन रीमैप सक्षम करने के लिए टैप करें"</string>
     <string name="text_ok">"OK"</string>
-    <string name="text_ok_to_switch_or_edit">"बदलने या संपादित करने के लिए OK दबाएँ"</string>
     <string name="text_on_default">"चालू (डिफ़ॉल्ट)"</string>
     <string name="text_on_pressing_home_launches_tvos_launcher">"चालू — होम दबाने पर 4TreesTV खुलता है"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"TCL और Philips Android 11/12 TV पर, OEM फ़र्मवेयर अक्सर Android डिफ़ॉल्ट होम UI को छिपा देता है और होम दबाने पर स्टॉक लॉन्चर को बाध्य करता है। स्टॉक लॉन्चर को अक्षम करने (विकल्प 2) या होम बटन फ़िक्स सक्षम करने (विकल्प 3) से यह सुनिश्चित होता है कि होम दबाने पर हमेशा 4TreesTV ही खुले।"</string>
@@ -1136,7 +1096,6 @@
     <string name="text_open_system_file_picker">"सिस्टम फ़ाइल पिकर खोलें…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"सिस्टम चयनकर्ता खोलें (यदि TV द्वारा समर्थित हो) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"TV एम्बिएंट मोड / स्क्रीनसेवर (या बिल्ट-इन फ़ॉलबैक) खोलें"</string>
-    <string name="text_options">"विकल्प"</string>
     <string name="text_or_open">"या खोलें "</string>
     <string name="text_orange">"नारंगी"</string>
     <string name="text_pair_repair_adb">"ADB पेयर / रीपेयर करें"</string>
@@ -1147,7 +1106,6 @@
     <string name="text_pairing_code_216a41">"पेयरिंग कोड"</string>
     <string name="text_pause">"रोकें"</string>
     <string name="text_paused">"रोका गया"</string>
-    <string name="text_people_c31d4d">"लोग"</string>
     <string name="text_permission_status">"अनुमति स्थिति"</string>
     <string name="text_permissions_granted_adb_closed">"अनुमतियाँ दी गईं और ADB बंद किया गया"</string>
     <string name="text_persistent_adb_mode_required">"स्थायी ADB मोड आवश्यक"</string>
@@ -1168,10 +1126,8 @@
     <string name="text_preparing_uninstall">"अनइंस्टॉल तैयार किया जा रहा है…"</string>
     <string name="text_presentation_isn_t_on_screen">"प्रस्तुति स्क्रीन पर नहीं है"</string>
     <string name="text_presentation_isn_t_on_screen_start_it_fr">"प्रस्तुति स्क्रीन पर नहीं है। इसे TV से शुरू करें या “बूट पर शुरू करें” चालू करें।"</string>
-    <string name="text_presentation_system">"प्रस्तुति और सिस्टम"</string>
     <string name="text_press_back_again_to_exit">"बाहर निकलने के लिए फिर से बैक दबाएँ"</string>
     <string name="text_press_ok_to_include_releases_from_this_c">"इस देश की रिलीज़ शामिल करने के लिए OK दबाएँ"</string>
-    <string name="text_press_ok_to_select_this_country">"इस देश को चुनने के लिए OK दबाएँ"</string>
     <string name="text_preview">"पूर्वावलोकन"</string>
     <string name="text_preview_lock_screen_now">"अभी लॉक स्क्रीन का पूर्वावलोकन करें"</string>
     <string name="text_previous_track">"पिछला ट्रैक"</string>
@@ -1181,7 +1137,7 @@
     <string name="text_purple">"बैंगनी"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s उपयोग में (%s में से)"</string>
     <string name="text_re_enable_all_stock_launchers">"सभी स्टॉक लॉन्चर फिर से सक्षम करें"</string>
-    <string name="text_recent_apps_manager_cannot_clear_apps_wh">"सुरक्षित ADB मोड सक्रिय होने पर रीसेंट ऐप्स मैनेजर ऐप्स साफ़ नहीं कर सकता।\\n\\nरीसेंट ऐप्स सुविधा का उपयोग करने के लिए सेटिंग्स › एडवांस्ड › ADB ऑपरेटिंग मोड में स्थायी ADB मोड सक्षम करें।"</string>
+    <string name="text_recent_apps_manager_cannot_clear_apps_wh">"सुरक्षित ADB मोड सक्रिय होने पर रीसेंट ऐप्स मैनेजर ऐप्स साफ़ नहीं कर सकता।\\n\\nरीसेंट ऐप्स सुविधा का उपयोग करने के लिए सेटिंग्स › This TV › Permissions and connection › ADB ऑपरेटिंग मोड में स्थायी ADB मोड सक्षम करें।"</string>
     <string name="text_recent_searches">"हाल की खोजें"</string>
     <string name="text_record_button">"रिकॉर्ड बटन"</string>
     <string name="text_red">"लाल"</string>
@@ -1329,8 +1285,6 @@
     <string name="text_today">"आज"</string>
     <string name="text_tomorrow_short">"कल"</string>
     <string name="text_top_movies_web_series">"शीर्ष फ़िल्में और वेब सीरीज़"</string>
-    <string name="text_top_right_search_shortcut">"ऊपर-दाएँ खोज शॉर्टकट"</string>
-    <string name="text_top_right_weather_shortcut">"ऊपर-दाएँ मौसम शॉर्टकट"</string>
     <string name="text_top_shelf_6_column_app_grid_and_custom_w">"टॉप शेल्फ़, 6-कॉलम ऐप ग्रिड और कस्टम वॉलपेपर"</string>
     <string name="text_top_shelf_content">"टॉप शेल्फ़ सामग्री"</string>
     <string name="text_trending">"ट्रेंडिंग"</string>
@@ -1362,7 +1316,6 @@
     <string name="text_use_built_in_android_tv_shortcut">"बिल्ट-इन Android TV शॉर्टकट उपयोग करें"</string>
     <string name="text_use_folder_shuffle_background">"फ़ोल्डर शफ़ल बैकग्राउंड उपयोग करें"</string>
     <string name="text_use_presentation">"प्रेज़ेंटेशन उपयोग करें"</string>
-    <string name="text_used_clean" formatted="false">"% उपयोग में  ·  क्लीन"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and">"अनुमतियाँ देने के लिए लोकल ADB का उपयोग करता है और ADB को खुला रखता है"</string>
     <string name="text_video_failed_1_s_2_s">"वीडियो विफल: %1$s\\n%2$s"</string>
     <string name="text_video_failed_1_s_media_error_2_d_3_d">"वीडियो विफल: %1$s\\nमीडिया त्रुटि %2$d (%3$d)"</string>
@@ -1377,7 +1330,6 @@
     <string name="text_volume_up_24">"वॉल्यूम बढ़ाएँ (24)"</string>
     <string name="text_waiting_for_approval">"अनुमोदन की प्रतीक्षा है…"</string>
     <string name="text_wallpapers_in_folder_tap_to_enable_disab">"फ़ोल्डर में वॉलपेपर (चालू / बंद करने के लिए टैप करें)"</string>
-    <string name="text_watching_now_ok_to_switch_or_rename">"अभी देख रहे हैं · बदलने या नाम बदलने के लिए OK दबाएँ"</string>
     <string name="text_weather_forecast_0d1601">"मौसम का पूर्वानुमान"</string>
     <string name="text_weather_forecast_1f637b">"मौसम का पूर्वानुमान"</string>
     <string name="text_weather_from">"मौसम स्रोत"</string>
@@ -1390,7 +1342,6 @@
     <string name="text_who_s_watching">"कौन देख रहा है?"</string>
     <string name="text_wi_fi">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location">"Wi-Fi नाम (स्थान)"</string>
-    <string name="text_widget_settings">"विजेट सेटिंग्स"</string>
     <string name="text_wind">"हवा "</string>
     <string name="text_yellow">"पीला"</string>
     <string name="text_yellow_button">"पीला बटन"</string>
@@ -1417,23 +1368,8 @@
     <string name="wallpaper_sunset">"सूर्यास्त"</string>
     <string name="wallpaper_tessellated_pavement">"टेसेलेटेड पेवमेंट"</string>
     <string name="wallpaper_vang_vieng_sunset">"वांग विएंग सूर्यास्त"</string>
-    <string name="widget_cleanup_cleaning">"साफ़ हो रहा है…"</string>
-    <string name="widget_cleanup_free_short">"%1$s खाली"</string>
-    <string name="widget_cleanup_freed_mb">"%1$d MB खाली हुई"</string>
-    <string name="widget_cleanup_optimized">"मेमोरी अनुकूलित"</string>
-    <string name="widget_cleanup_tap_clean">"मेमोरी साफ़ करने के लिए OK दबाएँ"</string>
-    <string name="widget_cleanup_title">"मेमोरी क्लीनअप"</string>
-    <string name="widget_cleanup_used_of">"%1$s / %2$s"</string>
 
     <!-- Plurals -->
-    <plurals name="message_closed_apps">
-        <item quantity="one">"%1$s ऐप बंद किया गया"</item>
-        <item quantity="other">"%1$s ऐप्स बंद किए गए"</item>
-    </plurals>
-    <plurals name="message_closed_apps_freed">
-        <item quantity="one">"%1$s ऐप बंद · %2$s MB खाली"</item>
-        <item quantity="other">"%1$s ऐप्स बंद · %2$s MB खाली"</item>
-    </plurals>
     <plurals name="news_age_days">
         <item quantity="one">"%1$s दिन पहले"</item>
         <item quantity="other">"%1$s दिन पहले"</item>

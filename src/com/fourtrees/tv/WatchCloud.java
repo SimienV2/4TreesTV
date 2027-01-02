@@ -101,9 +101,10 @@ abstract class WatchCloud {
     /** Key in the launcher's "settings" prefs for the popup's on/off switch. */
     abstract String popupPrefKey();
 
-    /** Settings switch: off = no popup, no sign-in prompt, no network calls. On by default. */
+    /** Settings switch: off = no popup, no sign-in prompt, no network calls. On by default, and never for the Unknown User. */
     boolean popupEnabled() {
-        return ctx.getSharedPreferences("settings", Context.MODE_PRIVATE).getBoolean(popupPrefKey(), true);
+        return !Profiles.isGuest(ctx)
+                && ctx.getSharedPreferences("settings", Context.MODE_PRIVATE).getBoolean(popupPrefKey(), true);
     }
 
     void setPopupEnabled(boolean on) {

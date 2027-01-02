@@ -57,7 +57,6 @@ final class NotesCalendarWidgets {
 
     static final int REQ_CALENDAR_PERM = 7305;
 
-    private static final String PREF = "home_dashboard_prefs";
     private static final String KEY_NOTES_TITLE = "notes_title";
     private static final String KEY_NOTES_ITEMS = "notes_items_json";
     private static final String KEY_NOTES_TEXT = "notes_free_text";
@@ -73,8 +72,9 @@ final class NotesCalendarWidgets {
     private NotesCalendarWidgets() {
     }
 
+    /** Each profile has its own notes and calendar. */
     private static SharedPreferences prefs(Context c) {
-        return c.getSharedPreferences(PREF, Context.MODE_PRIVATE);
+        return HomeDashboard.choices(c);
     }
 
     private static int dp(Context c, float v) {
@@ -935,6 +935,7 @@ final class NotesCalendarWidgets {
         head.addView(dot, new LinearLayout.LayoutParams(dp(host, 6), dp(host, 6)));
         TextView headerTitle = new TextView(host);
         HomeDashboard.styleUnifiedWidgetHeader(host, dot, headerTitle, I18n.resourceString(host, R.string.text_dash_calendar));
+        HomeDashboard.headerIcon(host, head, "calendar");
         head.addView(headerTitle, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
 
         final TextView badgeTv = new TextView(host);

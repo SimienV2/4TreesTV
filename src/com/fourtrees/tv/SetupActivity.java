@@ -47,7 +47,7 @@ public class SetupActivity extends Activity {
 
     final List<Step> steps = new ArrayList<>();
 
-    static boolean done(Activity a) {
+    static boolean done(android.content.Context a) {
         return a.getSharedPreferences("setup", MODE_PRIVATE).getBoolean(K_DONE, false);
     }
 
@@ -447,12 +447,15 @@ public class SetupActivity extends Activity {
     void profile() {
         title(I18n.resourceString(SetupActivity.this, R.string.text_create_your_profile));
         subtitle(I18n.resourceString(SetupActivity.this, R.string.text_your_name_and_an_avatar_each_profile_kee));
-        Profiles.Profile p = Profiles.current(this);
+        // Without a name nobody is set up, and the TV stays anonymous.
+        Profiles.Profile p = Profiles.isGuest(this) ? Profiles.list(this).get(0) : Profiles.current(this);
+        boolean named = Profiles.isSetUp(this, p);
         LinearLayout l = list();
-        View nameRow = option(l, I18n.resourceString(SetupActivity.this, R.string.text_name), I18n.profileName(this, p.name), false, () -> {
+        View nameRow = option(l, I18n.resourceString(SetupActivity.this, R.string.text_name),
+                named ? p.name : I18n.resourceString(this, R.string.setup_name_optional), false, () -> {
             EditText in = new EditText(this);
             in.setSingleLine(true);
-            in.setText(p.name);
+            in.setText(named ? p.name : "");
             in.setSelection(in.getText().length());
             int pad = u(14);
             FrameLayout box = new FrameLayout(this);
@@ -465,6 +468,7 @@ public class SetupActivity extends Activity {
                         if (!n.isEmpty()) {
                             p.name = n;
                             Profiles.update(this, p);
+                            if (Profiles.isSetUp(this, p)) Profiles.signIn(this, p.id);
                         }
                         show(index, 0);
                     }).setNegativeButton(I18n.resourceString(SetupActivity.this, R.string.text_cancel), null).show();
@@ -544,7 +548,9 @@ public class SetupActivity extends Activity {
                         : I18n.resourceString(SetupActivity.this, R.string.setup_profile_pin_optional),
                 hasPin,
                 () -> {
-                    if (!PinLock.hasProfilePin(this, p.id)) {
+                    if (!named) {
+                        nameRow.performClick();
+                    } else if (!PinLock.hasProfilePin(this, p.id)) {
                         PinLock.promptSetPin(
                                 this,
                                 I18n.resourceString(SetupActivity.this, R.string.setup_profile_pin_title),

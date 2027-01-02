@@ -82,7 +82,7 @@ try {
         [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $_.FullName, $_.Name, [System.IO.Compression.CompressionLevel]::Optimal) | Out-Null
     }
     # The license and the credits go inside the APK, as the license asks.
-    foreach ($doc in "LICENSE", "NOTICE") {
+    foreach ($doc in "LICENSE", "NOTICE", "FEATURES.md") {
         [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, (Resolve-Path $doc).Path, "assets/$doc", [System.IO.Compression.CompressionLevel]::Optimal) | Out-Null
     }
 

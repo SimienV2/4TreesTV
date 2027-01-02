@@ -57,7 +57,11 @@ final class NetworkBackup {
     }
 
     private static SmbShare open(Context c) {
-        return new SmbShare(PrivateStore.get(c, KEY_HOST), PrivateStore.get(c, KEY_PATH),
+        return open(c, PrivateStore.get(c, KEY_PATH));
+    }
+
+    private static SmbShare open(Context c, String path) {
+        return new SmbShare(PrivateStore.get(c, KEY_HOST), path,
                 PrivateStore.get(c, KEY_USER), PrivateStore.getSecret(c, KEY_PASS));
     }
 
@@ -70,6 +74,30 @@ final class NetworkBackup {
 
     private interface Work {
         void run() throws Exception;
+    }
+
+    interface Names {
+        /** @param listed false when the server answered, but doesn't say which shares it has */
+        void onNames(List<String> names, boolean listed);
+    }
+
+    /** The shares on the server when {@code path} is empty, and otherwise the folders in it. */
+    static void browse(Activity a, String path, Names done) {
+        final List<String> names = new java.util.ArrayList<>();
+        final boolean[] listed = {true};
+        inBackground(a, R.string.share_connecting, () -> {
+            try {
+                names.addAll(open(a, path).listFolders());
+            } catch (Exception e) {
+                int why = reason(all(e));
+                if (!path.isEmpty() || why == R.string.share_error_sign_in || why == R.string.share_error_server) throw e;
+                listed[0] = false;
+            }
+        }, () -> done.onNames(names, listed[0]), R.string.share_title);
+    }
+
+    static void makeFolder(Activity a, String path, String name, Runnable done) {
+        inBackground(a, R.string.share_connecting, () -> open(a, path).makeFolder(name), done, R.string.share_title);
     }
 
     private static void inBackground(Activity a, int busy, Work work, Runnable ok, int failTitle) {
@@ -94,26 +122,35 @@ final class NetworkBackup {
 
     /** What went wrong, in plain words. The technical reason is added only when it isn't a known one. */
     private static String explain(Context c, Throwable t) {
-        String all = "";
-        Throwable root = t;
-        for (Throwable x = t; x != null; x = x.getCause()) {
-            all += " " + x.getClass().getSimpleName() + " " + x.getMessage();
-            root = x;
-        }
-        int what = R.string.share_error_other;
-        if (all.contains("LOGON_FAILURE") || all.contains("PASSWORD") || all.contains("ACCOUNT_")) {
-            what = R.string.share_error_sign_in;
-        } else if (all.contains("ACCESS_DENIED") || all.contains("MEDIA_WRITE_PROTECTED")) {
-            what = R.string.share_error_denied;
-        } else if (all.contains("BAD_NETWORK_NAME") || all.contains("OBJECT_PATH") || all.contains("OBJECT_NAME")) {
-            what = R.string.share_error_folder;
-        } else if (all.contains("UnknownHost") || all.contains("ConnectException") || all.contains("Timeout")
-                || all.contains("NoRouteToHost")) {
-            what = R.string.share_error_server;
-        }
+        int what = reason(all(t));
         if (what != R.string.share_error_other) return I18n.resourceString(c, what);
+        Throwable root = t;
+        while (root.getCause() != null) root = root.getCause();
         String detail = root.getMessage() == null ? root.getClass().getSimpleName() : root.getMessage();
         return I18n.resourceString(c, what) + "\n\n" + detail;
+    }
+
+    private static String all(Throwable t) {
+        StringBuilder sb = new StringBuilder();
+        for (Throwable x = t; x != null; x = x.getCause()) {
+            sb.append(' ').append(x.getClass().getSimpleName()).append(' ').append(x.getMessage());
+        }
+        return sb.toString();
+    }
+
+    private static int reason(String all) {
+        if (all.contains("LOGON_FAILURE") || all.contains("PASSWORD") || all.contains("ACCOUNT_")) {
+            return R.string.share_error_sign_in;
+        }
+        if (all.contains("ACCESS_DENIED") || all.contains("MEDIA_WRITE_PROTECTED")) return R.string.share_error_denied;
+        if (all.contains("BAD_NETWORK_NAME") || all.contains("OBJECT_PATH") || all.contains("OBJECT_NAME")) {
+            return R.string.share_error_folder;
+        }
+        if (all.contains("UnknownHost") || all.contains("ConnectException") || all.contains("Timeout")
+                || all.contains("NoRouteToHost")) {
+            return R.string.share_error_server;
+        }
+        return R.string.share_error_other;
     }
 
     private static void message(Activity a, int title, String text) {

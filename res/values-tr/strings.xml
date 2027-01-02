@@ -30,7 +30,6 @@
     <string name="message_app_hidden">"%1$s gizlendi (Ayarlar &gt; Uygulamalar &gt; Gizlenen uygulamalar)"</string>
     <string name="message_app_back_home">"%1$s Ana Ekran\'a geri döndü"</string>
     <string name="message_app_restored_home">"%1$s Ana Ekran\'a geri yüklendi."</string>
-    <string name="message_delete_profile">"“%1$s” silinsin mi?"</string>
     <string name="search_open_in">"▶  %1$s ile Aç"</string>
     <string name="search_get_app">"%1$s İndir"</string>
     <string name="message_removed">"%1$s kaldırıldı"</string>
@@ -43,12 +42,6 @@
     <string name="news_age_hours">"%1$s sa önce"</string>
     <plurals name="news_age_days">
         <item quantity="other">"%1$s gün önce"</item>
-    </plurals>
-    <plurals name="message_closed_apps">
-        <item quantity="other">"%1$s uygulama kapatıldı"</item>
-    </plurals>
-    <plurals name="message_closed_apps_freed">
-        <item quantity="other">"%1$s uygulama kapatıldı · %2$s MB boşaltıldı"</item>
     </plurals>
     <string name="power_service_desc">4TreesTV (SimienV2) uygulamasının kumanda düğmelerini yeniden eşlemesini, Denetim Paneli katmanını herhangi bir uygulamanın üzerinde açmasını, TV\'yi uykuya almasını ve arka plan uygulamalarını kapatmasını sağlar.</string>
     <string name="text_12_hour" formatted="false">"12 saat"</string>
@@ -88,7 +81,6 @@
     <string name="text_adb_operating_mode_1c02d4" formatted="false">"ADB Çalışma Modu"</string>
     <string name="text_adb_paired_and_all_permissions_granted" formatted="false">"ADB eşleşti ve tüm izinler verildi!"</string>
     <string name="text_adb_security_mode" formatted="false">"ADB VE GÜVENLİK MODU"</string>
-    <string name="text_add_a_person_ef7edb" formatted="false">"Kişi ekle…"</string>
     <string name="text_add_a_person_f14c89" formatted="false">"Kişi ekle"</string>
     <string name="text_add_as_many_custom_wallpapers_as_you_wan" formatted="false">"Herhangi bir sınır olmadan istediğiniz kadar özel duvar kağıdı ekleyin"</string>
     <string name="text_add" formatted="false">"Ekle"</string>
@@ -97,10 +89,8 @@
     <string name="text_add_new_button_to_remap_e322f7" formatted="false">"Yeniden eşlemek için yeni düğme ekle"</string>
     <string name="text_add_new_wallpaper" formatted="false">"Yeni duvar kağıdı ekle…"</string>
     <string name="text_add_subreddit" formatted="false">"Subreddit Ekle"</string>
-    <string name="text_add_user" formatted="false">"Kullanıcı Ekle"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"Özel duvar kağıdı #%s eklendi."</string>
     <string name="text_adds_a_presentation_card_to_home" formatted="false">"Ana Ekrana bir Sunum kartı ekler"</string>
-    <string name="text_advanced_e7d42a" formatted="false">"Gelişmiş"</string>
     <string name="text_align_center" formatted="false">"Orta"</string>
     <string name="text_align_dynamic" formatted="false">"Dinamik"</string>
     <string name="text_align_left" formatted="false">"Sol"</string>
@@ -127,14 +117,12 @@
     <string name="text_app_layout_reset_to_default" formatted="false">"Uygulama düzeni varsayılana sıfırlandı."</string>
     <string name="text_app_switch_recents_187" formatted="false">"Son Uygulamalar (187)"</string>
     <string name="text_appearance" formatted="false">"Görünüm"</string>
-    <string name="text_appearance_and_scenes" formatted="false">"Görünüm ve sahneler"</string>
     <string name="text_application" formatted="false">"UYGULAMA"</string>
     <string name="text_applications" formatted="false">"Uygulamalar"</string>
     <string name="text_apply" formatted="false">"Uygula"</string>
     <string name="text_apps_825c0a" formatted="false">"Uygulamalar"</string>
     <string name="text_apps_settings" formatted="false">"Uygulamalar ve Ayarlar"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Nuvio kullanan uygulamalar"</string>
-    <string name="text_ask_who_is_watching_on_wake" formatted="false">"TV açıldığında kimin izlediğini sor"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"Her kumanda düğmesi için Tek Basış (1x), Çift Basış (2x) ve Üçlü Basış (3x) eylemleri atayın — örneğin Denetim Paneli katmanını, Son Uygulamalar Değiştiricisi katmanını veya yüklü herhangi bir uygulamayı açın."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"Tek Basış (1x), Çift Basış (2x) ve Üçlü Basış (3x) eylemleri atayın"</string>
     <string name="text_audio" formatted="false">"Ses"</string>
@@ -158,7 +146,6 @@
     <string name="text_background_color" formatted="false">"Arka plan rengi"</string>
     <string name="text_background_mode" formatted="false">"ARKA PLAN MODU"</string>
     <string name="text_backup_failed" formatted="false">"Yedekleme Başarısız"</string>
-    <string name="text_backup_restore" formatted="false">"YEDEKLEME VE GERİ YÜKLEME"</string>
     <string name="text_backup_settings_to_download" formatted="false">"Ayarları Download klasörüne yedekle"</string>
     <string name="text_big_clock_night_scene_style" formatted="false">"Büyük Saat (Gece Sahnesi stili)"</string>
     <string name="text_black" formatted="false">"Siyah"</string>
@@ -173,9 +160,7 @@
     <string name="text_button_mapper_control_panel" formatted="false">"Düğme Eşleyici ve Denetim Paneli"</string>
     <string name="text_button_mapper_control_panel_accessibilit" formatted="false">"Düğme Eşleyici ve Denetim Paneli (Erişilebilirlik)"</string>
     <string name="text_button_remapping" formatted="false">"DÜĞME YENİDEN EŞLEME"</string>
-    <string name="text_by_default_live_news_automatically_syncs" formatted="false">"Varsayılan olarak Canlı Haberler widget'ı seçili başlatıcı diliyle otomatik eşitlenir. Yukarıdan bir ülke seçtiğinizde Haberler widget'ı o ülkenin haberlerini gösterir."</string>
     <string name="text_by_default_most_watched_automatically_sy" formatted="false">"Varsayılan olarak Çok İzlenenler widget'ı seçili arayüz diliyle otomatik eşitlenir. Yukarıdan ülke seçtiğinizde özel çoklu ülke moduna geçilir."</string>
-    <string name="text_caffeine_desc" formatted="false">"Caffeine, Android'in boşta kalma (idle) modunu reddeder ve Android TV'nin otomatik Ortam Modu'nun açılmasını engelleyerek TV'nizi uyanık tutar ve uykuya geçmesini önler."</string>
     <string name="text_caffeine_disabled" formatted="false">"Caffeine devre dışı bırakıldı."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and" formatted="false">"Caffeine etkinleştirildi — TV uyanık kalacak ve otomatik Ortam / uyku modunu engelleyecek."</string>
     <string name="text_caffeine_title" formatted="false">"Caffeine (Uyku ve Ortam Modunu Engelle)"</string>
@@ -239,7 +224,6 @@
     <string name="text_close_all" formatted="false">"Tümünü Kapat"</string>
     <string name="text_close" formatted="false">"Kapat"</string>
     <string name="text_closing_adb" formatted="false">"ADB Kapatılıyor…"</string>
-    <string name="text_colour" formatted="false">"Renk"</string>
     <string name="text_connected" formatted="false">"Bağlı"</string>
     <string name="text_connecting_to_local_adb_on_port_5555_and" formatted="false">"Port 5555 üzerinden yerel ADB'ye bağlanılıyor ve izinler veriliyor…\n\nEkranda “USB hata ayıklamaya izin verilsin mi?” penceresi çıkarsa “Her zaman izin ver”i işaretleyip İzin Ver'e basın."</string>
     <string name="text_continue" formatted="false">"Devam Et"</string>
@@ -267,14 +251,12 @@
     <string name="text_could_not_start_installer" formatted="false">"Yükleyici başlatılamadı."</string>
     <string name="text_couldn_t_search_check_the_internet_conne" formatted="false">"Arama yapılamadı. İnternet bağlantısını kontrol edin."</string>
     <string name="text_countries_select_one_or_multiple" formatted="false">"ÜLKELER (BİR VEYA BİRDEN FAZLA SEÇİN)"</string>
-    <string name="text_country" formatted="false">"ÜLKE"</string>
     <string name="text_cp_bg_blurry" formatted="false">"Bulanık (Mevcut içerik bulanıklığı)"</string>
     <string name="text_cp_bg_mode" formatted="false">"Denetim Paneli arka planı"</string>
     <string name="text_cp_bg_transparent" formatted="false">"Şeffaf"</string>
     <string name="text_create_your_profile" formatted="false">"Profilinizi Oluşturun"</string>
     <string name="text_critical_system_service" formatted="false">"Kritik Sistem Servisi"</string>
     <string name="text_current_place" formatted="false">"Geçerli konum"</string>
-    <string name="text_current_version" formatted="false">"Mevcut sürüm"</string>
     <string name="text_currently_synced_to_d6cd7b" formatted="false">"Şu anda eşitlenen ülke: "</string>
     <string name="text_custom" formatted="false">"Özel"</string>
     <string name="text_custom_background_updated" formatted="false">"Özel arka plan güncellendi."</string>
@@ -293,9 +275,7 @@
     <string name="text_custom_wallpapers_unlimited" formatted="false">"ÖZEL DUVAR KAĞITLARI (SINIRSIZ)"</string>
     <string name="text_dark" formatted="false">"Koyu"</string>
     <string name="text_dash_latest_releases" formatted="false">"Çok İzlenenler"</string>
-    <string name="text_dash_news" formatted="false">"Canlı Haberler"</string>
     <string name="text_dash_top_media" formatted="false">"En İyi Film ve Diziler"</string>
-    <string name="text_dashboard_widgets" formatted="false">"PANEL WIDGET'LARI"</string>
     <string name="text_date_time" formatted="false">"Tarih ve Saat"</string>
     <string name="text_debloat_complete" formatted="false">"Debloat Tamamlandı"</string>
     <string name="text_debloating_tv" formatted="false">"TV Temizleniyor (Debloat)…"</string>
@@ -332,7 +312,6 @@
     <string name="text_disabling_package" formatted="false">"Paket Devre Dışı Bırakılıyor…"</string>
     <string name="text_disconnected_adb_off" formatted="false">"Bağlı Değil (ADB Kapalı)"</string>
     <string name="text_display" formatted="false">"Ekran"</string>
-    <string name="text_displayed_when_no_app_is_focused_when_fo" formatted="false">"Hiçbir uygulama seçili olmadığında, odak Ayarlar veya uygulama dışı öğelerde olduğunda ya da seçili uygulamanın İzlemeye Devam Et içeriği olmadığında görüntülenir."</string>
     <string name="text_do_not_disturb" formatted="false">"Rahatsız Etmeyin"</string>
     <string name="text_dock_rows" formatted="false">"Dock satır sayısı"</string>
     <string name="text_dock_scale_50_to_50" formatted="false">"DOCK BOYUTU (-%50 İLE +%50 ARASI)"</string>
@@ -342,7 +321,6 @@
     <string name="text_double_tap_2x" formatted="false">"Çift Basış (2x)"</string>
     <string name="text_down" formatted="false">"Aşağı"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input" formatted="false">"örn. 85 (Oynat/Duraklat), 164 (Sessiz), 178 (TV Girişi)"</string>
-    <string name="text_each_person_keeps_their_own_keep_watchin" formatted="false">"Her kişi kendi İzlemeye Devam Et satırını ve uygulama düzenini korur."</string>
     <string name="text_each_scene_stays" formatted="false">"Her sahne süresi"</string>
     <string name="text_each_tv_brand_uses_different_package_and" formatted="false">"Her TV markası Wi-Fi, Bluetooth, Ses, Girişler ve Ortam Modu için farklı paket ve etkinlik adları kullanır. Ayrıca Ortam Modu için Kilit Ekranı'nı seçebilir (yerleşik Ortam Modu olmayan TV'ler için) ve Denetim Paneli öğelerini tek tek açıp kapatabilirsiniz."</string>
     <string name="text_each_wallpaper_stays" formatted="false">"Her duvar kağıdı süresi"</string>
@@ -354,7 +332,6 @@
     <string name="text_enable_all" formatted="false">"Tümünü aç ›"</string>
     <string name="text_enable_button_mapper_in_accessibility" formatted="false">"Erişilebilirlik'te Düğme Eşleyiciyi Etkinleştir…"</string>
     <string name="text_enable_home_button_fix_accessibility_rem" formatted="false">"Ana Ekran Tuşu Düzeltmesini Aç (Erişilebilirlik)"</string>
-    <string name="text_enable_home_dashboard" formatted="false">"Ana Ekran Panelini Etkinleştir"</string>
     <string name="text_enable_in_accessibility" formatted="false">"Erişilebilirlik'te etkinleştir…"</string>
     <string name="text_enable_in_accessibility_so_remapped_butt" formatted="false">"Eşlenen düğmelerin tüm uygulamalarda çalışması için Erişilebilirlik'te etkinleştirin"</string>
     <string name="text_enable_keep_alive_348093" formatted="false">"Keep Alive'ı Etkinleştir"</string>
@@ -371,7 +348,6 @@
     <string name="text_enter_android_key_code" formatted="false">"Android Tuş Kodunu Girin"</string>
     <string name="text_fast_forward" formatted="false">"İleri Sar"</string>
     <string name="text_fetching_next_reddit_wallpaper" formatted="false">"Sonraki Reddit duvar kağıdı indiriliyor…"</string>
-    <string name="text_filter_b3bfd1" formatted="false">"Filtrele"</string>
     <string name="text_finish_setting_up" formatted="false">"Kurulumu Tamamla"</string>
     <string name="text_fix_home_button_launch_tvos_launcher" formatted="false">"Ana Ekran tuşu düzeltmesi (4TreesTV'ı aç)"</string>
     <string name="text_folder_shuffle" formatted="false">"Klasör karıştırma"</string>
@@ -415,10 +391,6 @@
     <string name="text_home_button_fix_enabled_pressing_home_wi" formatted="false">"Ana Ekran tuşu düzeltmesi etkinleştirildi — Ana Ekran tuşu 4TreesTV'ı açacak."</string>
     <string name="text_home_permissions" formatted="false">"ANA EKRAN VE İZİNLER"</string>
     <string name="text_home_screen" formatted="false">"Ana ekran"</string>
-    <string name="text_home_screen_search_shortcut" formatted="false">"Ana ekranda arama kısayolu"</string>
-    <string name="text_home_screen_weather_shortcut" formatted="false">"Ana ekranda hava durumu kısayolu"</string>
-    <string name="text_home_screen_widget_settings" formatted="false">"Ana ekran widget ayarları"</string>
-    <string name="text_home_screen_widgets" formatted="false">"ANA EKRAN WIDGET'LARI"</string>
     <string name="text_home_settings_2f49b8" formatted="false">"Ana ekran ayarları"</string>
     <string name="text_home_settings_c5e57e" formatted="false">"4TreesTV Ayarları"</string>
     <string name="text_hourly_forecast" formatted="false">"SAATLİK TAHMİN"</string>
@@ -437,7 +409,6 @@
     <string name="text_installed_apps" formatted="false">"YÜKLÜ UYGULAMALAR"</string>
     <string name="text_installed_system_launchers_on_this_tv_s" formatted="false">"BU TV'DE YÜKLÜ SİSTEM BAŞLATICILARI (%s)"</string>
     <string name="text_iphone_rounded" formatted="false">"iPhone Yuvarlak"</string>
-    <string name="text_its_layout_and_continue_watching_list_wi" formatted="false">"Düzeni ve İzlemeye Devam Et listesi kaldırılacak."</string>
     <string name="text_just_your_background_for_now" formatted="false">"Şimdilik yalnızca arka planınız"</string>
     <string name="text_keep_alive_auto_repair_accessibility" formatted="false">"Keep Alive (Erişilebilirliği otomatik onar)"</string>
     <string name="text_keep_alive_disabled" formatted="false">"Keep Alive devre dışı bırakıldı."</string>
@@ -449,12 +420,10 @@
     <string name="text_language" formatted="false">"Dil"</string>
     <string name="text_language_weather_scenes_apps_and_people" formatted="false">"Dil, hava durumu, sahneler, uygulamalar ve kişiler"</string>
     <string name="text_last_channel" formatted="false">"Son Kanal"</string>
-    <string name="text_launch_automatically_on_system_boot" formatted="false">"Sistem açılışında otomatik başlat"</string>
     <string name="text_left" formatted="false">"Sol"</string>
     <string name="text_let_s_set_up_tvos_launcher" formatted="false">"4TreesTV’ı kuralım."</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"Aynı Nuvio hesabıyla giriş yapan Nuvio sürümlerini (Nuvio Native Legacy gibi) bağlayın. Dock'taki kutucukları Nuvio'nun İzlemeye Devam Et listesini gösterir ve Arama içerikleri onlarda açar."</string>
     <string name="text_listening" formatted="false">"Dinleniyor…"</string>
-    <string name="text_live_news_headlines" formatted="false">"Canlı Haber Başlıkları"</string>
     <string name="text_loading_imdb_top" formatted="false">"IMDb En İyiler yükleniyor…"</string>
     <string name="text_loading_next_reddit_wallpaper" formatted="false">"Sonraki Reddit duvar kağıdı yükleniyor…"</string>
     <string name="text_loading_top_headlines" formatted="false">"Gündem haberleri yükleniyor…"</string>
@@ -478,7 +447,6 @@
     <string name="text_manual_setup" formatted="false">"Manuel Kurulum"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"Kumandanızdaki herhangi bir düğmeye Tek Basış (1x), Çift Basış (2x) ve Üçlü Basış (3x) eylemleri atayın — Denetim Paneli'ni, Son Uygulamalar Değiştiricisi'ni veya herhangi bir uygulamayı açın."</string>
     <string name="text_matching_places" formatted="false">"Eşleşen konumlar"</string>
-    <string name="text_memory" formatted="false">"Bellek"</string>
     <string name="text_menu_button" formatted="false">"Menü Tuşu"</string>
     <string name="text_min_0240eb" formatted="false">" dk"</string>
     <string name="text_min_938b57" formatted="false">"dk"</string>
@@ -501,12 +469,8 @@
     <string name="text_my_location" formatted="false">"Konumum"</string>
     <string name="text_name" formatted="false">"Ad"</string>
     <string name="text_navigation_click_sounds" formatted="false">"Gezinme tıklama sesleri"</string>
-    <string name="text_new_profile" formatted="false">"Yeni Profil"</string>
     <string name="text_news" formatted="false">"Haberler"</string>
-    <string name="text_news_country_auto" formatted="false">"Otomatik (Arayüz diliyle eşitle)"</string>
-    <string name="text_news_country_setting" formatted="false">"Canlı Haberler ülkesi"</string>
     <string name="text_next_9f81b4" formatted="false">"İleri"</string>
-    <string name="text_next_b8f003" formatted="false">"Sonraki: "</string>
     <string name="text_next_track" formatted="false">"Sonraki Parça"</string>
     <string name="text_next_wallpaper_b7a1c2" formatted="false">"Sonraki duvar kağıdı"</string>
     <string name="text_next_wallpaper_f38b4f" formatted="false">"Sonraki Duvar Kağıdı"</string>
@@ -514,7 +478,6 @@
     <string name="text_night_scenes_b6104d" formatted="false">"GECE SAHNELERİ"</string>
     <string name="text_night_scenes_clock" formatted="false">"GECE SAHNELERİ SAATİ"</string>
     <string name="text_night_scenes_custom_wallpaper" formatted="false">"Gece Sahneleri Özel Duvar Kağıdı"</string>
-    <string name="text_no_apps_to_close" formatted="false">"Kapatılacak uygulama yok"</string>
     <string name="text_no_changelog_text_provided_for_this_rele" formatted="false">"Bu sürüm için değişiklik günlüğü metni bulunamadı."</string>
     <string name="text_no_hidden_apps_hold_ok_on_any_app_on_the" formatted="false">"Gizlenen uygulama yok. Ana ekran dock'undaki herhangi bir uygulamada OK tuşuna basılı tutup Gizle'yi seçin."</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde" formatted="false">"Bu klasörde görsel yok (aşağıdan bir alt klasör açın)"</string>
@@ -552,7 +515,6 @@
     <string name="text_ok_to_change_hold_ok_to_move_back_to_go" formatted="false">"Değiştirmek için OK, taşımak için OK'e basılı tutun, dönmek için Geri"</string>
     <string name="text_ok_to_open_hold_ok_to_restore" formatted="false">"Açmak için OK  ·  Geri yüklemek için OK'e basılı tutun"</string>
     <string name="text_ok_to_open_hold_ok_to_restore_back_to_go" formatted="false">"Açmak için OK  ·  Geri yüklemek için OK'e basılı tutun  ·  Dönmek için Geri"</string>
-    <string name="text_ok_to_switch_or_edit" formatted="false">"Geçiş yapmak veya düzenlemek için OK"</string>
     <string name="text_on_default" formatted="false">"Açık (Varsayılan)"</string>
     <string name="status_on" formatted="false">"Açık"</string>
     <string name="text_on_pressing_home_launches_tvos_launcher" formatted="false">"Açık — Ana Ekran tuşu 4TreesTV'ı açar"</string>
@@ -576,7 +538,6 @@
     <string name="text_open_system_file_picker" formatted="false">"Sistem Dosya Seçicisini Aç…"</string>
     <string name="text_open_system_selector_if_supported_by_tv" formatted="false">"Sistem seçicisini aç (TV destekliyorsa) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil" formatted="false">"TV Ortam Modunu / Ekran Koruyucuyu aç (veya yerleşik görünüm)"</string>
-    <string name="text_options" formatted="false">"SEÇENEKLER"</string>
     <string name="text_or_open" formatted="false">"Veya şu adrese git: "</string>
     <string name="text_orange" formatted="false">"Turuncu"</string>
     <string name="text_other_apps_5ccac2" formatted="false">"Uygulamalar"</string>
@@ -589,7 +550,6 @@
     <string name="text_pairing_code_146fc7" formatted="false">"Eşleştirme kodu\n"</string>
     <string name="text_pause" formatted="false">"Duraklat"</string>
     <string name="text_people_3a2eb8" formatted="false">"Kişiler"</string>
-    <string name="text_people_c31d4d" formatted="false">"KİŞİLER"</string>
     <string name="text_permission_status" formatted="false">"İZİN DURUMU"</string>
     <string name="text_permissions_granted_adb_closed" formatted="false">"İzinler Verildi ve ADB Kapatıldı"</string>
     <string name="text_persistent_adb_mode_required" formatted="false">"Kalıcı ADB Modu Gerekli"</string>
@@ -610,9 +570,7 @@
     <string name="text_presentation" formatted="false">"Sunum"</string>
     <string name="text_presentation_address_qr_code" formatted="false">"Sunum adresi ve QR kodu"</string>
     <string name="text_presentation_mode" formatted="false">"Sunum modu"</string>
-    <string name="text_presentation_system" formatted="false">"SUNUM VE SİSTEM"</string>
     <string name="text_press_ok_to_include_releases_from_this_c" formatted="false">"Bu ülkenin içeriklerini dahil etmek için OK'a basın"</string>
-    <string name="text_press_ok_to_select_this_country" formatted="false">"Bu ülkeyi seçmek için OK'a basın"</string>
     <string name="text_press_on_an_app_to_close_it" formatted="false">"Kapatmak için uygulamanın üzerinde ▲ tuşuna basın"</string>
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"Yeniden eşlemek istediğiniz kumanda düğmesine basın…\n\n(Yön tuşları, OK ve Geri tuşu normal gezinme için korunur.)"</string>
     <string name="text_preview" formatted="false">"Önizleme"</string>
@@ -622,11 +580,10 @@
     <string name="text_profile" formatted="false">"Profil "</string>
     <string name="text_protected_core_package" formatted="false">"Korunan Temel Paket"</string>
     <string name="text_purple" formatted="false">"Mor"</string>
-    <string name="text_quick_settings" formatted="false">"Hızlı ayarlar"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s içinde %s kullanımda"</string>
     <string name="text_re_enable_all_stock_launchers" formatted="false">"Tüm Stok Başlatıcıları Yeniden Etkinleştir"</string>
     <string name="text_recent_apps" formatted="false">"Son Uygulamalar"</string>
-    <string name="text_recent_apps_manager_cannot_clear_apps_wh" formatted="false">"Güvenli ADB Modu etkinken Son Uygulamalar Yöneticisi uygulamaları kapatamaz.\n\nSon Uygulamalar özelliğini kullanmak için Ayarlar › Gelişmiş › ADB çalışma modu bölümünden Kalıcı ADB Modunu etkinleştirin."</string>
+    <string name="text_recent_apps_manager_cannot_clear_apps_wh" formatted="false">"Güvenli ADB Modu etkinken Son Uygulamalar Yöneticisi uygulamaları kapatamaz.\n\nSon Uygulamalar özelliğini kullanmak için Ayarlar › This TV › Permissions and connection › ADB çalışma modu bölümünden Kalıcı ADB Modunu etkinleştirin."</string>
     <string name="text_recent_apps_switcher" formatted="false">"Son Uygulamalar"</string>
     <string name="text_recent_apps_switcher_overlay" formatted="false">"Son Uygulamalar Değiştiricisi (Ekran Üstü)"</string>
     <string name="text_recent_searches" formatted="false">"Son Aramalar"</string>
@@ -659,7 +616,6 @@
     <string name="text_rename_e8372b" formatted="false">"Yeniden adlandır…"</string>
     <string name="text_rename_f9a6a6" formatted="false">"Yeniden Adlandır"</string>
     <string name="text_rename_person" formatted="false">"Kişiyi yeniden adlandır"</string>
-    <string name="text_rename_profile" formatted="false">"Profili Yeniden Adlandır"</string>
     <string name="text_repair" formatted="false">"Onar"</string>
     <string name="text_replace_wallpaper" formatted="false">"Duvar Kağıdını Değiştir #"</string>
     <string name="text_required_so_mapped_buttons_work_over_eve" formatted="false">"Eşlenen düğmelerin her uygulamanın üzerinde çalışması için gereklidir"</string>
@@ -810,8 +766,6 @@
     <string name="text_today" formatted="false">"Bugün"</string>
     <string name="text_tomorrow_short" formatted="false">"Yarın"</string>
     <string name="text_top_movies_web_series" formatted="false">"En İyi Filmler ve Diziler"</string>
-    <string name="text_top_right_search_shortcut" formatted="false">"Sağ üst arama kısayolu"</string>
-    <string name="text_top_right_weather_shortcut" formatted="false">"Sağ üst hava durumu kısayolu"</string>
     <string name="text_top_shelf_6_column_app_grid_and_custom_w" formatted="false">"Üst raf, 6 sütunlu uygulama ızgarası ve özel duvar kağıtları"</string>
     <string name="text_top_shelf_content" formatted="false">"ÜST RAF İÇERİĞİ"</string>
     <string name="text_trending" formatted="false">"Trendler"</string>
@@ -823,7 +777,6 @@
     <string name="text_turn_on_adb_debugging" formatted="false">"ADB Hata Ayıklamayı Açın"</string>
     <string name="text_turn_on_custom_image" formatted="false">"Özel görseli aç"</string>
     <string name="text_turn_on_custom_scene" formatted="false">"Özel sahneyi aç"</string>
-    <string name="text_turn_on_first" formatted="false">"Önce etkinleştirin"</string>
     <string name="text_turn_on_folder_shuffle" formatted="false">"Klasör karıştırmayı aç"</string>
     <string name="text_turn_on_off_adb" formatted="false">"ADB'yi Aç / Kapat"</string>
     <string name="text_turn_on_presentation_mode_first" formatted="false">"Önce Sunum modunu açın"</string>
@@ -837,7 +790,6 @@
     <string name="text_tvos_launcher_will_launch_immediately_on" formatted="false">"4TreesTV sistem açılışında anında otomatik başlatılacak."</string>
     <string name="text_tvos_launcher_works_best_as_the_home_scr" formatted="false">"4TreesTV en iyi ana ekran olarak çalışır. Bunlara bir kez izin verin; bu TV'nin desteklemediği özellikler atlanır."</string>
     <string name="text_uninstall_3fd78c" formatted="false">"Kaldır"</string>
-    <string name="text_uninstall_f2f89e" formatted="false">"KALDIRMA"</string>
     <string name="text_uninstall_tvos_launcher" formatted="false">"4TreesTV'ı Kaldır"</string>
     <string name="text_universal_shortcut_actions" formatted="false">"EVRENSEL KISAYOL EYLEMLERİ"</string>
     <string name="text_up_and_down_to_browse_ok_to_change_back" formatted="false">"Gezinmek için Yukarı ve Aşağı, değiştirmek için OK, kapatmak için Geri"</string>
@@ -852,19 +804,16 @@
     <string name="text_update_signature_mismatch_cannot_update" formatted="false">"Güncelleme imza uyuşmazlığı."</string>
     <string name="text_updated" formatted="false">"Güncellendi "</string>
     <string name="text_updates_22906d" formatted="false">"GÜNCELLEMELER"</string>
-    <string name="text_updates_3c957c" formatted="false">"Güncellemeler"</string>
     <string name="text_use_automatic_location" formatted="false">"Otomatik konumu kullan"</string>
     <string name="text_use_built_in_android_tv_shortcut" formatted="false">"Yerleşik Android TV kısayolunu kullan"</string>
     <string name="text_use_custom_background" formatted="false">"Özel arka planı kullan"</string>
     <string name="text_use_folder_shuffle_background" formatted="false">"Klasör karıştırma arka planını kullan"</string>
     <string name="text_use_my_location" formatted="false">"Konumumu Kullan"</string>
     <string name="text_use_presentation" formatted="false">"Sunumu Kullan"</string>
-    <string name="text_used_clean" formatted="false">"% kullanımda  ·  Temizle"</string>
     <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"Ana ekrandaki hava durumu ve yerel haberler için kullanılır."</string>
     <string name="text_used_recent_apps" formatted="false">"% kullanımda · Son Uygulamalar"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and" formatted="false">"İzinleri vermek için yerel ADB'yi kullanır ve ADB'yi açık tutar"</string>
     <string name="text_version" formatted="false">"Sürüm"</string>
-    <string name="text_version_info" formatted="false">"SÜRÜM BİLGİSİ"</string>
     <string name="text_voice_input_isn_t_available_on_this_tv" formatted="false">"Bu TV'de sesli arama kullanılamıyor"</string>
     <string name="text_voice_needs_the_internet" formatted="false">"Sesli arama için internet gerekli"</string>
     <string name="text_volume_button_fix_mode_28c643" formatted="false">"Ses tuşu düzeltme modu"</string>
@@ -876,7 +825,6 @@
     <string name="text_volume_up_24" formatted="false">"Sesini Aç (24)"</string>
     <string name="text_waiting_for_approval" formatted="false">"Onay bekleniyor…"</string>
     <string name="text_wallpapers_in_folder_tap_to_enable_disab" formatted="false">"KLASÖRDEKİ DUVAR KAĞITLARI (AÇMAK / KAPATMAK İÇİN DOKUNUN)"</string>
-    <string name="text_watching_now_ok_to_switch_or_rename" formatted="false">"Şu an izliyor · Değiştirmek veya yeniden adlandırmak için OK"</string>
     <string name="text_weather" formatted="false">"Hava Durumu"</string>
     <string name="text_weather_a5c8c4" formatted="false">"HAVA DURUMU"</string>
     <string name="text_weather_and_location" formatted="false">"Hava durumu ve konum"</string>
@@ -894,7 +842,6 @@
     <string name="text_who_s_watching" formatted="false">"Kim İzliyor?"</string>
     <string name="text_wi_fi_name_location" formatted="false">"Wi-Fi Adı (Konum)"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"Wi-Fi, görüntü, ses ve diğer TV ayarları"</string>
-    <string name="text_widget_settings" formatted="false">"WIDGET AYARLARI"</string>
     <string name="text_wind" formatted="false">"Rüzgar "</string>
     <string name="text_yellow" formatted="false">"Sarı"</string>
     <string name="text_yellow_button" formatted="false">"Sarı Tuş"</string>
@@ -928,7 +875,6 @@
     <string name="message_keep_alive_monitors_the_accessibility_service_an" formatted="false">"Keep Alive, Erişilebilirlik Servisini izler ve TV'niz kapatırsa otomatik olarak yeniden açar.\n\n✓ Bu TV'de WRITE_SECURE_SETTINGS izni verildiği için Keep Alive, Ağ ADB'sinin (port 5555) açık kalmasına gerek duymadan Erişilebilirliği doğrudan uygulama içinden onarır."</string>
     <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"Güvenlik Uyarısı:\n\nKeep Alive, TV'niz arka planda izinleri kapatırsa otomatik olarak yeniden açar.\n\nWRITE_SECURE_SETTINGS izni olmadan Keep Alive'ın çalışması için Ağ Hata Ayıklamanın (port 5555) açık kalması gerekir. Daha yüksek güvenlik için önce Güvenli Mod'da ADB Eşleştir / Onar çalıştırarak WRITE_SECURE_SETTINGS iznini verin.\n\nKeep Alive yine de etkinleştirilsin mi?"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio" formatted="false">"WRITE_SECURE_SETTINGS ve tüm başlatıcı izinleri artık etkinleştirildi ve güvenliğiniz için ADB (port 5555) kapatıldı.\n\nİpucu: Maksimum güvenlik için Geliştirici Seçenekleri'nden “USB hata ayıklama yetkilerini kaldır” seçeneğini de kullanabilirsiniz."</string>
-    <string name="control_item_memory" formatted="false">"Bellek / Son Uygulamalar"</string>
     <string name="control_item_audio" formatted="false">"Ses Çıkışı"</string>
     <string name="control_item_ambient" formatted="false">"Ortam Modu / Kilit Ekranı"</string>
     <string name="control_item_power" formatted="false">"Kapat / Ekranı Kapat"</string>
@@ -1151,7 +1097,7 @@
     <string name="text_dash_notes">"Ortak Notlar"</string>
 
     <!-- Updater ADB-to-manual fallback strings -->
-    <string name="update_adb_fail_auth_required">"ADB yetkilendirmesi gerekli veya iptal edilmiş. Ayarlar → Gelişmiş → Yerel ADB bölümünden yeniden eşleştirin veya aşağıdan manuel kurun."</string>
+    <string name="update_adb_fail_auth_required">"ADB yetkilendirmesi gerekli veya iptal edilmiş. Ayarlar → This TV → Permissions and connection → Yerel ADB bölümünden yeniden eşleştirin veya aşağıdan manuel kurun."</string>
     <string name="update_adb_fail_blocked">"TV otomatik ADB kurulumunu engelledi (%1$s)."</string>
     <string name="update_adb_fail_generic">"Otomatik ADB kurulumu tamamlanamadı (%1$s)."</string>
     <string name="update_adb_fail_port_closed">"Bu TV\'de ADB bağlantı noktasına ulaşılamıyor."</string>
@@ -1386,7 +1332,6 @@
     <string name="text_default_playlist_cannot_be_deleted">"Varsayılan oynatma listesi silinemez"</string>
     <string name="text_dock">"DOCK"</string>
     <string name="text_download">"İndir"</string>
-    <string name="text_emoji">"Emoji"</string>
     <string name="text_endpoint_not_found">"Uç nokta bulunamadı"</string>
     <string name="text_get">"Al"</string>
     <string name="text_input">"Giriş"</string>
@@ -1425,13 +1370,6 @@
     <string name="text_webpage_slide_is_missing_a_url">"Web sayfası slaytında URL eksik"</string>
     <string name="text_wi_fi">"Wi-Fi"</string>
     <string name="wallpaper_tessellated_pavement">"Mozaik Kaldırım"</string>
-    <string name="widget_cleanup_cleaning">"Temizleniyor…"</string>
-    <string name="widget_cleanup_free_short">"%1$s boş"</string>
-    <string name="widget_cleanup_freed_mb">"%1$d MB boşaltıldı"</string>
-    <string name="widget_cleanup_optimized">"Bellek optimize edildi"</string>
-    <string name="widget_cleanup_tap_clean">"Belleği temizlemek için OK tuşuna basın"</string>
-    <string name="widget_cleanup_title">"Bellek Temizliği"</string>
-    <string name="widget_cleanup_used_of">"%1$s / %2$s"</string>
 
     <string name="cal_source_lunar">"Ay Takvimi"</string>
     <string name="text_wallpaper_quality">"Duvar kağıdı kalitesi"</string>

@@ -294,23 +294,7 @@ final class SceneHome {
                 overlay.post(this::syncDashboardIfFocusChanged);
             }
         });
-        whoBar.setOnClickListener(v -> {
-            List<Profiles.Profile> ps = Profiles.list(host);
-            if (ps.size() == 2) {
-                String cur = Profiles.current(host).id;
-                Profiles.Profile nextProfile = ps.get(0).id.equals(cur) ? ps.get(1) : ps.get(0);
-                PinLock.guardProfileSwitch(host, nextProfile, false, () -> {
-                    host.switchProfile(nextProfile.id);
-                    whoBar.requestFocus();
-                });
-            } else {
-                host.showProfilePicker(false);
-            }
-        });
-        whoBar.setOnLongClickListener(v -> {
-            host.showProfilePicker(false);
-            return true;
-        });
+        whoBar.setOnClickListener(v -> WhoActivity.open(host));
 
         LinearLayout.LayoutParams wlp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
@@ -469,51 +453,33 @@ final class SceneHome {
         overlay.addView(topRightRow, trlp);
     }
 
-    private static final int WHO_BAR_MAX = 160;
-
+    /** The button that opens "Who's Watching?": the profile in use, or "Profile" while nobody is signed in. */
     void refreshWhoBar() {
         if (whoBar == null) return;
         whoBar.removeAllViews();
-        List<Profiles.Profile> ps = Profiles.list(host);
-        if (ps.size() <= 1) {
+        if (!Profiles.anyReady(host)) {
             whoBar.setVisibility(View.GONE);
             return;
         }
         whoBar.setVisibility(View.VISIBLE);
-        String curId = Profiles.current(host).id;
-        // The bar must stay clear of the greeting and the date in the middle. When all the names don't
-        // fit, the others show only their icon.
-        android.text.TextPaint measure = new android.text.TextPaint(android.graphics.Paint.ANTI_ALIAS_FLAG);
-        measure.setTypeface(Ui.font(host, "semibold"));
-        measure.setTextSize(dp(11));
-        float all = 0f;
-        for (Profiles.Profile p : ps) all += measure.measureText(I18n.profileName(host, p.name)) + dp(26);
-        boolean compact = all > dp(WHO_BAR_MAX);
-        for (Profiles.Profile p : ps) {
-            boolean active = p.id.equals(curId);
-            boolean iconOnly = compact && !active && !p.emoji.isEmpty();
-            TextView pill = new TextView(host);
-            Ui.textSize(pill, 11f);
-            pill.setTypeface(Ui.font(host, "semibold"));
-            pill.setText(iconOnly ? p.emoji : I18n.profileName(host, p.name));
-            if (iconOnly) pill.setContentDescription(I18n.profileName(host, p.name));
-            int side = dp(iconOnly ? 5 : compact ? 9 : 13);
-            pill.setPadding(side, dp(6), side, dp(6));
-            pill.setSingleLine(true);
-            pill.setMaxWidth(dp(compact ? WHO_BAR_MAX - 26 * (ps.size() - 1) : WHO_BAR_MAX));
-            pill.setEllipsize(android.text.TextUtils.TruncateAt.END);
-            if (active) {
-                GradientDrawable abg = new GradientDrawable();
-                abg.setCornerRadius(dp(18));
-                abg.setColor(Look.ACCENT);
-                pill.setBackground(abg);
-                pill.setTextColor(Look.ON_ACCENT);
-            } else {
-                pill.setTextColor(0xB8F4F4F6);
-            }
-            whoBar.addView(pill, new LinearLayout.LayoutParams(
-                    ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-        }
+        Profiles.Profile p = Profiles.current(host);
+        ImageView face = new ImageView(host);
+        face.setImageBitmap(Profiles.avatar(host, p, dp(30)));
+        whoBar.addView(face, new LinearLayout.LayoutParams(dp(30), dp(30)));
+        TextView name = new TextView(host);
+        Ui.textSize(name, 12.5f);
+        name.setTypeface(Ui.font(host, "semibold"));
+        name.setTextColor(0xFFF4F4F6);
+        name.setText(Profiles.isGuest(host) ? I18n.resourceString(host, R.string.who_profile_button)
+                : I18n.profileName(host, p.name));
+        name.setSingleLine(true);
+        name.setMaxWidth(dp(104));
+        name.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        LinearLayout.LayoutParams nlp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        nlp.leftMargin = dp(7);
+        nlp.rightMargin = dp(8);
+        whoBar.addView(name, nlp);
     }
 
     void refreshWeatherBtn() {

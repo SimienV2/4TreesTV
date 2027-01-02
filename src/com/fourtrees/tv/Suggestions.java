@@ -268,7 +268,7 @@ final class Suggestions {
     static List<Item> cached(Context c, boolean allowStale) {
         File f = cacheFile(c);
         if (!f.exists()) return null;
-        long maxAge = showNews(c) ? Math.min(News.refreshMinutes(c) * 60000L, MAX_AGE_MS) : MAX_AGE_MS;
+        long maxAge = showNews(c) ? 30 * 60000L : MAX_AGE_MS;
         if (!allowStale && System.currentTimeMillis() - f.lastModified() > maxAge) return null;
         try {
             JSONArray a = new JSONArray(new String(readAll(new FileInputStream(f)), StandardCharsets.UTF_8));

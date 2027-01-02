@@ -35,7 +35,7 @@ LIBPATH="$(IFS=:; echo "${LIBS[*]}")"
 
 # The license and the credits go inside the APK, as the license asks.
 cp -R assets build/assets
-cp LICENSE NOTICE build/assets/
+cp LICENSE NOTICE FEATURES.md build/assets/
 
 "$BT/aapt2" compile --dir res -o build/res.zip
 "$BT/aapt2" link -o build/linked.apk -I "$JAR" --manifest AndroidManifest.xml \

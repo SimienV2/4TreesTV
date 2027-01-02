@@ -627,7 +627,8 @@ The 4 profiles, decided 2027-01-02. The owner's words:
 
 Read as: every TV has 4 places for a profile. A person sets one up, and only then does it show on "Who's Watching?". Pictures, not yet approved: [the 4 profiles in Settings, People](docs/images/mockups/people-four-profiles.jpg), [only the ones set up can be picked](docs/images/mockups/only-set-up-profiles.jpg).
 - "Who's Watching?" also shows when the TV is turned on, not only when it wakes.
-- Build note: a profile counts as set up once it has been given a name. The app's own first profile, "Person 1", doesn't count until it is edited. Keep its layout and settings.
+- Decided: every profile has a name, shown under its icon. The owner's words: "Each profile setup includes a name", "That helps the user decide quickly which profile to select for who's watching."
+- Build note: ask for the name first, and don't save a profile without one. A profile counts as set up once it has a name. The app's own first profile, "Person 1", doesn't count until it is edited. Keep its layout and settings.
 
 A TV that is always anonymous, decided 2027-01-02. The owner's words: "We need to add an option if anonymous is used all the time", "Profiles are only involved only if one or more profiles are setup", "Otherwise anonymous features are displayed".
 - There is no separate switch. While no profile is set up, the TV stays Unknown User: no "Who's Watching?", no PIN, and no profile button on Home. Settings opens directly, and its Widgets menu sets the Unknown User's widgets.

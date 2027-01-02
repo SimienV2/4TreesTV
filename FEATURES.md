@@ -127,6 +127,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-02 09:11 | F5 | Decided: each profile picks the widgets it wants on its Home Screen |
 | 2027-01-02 09:11 | F17 | Decided: a profile that isn't set up can't be picked when the TV wakes or is turned on |
 | 2027-01-02 09:15 | F17 | Decided: a TV with no profile set up stays anonymous all the time |
+| 2027-01-02 09:18 | F17 | Decided: setting up a profile always includes a name |
 
 ## Built
 

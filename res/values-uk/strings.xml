@@ -1451,4 +1451,5 @@
     <string name="setup_profile_pin_title" formatted="false">"Захист профілю PIN-кодом"</string>
     <string name="setup_profile_pin_set" formatted="false">"4-значний PIN задано · Натисніть, щоб змінити або видалити"</string>
     <string name="setup_profile_pin_optional" formatted="false">"Необов'язково · Захистити перемикання профілю PIN-кодом"</string>
+    <string name="text_filter_b3bfd1" formatted="false">"Фільтр"</string>
 </resources>

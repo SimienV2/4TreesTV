@@ -1453,4 +1453,5 @@
     <string name="setup_profile_pin_title" formatted="false">"配置文件 PIN 锁"</string>
     <string name="setup_profile_pin_set" formatted="false">"已设置 4 位 PIN 码 · 点击更改或移除"</string>
     <string name="setup_profile_pin_optional" formatted="false">"可选 · 使用 PIN 码保护切换配置文件"</string>
+    <string name="text_filter_b3bfd1">"筛选"</string>
 </resources>

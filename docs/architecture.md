@@ -13,30 +13,32 @@ source (Nayuki, MIT) under `src/io/nayuki/qrcodegen`.
 
 | Path | Responsibility |
 |---|---|
-| `MainActivity.java` | Home screen: grid/dock, focus & move, launch zoom, carousel (Continue Watching + news + recommendations), status row, Liquid Glass, Control Center (incl. Memory/Clean), profile switcher, idle mode, menus |
+| `MainActivity.java` | Home screen: grid/dock, focus & move, launch zoom, carousel (Continue Watching + news + recommendations), status row, Liquid Glass, Control Center, idle mode, menus |
 | `SetupActivity.java` | First-time setup pages (Apple-style, one question per page) |
-| `SettingsActivity.java` | All settings, tvOS list layout |
+| `SettingsActivity.java` | All settings, tvOS list layout. Seven menus (`SIDEBAR_SECTIONS`) with screens inside them (`renderSubMenu`). `resolvePageExtra` and `resolvePageSub` map older page names to where they are now |
 | `Suggestions.java` | JustWatch / TMDB / Stremio (Cinemeta) recommendations: fetch, cache, artwork, deep links |
 | `NowInCinemas.java`, `TrailerActivity.java` | Now in Cinemas widget: AlloCiné-network / JustWatch listings, hourly cache, trailer MP4 download cache, YouTube fallback; full-screen trailer player |
 | `Search.java` | Search data: JustWatch title search (every service in India) and Cinemeta, matching each service to its installed app, Open / Get, recent searches |
 | `SearchPanel.java` | The search screen: one-row keyboard (English, digits, Hindi or Hebrew, voice), Apps & Settings and Movies & TV rows, the How to Watch sheet |
 | `MediaWatchService.java` | Notification listener → media sessions → Continue Watching store; DND access |
-| `Profiles.java` | Profiles (max 4), unique emoji avatars, per-profile storage names |
+| `Profiles.java`, `WhoActivity.java` | Profiles (max 4), who is signed in, the Unknown User (`guest`), per-profile storage names; "Who's Watching?", also in front of Settings |
 | `ThisTv.java` | This TV's own facts: the room name, when it changed, and asking for it once |
 | `IdleBlank.java` | Go blank when idle: black picture after N minutes without a button or sound, only over 4TreesTV |
-| `NetworkBackup.java`, `SmbShare.java` | Settings backup and restore on a network share (SMB) |
+| `NetworkBackup.java`, `SmbShare.java`, `ShareList.java` | Settings backup and restore on a network share (SMB), and browsing the server for its folder. smbj can't list shares, so `ShareList` makes that one call (NetrShareEnum) itself |
 | `BackupProvider.java` | Settings backup and restore over ADB. Only ADB may call it |
 | `PlexManager.java`, `LanHttp.java` | Pairing with Plex Manager, and keeping this TV's entry the same on both sides. Home network addresses only |
 | `PrivateStore.java` | Facts that never go in a backup: the share, its password and the Plex Manager key, the last two encrypted with a key in the Android Keystore |
 | `CleanYourTv.java` | System launchers off and on, apps that are still turned off, Ad-blocking Private DNS |
 | `SleepReceiver.java` | Sleep via device admin (or PowerService); sleep timer alarm |
 | `Inputs.java` | TV inputs from the TV input framework; switching via the passthrough channel URI |
-| `News.java` | News for the top shelf: Indian newsrooms' RSS (India, local city, world), images, freshness |
+| `News.java`, `Headlines.java` | Headlines by section (US News, World News, US Sports, Entertainment): the sources and their feeds, each person's choice, cache, source icons; the cards, the list and a story with its QR code |
+| `HomeDashboard.java`, `NotesCalendarWidgets.java` | The widgets row on Home, which widgets each person has on (`choices`), Notes and Calendar |
+| `Lists.java`, `ListsActivity.java` | Settings, About: reads the three lists from `FEATURES.md` on GitHub, keeps the last copy, and shows them. `build.sh` puts a copy in the APK. Columns are found by their header names: #, Name, Feature / Item / Change, Status, Version, Area |
 | `Perms.java` | On-screen permission and default-home requests, with adb only as a last resort |
 | `Weather.java` | Forecast from Open-Meteo, MET Norway or wttr.in (with fallback) in one format, IP location / city search, cache, refresh schedule |
 | `WeatherView.java`, `WeatherIcons.java` | Weather overview card and forecast panel (drawn in code), multicolour weather icons |
 | `Clicks.java` | Navigation sounds (Android TV system sound effects at 60%) |
-| `PowerService.java` | Accessibility service the user turns on: sleep (Power Off / Sleep Timer) where device admin is unavailable; Force stop for Clean |
+| `PowerService.java` | Accessibility service the user turns on: sleep (Power Off / Sleep Timer) where device admin is unavailable; Force stop for Recent Apps |
 | `AirPlayGuard.java` | Keeps the AirPlay receiver app visible: mDNS check, restart via its settings / start-up receivers |
 | `Glyphs.java` | Line glyphs drawn in code (Control Center, Presentation tile, inputs, refresh) |
 | `Look.java` | The 4TreesTV colors, and the line icons used in text |

@@ -1454,4 +1454,5 @@
     <string name="setup_profile_pin_title" formatted="false">"प्रोफ़ाइल PIN लॉक"</string>
     <string name="setup_profile_pin_set" formatted="false">"4 अंकों का PIN सेट है · बदलने या हटाने के लिए दबाएं"</string>
     <string name="setup_profile_pin_optional" formatted="false">"वैकल्पिक · प्रोफ़ाइल स्विच को PIN से सुरक्षित करें"</string>
+    <string name="text_filter_b3bfd1">"फ़िल्टर"</string>
 </resources>

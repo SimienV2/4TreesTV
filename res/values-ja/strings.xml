@@ -1453,4 +1453,5 @@
     <string name="setup_profile_pin_title" formatted="false">"プロフィールPINロック"</string>
     <string name="setup_profile_pin_set" formatted="false">"4桁のPIN設定済み · 決定キーで変更または削除"</string>
     <string name="setup_profile_pin_optional" formatted="false">"任意 · プロフィール切り替えをPINで保護"</string>
+    <string name="text_filter_b3bfd1">"フィルター"</string>
 </resources>

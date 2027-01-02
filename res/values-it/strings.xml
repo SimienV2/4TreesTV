@@ -1454,4 +1454,5 @@
     <string name="setup_profile_pin_title" formatted="false">"Blocco PIN profilo"</string>
     <string name="setup_profile_pin_set" formatted="false">"PIN a 4 cifre impostato · Premi per cambiare/rimuovere"</string>
     <string name="setup_profile_pin_optional" formatted="false">"Facoltativo · Proteggi il cambio profilo con un PIN"</string>
+    <string name="text_filter_b3bfd1">"Filtro"</string>
 </resources>

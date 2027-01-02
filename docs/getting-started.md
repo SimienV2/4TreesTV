@@ -83,7 +83,7 @@ More on installing and permissions: [install.md](install.md).
 
 ### Tiếng Việt
 
-Chọn **Settings → Language → Tiếng Việt** (hoặc chọn ngôn ngữ trong bước thiết lập).
+Chọn **Settings → This TV → Language → Tiếng Việt** (hoặc chọn ngôn ngữ trong bước thiết lập).
 Khi cài mới trên thiết bị dùng tiếng Việt, launcher tự chọn ngôn ngữ này; lựa chọn đã lưu
 không thay đổi. Bản dịch bao gồm giao diện thiết lập, cài đặt, thông báo có dữ liệu động,
 tên hồ sơ mặc định và ngày tháng theo locale `vi-VN`. Tên hồ sơ tùy chỉnh và nội dung

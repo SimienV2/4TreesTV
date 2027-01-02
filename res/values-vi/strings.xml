@@ -1450,4 +1450,5 @@
     <string name="setup_profile_pin_title" formatted="false">"Khóa PIN hồ sơ"</string>
     <string name="setup_profile_pin_set" formatted="false">"Đã đặt PIN 4 số · Nhấn để đổi hoặc xóa"</string>
     <string name="setup_profile_pin_optional" formatted="false">"Tùy chọn · Bảo vệ chuyển đổi hồ sơ bằng mã PIN"</string>
+    <string name="text_filter_b3bfd1" formatted="false">"Bộ lọc"</string>
 </resources>

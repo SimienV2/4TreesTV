@@ -1450,4 +1450,5 @@
     <string name="setup_profile_pin_title" formatted="false">"Profil PIN Kilidi"</string>
     <string name="setup_profile_pin_set" formatted="false">"4 haneli PIN ayarlandı · Değiştirmek veya kaldırmak için basın"</string>
     <string name="setup_profile_pin_optional" formatted="false">"İsteğe bağlı · Profil geçişini PIN ile koru"</string>
+    <string name="text_filter_b3bfd1" formatted="false">"Filtrele"</string>
 </resources>

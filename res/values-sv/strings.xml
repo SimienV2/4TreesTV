@@ -1454,4 +1454,5 @@
     <string name="setup_profile_pin_title" formatted="false">"Profil-PIN-lås"</string>
     <string name="setup_profile_pin_set" formatted="false">"4-siffrig PIN inställd · Tryck för att ändra/ta bort"</string>
     <string name="setup_profile_pin_optional" formatted="false">"Valfritt · Skydda profilbyte med en PIN-kod"</string>
+    <string name="text_filter_b3bfd1">"Filtrera"</string>
 </resources>

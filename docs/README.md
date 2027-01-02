@@ -29,9 +29,9 @@ Interface Guidelines, then tuned to run at 60 fps on a low-end Mali-450 GPU.
 | Area | What it does |
 |---|---|
 | Dock & grid | Frosted Liquid Glass dock; 5:3 cards, 6 per row; 1.2× focus lift; tvOS zoom-to-open |
-| Carousel | Continue Watching first, then Indian news and rotating recommendations (JustWatch, TMDB or Stremio); full screen when idle |
+| Carousel | Continue Watching first, then US and world news and rotating recommendations (JustWatch, TMDB or Stremio); full screen when idle |
 | Search | Apps, settings and inputs instantly; movies and shows on every service in India with Open / Get; Hindi keyboard, dictation; hold Back to open |
-| Profiles | Up to 4, unique emoji avatars; separate layout, background and history; picker on wake |
+| Profiles | Up to 4, unique emoji avatars; separate layout, widgets, background and history; optional PIN; picker on wake with only the ones that are set up |
 | Control Center | Sleep, Wi-Fi, Do Not Disturb, audio, sleep timer, Bluetooth, accessibility, settings, search |
 | Presentation | Browser upload of images/videos/webpages, looping full-screen playback, start on boot |
 | Settings | A page per section, opened from Home Settings in the Apps folder, or the gear in Control Center; first-time setup pages |

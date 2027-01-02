@@ -19,7 +19,7 @@ and the APK self-updater. **Kept:** browser pairing with a 6-digit code shown on
 
 ## Turn it on
 
-Settings → **Presentation**:
+Settings → **This TV**:
 
 | Setting | What it does |
 |---|---|

@@ -1454,4 +1454,5 @@
     <string name="setup_profile_pin_title" formatted="false">"Profil PIN Kilidi"</string>
     <string name="setup_profile_pin_set" formatted="false">"4 rəqəmli PIN təyin edildi · Dəyişmək və ya silmək üçün toxunun"</string>
     <string name="setup_profile_pin_optional" formatted="false">"İstəyə bağlı · Profil dəyişdirməyi PIN ilə qoruyun"</string>
+    <string name="text_filter_b3bfd1">"Filtr"</string>
 </resources>

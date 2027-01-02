@@ -32,5 +32,5 @@ The server's ADB key is in `.android` in the same folder. The last push for each
 
 ## On each TV, once
 - Install a version signed with the permanent key. 1.0.0 was not, so uninstall it first.
-- In Home Settings, Advanced, set ADB operating mode to Persistent.
+- In Home Settings, This TV, Permissions and connection, set ADB operating mode to Persistent.
 - At the first push, choose Always allow when the TV asks about debugging.

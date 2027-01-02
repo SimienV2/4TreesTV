@@ -1454,4 +1454,5 @@
     <string name="setup_profile_pin_title" formatted="false">"Verrouillage par PIN du profil"</string>
     <string name="setup_profile_pin_set" formatted="false">"PIN à 4 chiffres défini · Appuyer pour modifier/supprimer"</string>
     <string name="setup_profile_pin_optional" formatted="false">"Facultatif · Protéger le changement de profil par un PIN"</string>
+    <string name="text_filter_b3bfd1">"Filtrer"</string>
 </resources>

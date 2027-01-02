@@ -1,0 +1,4 @@
+01-02 01:25:09.417  2727  2727 E om.fourtrees.tv: Not starting debugger since process cannot load the jdwp agent.
+01-02 01:25:44.071  3779  3922 E Finsky  : [58] ItemStore: getItems RPC failed for item com.fourtrees.tv
+01-02 01:26:41.361  3740  3767 E WorkSourceUtil: Could not find package: com.fourtrees.tv
+01-02 01:26:42.641  4782  4782 E om.fourtrees.tv: Not starting debugger since process cannot load the jdwp agent.

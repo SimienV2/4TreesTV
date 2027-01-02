@@ -1,0 +1,49 @@
+adbd cannot run as root in production builds
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 3172 ms
+Success
+Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+tap Not Now (910 641)
+shot 1 home
+Starting: Intent { cmp=com.fourtrees.tv/.MainActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 2 new-left
+shot 3 new-up
+shot 4 new-up-later
+shot 5 new-down
+shot 6 new-down2
+shot 7 new-down3
+shot 8 new-back-up
+shot 9 new-ok
+Starting: Intent { cmp=com.fourtrees.tv/.MainActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 10 again-left
+shot 11 again-up
+shot 12 again-up-later
+shot 13 again-down
+shot 14 again-down2
+shot 15 again-down3
+shot 16 again-back-up
+shot 17 again-ok
+Success
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 831 ms
+Success
+Starting: Intent { cmp=com.fourtrees.tv/.SetupActivity (has extras) }
+Starting: Intent { cmp=com.fourtrees.tv/.MainActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+shot 18 old-left
+shot 19 old-up
+shot 20 old-up-later
+shot 21 old-down
+shot 22 old-down2
+shot 23 old-down3
+shot 24 old-back-up
+shot 25 old-ok

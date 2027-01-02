@@ -97,3 +97,4 @@ adb logcat -d -b crash > shots/crash.txt; adb logcat -d | grep -E 'FATAL| E .*(f
 exit 0
 # 1798884411
 # 1798884480
+# 1798885166

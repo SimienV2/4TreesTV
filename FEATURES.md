@@ -2,8 +2,8 @@
 
 | List | Queued |
 |---|---|
-| [Features](#features) | 11 |
-| [Wish List](#wish-list) | 6 |
+| [Features](#features) | 13 |
+| [Wish List](#wish-list) | 7 |
 | [Parked Items](#parked-items) | 0 |
 
 A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for the process.
@@ -23,6 +23,8 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | F22 | Plex Manager library widgets: most watched TV Shows, most watched Movies, recently added TV Shows and Movies, and a currently streaming widget that shows who is watching, what, and their closest town (blank when unknown). Extends the Plex Manager widgets in F24. Related to F6 and F17 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet. The streaming widget shows only on the Admin profile. [Spec](DECISIONS.md#plex-manager-library-widgets) |
 | F23 | Browse the server to choose the network share folder, instead of typing it, and save that location. Changes F15 | Ready. [Spec](DECISIONS.md#browse-for-the-network-share-folder) |
 | F24 | Plex Manager widgets: Most Watched TV Shows, Most Popular Movies, Watching Now and Unread Messages, picked per profile like the widgets in F5. Split from F5. Related to F6 and F22 | Needs an answer: the widget data, which Plex Manager's TV connection doesn't offer yet. [Spec](DECISIONS.md#plex-manager-widgets) |
+| F25 | Remove Memory Cleanup from the widgets | Ready. [Spec](DECISIONS.md#remove-memory-cleanup) |
+| F26 | A "Cinema and Plex widgets" heading in the Widgets menu, for Most Watched, Top Movies & Series and Now in Cinemas. They are off at the start, and the Plex Manager widgets join them later. Related to F5, F22 and F24 | Ready. [Spec](DECISIONS.md#cinema-and-plex-widgets) |
 
 ## Wish List
 
@@ -34,6 +36,7 @@ A build includes every Feature marked **Ready**. See [CLAUDE.md](CLAUDE.md) for 
 | W4 | Plex Manager Hub: messages, requests, library, user admin. Read as: a place in 4TreesTV to use Plex Manager from the TV. Related to F6 (Account Links) and W3 (Plex Manager Messages). Note: user admin should be for the Admin only |
 | W5 | MultiView with Multiple Apps: up to 2 running apps playing at the same time as mini players, with the Home Screen and its widgets still showing. Two layouts to try. Related to F4, F5 and F22. [Spec](DECISIONS.md#multiview) |
 | W6 | Profile photos: use people's photos from Plex Manager as their profile pictures, for a more adult look than the emoji icons. Related to F6, F13 and F17. [Spec](DECISIONS.md#two-modes-and-profile-pin) |
+| W7 | Asian News sources, for the news widgets and the Home Screen recommendations. Related to F5 and F7 |
 
 ## Parked Items
 
@@ -128,6 +131,10 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 2027-01-02 09:11 | F17 | Decided: a profile that isn't set up can't be picked when the TV wakes or is turned on |
 | 2027-01-02 09:15 | F17 | Decided: a TV with no profile set up stays anonymous all the time |
 | 2027-01-02 09:18 | F17 | Decided: setting up a profile always includes a name |
+| 2027-01-02 09:26 | F25 | Added to Features, Ready |
+| 2027-01-02 09:26 | F26 | Added to Features, Ready |
+| 2027-01-02 09:26 | W7 | Added to Wish List |
+| 2027-01-02 09:26 | F5 | Decided: the widgets and sources that are on at the start, what OK does on a headline, and no Indian news sources for now |
 
 ## Built
 

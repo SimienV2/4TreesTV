@@ -134,12 +134,25 @@ Sources. The owner's words (2027-01-02): "Remove FOX News", "Sports is good", "E
 | World News | Al Jazeera | `https://www.aljazeera.com/xml/rss/all.xml` | Decided |
 
 - Decided: no Fox News.
-- Suggested to the owner, not answered: NPR, CBS News and ESPN are on at the start, and the rest can be turned on in Settings.
+- Decided (2027-01-02, "Agreed for default start up widgets"): a new profile and the Unknown User start with Weather, US News, World News and US Sports. The sources on at the start are NPR, CBS News and AP; BBC News, Sky News and Al Jazeera; ESPN and CBS Sports. Everyone can change theirs.
+- Decided (2027-01-02, "Yes clicking on a headline did exactly that"): OK on a headline widget opens its list of headlines. Choosing one shows a short summary and a code to scan, which opens the full story on a phone.
+- Decided (2027-01-02, "you can drop Indian sources for now"): the Home Screen recommendations stop using the Indian news sources, and use the US and world sources above. Asian News sources are on the Wish List (W7).
 - Build note: try every feed from a TV before the build is finished, and leave out any that doesn't work. ESPN's terms ask for unchanged headlines, a credit to ESPN, a link to its article and no ads. The BBC's ask for unchanged headlines, a credit and a link.
 
 Picking widgets, decided 2027-01-02. The owner's words: "they select from the split widgets the ones they want on the home screen".
-- Each profile turns widgets on or off in Settings, Widgets, for its own Home Screen. [Picture](docs/images/mockups/pick-your-widgets.jpg), not yet approved.
+- Each profile turns widgets on or off in Settings, Widgets, for its own Home Screen. [Picture](docs/images/mockups/pick-your-widgets.jpg).
 - Build note: opening a headline widget's row also lets the person choose its sources.
+
+## Remove Memory Cleanup
+Feature F25. Ready. The owner's words (2027-01-02): "Add to feature list - remove memory cleanup".
+- Read as: the Memory Cleanup widget goes from the Home Screen and from the widget choices in Settings. The Clean button in Control Panel stays.
+- Build note: a TV that has it switched on, and a settings backup that includes it, must still load without an error or a gap.
+
+## Cinema and Plex widgets
+Feature F26. Ready. Related to F5, F22 and F24. The owner's words (2027-01-02): "Change menu name to Cinema and Plex widgets" and "Keep them turned off for now".
+- Most Watched, Top Movies & Series and Now in Cinemas are under this heading in the Widgets menu.
+- All three are off at the start, for every profile and the Unknown User. Each can be turned on.
+- The Plex Manager widgets (F22, F24) go under the same heading when they are built.
 
 ## Plex Manager widgets
 Feature F24. Planned. Split from F5 on 2027-01-02. Related to F6 and F22.
@@ -625,7 +638,7 @@ The 4 profiles, decided 2027-01-02. The owner's words:
 - "One of the 4 profiles is modified", "And they select from the split widgets the ones they want on the home screen"
 - "If a profile is not setup or edited, then it should not be selectable when a TV is woken up from sleep or when powered on."
 
-Read as: every TV has 4 places for a profile. A person sets one up, and only then does it show on "Who's Watching?". Pictures, not yet approved: [the 4 profiles in Settings, People](docs/images/mockups/people-four-profiles.jpg), [only the ones set up can be picked](docs/images/mockups/only-set-up-profiles.jpg).
+Read as: every TV has 4 places for a profile. A person sets one up, and only then does it show on "Who's Watching?". Pictures: [the 4 profiles in Settings, People](docs/images/mockups/people-four-profiles.jpg), [only the ones set up can be picked](docs/images/mockups/only-set-up-profiles.jpg).
 - "Who's Watching?" also shows when the TV is turned on, not only when it wakes.
 - Decided: every profile has a name, shown under its icon. The owner's words: "Each profile setup includes a name", "That helps the user decide quickly which profile to select for who's watching."
 - Build note: ask for the name first, and don't save a profile without one. A profile counts as set up once it has a name. The app's own first profile, "Person 1", doesn't count until it is edited. Keep its layout and settings.

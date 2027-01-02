@@ -113,7 +113,7 @@ Oldest first. Add a line whenever an item is added, moved, changes status or is 
 | 1.0.002 | Football Matches and Cricket are removed (F10) |
 | 1.0.002 | **Room name (F11).** Asked at setup, and once after this update. It shows above the greeting on Home and can be changed in Settings |
 | 1.0.002 | **Backup before an update (F12).** The home server saves the settings before every push, keeps the last 5 for each TV, and can put one back |
-| 1.0.002 | 4 profiles on each TV (F13), and long names are shortened on Home |
+| 1.0.002 | 4 profiles on each TV (F13). When the names don't fit beside the clock on Home, the others show only their icon |
 | 1.0.002 | CleanYourTV is removed from Advanced (F14). Disable system launchers and Ad-blocking Private DNS stay |
 | 1.0.002 | **Network backup (F15).** Back up settings to a network share, and restore from one |
 | 1.0.002 | About says "Inspired by: tvOS by Apple Inc." (F16), and the license and credits are in the APK |

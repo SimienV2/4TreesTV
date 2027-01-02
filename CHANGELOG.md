@@ -15,7 +15,7 @@ Installs over 1.0.001 and keeps the settings.
 - Blank screen now and Go blank when idle are in the notifications menu
 - The clock moves a few pixels every 3 minutes, against burn-in
 - Football Matches and Cricket are removed
-- Four profiles on each TV. Long names are shortened
+- Four profiles on each TV. When the names don't fit beside the clock, the others show only their icon
 
 **Settings**
 - Back up settings to a network share, and restore from one

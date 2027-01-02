@@ -283,6 +283,7 @@ Feature F13. Built in 1.0.002. Related to F6. The owner's words:
 - Build note: the name bar at the top right of Home shows every profile's name side by side and has no length limit. Test it with four long names, and shorten long names if they crowd the screen.
 - Build note: first-time setup says "Up to three people can have one". Change it in the English text and the 19 translations, and change "3" in README.md, docs/README.md, docs/features.md and docs/architecture.md.
 - The existing 3 profiles and older backups keep working.
+- Built: four long names covered the greeting and the date on Home. When the names don't fit beside them, only the current profile shows its name and the others show their icon.
 
 ## Remove CleanYourTV
 Feature F14. Built in 1.0.002. Related to F2. The owner's words:

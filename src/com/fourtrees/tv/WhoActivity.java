@@ -28,9 +28,12 @@ public class WhoActivity extends Activity {
     private static final String EXTRA_SETTINGS = "for_settings";
 
     private static boolean showing;
+    /** The question on the screen now. Waking up can ask for it twice, and then only the last one stays. */
+    private static WhoActivity current;
 
     private boolean forSettings;
     private boolean answered;
+    private boolean replaced;
 
     /** Asks once after a blank screen, standby or a restart, and not at all while no profile is set up. */
     static void askIfNeeded(Context c) {
@@ -72,6 +75,13 @@ public class WhoActivity extends Activity {
         if (people.isEmpty()) {
             finishWith(true);
             return;
+        }
+        if (!forSettings) {
+            if (current != null && !current.isFinishing()) {
+                current.answered = current.replaced = true;
+                current.finish();
+            }
+            current = this;
         }
         FrameLayout root = new FrameLayout(this);
         MainActivity home = MainActivity.activeInstance;
@@ -265,7 +275,8 @@ public class WhoActivity extends Activity {
 
     @Override
     protected void onDestroy() {
-        PinLock.dismissActive();
+        if (current == this) current = null;
+        if (!replaced) PinLock.dismissActive();
         super.onDestroy();
     }
 }

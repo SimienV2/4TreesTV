@@ -4,7 +4,7 @@ permissions: { contents: write }
 jobs:
   tv:
     runs-on: ubuntu-latest
-    strategy: { fail-fast: false, matrix: { part: [people, share] } }
+    strategy: { fail-fast: false, matrix: { part: [people] } }
     steps:
       - uses: actions/checkout@v7
         with: { fetch-depth: 0 }

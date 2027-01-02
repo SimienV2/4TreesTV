@@ -1165,7 +1165,7 @@ public final class Scenes {
             @Override
             public void run() {
                 Context ctx = getContext();
-                String sig = formatTime(ctx) + "|" + buildGreeting(ctx);
+                String sig = formatTime(ctx) + "|" + buildGreeting(ctx) + "|" + ThisTv.room(ctx) + "|" + shiftStep();
                 if (!sig.equals(lastTickSignature)) {
                     lastTickSignature = sig;
                     invalidate();
@@ -1896,7 +1896,7 @@ public final class Scenes {
                     + (classicWallBmp != null && !classicWallBmp.isRecycled() ? classicWallBmp.getGenerationId() : 0) + "|"
                     + CustomMedia.getCustomLockTimestamp(ctx) + "|"
                     + isShowGreetingEnabled(ctx) + "|"
-                    + buildGreeting(ctx) + "|" + fw + "x" + fh;
+                    + buildGreeting(ctx) + "|" + ThisTv.room(ctx) + "|" + shiftStep() + "|" + fw + "x" + fh;
         }
 
         @Override
@@ -2057,14 +2057,17 @@ public final class Scenes {
             float topOffsetU = isRightAligned ? 62f : 19f;
             float baseDateTopU = (classicClockOnlyMode || smallClockMode) ? 45f : sp.dateTopU;
             float baseClockTopU = classicClockOnlyMode ? 68f : sp.clockTopU;
-            float dateBaselineY = Math.max((46f + topOffsetU) * u, (baseDateTopU + topOffsetU) * u);
+            // Everything above the dock moves a few pixels every few minutes, against burn-in.
+            float[] shift = SHIFTS[shiftStep()];
+            float shiftX = shift[0] * u, shiftY = shift[1] * u;
+            float dateBaselineY = Math.max((46f + topOffsetU) * u, (baseDateTopU + topOffsetU) * u) + shiftY;
             float greetBaselineY = dateBaselineY - (18.5f * u);
 
             clockFillPaint.getTextBounds("0847", 0, 4, digitBounds);
             float rawCapH = Math.max(clockPx * 0.68f, -digitBounds.top);
             float visualCapH = rawCapH * scaleY;
             float minClockTopY = dateBaselineY + (14f * u);
-            float clockVisualTopY = Math.max((baseClockTopU + topOffsetU) * u, minClockTopY);
+            float clockVisualTopY = Math.max((baseClockTopU + topOffsetU) * u + shiftY, minClockTopY);
             float baselineY = clockVisualTopY + visualCapH;
 
             float textW = measureClockWidth(timeStr, clockFillPaint, u, isDuo || isRounded);
@@ -2080,6 +2083,7 @@ public final class Scenes {
             } else {
                 clockX = sp.leftAlign ? (sp.clockLeftU * u) : ((w - textW) * 0.5f);
             }
+            clockX += shiftX;
 
             String clockColor = getClockColor(ctx);
             boolean customColor = !CLOCK_COLOR_GLASS.equals(clockColor);
@@ -2203,19 +2207,28 @@ public final class Scenes {
                     greetPaint.setShadowLayer(7f * u, 0f, 1.5f * u, Color.argb(135, 0, 0, 0));
                 }
                 float greetW = greetPaint.measureText(greeting);
-                float greetX;
-                if (useUserClockPos || smallClockMode) {
-                    if (CLOCK_POS_LEFT.equals(activeClockPos)) {
-                        greetX = 52f * u;
-                    } else if (CLOCK_POS_RIGHT.equals(activeClockPos)) {
-                        greetX = w - greetW - (52f * u);
-                    } else {
-                        greetX = (w - greetW) * 0.5f;
-                    }
-                } else {
-                    greetX = sp.leftAlign ? (sp.dateLeftU * u) : ((w - greetW) * 0.5f);
-                }
+                float greetX = headerX(w, greetW, u, sp, useUserClockPos || smallClockMode, activeClockPos) + shiftX;
                 canvas.drawText(greeting, greetX, greetBaselineY, greetPaint);
+            }
+
+            // The name of the room, on its own small line above the greeting. It stays there when the
+            // greeting is switched off.
+            String room = lockScreenMode ? "" : ThisTv.room(ctx);
+            if (!room.isEmpty()) {
+                greetPaint.setTextSize(11f * u);
+                greetPaint.setLetterSpacing(0.03f);
+                if (darkDt) {
+                    greetPaint.setColor(Color.argb(165, 22, 32, 29));
+                    greetPaint.clearShadowLayer();
+                } else {
+                    greetPaint.setColor(Color.argb(190, 240, 242, 248));
+                    greetPaint.setShadowLayer(7f * u, 0f, 1.5f * u, Color.argb(135, 0, 0, 0));
+                }
+                CharSequence shown = android.text.TextUtils.ellipsize(room, greetPaint, w * 0.34f,
+                        android.text.TextUtils.TruncateAt.END);
+                float roomX = headerX(w, greetPaint.measureText(shown, 0, shown.length()), u, sp,
+                        useUserClockPos || smallClockMode, activeClockPos) + shiftX;
+                canvas.drawText(shown, 0, shown.length(), roomX, greetBaselineY - (16f * u), greetPaint);
             }
 
             String dateStr = I18n.formatSceneDate(ctx, new Date());
@@ -2235,18 +2248,7 @@ public final class Scenes {
                 datePaint.setShadowLayer(8f * u, 0f, 1.5f * u, Color.argb(145, 0, 0, 0));
             }
             float dateW = datePaint.measureText(fullHeader);
-            float dateX;
-            if (useUserClockPos || smallClockMode) {
-                if (CLOCK_POS_LEFT.equals(activeClockPos)) {
-                    dateX = 52f * u;
-                } else if (CLOCK_POS_RIGHT.equals(activeClockPos)) {
-                    dateX = w - dateW - (52f * u);
-                } else {
-                    dateX = (w - dateW) * 0.5f;
-                }
-            } else {
-                dateX = sp.leftAlign ? (sp.dateLeftU * u) : ((w - dateW) * 0.5f);
-            }
+            float dateX = headerX(w, dateW, u, sp, useUserClockPos || smallClockMode, activeClockPos) + shiftX;
             canvas.drawText(fullHeader, dateX, dateBaselineY, datePaint);
 
             if (smallClockMode) {
@@ -2262,6 +2264,7 @@ public final class Scenes {
                 } else {
                     smallX = (w - smallW) * 0.5f;
                 }
+                smallX += shiftX;
                 float smallY = dateBaselineY + (21f * u);
                 canvas.drawText(timeStr, smallX, smallY, datePaint);
                 datePaint.setTextSize(datePx);
@@ -2271,6 +2274,26 @@ public final class Scenes {
             if (layerSave) {
                 canvas.restore();
             }
+        }
+
+        /** Where a line above the clock starts: with the clock's position, or where the scene puts its date. */
+        private static float headerX(int w, float textW, float u, Spec sp, boolean byClockPos, String clockPos) {
+            if (byClockPos) {
+                if (CLOCK_POS_LEFT.equals(clockPos)) return 52f * u;
+                if (CLOCK_POS_RIGHT.equals(clockPos)) return w - textW - (52f * u);
+                return (w - textW) * 0.5f;
+            }
+            return sp.leftAlign ? (sp.dateLeftU * u) : ((w - textW) * 0.5f);
+        }
+
+        /** Small steps around the normal place, in units of 1/960 of the screen width. One step every 3 minutes. */
+        private static final float[][] SHIFTS = {
+            {0f, 0f}, {1.5f, 0.5f}, {3f, 0f}, {3f, 1.5f}, {1.5f, 2.5f}, {0f, 3f},
+            {-1.5f, 2.5f}, {-3f, 1.5f}, {-3f, 0f}, {-1.5f, 0.5f}
+        };
+
+        private static int shiftStep() {
+            return (int) ((System.currentTimeMillis() / 180_000L) % SHIFTS.length);
         }
 
         private static String buildGreeting(Context c) {

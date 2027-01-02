@@ -18,54 +18,17 @@
     <string name="control_item_search" formatted="false">"Lối tắt Tìm kiếm / Trợ lý"</string>
     <string name="control_item_settings" formatted="false">"Lối tắt cài đặt"</string>
     <string name="control_item_weather_panel" formatted="false">"Bảng thời tiết (Hiện tại và ngày mai)"</string>
-    <string name="cyt_all_count" formatted="false">"Tất cả (%1$s)"</string>
-    <string name="cyt_all_system_apps" formatted="false">"TẤT CẢ ỨNG DỤNG HỆ THỐNG (%1$s — CHỌN ĐỂ VÔ HIỆU HÓA / BẬT)"</string>
-    <string name="cyt_all_tv_models" formatted="false">"Tất cả mẫu TV (%1$s)"</string>
-    <string name="cyt_brand_oem" formatted="false">"Thương hiệu/OEM: %1$s"</string>
-    <string name="cyt_checking_model" formatted="false">"Đang kiểm tra các gói đã cài qua ADB cho %1$s…"</string>
-    <string name="cyt_checking_model_wifi" formatted="false">"Đang kiểm tra các gói đã cài và trạng thái Wi-Fi qua ADB cho %1$s…"</string>
-    <string name="cyt_closest_matches_scanned" formatted="false">"KẾT QUẢ GẦN NHẤT (ĐÃ QUÉT %1$s ỨNG DỤNG)"</string>
-    <string name="cyt_core_package_warning" formatted="false">"%1$s (%2$s) là gói hệ thống cốt lõi.\n\nVô hiệu hóa có thể làm hỏng cài đặt hệ thống, nguồn vào TV hoặc gây mất ổn định. Vẫn vô hiệu hóa?"</string>
     <string name="cyt_critical_service_warning" formatted="false">"%1$s (%2$s) là dịch vụ hệ thống thiết yếu cho remote TV và kết nối Bluetooth.\n\nKhông thể vô hiệu hóa dịch vụ này trong bất kỳ trường hợp nào."</string>
-    <string name="cyt_disable_selected_packages" formatted="false">"Vô hiệu hóa gói đã chọn (%1$s)"</string>
-    <string name="cyt_disabled_apps" formatted="false">"Ứng dụng bị vô hiệu hóa (%1$s — Chọn ứng dụng để bật lại)"</string>
-    <string name="cyt_disabled_for_model" formatted="false">"Đã vô hiệu hóa thành công %1$s gói cho %2$s.\n\n• Đã lưu danh sách ứng dụng bị vô hiệu hóa (%3$s ứng dụng) để khôi phục bằng một lần chọn.\n• Đã ghi trạng thái gói xuống bộ nhớ (sync)."</string>
     <string name="cyt_disabling_progress" formatted="false">"Đang vô hiệu hóa (%1$s/%2$s):\n%3$s"</string>
     <string name="cyt_enabling_progress" formatted="false">"Đang bật (%1$s/%2$s):\n%3$s"</string>
-    <string name="cyt_model_search" formatted="false">"Tìm kiếm: \"%1$s\" (%2$s)"</string>
-    <string name="cyt_models_count" formatted="false">"MẪU TV (%1$s)"</string>
-    <string name="cyt_no_direct_model" formatted="false">"Không tìm thấy mẫu khớp trực tiếp với tên %1$s. Dùng Quét ứng dụng hệ thống đã cài qua ADB ở trên để tìm hồ sơ TV phù hợp nhất."</string>
-    <string name="cyt_no_model_packages" formatted="false">"Không có gói nào trong danh sách %1$s được cài trên TV này."</string>
-    <string name="cyt_no_model_packages_scan" formatted="false">"Không có gói nào trong danh sách %1$s (%2$s) được cài trên TV này.\n\nBạn muốn quét ứng dụng đã cài trên TV qua ADB để tìm mẫu TV phù hợp nhất?"</string>
-    <string name="cyt_oem_package_match" formatted="false">"%1$s/%2$s gói OEM: %3$s"</string>
-    <string name="cyt_one_model_kept" formatted="false">"Đã giữ 1 mẫu (%1$s) · Chọn để tải tất cả"</string>
-    <string name="cyt_package_match_reason" formatted="false">"%1$s/%2$s ứng dụng (%3$s)"</string>
-    <string name="cyt_packages_on_tv" formatted="false">"GÓI TRÊN TV NÀY (%1$s)"</string>
-    <string name="cyt_page_number" formatted="false">"Trang %1$s/%2$s"</string>
-    <string name="cyt_page_range" formatted="false">"TRANG %1$s/%2$s (%3$s–%4$s TRÊN %5$s)"</string>
     <string name="cyt_protected_package" formatted="false">"%1$s là gói hệ thống cốt lõi được bảo vệ và không thể tự động vô hiệu hóa."</string>
-    <string name="cyt_reenable_model_packages" formatted="false">"Bật lại tất cả gói trong %1$s"</string>
-    <string name="cyt_restore_all_saved_packages" formatted="false">"Khôi phục tất cả gói đã lưu (%1$s)"</string>
-    <string name="cyt_restore_model_confirmation" formatted="false">"Không tìm thấy danh sách ứng dụng bị vô hiệu hóa đã lưu.\n\nKhôi phục sẽ dùng mẫu TV bạn đã chọn (%1$s) và bật lại %2$s gói của mẫu này qua ADB."</string>
-    <string name="cyt_restore_model_list" formatted="false">"Khôi phục danh sách mẫu TV (%1$s)"</string>
-    <string name="cyt_restore_package_count" formatted="false">"Khôi phục (%1$s gói)"</string>
-    <string name="cyt_restore_saved" formatted="false">"Khôi phục danh sách đã lưu (%1$s)"</string>
-    <string name="cyt_restore_saved_confirmation" formatted="false">"Tìm thấy dữ liệu ứng dụng bị vô hiệu hóa đã lưu (%1$s gói).\n\nBật lại toàn bộ %1$s gói đã lưu qua ADB?"</string>
-    <string name="cyt_restore_saved_disabled_apps" formatted="false">"Khôi phục ứng dụng bị vô hiệu hóa đã lưu (%1$s gói)"</string>
-    <string name="cyt_restore_selected_model" formatted="false">"Khôi phục hồ sơ mẫu TV đã chọn (%1$s — %2$s gói)"</string>
     <string name="cyt_restore_success" formatted="false">"Đã bật lại %1$s gói trên TV này và ghi trạng thái xuống bộ nhớ (sync)."</string>
-    <string name="cyt_select_apps_for_model" formatted="false">"Chọn ứng dụng cần vô hiệu hóa — %1$s (tìm thấy %2$s)"</string>
-    <string name="cyt_selected_model" formatted="false">"Mẫu đã chọn: %1$s"</string>
-    <string name="cyt_similar_apps_scanned" formatted="false">"Các mẫu có ứng dụng hệ thống tương tự (đã quét %1$s ứng dụng)"</string>
     <string name="cyt_starting_disable" formatted="false">"Đang bắt đầu vô hiệu hóa %1$s gói qua ADB…"</string>
     <string name="cyt_starting_restore" formatted="false">"Đang bật lại %1$s gói qua ADB…"</string>
-    <string name="cyt_summary_done" formatted="false">"Hoàn tất (đã vô hiệu hóa %1$s ứng dụng)"</string>
-    <string name="cyt_summary_not_done" formatted="false">"Chưa hoàn tất (đã vô hiệu hóa %1$s/%2$s)"</string>
     <string name="dock_move_tooltip" formatted="false">"Di chuyển %1$s  ·  Trái/Phải, nhấn OK khi xong"</string>
     <string name="folder_no_image_files" formatted="false">"Không có file ảnh (%1$s) trong thư mục này"</string>
     <string name="folder_select_shuffle_count" formatted="false">"Chọn thư mục này và phát ngẫu nhiên (%1$s ảnh)"</string>
     <string name="folder_shuffle_enabled" formatted="false">"Đã bật hình nền ngẫu nhiên từ thư mục: %1$s"</string>
-    <string name="football_favorite_team_added" formatted="false">"Đã thêm đội yêu thích: %1$s"</string>
     <string name="language_option_description" formatted="false">"Sử dụng 4TreesTV bằng tiếng Việt"</string>
     <string name="language_option_title" formatted="false">"Tiếng Việt"</string>
     <string name="launcher_desc_amazon_fire_os_home_button_interceptor" formatted="false">"Bộ chặn nút Home của Amazon Fire OS"</string>
@@ -96,10 +59,8 @@
     <string name="message_app_moved_to_other_apps" formatted="false">"Đã chuyển %1$s vào Ứng dụng"</string>
     <string name="message_app_not_installed" formatted="false">"%1$s chưa được cài trên TV này"</string>
     <string name="message_app_restored_home" formatted="false">"Đã đưa %1$s trở lại màn hình chính."</string>
-    <string name="message_board_device_1_s" formatted="false">"Bo mạch/Thiết bị: %1$s"</string>
     <string name="message_cannot_open_app" formatted="false">"Không thể mở %1$s"</string>
     <string name="message_cannot_switch_input" formatted="false">"Không thể chuyển sang %1$s"</string>
-    <string name="message_choose_closest_tv_model_1_s" formatted="false">"Chọn mẫu TV gần nhất — %1$s"</string>
     <string name="message_cloud_sign_in" formatted="false">"Đăng nhập vào %1$s"</string>
     <string name="message_cloud_sign_out_details" formatted="false">"Hàng Tiếp tục xem trên Dock sẽ không còn hiển thị nội dung %1$s của bạn. Ứng dụng %1$s vẫn đăng nhập."</string>
     <string name="message_cloud_sign_in_instructions" formatted="false">"Để đăng nhập, chọn ô %1$s trên màn hình chính và quét mã QR."</string>
@@ -109,23 +70,15 @@
     <string name="message_cloud_unreachable_retry" formatted="false">"Không thể kết nối %1$s. Chọn lại ô để thử lại."</string>
     <string name="message_connected_paired_port_1_s_open" formatted="false">"Đã kết nối và ghép nối (cổng %1$s mở)"</string>
     <string name="message_delete_profile" formatted="false">"Xóa “%1$s”?"</string>
-    <string name="message_downloaded_1_s_tv_models_ready" formatted="false">"Đã tải (%1$s mẫu TV sẵn sàng)"</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an" formatted="false">"Duy trì hoạt động giám sát dịch vụ Trợ năng và tự khôi phục nếu TV tắt dịch vụ.\n\n✓ Vì TV này đã được cấp WRITE_SECURE_SETTINGS, tính năng này khôi phục Trợ năng trực tiếp trong tiến trình mà không cần giữ ADB qua mạng (cổng 5555) mở."</string>
     <string name="message_location_set" formatted="false">"Đã đặt vị trí thành %1$s."</string>
-    <string name="message_model_1_s" formatted="false">"Mẫu TV: %1$s"</string>
-    <string name="message_no_disabled_app_list_has_been_saved_by_cleanyour" formatted="false">"CleanYourTV chưa lưu danh sách ứng dụng bị vô hiệu hóa.\n\nKhi bạn chạy Bắt đầu dọn ứng dụng, mọi gói bị vô hiệu hóa sẽ được ghi lại tại đây để bạn kiểm tra, bật lại từng ứng dụng hoặc khôi phục tất cả."</string>
     <string name="message_no_place_found" formatted="false">"Không tìm thấy địa điểm “%1$s”."</string>
-    <string name="message_no_saved_disabled_app_backup_was_found_and_no_tv" formatted="false">"Không tìm thấy bản sao lưu ứng dụng bị vô hiệu hóa và chưa chọn mẫu TV.\n\nHãy chọn mẫu TV trước để tính năng Khôi phục biết cần bật lại những gói nào."</string>
     <string name="message_not_available_on_tv" formatted="false">"Không khả dụng trên TV này"</string>
-    <string name="message_oem_family_1_s" formatted="false">"Nhóm OEM: %1$s"</string>
-    <string name="message_on_google_tv_sets_wi_fi_networks_saved_during_in" formatted="false">"Trên Google TV, mạng Wi-Fi được lưu khi thiết lập ban đầu thuộc về com.google.android.tungsten.setupwraith. Vô hiệu hóa setupwraith để launcher Google TV gốc không chạy lại sẽ xóa mạng Wi-Fi do setupwraith quản lý.\n\nTrước khi vô hiệu hóa setupwraith:\n1. Mở Cài đặt Wi-Fi → chọn mạng Wi-Fi của bạn → Quên mạng.\n2. Kết nối lại mạng Wi-Fi (lúc này mạng sẽ thuộc về com.android.tv.settings).\n3. Quay lại đây và nhấn \"Tôi đã quên &amp; thêm lại Wi-Fi — Tiếp tục\"."</string>
     <string name="message_persistent_adb_mode_keep_port_1_s_open" formatted="false">"Chế độ ADB thường trực (giữ cổng %1$s mở)"</string>
     <string name="message_port_1_s_open_ready_to_pair" formatted="false">"Cổng %1$s mở · Sẵn sàng ghép nối"</string>
-    <string name="message_product_1_s" formatted="false">"Sản phẩm: %1$s"</string>
     <string name="message_refreshing" formatted="false">"Đang làm mới"</string>
     <string name="message_removed" formatted="false">"Đã xóa %1$s"</string>
     <string name="message_security_warning_keep_alive_monitors_and_restore" formatted="false">"Cảnh báo bảo mật:\n\nDuy trì hoạt động theo dõi và khôi phục các quyền nếu TV tắt chúng ở chế độ nền.\n\nNếu không có WRITE_SECURE_SETTINGS, Duy trì hoạt động yêu cầu Gỡ lỗi qua mạng (ADB trên cổng 5555) luôn bật trên mạng gia đình. Để bảo mật hơn, trước tiên hãy chạy Ghép nối / Sửa chữa ADB trong Chế độ an toàn để cấp WRITE_SECURE_SETTINGS và có thể đóng cổng 5555.\n\nVẫn bật Duy trì hoạt động?"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour" formatted="false">"Thiếu file của TV đã chọn (%1$s) — Hãy tải lại CleanYourTV"</string>
     <string name="message_sleep_off_in_minutes" formatted="false">"Tắt sau %1$s phút"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over" formatted="false">"Thao tác này chạy 'settings put global adb_enabled 0' qua ADB cục bộ và xác minh cổng 5555 đã đóng trên mạng gia đình.\n\nNếu đã được cấp WRITE_SECURE_SETTINGS, 4TreesTV sẽ tiếp tục sửa quyền Trợ năng ngay trong tiến trình mà không cần ADB!\n\nMẹo: Để bảo mật tối đa, bạn cũng có thể mở Tùy chọn nhà phát triển và chọn 'Thu hồi ủy quyền gỡ lỗi USB'."</string>
     <string name="message_update_available_details" formatted="false">"Đã có phiên bản 4TreesTV mới trên GitHub.\nPhiên bản hiện tại: v%1$s  →  Phiên bản mới: v%2$s\n\n%3$s"</string>
@@ -134,7 +87,6 @@
     <string name="message_update_downloading" formatted="false">"Đang tải bản cập nhật v%1$s…"</string>
     <string name="message_update_installing_adb" formatted="false">"Đang tự động cài bản cập nhật v%1$s qua ADB…"</string>
     <string name="message_use_arrows_to_move" formatted="false">"Dùng phím mũi tên để di chuyển · OK khi xong"</string>
-    <string name="message_warning_manual_debloat_lists_all_system_apps_ins" formatted="false">"CẢNH BÁO: Tinh gọn thủ công liệt kê TẤT CẢ ứng dụng hệ thống đã cài trên TV.\n\n• Chỉ vô hiệu hóa gói khi bạn biết rõ mình đang làm gì.\n• Vô hiệu hóa dịch vụ hệ thống cốt lõi của Android, dịch vụ đầu vào/bộ thu TV hoặc các gói Cài đặt có thể làm hỏng đầu vào HDMI, Wi-Fi, điều khiển từ xa hoặc gây vòng lặp khởi động.\n\nBạn có muốn tiếp tục và tự chịu rủi ro?"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio" formatted="false">"WRITE_SECURE_SETTINGS và mọi quyền của launcher đã có hiệu lực; ADB (cổng 5555) đã được đóng để bảo vệ bạn.\n\nMẹo: Để bảo mật tối đa, bạn cũng có thể chọn “Thu hồi ủy quyền gỡ lỗi USB” trong Tùy chọn nhà phát triển."</string>
     <string name="message_your_current_tvos_launcher_settings_have_been_sa" formatted="false">"Đã lưu cài đặt 4TreesTV hiện tại vào:\n\n%1$s"</string>
     <string name="network_no_internet" formatted="false">"Không có Internet"</string>
@@ -230,7 +182,7 @@
     <string name="settings_restore_from_folder" formatted="false">"Khôi phục từ thư mục này (%1$s)"</string>
     <string name="settings_restored_from_path" formatted="false">"Đã khôi phục cài đặt thành công từ:\n%1$s"</string>
     <string name="setup_adb_close_steps" formatted="false">"1. Mở Cài đặt TV → Hệ thống → Giới thiệu và nhấn Số bản dựng 7 lần để mở Tùy chọn nhà phát triển.\n2. Mở Cài đặt → Hệ thống → Tùy chọn nhà phát triển và bật Gỡ lỗi USB / Gỡ lỗi mạng.\n3. Quay lại đây và chọn Cấp quyền ngay (cổng ADB 5555 sẽ tự đóng ngay sau khi thiết lập)."</string>
-    <string name="setup_adb_keep_steps" formatted="false">"1. Mở Cài đặt TV → Hệ thống → Giới thiệu và nhấn Số bản dựng 7 lần để mở Tùy chọn nhà phát triển.\n2. Mở Cài đặt → Hệ thống → Tùy chọn nhà phát triển và bật Gỡ lỗi USB / Gỡ lỗi mạng.\n3. Quay lại đây và chọn Cấp quyền ngay (ADB sẽ tiếp tục được bật cho CleanYourTV)."</string>
+    <string name="setup_adb_keep_steps" formatted="false">"1. Mở Cài đặt TV → Hệ thống → Giới thiệu và nhấn Số bản dựng 7 lần để mở Tùy chọn nhà phát triển.\n2. Mở Cài đặt → Hệ thống → Tùy chọn nhà phát triển và bật Gỡ lỗi USB / Gỡ lỗi mạng.\n3. Quay lại đây và chọn Cấp quyền ngay (ADB sẽ tiếp tục được bật cho 4TreesTV)."</string>
     <string name="status_off" formatted="false">"Tắt"</string>
     <string name="status_on" formatted="false">"Bật"</string>
     <string name="text_12_hour" formatted="false">"12 giờ"</string>
@@ -248,7 +200,6 @@
     <string name="text_accessibility_service_a268b7" formatted="false">"DỊCH VỤ TRỢ NĂNG"</string>
     <string name="text_accessibility_service_bb9182" formatted="false">"Dịch vụ trợ năng"</string>
     <string name="text_account" formatted="false">"Tài khoản"</string>
-    <string name="text_actions" formatted="false">"THAO TÁC"</string>
     <string name="text_active_42209d" formatted="false">"đang hoạt động"</string>
     <string name="text_active_60b543" formatted="false">"Đang hoạt động"</string>
     <string name="text_active_in_accessibility" formatted="false">"Đang bật trong Trợ năng"</string>
@@ -276,8 +227,6 @@
     <string name="text_add_a_person_f14c89" formatted="false">"Thêm người dùng"</string>
     <string name="text_add_as_many_custom_wallpapers_as_you_wan" formatted="false">"Thêm bao nhiêu hình nền tùy chỉnh tùy thích, không giới hạn"</string>
     <string name="text_add_custom_subreddit" formatted="false">"Thêm subreddit tùy chỉnh…"</string>
-    <string name="text_add_favorite_football_team_0ba5b6" formatted="false">"Thêm đội bóng yêu thích…"</string>
-    <string name="text_add_favorite_football_team_56b172" formatted="false">"Thêm đội bóng yêu thích"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho" formatted="false">"Thêm hình ảnh, video hoặc trang web từ điện thoại hay máy tính trên cùng mạng Wi-Fi."</string>
     <string name="text_add_new_button_to_remap_7d8e68" formatted="false">"+ Thêm nút mới để gán lại…"</string>
     <string name="text_add_new_button_to_remap_e322f7" formatted="false">"Thêm nút mới để gán lại"</string>
@@ -286,19 +235,15 @@
     <string name="text_add_user" formatted="false">"Thêm người dùng"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"Đã thêm hình nền tùy chỉnh #%s."</string>
     <string name="text_adds_a_presentation_card_to_home" formatted="false">"Thêm thẻ Trình chiếu vào Màn hình chính"</string>
-    <string name="text_advanced_981d59" formatted="false">"Nâng cao ›"</string>
     <string name="text_advanced_e7d42a" formatted="false">"Nâng cao"</string>
     <string name="text_align_center" formatted="false">"Giữa"</string>
     <string name="text_align_dynamic" formatted="false">"Động"</string>
     <string name="text_align_left" formatted="false">"Trái"</string>
     <string name="text_align_right" formatted="false">"Phải"</string>
-    <string name="text_all_341_models" formatted="false">"Tất cả 341 mẫu"</string>
     <string name="text_all_button_mappings_cleared" formatted="false">"Đã xóa tất cả cấu hình gán nút."</string>
     <string name="text_all_permissions_granted_automatically" formatted="false">"Đã tự động cấp tất cả quyền!"</string>
-    <string name="text_all_s" formatted="false">"Tất cả (%s)"</string>
     <string name="text_allow" formatted="false">"Cho phép…"</string>
     <string name="text_allowed" formatted="false">"Đã cho phép"</string>
-    <string name="text_already_disabled" formatted="false">" [Đã vô hiệu hóa]"</string>
     <string name="text_always_on" formatted="false">"Luôn bật"</string>
     <string name="text_ambient_colour_themes_028289" formatted="false">"Chủ đề màu không gian…"</string>
     <string name="text_ambient_colour_themes_930057" formatted="false">"Chủ đề màu không gian"</string>
@@ -306,17 +251,14 @@
     <string name="text_ambient_mode_standby" formatted="false">"Chế độ không gian / Chế độ chờ"</string>
     <string name="text_ambient_themes" formatted="false">"CHỦ ĐỀ KHÔNG GIAN"</string>
     <string name="text_and_enter" formatted="false">" và nhập:"</string>
-    <string name="text_android_accessibility_suite_talkback_opt" formatted="false">"Android Accessibility Suite / TalkBack (không bắt buộc)"</string>
     <string name="text_android_power_menu" formatted="false">"Menu nguồn Android"</string>
     <string name="text_android_power_menu_shutdown_reboot_stand" formatted="false">"Menu nguồn Android (Tắt máy / Khởi động lại / Chế độ chờ)"</string>
-    <string name="text_android_tv_remote_service_optional_keep" formatted="false">"Android TV Remote Service (không bắt buộc — giữ lại nếu dùng điện thoại điều khiển qua Google TV)"</string>
     <string name="text_app_icon_editor" formatted="false">"Chỉnh sửa biểu tượng ứng dụng"</string>
     <string name="text_app_icon_reset_to_default" formatted="false">"Đã đặt lại biểu tượng ứng dụng về mặc định"</string>
     <string name="text_app_icon_updated" formatted="false">"Đã cập nhật biểu tượng ứng dụng"</string>
     <string name="text_app_info_3cd62b" formatted="false">"Thông tin ứng dụng"</string>
     <string name="text_app_info_c575c9" formatted="false">"Thông tin ứng dụng"</string>
     <string name="text_app_layout_reset_to_default" formatted="false">"Đã đặt lại bố cục ứng dụng về mặc định."</string>
-    <string name="text_app_name_or_package_name" formatted="false">"Tên ứng dụng hoặc tên gói…"</string>
     <string name="text_app_switch_recents_187" formatted="false">"Chuyển ứng dụng / Gần đây (187)"</string>
     <string name="text_appearance" formatted="false">"Giao diện"</string>
     <string name="text_appearance_and_scenes" formatted="false">"Giao diện và cảnh"</string>
@@ -324,7 +266,6 @@
     <string name="text_applications" formatted="false">"Ứng dụng"</string>
     <string name="text_apply" formatted="false">"Áp dụng"</string>
     <string name="text_apps_825c0a" formatted="false">"Ứng dụng"</string>
-    <string name="text_apps_ebb18e" formatted="false">"ứng dụng"</string>
     <string name="text_apps_settings" formatted="false">"Ứng dụng &amp; Cài đặt"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Ứng dụng dùng Nuvio"</string>
     <string name="text_ask_who_is_watching_on_wake" formatted="false">"Hỏi ai đang xem khi đánh thức"</string>
@@ -355,13 +296,11 @@
     <string name="text_backup_settings_to_download" formatted="false">"Sao lưu cài đặt vào Download"</string>
     <string name="text_big_clock_night_scene_style" formatted="false">"Đồng hồ lớn (kiểu Cảnh đêm)"</string>
     <string name="text_black" formatted="false">"Đen"</string>
-    <string name="text_bloatware_background_service" formatted="false">"Ứng dụng rác / dịch vụ nền"</string>
     <string name="text_blue" formatted="false">"Xanh dương"</string>
     <string name="text_blue_button" formatted="false">"Nút xanh dương"</string>
     <string name="text_bluetooth" formatted="false">"Bluetooth"</string>
     <string name="text_bm_inputs_overlay" formatted="false">"Bảng đầu vào TV (Lớp phủ)"</string>
     <string name="text_bookmark_favorite" formatted="false">"Đánh dấu / Yêu thích"</string>
-    <string name="text_browse_all_341_tv_models" formatted="false">"Duyệt tất cả 341 mẫu TV"</string>
     <string name="text_built_in_actions" formatted="false">"THAO TÁC TÍCH HỢP"</string>
     <string name="text_button_mapper_7fa6e3" formatted="false">"Gán nút"</string>
     <string name="text_button_mapper_accessibility_service" formatted="false">"Dịch vụ trợ năng Gán nút"</string>
@@ -382,7 +321,6 @@
     <string name="text_change_app_icon" formatted="false">"Đổi biểu tượng ứng dụng"</string>
     <string name="text_change_colour" formatted="false">"Đổi màu"</string>
     <string name="text_change_emoji" formatted="false">"Đổi emoji"</string>
-    <string name="text_change_model" formatted="false">"Đổi mẫu TV…"</string>
     <string name="text_change_name_of_input" formatted="false">"Đổi tên đầu vào"</string>
     <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Đổi ngôn ngữ trên màn hình chính, ngày tháng, thời tiết và cài đặt."</string>
     <string name="text_channel_down" formatted="false">"Giảm kênh"</string>
@@ -411,14 +349,10 @@
     <string name="text_choose_image_d3f17f" formatted="false">"Chọn ảnh ›"</string>
     <string name="text_choose_lock_screen_folder_to_shuffle" formatted="false">"Chọn thư mục để xáo trộn ảnh Màn hình khóa"</string>
     <string name="text_choose_lock_screen_image" formatted="false">"Chọn ảnh Màn hình khóa"</string>
-    <string name="text_choose_tv_model_6fead7" formatted="false">"Chọn mẫu TV…"</string>
-    <string name="text_choose_tv_model_eb4b40" formatted="false">"Chọn mẫu TV"</string>
-    <string name="text_choose_tv_model_fcb2e7" formatted="false">"Chọn mẫu TV…"</string>
     <string name="text_choose_tvos_launcher_when_asked" formatted="false">"Chọn 4TreesTV khi được hỏi"</string>
     <string name="text_choose_wallpaper_folder_to_shuffle" formatted="false">"Chọn thư mục để xáo trộn hình nền"</string>
     <string name="text_choose_which_scenes_take_turns_behind_th" formatted="false">"Chọn các cảnh luân phiên phía sau đồng hồ kính."</string>
     <string name="text_choose_your_scenes" formatted="false">"Chọn cảnh của bạn"</string>
-    <string name="text_chromecast_built_in_google_cast_receiver" formatted="false">"Chromecast built-in / bộ nhận Google Cast (không bắt buộc — giữ lại nếu truyền nội dung từ điện thoại)"</string>
     <string name="text_city_name_e_g_istanbul" formatted="false">"Tên thành phố, ví dụ: Istanbul"</string>
     <string name="text_classic" formatted="false">"Cổ điển"</string>
     <string name="text_classic_background" formatted="false">"NỀN CỔ ĐIỂN"</string>
@@ -428,14 +362,9 @@
     <string name="text_classic_photo" formatted="false">"Ảnh cổ điển"</string>
     <string name="text_classic_top_shelf" formatted="false">"Kệ trên cổ điển"</string>
     <string name="text_classic_wallpapers" formatted="false">"HÌNH NỀN CỔ ĐIỂN"</string>
-    <string name="text_cleanyourtv_beta" formatted="false">"CLEANYOURTV (BETA)"</string>
-    <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de" formatted="false">"CleanYourTV (Beta) chạy các cấu hình dọn ứng dụng rác CleanYourTV trực tiếp trên TV qua ADB cục bộ mà không cần máy tính. Chọn mẫu TV (hoặc quét theo các gói ứng dụng hệ thống đã cài), vô hiệu hóa launcher gốc hoặc ứng dụng rác và khôi phục bất cứ lúc nào chỉ bằng một lần nhấn."</string>
-    <string name="text_cleanyourtv_downloaded_to_download_folde" formatted="false">"Đã tải CleanYourTV xuống thư mục Download."</string>
     <string name="text_clear_aeec76" formatted="false">"Xóa"</string>
     <string name="text_clear_all_remapped_buttons" formatted="false">"Xóa tất cả nút đã gán lại"</string>
     <string name="text_clear_continue_watching_history" formatted="false">"Xóa lịch sử Tiếp tục xem"</string>
-    <string name="text_clear_filter" formatted="false">"Xóa bộ lọc"</string>
-    <string name="text_clear_filter_show_all" formatted="false">"Xóa bộ lọc (Hiện tất cả)"</string>
     <string name="text_clock" formatted="false">"Đồng hồ"</string>
     <string name="text_clock_alignment" formatted="false">"Căn chỉnh đồng hồ"</string>
     <string name="text_clock_font" formatted="false">"Phông chữ đồng hồ"</string>
@@ -462,8 +391,6 @@
     <string name="text_control_panel_actions_and_items_reset_to" formatted="false">"Đã đặt lại các thao tác và mục Bảng điều khiển về mặc định."</string>
     <string name="text_control_panel_items_show_hide" formatted="false">"MỤC BẢNG ĐIỀU KHIỂN (HIỆN / ẨN)"</string>
     <string name="text_control_panel_overlay" formatted="false">"Bảng điều khiển (Lớp phủ)"</string>
-    <string name="text_core_system_package" formatted="false">"Gói hệ thống cốt lõi"</string>
-    <string name="text_core_system_package_disabling_may_affect" formatted="false">"Gói hệ thống cốt lõi — vô hiệu hóa có thể ảnh hưởng độ ổn định của hệ thống"</string>
     <string name="text_could_not_check_for_updates" formatted="false">"Không thể kiểm tra cập nhật."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw" formatted="false">"Không thể kết nối ADB — bật Gỡ lỗi USB/Mạng hoặc dùng Bước 3 / Bước 4."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75" formatted="false">"Không thể kết nối ADB cục bộ qua cổng 5555.\n\nHãy bảo đảm Gỡ lỗi USB / Gỡ lỗi mạng đã BẬT trong Tùy chọn nhà phát triển, rồi thử lại — hoặc chọn Thiết lập thủ công."</string>
@@ -482,8 +409,6 @@
     <string name="text_cp_bg_transparent" formatted="false">"Trong suốt"</string>
     <string name="text_create_your_profile" formatted="false">"Tạo hồ sơ của bạn"</string>
     <string name="text_critical_system_service" formatted="false">"Dịch vụ hệ thống thiết yếu"</string>
-    <string name="text_critical_system_service_protected" formatted="false">" [Dịch vụ hệ thống thiết yếu — Được bảo vệ]"</string>
-    <string name="text_critical_system_service_protected_cannot" formatted="false">"Dịch vụ hệ thống thiết yếu — được bảo vệ (không thể vô hiệu hóa)"</string>
     <string name="text_current_place" formatted="false">"Vị trí hiện tại"</string>
     <string name="text_current_version" formatted="false">"Phiên bản hiện tại"</string>
     <string name="text_currently_synced_to_d6cd7b" formatted="false">"Đang đồng bộ với: "</string>
@@ -503,16 +428,12 @@
     <string name="text_custom_wallpaper_settings" formatted="false">"Cài đặt hình nền tùy chỉnh…"</string>
     <string name="text_custom_wallpapers_unlimited" formatted="false">"HÌNH NỀN TÙY CHỈNH (KHÔNG GIỚI HẠN)"</string>
     <string name="text_dark" formatted="false">"Tối"</string>
-    <string name="text_dash_football" formatted="false">"Các trận bóng đá"</string>
     <string name="text_dash_latest_releases" formatted="false">"Được xem nhiều nhất"</string>
     <string name="text_dash_news" formatted="false">"Tin mới cập nhật"</string>
     <string name="text_dash_top_media" formatted="false">"Phim lẻ và phim bộ hàng đầu"</string>
     <string name="text_dashboard_widgets" formatted="false">"TIỆN ÍCH BẢNG TỔNG QUAN"</string>
     <string name="text_date_time" formatted="false">"Ngày &amp; Giờ"</string>
     <string name="text_debloat_complete" formatted="false">"Đã dọn ứng dụng rác"</string>
-    <string name="text_debloat_status" formatted="false">"Trạng thái dọn ứng dụng rác"</string>
-    <string name="text_debloat_tv_3ec289" formatted="false">"Dọn ứng dụng rác trên TV…"</string>
-    <string name="text_debloat_tv_af7d50" formatted="false">"Dọn ứng dụng rác trên TV — "</string>
     <string name="text_debloating_tv" formatted="false">"Đang dọn ứng dụng rác trên TV…"</string>
     <string name="text_default" formatted="false">"Mặc định"</string>
     <string name="text_default_ambient_mode" formatted="false">"Mặc định (Chế độ không gian)"</string>
@@ -530,7 +451,6 @@
     <string name="text_depth_effect_foreground_removed" formatted="false">"Đã xóa lớp tiền cảnh hiệu ứng chiều sâu."</string>
     <string name="text_depth_effect_foreground_updated" formatted="false">"Đã cập nhật lớp tiền cảnh hiệu ứng chiều sâu."</string>
     <string name="text_detected_automatically" formatted="false">"Được nhận diện tự động"</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o" formatted="false">"Đã phát hiện: Mạng Wi-Fi hiện tại của bạn ĐANG do setupwraith sở hữu (cname=com.google.android.tungsten.setupwraith).\n\n"</string>
     <string name="text_developer" formatted="false">"Nhà phát triển"</string>
     <string name="text_developer_options" formatted="false">"Tùy chọn nhà phát triển…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a" formatted="false">"Chưa nghe rõ — nhấn mic để thử lại"</string>
@@ -538,18 +458,12 @@
     <string name="text_disable_all" formatted="false">"Vô hiệu hóa tất cả ›"</string>
     <string name="text_disable_all_stock_launchers" formatted="false">"Vô hiệu hóa tất cả launcher gốc"</string>
     <string name="text_disable_all_stock_launchers_set_tvos_lau" formatted="false">"Vô hiệu hóa tất cả launcher gốc &amp; Đặt 4TreesTV làm Màn hình chính"</string>
-    <string name="text_disable_anyway" formatted="false">"Vẫn vô hiệu hóa"</string>
-    <string name="text_disable_selected" formatted="false">"Vô hiệu hóa mục đã chọn"</string>
     <string name="text_disable_stock_tv_launchers_tcl_philips_g" formatted="false">"Vô hiệu hóa launcher TV gốc (TCL / Philips / Google TV)"</string>
     <string name="text_disable_system_launchers_072c87" formatted="false">"Vô hiệu hóa launcher hệ thống"</string>
     <string name="text_disable_system_launchers_13dcb9" formatted="false">"Vô hiệu hóa launcher hệ thống"</string>
     <string name="text_disable_system_launchers_e1810e" formatted="false">"Vô hiệu hóa launcher hệ thống…"</string>
-    <string name="text_disabled_31f3e7" formatted="false">" [Đã vô hiệu hóa]"</string>
     <string name="text_disabled_62ff42" formatted="false">"Đã vô hiệu hóa"</string>
-    <string name="text_disabled_a89c2a" formatted="false">" [Đã vô hiệu hóa]"</string>
     <string name="text_disabled_ae652f" formatted="false">"Đã vô hiệu hóa"</string>
-    <string name="text_disabled_apps_backup" formatted="false">"Danh sách ứng dụng đã vô hiệu hóa"</string>
-    <string name="text_disabled_apps_record" formatted="false">"Danh sách ứng dụng đã vô hiệu hóa"</string>
     <string name="text_disabled_tap_to_enable_85233e" formatted="false">" [Đã vô hiệu hóa — Nhấn để bật]"</string>
     <string name="text_disabled_tap_to_enable_ad587c" formatted="false">" [Đã vô hiệu hóa — Nhấn để bật]"</string>
     <string name="text_disabling_package" formatted="false">"Đang vô hiệu hóa gói…"</string>
@@ -566,10 +480,7 @@
     <string name="text_double_tap_2x" formatted="false">"Nhấn hai lần (2x)"</string>
     <string name="text_down" formatted="false">"Xuống"</string>
     <string name="text_download" formatted="false">"Tải xuống"</string>
-    <string name="text_download_cleanyourtv" formatted="false">"Tải CleanYourTV"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input" formatted="false">"ví dụ: 85 (Phát/Tạm dừng), 164 (Tắt tiếng), 178 (Đầu vào TV)"</string>
-    <string name="text_e_g_tcl_philips_sony_hisense_xiaomi" formatted="false">"ví dụ: tcl, philips, sony, hisense, xiaomi…"</string>
-    <string name="text_e_g_tcl_sony_hisense_xiaomi_philips_skyw" formatted="false">"ví dụ: tcl, sony, hisense, xiaomi, philips, skyworth…"</string>
     <string name="text_each_person_keeps_their_own_keep_watchin" formatted="false">"Mỗi người có hàng Tiếp tục xem và thứ tự ứng dụng riêng."</string>
     <string name="text_each_scene_stays" formatted="false">"Thời gian mỗi cảnh"</string>
     <string name="text_each_tv_brand_uses_different_package_and" formatted="false">"Mỗi hãng TV dùng tên gói và activity khác nhau cho Wi-Fi, Bluetooth, Âm thanh, Đầu vào và Chế độ không gian. Bạn cũng có thể chọn Màn hình khóa thay cho Chế độ không gian (với TV không tích hợp Chế độ không gian) và bật hoặc tắt từng mục Bảng điều khiển."</string>
@@ -590,7 +501,6 @@
     <string name="text_enable_keep_alive_5ae818" formatted="false">"Bật duy trì hoạt động?"</string>
     <string name="text_enable_usb_network_debugging_in_develope" formatted="false">"Bật Gỡ lỗi USB / Mạng trong Tùy chọn nhà phát triển"</string>
     <string name="text_enable_via_adb" formatted="false">"Bật qua ADB"</string>
-    <string name="text_enabled" formatted="false">" [Đã bật]"</string>
     <string name="text_enabled_in_shuffle" formatted="false">"Đã bật khi xáo trộn"</string>
     <string name="text_enabled_tap_to_disable_046b6f" formatted="false">" [Đã bật — Nhấn để vô hiệu hóa]"</string>
     <string name="text_enabled_tap_to_disable_fff589" formatted="false">" [Đã bật — Nhấn để vô hiệu hóa]"</string>
@@ -600,28 +510,15 @@
     <string name="text_enabling_package" formatted="false">"Đang bật gói…"</string>
     <string name="text_endpoint_not_found" formatted="false">"Không tìm thấy điểm cuối"</string>
     <string name="text_enter_android_key_code" formatted="false">"Nhập mã phím Android"</string>
-    <string name="text_enter_any_club_or_national_team" formatted="false">"Nhập câu lạc bộ hoặc đội tuyển quốc gia bất kỳ…"</string>
-    <string name="text_exact_model_code_match" formatted="false">"Khớp chính xác mã mẫu TV"</string>
-    <string name="text_exact_model_match" formatted="false">"Khớp chính xác mẫu TV"</string>
     <string name="text_fast_forward" formatted="false">"Tua nhanh"</string>
     <string name="text_fetching_next_reddit_wallpaper" formatted="false">"Đang lấy hình nền Reddit tiếp theo…"</string>
-    <string name="text_filter_all_matches" formatted="false">"Bộ lọc: Tất cả kết quả khớp"</string>
     <string name="text_filter_b3bfd1" formatted="false">"Bộ lọc"</string>
-    <string name="text_filter_bf262c" formatted="false">"Bộ lọc ›"</string>
-    <string name="text_filter_favorites" formatted="false">"Bộ lọc: ★ Yêu thích"</string>
-    <string name="text_filter_system_apps_b26cf2" formatted="false">"Lọc ứng dụng hệ thống…"</string>
-    <string name="text_filter_system_apps_f2c530" formatted="false">"Lọc ứng dụng hệ thống"</string>
-    <string name="text_filter_tv_models" formatted="false">"Lọc mẫu TV"</string>
     <string name="text_finish_setting_up" formatted="false">"Hoàn tất thiết lập"</string>
     <string name="text_fix_home_button_launch_tvos_launcher" formatted="false">"Sửa nút Home (Mở 4TreesTV)"</string>
     <string name="text_folder_shuffle" formatted="false">"Xáo trộn ảnh trong thư mục"</string>
-    <string name="text_football_fav_teams" formatted="false">"Đội bóng yêu thích"</string>
-    <string name="text_football_loading" formatted="false">"Đang tải các trận đấu…"</string>
-    <string name="text_football_no_matches" formatted="false">"Hiện chưa có trận đấu nào được lên lịch"</string>
     <string name="text_forecast_provider" formatted="false">"NHÀ CUNG CẤP DỰ BÁO"</string>
     <string name="text_found_from_your_internet_connection" formatted="false">"Được xác định qua kết nối Internet của bạn"</string>
     <string name="text_free_forecast_service_no_account_needed" formatted="false">"Dịch vụ dự báo miễn phí, không cần tài khoản"</string>
-    <string name="text_generic_android_tv_google_tv_profile" formatted="false">"Hồ sơ Android TV / Google TV chung"</string>
     <string name="text_get" formatted="false">"Nhận"</string>
     <string name="text_get_started" formatted="false">"Bắt đầu"</string>
     <string name="text_getting_the_weather" formatted="false">"Đang lấy thông tin thời tiết…"</string>
@@ -631,14 +528,6 @@
     <string name="text_good_evening" formatted="false">"Chào buổi tối"</string>
     <string name="text_good_morning" formatted="false">"Chào buổi sáng"</string>
     <string name="text_good_night" formatted="false">"Chúc ngủ ngon"</string>
-    <string name="text_google_assistant_voice_search_optional" formatted="false">"Google Assistant / Tìm kiếm bằng giọng nói (tùy chọn)"</string>
-    <string name="text_google_play_games_optional" formatted="false">"Google Play Games (tùy chọn)"</string>
-    <string name="text_google_telemetry_diagnostics" formatted="false">"Thu thập dữ liệu đo lường &amp; chẩn đoán của Google"</string>
-    <string name="text_google_tv_notice_setupwraith_wi_fi_check" formatted="false">"ℹ️ Thông báo Google TV (Kiểm tra Wi-Fi của setupwraith):\n\n"</string>
-    <string name="text_google_tv_setup_wizard_launcher_watchdog" formatted="false">"Trình thiết lập Google TV &amp; bộ giám sát launcher"</string>
-    <string name="text_google_tv_store_movies_tv" formatted="false">"Cửa hàng Google TV / Phim &amp; TV"</string>
-    <string name="text_google_tv_wi_fi_notice" formatted="false">"LƯU Ý VỀ WI-FI TRÊN GOOGLE TV"</string>
-    <string name="text_google_tv_wi_fi_warning" formatted="false">"Cảnh báo Wi-Fi trên Google TV"</string>
     <string name="text_grant_all" formatted="false">"Cấp mọi quyền ›"</string>
     <string name="text_grant_all_files_access" formatted="false">"Cấp quyền truy cập mọi tệp…"</string>
     <string name="text_grant_all_permissions_via_local_adb" formatted="false">"Cấp mọi quyền qua ADB cục bộ"</string>
@@ -677,7 +566,6 @@
     <string name="text_hourly_forecast" formatted="false">"DỰ BÁO THEO GIỜ"</string>
     <string name="text_how_to_watch" formatted="false">"CÁCH XEM"</string>
     <string name="text_humidity" formatted="false">"Độ ẩm "</string>
-    <string name="text_i_understand_open_manual_debloat" formatted="false">"Tôi đã hiểu — Mở dọn ứng dụng thủ công"</string>
     <string name="text_images" formatted="false">"ảnh"</string>
     <string name="text_images_videos_and_webpages_sent_from_any" formatted="false">"Ảnh, video và trang web được gửi từ bất kỳ điện thoại hoặc máy tính nào trên cùng mạng Wi-Fi. Dành cho mọi người dùng TV này."</string>
     <string name="text_in_control_center_needs_location_access" formatted="false">"Trong Trung tâm điều khiển (cần quyền truy cập vị trí)"</string>
@@ -700,7 +588,7 @@
     <string name="text_keep_alive_disabled" formatted="false">"Đã tắt duy trì hoạt động."</string>
     <string name="text_keep_alive_enabled" formatted="false">"Đã bật duy trì hoạt động."</string>
     <string name="text_keep_screen_awake" formatted="false">"Giữ màn hình luôn bật"</string>
-    <string name="text_keeps_network_adb_enabled_for_cleanyourt" formatted="false">"Giữ ADB qua mạng bật để CleanYourTV dọn ứng dụng (Lưu ý: cổng 5555 vẫn mở trên mạng LAN)"</string>
+    <string name="text_keeps_network_adb_enabled_for_cleanyourt" formatted="false">"Giữ ADB qua mạng bật để 4TreesTV dọn ứng dụng (Lưu ý: cổng 5555 vẫn mở trên mạng LAN)"</string>
     <string name="text_key" formatted="false">"Phím: "</string>
     <string name="text_l" formatted="false">"T:"</string>
     <string name="text_language" formatted="false">"Ngôn ngữ"</string>
@@ -711,9 +599,7 @@
     <string name="text_let_s_set_up_tvos_launcher" formatted="false">"Hãy thiết lập 4TreesTV."</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"Liên kết các bản fork của Nuvio (như Nuvio Native Legacy) đăng nhập cùng tài khoản Nuvio. Ô ứng dụng trên Dock sẽ hiển thị danh sách Tiếp tục xem của Nuvio, và Tìm kiếm sẽ mở phim, chương trình trong các ứng dụng đó."</string>
     <string name="text_listening" formatted="false">"Đang nghe…"</string>
-    <string name="text_live_cricket_scores" formatted="false">"Tỷ số cricket trực tiếp"</string>
     <string name="text_live_news_headlines" formatted="false">"Tin nổi bật mới cập nhật"</string>
-    <string name="text_loading_cricket_scores" formatted="false">"Đang tải tỷ số cricket…"</string>
     <string name="text_loading_imdb_top" formatted="false">"Đang tải danh sách hàng đầu IMDb…"</string>
     <string name="text_loading_next_reddit_wallpaper" formatted="false">"Đang tải hình nền Reddit tiếp theo…"</string>
     <string name="text_loading_top_headlines" formatted="false">"Đang tải tin nổi bật…"</string>
@@ -734,12 +620,8 @@
     <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"Đặt 4TreesTV làm màn hình chính"</string>
     <string name="text_make_tvos_launcher_your_home_screen" formatted="false">"Đặt 4TreesTV làm màn hình chính?"</string>
     <string name="text_manage_system_apps_in_tv_settings" formatted="false">"Quản lý ứng dụng hệ thống trong cài đặt TV…"</string>
-    <string name="text_manual_debloat_all_system_apps_22aced" formatted="false">"Dọn ứng dụng thủ công (mọi ứng dụng hệ thống)"</string>
-    <string name="text_manual_debloat_all_system_apps_99b35c" formatted="false">"Dọn ứng dụng thủ công (mọi ứng dụng hệ thống)…"</string>
-    <string name="text_manual_debloat_warning" formatted="false">"Cảnh báo tinh gọn thủ công"</string>
     <string name="text_manual_setup" formatted="false">"Thiết lập thủ công"</string>
     <string name="text_map_any_button_on_your_remote_with_singl" formatted="false">"Gán thao tác nhấn một lần (1x), hai lần (2x) và ba lần (3x) cho bất kỳ nút nào trên điều khiển — mở Bảng điều khiển, trình chuyển ứng dụng gần đây hoặc bất kỳ ứng dụng nào."</string>
-    <string name="text_matching_models_for" formatted="false">"MẪU TV PHÙ HỢP VỚI "</string>
     <string name="text_matching_places" formatted="false">"Địa điểm phù hợp"</string>
     <string name="text_media_file_is_missing_for_slide" formatted="false">"Trang chiếu bị thiếu tệp nội dung"</string>
     <string name="text_media_item_not_found" formatted="false">"Không tìm thấy nội dung đa phương tiện"</string>
@@ -757,7 +639,6 @@
     <string name="text_mode_manual_setup_without_adb" formatted="false">"Chế độ: Thiết lập thủ công (không dùng ADB)"</string>
     <string name="text_mode_persistent_adb_setup_keep_adb_open" formatted="false">"Chế độ: Thiết lập ADB thường trực (giữ ADB mở)"</string>
     <string name="text_mode_secure_auto_setup_close_adb_recomme" formatted="false">"Chế độ: Tự thiết lập an toàn &amp; đóng ADB (khuyên dùng)"</string>
-    <string name="text_models_by_system_app_similarity" formatted="false">"Mẫu TV theo độ tương đồng ứng dụng hệ thống"</string>
     <string name="text_move" formatted="false">"Di chuyển"</string>
     <string name="text_move_icon" formatted="false">"Di chuyển biểu tượng"</string>
     <string name="text_move_to_other_apps" formatted="false">"Chuyển vào Ứng dụng"</string>
@@ -773,7 +654,6 @@
     <string name="text_news_country_setting" formatted="false">"Quốc gia cho tin mới cập nhật"</string>
     <string name="text_next_9f81b4" formatted="false">"Tiếp theo"</string>
     <string name="text_next_b8f003" formatted="false">"Tiếp theo: "</string>
-    <string name="text_next_page" formatted="false">"Trang sau"</string>
     <string name="text_next_track" formatted="false">"Bài tiếp theo"</string>
     <string name="text_next_wallpaper_b7a1c2" formatted="false">"Hình nền tiếp theo"</string>
     <string name="text_next_wallpaper_f38b4f" formatted="false">"Hình nền tiếp theo"</string>
@@ -783,32 +663,25 @@
     <string name="text_night_scenes_custom_wallpaper" formatted="false">"Hình nền tùy chỉnh cho Cảnh đêm"</string>
     <string name="text_no_apps_to_close" formatted="false">"Không có ứng dụng để đóng"</string>
     <string name="text_no_changelog_text_provided_for_this_rele" formatted="false">"Bản phát hành này không có nội dung nhật ký thay đổi."</string>
-    <string name="text_no_disabled_packages_have_been_recorded" formatted="false">"CleanYourTV chưa ghi nhận gói nào bị vô hiệu hóa."</string>
     <string name="text_no_enabled_slides_in_the_active_playlist" formatted="false">"Không có trang chiếu nào được bật trong danh sách phát hiện tại"</string>
     <string name="text_no_hidden_apps_hold_ok_on_any_app_on_the" formatted="false">"Không có ứng dụng bị ẩn. Giữ OK trên một ứng dụng ở Dock màn hình chính rồi chọn Ẩn."</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde" formatted="false">"Thư mục này không có ảnh (mở thư mục con bên dưới)"</string>
-    <string name="text_no_matching_apps_found" formatted="false">"Không tìm thấy ứng dụng phù hợp"</string>
     <string name="text_no_movies_or_shows_found" formatted="false">"Không tìm thấy phim hoặc chương trình"</string>
     <string name="text_no_recent_apps_yet" formatted="false">"Chưa có ứng dụng gần đây"</string>
     <string name="text_no_results" formatted="false">"Không có kết quả"</string>
-    <string name="text_no_saved_disabled_app_backup_was_found_a" formatted="false">"Không tìm thấy bản sao lưu ứng dụng bị vô hiệu hóa và chưa chọn mẫu TV. Hãy chọn mẫu TV trước nếu muốn khôi phục theo hồ sơ mẫu TV."</string>
     <string name="text_no_screensaver_or_sleep_while_presenting" formatted="false">"Không bật trình bảo vệ màn hình hoặc chế độ ngủ khi trình chiếu"</string>
     <string name="text_no_settings_backup_json_found_in_this_fo" formatted="false">"Không tìm thấy bản sao lưu cài đặt (.json) trong thư mục này"</string>
     <string name="text_no_stock_android_tv_google_tv_launcher_p" formatted="false">"Không phát hiện gói launcher gốc Android TV / Google TV nào trên TV này."</string>
     <string name="text_no_stock_android_tv_google_tv_oem_launch" formatted="false">"Không phát hiện gói launcher gốc Android TV / Google TV / OEM nào trên TV này."</string>
     <string name="text_no_system_file_picker_available_on_this" formatted="false">"TV này không có trình chọn tệp hệ thống."</string>
-    <string name="text_no_upcoming_or_live_matches_found_for_yo" formatted="false">"Không tìm thấy trận sắp diễn ra hoặc đang trực tiếp của các đội bạn yêu thích."</string>
     <string name="text_none" formatted="false">"Không có"</string>
     <string name="text_none_choose_png" formatted="false">"Chưa có — Chọn PNG ›"</string>
     <string name="text_none_clear_action" formatted="false">"Không có (xóa thao tác)"</string>
     <string name="text_none_found" formatted="false">"Không tìm thấy"</string>
     <string name="text_none_no_action" formatted="false">"Không có (không thực hiện thao tác)"</string>
-    <string name="text_none_saved" formatted="false">"Chưa lưu mục nào"</string>
     <string name="text_not_allowed" formatted="false">"Không được phép"</string>
     <string name="text_not_connected_85d0dd" formatted="false">"Chưa kết nối"</string>
     <string name="text_not_connected_ebd8d2" formatted="false">"Chưa kết nối"</string>
-    <string name="text_not_done" formatted="false">"Chưa hoàn tất"</string>
-    <string name="text_not_done_select_tv_model_first" formatted="false">"Chưa hoàn tất (chọn mẫu TV trước)"</string>
     <string name="text_not_installed" formatted="false">"Chưa cài đặt"</string>
     <string name="text_not_now" formatted="false">"Để sau"</string>
     <string name="text_not_on_this_tv" formatted="false">"Không có trên TV này"</string>
@@ -829,7 +702,6 @@
     <string name="text_ok_to_open_hold_ok_to_restore_back_to_go" formatted="false">"Nhấn OK để mở  ·  Giữ OK để khôi phục  ·  Back để quay lại"</string>
     <string name="text_ok_to_switch_or_edit" formatted="false">"Nhấn OK để chuyển hoặc chỉnh sửa"</string>
     <string name="text_on_default" formatted="false">"Bật (mặc định)"</string>
-    <string name="text_on_google_tv_if_you_disable_setupwraith" formatted="false">"Trên Google TV, nếu vô hiệu hóa setupwraith, hãy bảo đảm bạn đã thêm lại mạng Wi-Fi trong Cài đặt Wi-Fi."</string>
     <string name="text_on_pressing_home_launches_tvos_launcher" formatted="false">"Bật — Nhấn Home sẽ mở 4TreesTV"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the" formatted="false">"Trên TV TCL và Philips chạy Android 11/12, firmware OEM thường ẩn giao diện chọn launcher mặc định của Android và buộc mở launcher gốc khi nhấn Home. Vô hiệu hóa launcher gốc (Lựa chọn 2) hoặc bật sửa lỗi nút Home (Lựa chọn 3) bảo đảm nhấn Home luôn mở 4TreesTV."</string>
     <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa" formatted="false">"Trên TV TCL, Philips và Google TV, firmware OEM thường buộc mở launcher gốc khi nhấn Home. Làm theo các bước bên dưới để nhấn Home luôn mở 4TreesTV, rồi nhấn Tiếp tục."</string>
@@ -852,15 +724,11 @@
     <string name="text_open_system_file_picker" formatted="false">"Mở trình chọn tệp hệ thống…"</string>
     <string name="text_open_system_selector_if_supported_by_tv" formatted="false">"Mở trình chọn của hệ thống (nếu TV hỗ trợ) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil" formatted="false">"Mở Chế độ môi trường xung quanh / Trình bảo vệ màn hình của TV (hoặc phương án dự phòng tích hợp)"</string>
-    <string name="text_open_wi_fi_settings" formatted="false">"Mở Cài đặt Wi-Fi…"</string>
-    <string name="text_optional" formatted="false">" [Không bắt buộc]"</string>
     <string name="text_options" formatted="false">"TÙY CHỌN"</string>
     <string name="text_or_open" formatted="false">"Hoặc mở "</string>
     <string name="text_orange" formatted="false">"Cam"</string>
     <string name="text_other_apps_5ccac2" formatted="false">"Ứng dụng"</string>
     <string name="text_other_apps_bdcc9c" formatted="false">"Ứng dụng"</string>
-    <string name="text_packages" formatted="false">"gói"</string>
-    <string name="text_page_navigation" formatted="false">"ĐIỀU HƯỚNG TRANG"</string>
     <string name="text_pair_now" formatted="false">"Ghép nối ngay"</string>
     <string name="text_pair_repair_adb" formatted="false">"Ghép nối / Sửa kết nối ADB"</string>
     <string name="text_pair_repair_adb_connection" formatted="false">"Ghép nối / Sửa kết nối ADB"</string>
@@ -876,7 +744,7 @@
     <string name="text_permission_status" formatted="false">"TRẠNG THÁI QUYỀN"</string>
     <string name="text_permissions_granted_adb_closed" formatted="false">"Đã cấp quyền &amp; đóng ADB"</string>
     <string name="text_persistent_adb_mode_required" formatted="false">"Cần Chế độ ADB thường trực"</string>
-    <string name="text_persistent_adb_mode_selected_port_5555_s" formatted="false">"Đã chọn Chế độ ADB thường trực — Cổng 5555 vẫn mở cho CleanYourTV &amp; công cụ ADB."</string>
+    <string name="text_persistent_adb_mode_selected_port_5555_s" formatted="false">"Đã chọn Chế độ ADB thường trực — Cổng 5555 vẫn mở cho 4TreesTV &amp; công cụ ADB."</string>
     <string name="text_persistent_adb_setup" formatted="false">"Thiết lập ADB thường trực"</string>
     <string name="text_pictures" formatted="false">"Ảnh"</string>
     <string name="text_pink" formatted="false">"Hồng"</string>
@@ -890,7 +758,6 @@
     <string name="text_power_menu" formatted="false">"Menu nguồn"</string>
     <string name="text_power_off" formatted="false">"Nguồn"</string>
     <string name="text_power_off_screen_off" formatted="false">"Tắt màn hình"</string>
-    <string name="text_preparing_cleanyourtv" formatted="false">"Đang chuẩn bị CleanYourTV…"</string>
     <string name="text_preparing_qr_code" formatted="false">"Đang chuẩn bị mã QR…"</string>
     <string name="text_preparing_uninstall" formatted="false">"Đang chuẩn bị gỡ cài đặt…"</string>
     <string name="text_presentation" formatted="false">"Trình chiếu"</string>
@@ -906,20 +773,13 @@
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"Nhấn nút trên điều khiển mà bạn muốn gán lại…\n\n(Các phím điều hướng D-pad, OK và Back được giữ nguyên để điều hướng thông thường.)"</string>
     <string name="text_preview" formatted="false">"Xem trước"</string>
     <string name="text_preview_lock_screen_now" formatted="false">"Xem trước màn hình khóa ngay"</string>
-    <string name="text_previous_page" formatted="false">"Trang trước"</string>
     <string name="text_previous_track" formatted="false">"Bài trước"</string>
     <string name="text_proceed_to_the_next_setup_step_when_you" formatted="false">"Chuyển sang bước thiết lập tiếp theo khi hoàn tất tại đây"</string>
     <string name="text_profile" formatted="false">"Hồ sơ "</string>
     <string name="text_protected_core_package" formatted="false">"Gói lõi được bảo vệ"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_17de20" formatted="false">"Lấy toàn bộ danh sách ứng dụng qua ADB và đối chiếu mẫu TV theo tên gói hệ thống/OEM"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_795599" formatted="false">"Lấy toàn bộ danh sách ứng dụng qua ADB và đối chiếu mẫu TV theo các gói OEM/hệ thống"</string>
-    <string name="text_pulling_full_package_list_from_adb_and_c" formatted="false">"Đang lấy toàn bộ danh sách gói qua ADB và so sánh tên gói hệ thống/OEM trên 341 mẫu TV…"</string>
     <string name="text_purple" formatted="false">"Tím"</string>
-    <string name="text_quick_brand_filters" formatted="false">"LỌC NHANH THEO THƯƠNG HIỆU"</string>
     <string name="text_quick_settings" formatted="false">"Cài đặt nhanh"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM đã dùng %s trên %s"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"Đã thêm lại Wi-Fi (Tiếp tục)"</string>
-    <string name="text_re_enable_all_packages_disabled_by_clean" formatted="false">"Bật lại mọi gói bị CleanYourTV vô hiệu hóa qua ADB"</string>
     <string name="text_re_enable_all_stock_launchers" formatted="false">"Bật lại mọi launcher gốc"</string>
     <string name="text_recent_apps" formatted="false">"Ứng dụng gần đây"</string>
     <string name="text_recent_apps_manager_cannot_clear_apps_wh" formatted="false">"Trình quản lý ứng dụng gần đây không thể đóng ứng dụng khi Chế độ ADB an toàn đang bật.\n\nBật Chế độ ADB thường trực trong Cài đặt › Nâng cao › Chế độ hoạt động ADB để dùng tính năng Ứng dụng gần đây."</string>
@@ -936,8 +796,6 @@
     <string name="text_reddit_wallpapers" formatted="false">"Hình nền Reddit"</string>
     <string name="text_refresh" formatted="false">"Làm mới"</string>
     <string name="text_refresh_carousel" formatted="false">"Làm mới băng chuyền"</string>
-    <string name="text_refresh_scores" formatted="false">"Làm mới tỷ số"</string>
-    <string name="text_refresh_system_app_list" formatted="false">"↻ Làm mới danh sách ứng dụng hệ thống"</string>
     <string name="text_region_mode" formatted="false">"CHẾ ĐỘ KHU VỰC"</string>
     <string name="text_releases_country_auto" formatted="false">"Tự động (đồng bộ ngôn ngữ giao diện)"</string>
     <string name="text_releases_country_setting" formatted="false">"Quốc gia cho mục Được xem nhiều nhất"</string>
@@ -972,18 +830,10 @@
     <string name="text_reset_settings_to_defaults" formatted="false">"Đặt lại cài đặt về mặc định"</string>
     <string name="text_reset_to_default" formatted="false">"Đặt lại về mặc định"</string>
     <string name="text_reset_to_default_icon" formatted="false">"Khôi phục biểu tượng mặc định"</string>
-    <string name="text_restore" formatted="false">"Khôi phục ›"</string>
-    <string name="text_restore_all_0aeae4" formatted="false">"Khôi phục tất cả ›"</string>
-    <string name="text_restore_all_9e718c" formatted="false">"Khôi phục tất cả"</string>
     <string name="text_restore_apps_launchers_first" formatted="false">"Khôi phục ứng dụng và launcher trước"</string>
-    <string name="text_restore_by_selected_tv_model" formatted="false">"Khôi phục theo mẫu TV đã chọn"</string>
     <string name="text_restore_complete" formatted="false">"Khôi phục hoàn tất"</string>
-    <string name="text_restore_debloated_apps_2f2301" formatted="false">"Khôi phục ứng dụng đã vô hiệu hóa"</string>
-    <string name="text_restore_debloated_apps_3d05c1" formatted="false">"Khôi phục ứng dụng đã vô hiệu hóa…"</string>
-    <string name="text_restore_debloated_apps_43153c" formatted="false">"Khôi phục ứng dụng đã vô hiệu hóa"</string>
     <string name="text_restore_debloated_apps_disabled_launcher" formatted="false">"Khôi phục các ứng dụng và launcher đã bị vô hiệu hóa, thu hồi quyền rồi gỡ cài đặt ›"</string>
     <string name="text_restore_failed" formatted="false">"Khôi phục thất bại"</string>
-    <string name="text_restore_options" formatted="false">"TÙY CHỌN KHÔI PHỤC"</string>
     <string name="text_restore_settings_from_folder" formatted="false">"Khôi phục cài đặt từ thư mục…"</string>
     <string name="text_restoring_apps" formatted="false">"Đang khôi phục ứng dụng…"</string>
     <string name="text_resume_06852b" formatted="false">"Tiếp tục"</string>
@@ -1000,18 +850,11 @@
     <string name="text_run_first_time_setup_again" formatted="false">"Chạy lại thiết lập ban đầu…"</string>
     <string name="text_run_role_home_set_home_activity" formatted="false">"Chạy ROLE_HOME và set-home-activity ›"</string>
     <string name="text_run_role_home_set_home_activity_over_loc" formatted="false">"Chạy ROLE_HOME và set-home-activity qua ADB cục bộ ›"</string>
-    <string name="text_run_via_adb" formatted="false">"Chạy qua ADB ›"</string>
     <string name="text_running_settings_put_global_adb_enabled" formatted="false">"Đang chạy settings put global adb_enabled 0 và kiểm tra cổng 5555…"</string>
     <string name="text_save" formatted="false">"Lưu"</string>
-    <string name="text_saved_disabled_packages_tap_to_re_enable" formatted="false">"GÓI BỊ VÔ HIỆU HÓA ĐÃ LƯU (NHẤN ĐỂ BẬT LẠI)"</string>
     <string name="text_say_a_movie_show_or_app" formatted="false">"Nói tên phim, chương trình hoặc ứng dụng"</string>
-    <string name="text_scan_apps_adb" formatted="false">"Quét ứng dụng (ADB)"</string>
-    <string name="text_scan_installed_apps" formatted="false">"Quét ứng dụng đã cài"</string>
-    <string name="text_scan_installed_system_apps_to_find_match" formatted="false">"Quét ứng dụng hệ thống đã cài để tìm mẫu TV phù hợp"</string>
-    <string name="text_scan_installed_system_apps_via_adb" formatted="false">"Quét ứng dụng hệ thống đã cài qua ADB"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a" formatted="false">"Quét mã hoặc mở địa chỉ này trên điện thoại hay máy tính cùng mạng Wi-Fi."</string>
     <string name="text_scan_with_your_phone_and_approve" formatted="false">"Dùng điện thoại quét mã rồi phê duyệt."</string>
-    <string name="text_scanning_tv_system_apps" formatted="false">"Đang quét ứng dụng hệ thống TV…"</string>
     <string name="text_scenes" formatted="false">"CẢNH"</string>
     <string name="text_screen_off" formatted="false">"Tắt màn hình"</string>
     <string name="text_screen_saver" formatted="false">"Trình bảo vệ màn hình"</string>
@@ -1020,10 +863,7 @@
     <string name="text_search_946f53" formatted="false">"Tìm kiếm"</string>
     <string name="text_search_button" formatted="false">"Nút tìm kiếm"</string>
     <string name="text_search_by_name" formatted="false">"Tìm theo tên"</string>
-    <string name="text_search_def46e" formatted="false">"Tìm kiếm…"</string>
-    <string name="text_search_filter_by_brand_or_model" formatted="false">"Tìm / Lọc theo thương hiệu hoặc mẫu TV…"</string>
     <string name="text_search_for_a_city_or_town" formatted="false">"Tìm thành phố hoặc thị trấn…"</string>
-    <string name="text_search_tv_model_or_brand" formatted="false">"Tìm mẫu TV hoặc thương hiệu"</string>
     <string name="text_searching" formatted="false">"Đang tìm kiếm…"</string>
     <string name="text_seconds_344f8a" formatted="false">"giây"</string>
     <string name="text_seconds_ee379b" formatted="false">" giây"</string>
@@ -1036,12 +876,8 @@
     <string name="text_security_note_keep_alive_is_enabled_by_d" formatted="false">"Lưu ý bảo mật: Duy trì hoạt động được bật mặc định. Trong Chế độ an toàn, 4TreesTV dùng WRITE_SECURE_SETTINGS để khôi phục quyền Trợ năng ngay trong tiến trình, không dùng đến ADB (kể cả khi ADB đang bật trên TV). Trong Chế độ ADB thường trực, Duy trì hoạt động cũng có thể dùng ADB cục bộ qua cổng 5555."</string>
     <string name="text_select_a_folder_and_enable_or_disable_in" formatted="false">"Chọn thư mục rồi bật hoặc tắt từng hình nền bên trong"</string>
     <string name="text_select_a_usage_mode_for_permissions_butt" formatted="false">"Chọn chế độ sử dụng quyền (Trợ năng cho Gán nút, Tiếp tục xem và Wi-Fi). Chọn MỘT chế độ bên dưới:"</string>
-    <string name="text_select_all_none" formatted="false">"Chọn tất cả / Bỏ chọn"</string>
-    <string name="text_select_all_select_none" formatted="false">"Chọn tất cả / Bỏ chọn tất cả"</string>
-    <string name="text_select_at_least_one_package_first" formatted="false">"Hãy chọn ít nhất một gói trước."</string>
     <string name="text_select_home_app" formatted="false">"Chọn ứng dụng màn hình chính"</string>
     <string name="text_select_transparent_png_foreground" formatted="false">"Chọn ảnh tiền cảnh PNG trong suốt"</string>
-    <string name="text_select_tv_model_first" formatted="false">"Chọn mẫu TV trước"</string>
     <string name="text_select_wallpaper_folder_0c14ac" formatted="false">"Chọn thư mục hình nền"</string>
     <string name="text_select_wallpaper_folder_9bea6b" formatted="false">"Chọn thư mục hình nền…"</string>
     <string name="text_select_wallpaper_image" formatted="false">"Chọn ảnh nền"</string>
@@ -1081,13 +917,11 @@
     <string name="text_shuffle_folder_dc8ec3" formatted="false">"Xáo trộn thư mục"</string>
     <string name="text_sign_out" formatted="false">"Đăng xuất"</string>
     <string name="text_signed_in_sign_out" formatted="false">"Đã đăng nhập · Đăng xuất"</string>
-    <string name="text_similar_model_name" formatted="false">"Tên mẫu tương tự"</string>
     <string name="text_single_multi_wallpapers" formatted="false">"Một / Nhiều hình nền"</string>
     <string name="text_single_tap_1x" formatted="false">"Nhấn một lần (1x)"</string>
     <string name="text_skip_now" formatted="false">"Bỏ qua lúc này ›"</string>
     <string name="text_skip_restore_continue" formatted="false">"Bỏ qua khôi phục và tiếp tục"</string>
     <string name="text_skip_setup" formatted="false">"Bỏ qua thiết lập"</string>
-    <string name="text_skip_setupwraith" formatted="false">"Bỏ qua setupwraith"</string>
     <string name="text_skip_this_step" formatted="false">"Bỏ qua bước này"</string>
     <string name="text_skip_to_the_next_reddit_wallpaper" formatted="false">"Chuyển sang hình nền Reddit tiếp theo"</string>
     <string name="text_skipping_this_slide" formatted="false">"Đang bỏ qua trang chiếu này"</string>
@@ -1099,7 +933,6 @@
     <string name="text_sound" formatted="false">"Âm thanh"</string>
     <string name="text_sources_input_602_scan_757" formatted="false">"Nguồn / Đầu vào (#602 · Mã quét 757)"</string>
     <string name="text_standard_apple_tvos_dock_size" formatted="false">"Kích thước Dock chuẩn Apple tvOS"</string>
-    <string name="text_start" formatted="false">"Bắt đầu ›"</string>
     <string name="text_start_with_the_tv" formatted="false">"Khởi động cùng TV"</string>
     <string name="text_startup_keep_alive" formatted="false">"KHỞI ĐỘNG VÀ DUY TRÌ HOẠT ĐỘNG"</string>
     <string name="text_step_1_complete_default_home_launcher_se" formatted="false">"Hoàn tất bước 1: Đã đặt launcher mặc định qua ADB!"</string>
@@ -1107,8 +940,6 @@
     <string name="text_step_2_disable_system_launchers_google_t" formatted="false">"Bước 2: Vô hiệu hóa launcher hệ thống (Google TV / Android TV / OEM)"</string>
     <string name="text_step_3_fix_home_button_via_accessibility" formatted="false">"Bước 3: Sửa nút Home qua Trợ năng (Gán nút)"</string>
     <string name="text_step_4_open_android_system_home_settings" formatted="false">"Bước 4: Mở cài đặt màn hình chính của hệ thống Android"</string>
-    <string name="text_stock_android_tv_home_sponsored_rows" formatted="false">"Màn hình chính Android TV gốc và các hàng được tài trợ"</string>
-    <string name="text_stock_google_tv_home_banner_ads" formatted="false">"Màn hình chính Google TV gốc và quảng cáo biểu ngữ"</string>
     <string name="text_stop" formatted="false">"Dừng"</string>
     <string name="text_storage" formatted="false">"Bộ nhớ"</string>
     <string name="text_subreddits_select_single_or_multiple" formatted="false">"SUBREDDIT (CHỌN MỘT HOẶC NHIỀU)"</string>
@@ -1119,12 +950,10 @@
     <string name="text_switch_profile" formatted="false">"Chuyển hồ sơ"</string>
     <string name="text_switch_tv_hdmi_inputs_on_screen_even_if" formatted="false">"Chuyển đầu vào TV / HDMI trên màn hình ngay cả khi Google TV Launcher bị vô hiệu hóa"</string>
     <string name="text_system_home_launcher_detected_on_this_tv" formatted="false">"Đã phát hiện launcher màn hình chính hệ thống trên TV này"</string>
-    <string name="text_system_launchers_83a49b" formatted="false">"Launcher hệ thống"</string>
     <string name="text_system_launchers_d659b5" formatted="false">"Launcher hệ thống"</string>
     <string name="text_tall_glass" formatted="false">"Kính cao"</string>
     <string name="text_tap_actions" formatted="false">"THAO TÁC NHẤN"</string>
     <string name="text_tap_check_for_updates" formatted="false">"Nhấn Kiểm tra cập nhật"</string>
-    <string name="text_tap_to_detect_select" formatted="false">"Nhấn để phát hiện / chọn…"</string>
     <string name="text_tap_to_include" formatted="false">"Nhấn để thêm vào"</string>
     <string name="text_tap_to_set_as_active_wallpaper" formatted="false">"Nhấn để đặt làm hình nền hiện tại"</string>
     <string name="text_tap_to_toggle_in_scene_rotation_long_pre" formatted="false">"Nhấn để thêm/bỏ khỏi vòng luân phiên cảnh · Nhấn giữ hoặc dùng thao tác bên dưới"</string>
@@ -1167,7 +996,6 @@
     <string name="text_turning_on_adb" formatted="false">"Đang bật ADB…"</string>
     <string name="text_turning_on_adb_debugging_for_this_troubl" formatted="false">"Đang bật gỡ lỗi ADB cho bước khắc phục sự cố này…"</string>
     <string name="text_tv_input_source" formatted="false">"Đầu vào / Nguồn TV"</string>
-    <string name="text_tv_model_matched" formatted="false">"Đã tìm thấy mẫu TV phù hợp"</string>
     <string name="text_tv_settings_32ce87" formatted="false">"Cài đặt TV"</string>
     <string name="text_tv_settings_95b137" formatted="false">"Cài đặt TV"</string>
     <string name="text_tv_speakers" formatted="false">"Loa TV"</string>
@@ -1208,7 +1036,6 @@
     <string name="text_version_info" formatted="false">"THÔNG TIN PHIÊN BẢN"</string>
     <string name="text_video_failed_1_s_2_s" formatted="false">"Lỗi video: %1$s\n%2$s"</string>
     <string name="text_video_failed_1_s_media_error_2_d_3_d" formatted="false">"Lỗi video: %1$s\nLỗi đa phương tiện %2$d (%3$d)"</string>
-    <string name="text_view_or_filter_the_complete_list_of_supp" formatted="false">"Xem hoặc lọc danh sách đầy đủ các mẫu TV được hỗ trợ"</string>
     <string name="text_voice_input_isn_t_available_on_this_tv" formatted="false">"TV này không hỗ trợ nhập bằng giọng nói"</string>
     <string name="text_voice_needs_the_internet" formatted="false">"Nhập bằng giọng nói cần kết nối internet"</string>
     <string name="text_volume_button_fix_mode_28c643" formatted="false">"Chế độ sửa nút âm lượng"</string>
@@ -1241,7 +1068,6 @@
     <string name="text_wi_fi" formatted="false">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location" formatted="false">"Tên Wi-Fi (Vị trí)"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"Wi-Fi, hình ảnh, âm thanh và các cài đặt TV khác"</string>
-    <string name="text_wi_fi_settings" formatted="false">"Cài đặt Wi-Fi…"</string>
     <string name="text_widget_settings" formatted="false">"CÀI ĐẶT TIỆN ÍCH"</string>
     <string name="text_wind" formatted="false">"Gió "</string>
     <string name="text_yellow" formatted="false">"Vàng"</string>
@@ -1251,9 +1077,7 @@
     <string name="text_you_re_all_set" formatted="false">"Mọi thứ đã sẵn sàng"</string>
     <string name="text_your_home_screen" formatted="false">"Màn hình chính của bạn"</string>
     <string name="text_your_name" formatted="false">"Tên của bạn"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Tên và ảnh đại diện của bạn. Mỗi hồ sơ có ứng dụng, nền và màn hình chính riêng. Hỗ trợ tối đa ba người, mỗi người một hồ sơ."</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by" formatted="false">"Mạng Wi-Fi của bạn hiện do setupwraith sở hữu. Trước khi vô hiệu hóa setupwraith, hãy mở Cài đặt Wi-Fi, chọn Quên mạng Wi-Fi rồi kết nối lại để mạng Wi-Fi vẫn được lưu."</string>
-    <string name="text_youtube_music_optional" formatted="false">"YouTube Music (tùy chọn)"</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee" formatted="false">"Tên và ảnh đại diện của bạn. Mỗi hồ sơ có ứng dụng, nền và màn hình chính riêng. Hỗ trợ tối đa bốn người, mỗi người một hồ sơ."</string>
     <string name="text_zoom" formatted="false">"Thu phóng"</string>
     <string name="text_zoom_in" formatted="false">"Phóng to"</string>
     <string name="text_zoom_out" formatted="false">"Thu nhỏ"</string>
@@ -1449,32 +1273,10 @@
 
     <!-- Full 100% locale coverage strings -->
     <string name="button_remap_removed_empty">"Đã gỡ gán nút cho ."</string>
-    <string name="cyt_checking_model_empty">"Đang kiểm tra các gói đã cài qua ADB cho …"</string>
-    <string name="cyt_checking_model_wifi_empty">"Đang kiểm tra các gói đã cài và trạng thái Wi-Fi qua ADB cho …"</string>
-    <string name="cyt_core_package_warning_hebrew_fallback">"%1$s (%2$s) là gói hệ thống cốt lõi.\\n\\nViệc tắt gói này có thể làm hỏng cài đặt hệ thống, ngõ vào TV hoặc gây mất ổn định. Vẫn tắt chứ?"</string>
-    <string name="cyt_critical_service_warning_hebrew_fallback">"%1$s (%2$s) là dịch vụ hệ thống thiết yếu cho điều khiển TV và kết nối Bluetooth.\\n\\nKhông thể tắt dịch vụ này trong mọi trường hợp."</string>
-    <string name="cyt_disabled_for_model_empty">"Đã tắt thành công %1$s gói cho .\\n\\n• Đã lưu danh sách ứng dụng đã tắt (%3$s ứng dụng) để Khôi phục một chạm.\\n• Đã đồng bộ trạng thái gói xuống bộ nhớ (sync)."</string>
-    <string name="cyt_no_direct_model_empty">"Không có tên mẫu nào khớp trực tiếp với . Hãy dùng mục Quét ứng dụng hệ thống đã cài qua ADB ở trên để tìm cấu hình TV gần nhất."</string>
-    <string name="cyt_no_model_packages_empty">"Không có gói nào được liệt kê trong  được cài trên TV này."</string>
-    <string name="cyt_no_model_packages_scan_hebrew_fallback">"Không có gói nào được liệt kê trong %1$s (%2$s) được cài trên TV này.\\n\\nBạn có muốn quét các ứng dụng đã cài trên TV qua ADB để tìm mẫu TV khớp nhất không?"</string>
-    <string name="cyt_reenable_model_packages_empty">"Bật lại tất cả gói trong "</string>
-    <string name="cyt_restore_model_confirmation_empty">"Không tìm thấy danh sách ứng dụng đã tắt nào đã lưu.\\n\\nTính năng Khôi phục sẽ dùng mẫu TV đã chọn () và bật lại %2$s gói của mẫu đó qua ADB."</string>
-    <string name="cyt_restore_selected_model_empty">"Khôi phục cấu hình mẫu đã chọn ( — %2$s gói)"</string>
-    <string name="cyt_select_apps_for_model_empty">"Chọn ứng dụng cần tắt —  (tìm thấy %2$s)"</string>
-    <string name="cyt_selected_model_empty">"Mẫu đã chọn: "</string>
     <string name="dock_move_tooltip_empty">"Di chuyển   ·  Trái/Phải, nhấn OK khi xong"</string>
     <string name="folder_shuffle_enabled_empty">"Đã bật phát ngẫu nhiên thư mục: "</string>
     <string name="launcher_desc_amlogic_oem_tv_box_home_caution_disabling_may_bootloop_some">"Màn hình chính Amlogic OEM TV Box — Lưu ý: tắt có thể gây lặp khởi động trên một số thiết bị; hãy thử Đặt làm mặc định + Khởi chạy khi mở máy trước"</string>
     <string name="lock_folder_shuffle_enabled_empty">"Đã bật phát ngẫu nhiên thư mục Màn hình khóa: "</string>
-    <string name="message_all_1_s_tv_models">"Tất cả %1$s mẫu TV"</string>
-    <string name="message_browse_search_all_1_s_tv_models">"Duyệt / Tìm tất cả %1$s mẫu TV"</string>
-    <string name="message_could_not_download_cleanyourtv_from_github_1_s">"Không thể tải CleanYourTV từ GitHub.\\n\\n%1$s"</string>
-    <string name="message_deleting_unnecessary_model_files_1_s_2_s">"Đang xóa các tệp mẫu không cần thiết… (%1$s / %2$s)"</string>
-    <string name="message_downloading_to_download_folder_1_s">"Đang tải vào thư mục Download… (%1$s)"</string>
-    <string name="message_exact_tv_model_found_and_selected_automatically">"Đã tìm thấy và tự động chọn đúng mẫu TV:\\n\\n• %1$s (%2$s)\\n%3$s"</string>
-    <string name="message_scanning_installed_system_packages_over_adb_and">"Đang quét các gói hệ thống đã cài qua ADB và so sánh với %1$s mẫu TV…"</string>
-    <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"Mẫu TV đã chọn:\\n%1$s\\n\\nBạn có muốn xóa các tệp mẫu CleanYourTV không cần thiết khác để giải phóng dung lượng lưu trữ không?"</string>
-    <string name="message_unzipping_tv_models_in_download_folder_1_s_files">"Đang giải nén các mẫu TV trong thư mục Download… (%1$s tệp)"</string>
     <string name="message_update_signature_mismatch">"Bản cập nhật đã tải (v%1$s) được ký bằng khóa khác với ứng dụng đang cài.\\n\\nAndroid yêu cầu gỡ cài đặt bản hiện có trước khi đổi chữ ký. Để cài đặt, vui lòng sao lưu cài đặt trong Cài đặt -&gt; Sao lưu &amp; Khôi phục, sau đó cài lại."</string>
     <string name="presentation_web_5_seconds_less_bccb7d2e">"Giảm 5 giây"</string>
     <string name="presentation_web_5_seconds_more_0ff54420">"Thêm 5 giây"</string>
@@ -1620,27 +1422,7 @@
     <string name="scene_photo_tessellated">"@string/wallpaper_tessellated_pavement"</string>
     <string name="search_available_on">"Trên %1$s"</string>
     <string name="text_all_disabled_s" formatted="false">"Đã tắt tất cả (%s)"</string>
-    <string name="text_clean_up_space">"Dọn dẹp dung lượng?"</string>
-    <string name="text_cleaning_up_files">"Đang dọn dẹp tệp…"</string>
-    <string name="text_cleanyourtv_files_missing">"Thiếu tệp CleanYourTV"</string>
-    <string name="text_download_all_tv_models_again">"Tải lại tất cả mẫu TV?"</string>
-    <string name="text_download_cleanyourtv_first">"Tải CleanYourTV trước"</string>
-    <string name="text_download_cleanyourtv_now">"Tải CleanYourTV ngay"</string>
-    <string name="text_download_cleanyourtv_required">"Cần tải CleanYourTV"</string>
-    <string name="text_download_failed">"Tải xuống thất bại"</string>
-    <string name="text_downloading_cleanyourtv">"Đang tải CleanYourTV…"</string>
-    <string name="text_downloading_to_download_folder">"Đang tải vào thư mục Download…"</string>
-    <string name="text_loading_tv_models">"Đang tải các mẫu TV…"</string>
-    <string name="text_no_keep_all">"Không, giữ tất cả"</string>
-    <string name="text_not_downloaded_tap_to_download">"Chưa tải xuống · Nhấn để tải ›"</string>
-    <string name="text_only_your_currently_selected_tv_model_is">"Chỉ có mẫu TV bạn đang chọn được giữ lại trong thư mục Download.\\n\\nBạn có muốn tải lại tất cả các mẫu CleanYourTV để chọn mẫu TV khác không?"</string>
-    <string name="text_please_download_cleanyourtv_first_it_wil">"Vui lòng tải CleanYourTV trước. Ứng dụng sẽ tải bản phát hành mới nhất vào thư mục Download và giải nén các cấu hình TV."</string>
-    <string name="text_preparing_download_folder">"Đang chuẩn bị thư mục Download…"</string>
-    <string name="text_preparing_to_clean_up_unnecessary_files">"Đang chuẩn bị dọn dẹp các tệp không cần thiết…"</string>
-    <string name="text_retry">"Thử lại"</string>
     <string name="text_s_active_s_found" formatted="false">"%s đang bật / tìm thấy %s ›"</string>
-    <string name="text_yes_delete_unnecessary_files">"Có, xóa tệp không cần thiết"</string>
-    <string name="text_your_selected_tv_model_s_files_in_the_do">"Các tệp của mẫu TV bạn đã chọn trong thư mục Download đã bị xóa.\\n\\nBạn có muốn tải lại CleanYourTV để tiếp tục không?"</string>
     <string name="uninstall_restore_permissions_explanation">"Trước khi gỡ cài đặt 4TreesTV:\\n\\n1. Tải lại / bật lại các ứng dụng đã gỡ bỏ và trình khởi chạy hệ thống đã tắt để TV có màn hình chính gốc hoạt động bình thường.\\n2. Tự động thu hồi tất cả quyền đặc biệt của 4TreesTV (Trợ năng, Duy trì hoạt động, Màn hình chính mặc định) để Android có thể gỡ cài đặt hoàn toàn.\\n3. Mở màn hình gỡ cài đặt ứng dụng Android cho 4TreesTV.\\n\\nBạn muốn tiếp tục như thế nào?"</string>
     <string name="unit_row_one">"hàng"</string>
     <string name="unit_row_other">"hàng"</string>

@@ -14,7 +14,7 @@
 VERSION_CODE=62 VERSION_NAME=6.9 ./build.sh
 ```
 
-The script compiles resources (`aapt2`), Java (`javac`), dexes (`d8`), aligns and signs. Development
+The script compiles resources (`aapt2`), Java (`javac`), dexes (`R8`, which comes with `d8`), aligns and signs. Development
 builds use a local debug key; official releases are signed by the maintainers with a private key.
 Android only installs updates signed with the same key, so switching between a release and a
 development build needs an uninstall first.

@@ -1,0 +1,6 @@
+# Libraries from Maven Central: SHA-256, then the path. build.sh and build.ps1 download them and check them.
+f5cd63af2f343bfa13d41dbf50cfd251d2b99c4118fbe82b0e94ee0f93d1cc14 com/hierynomus/smbj/0.14.0/smbj-0.14.0.jar
+e4f70fd92849b52240048b8ebace0c9a17d3bb7b9c882b3c7778cec3458495f5 com/hierynomus/asn-one/0.6.0/asn-one-0.6.0.jar
+f065031a490c88c9b20d34f3c9c4eb6e0dffe329c090788c383574e1ac7c6bba net/engio/mbassador/1.3.0/mbassador-1.3.0.jar
+0818930dc8d7debb403204611691da58e49d42c50b6ffcfdce02dadb7c3c2b6c org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar
+8ca88a20788483873d925e2f9d2cb4c494dce6b000fe1e894e3b2459aa9e1e9e org/bouncycastle/bcprov-jdk15to18/1.79/bcprov-jdk15to18-1.79.jar

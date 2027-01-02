@@ -480,6 +480,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onResume() {
         super.onResume();
+        IdleBlank.onResume(this);
         if (!I18n.getLang(this).equals(activeLang) || !Scenes.getLook(this).equals(activeLook)) {
             recreate();
             return;
@@ -599,12 +600,17 @@ public class MainActivity extends Activity {
                     .setMessage(I18n.resourceString(this, R.string.text_the_home_button_on_the_remote_will_open))
                     .setPositiveButton(I18n.resourceString(this, R.string.text_make_home_screen), (d, w) -> Perms.requestDefaultHome(this))
                     .setNegativeButton(I18n.resourceString(this, R.string.text_not_now), null).show();
+        } else if (SetupActivity.done(this) && !PinLock.needsBootUnlock(this) && ThisTv.shouldAsk(this)) {
+            ThisTv.ask(this, () -> {
+                if (sceneHome != null) sceneHome.sceneView.invalidate();
+            });
         }
         handler.removeCallbacks(weatherTick);
         handler.post(weatherTick);
         LocalAdb.ensureKeepAliveWatchdog(this);
         LocalAdb.scheduleKeepAliveRepair(this, 1000L);
         AppUpdater.checkAutoUpdateIfNeeded(this);
+        PlexManager.syncIfDue(this);
         if (ambientShowcase || (getIntent() != null && "ambient".equals(getIntent().getStringExtra("panel")))) {
             if (getIntent() != null) getIntent().removeExtra("panel");
             enterAmbientShowcase();
@@ -646,6 +652,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onPause() {
         super.onPause();
+        IdleBlank.onPause(this);
         resumed = false;
         if (ambientShowcase && (android.os.SystemClock.uptimeMillis() - ambientEnterTime > 1000L)) {
             exitAmbientShowcase();
@@ -4108,6 +4115,7 @@ public class MainActivity extends Activity {
 
     @Override
     public boolean dispatchKeyEvent(KeyEvent ev) {
+        IdleBlank.touch();
         if (ambientShowcase) {
             if (ev == null) return true;
             int action = ev.getAction();

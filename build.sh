@@ -20,9 +20,26 @@ command -v javac >/dev/null || { echo "javac not found — install JDK 17+ or se
 
 rm -rf build && mkdir -p build/gen build/classes build/dex
 
+# Libraries: downloaded once, and used only if they match the SHA-256 in libs/libs.txt.
+LIBS=()
+while read -r sum path; do
+    [[ -z "$sum" || "$sum" == \#* ]] && continue
+    lib="libs/$(basename "$path")"
+    if ! echo "$sum  $lib" | sha256sum -c --status 2>/dev/null; then
+        curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 -o "$lib" "https://repo1.maven.org/maven2/$path"
+        echo "$sum  $lib" | sha256sum -c --status || { rm -f "$lib"; echo "$lib does not match libs/libs.txt." >&2; exit 1; }
+    fi
+    LIBS+=("$lib")
+done < libs/libs.txt
+LIBPATH="$(IFS=:; echo "${LIBS[*]}")"
+
+# The license and the credits go inside the APK, as the license asks.
+cp -R assets build/assets
+cp LICENSE NOTICE build/assets/
+
 "$BT/aapt2" compile --dir res -o build/res.zip
 "$BT/aapt2" link -o build/linked.apk -I "$JAR" --manifest AndroidManifest.xml \
-    -A assets --java build/gen --min-sdk-version 23 --target-sdk-version 34 \
+    -A build/assets --java build/gen --min-sdk-version 23 --target-sdk-version 34 \
     --version-code "${VERSION_CODE:-1}" --version-name "${VERSION_NAME:-$(tr -d '[:space:]' < version.txt)}" build/res.zip
 
 find res -type f -name 'provider_*' | while read -r f; do
@@ -34,10 +51,13 @@ done > build/aapt2_keep.cfg
     --collapse-resource-names --shorten-resource-paths \
     --resources-config-path build/aapt2_keep.cfg build/linked.apk
 
-javac -encoding UTF-8 --release 11 -classpath "$JAR" \
+javac -encoding UTF-8 --release 11 -classpath "$JAR:$LIBPATH" \
     -d build/classes $(find src build/gen -name '*.java')
-"$BT/d8" --release --min-api 23 --lib "$JAR" --output build/dex $(find build/classes -name '*.class')
-(cd build/dex && zip -q ../unsigned.apk classes.dex)
+jar cf build/classes.jar -C build/classes .
+# R8 comes with build-tools, in the same file as d8.
+java -cp "$BT/lib/d8.jar" com.android.tools.r8.R8 --release --min-api 23 --lib "$JAR" \
+    --pg-conf libs/r8.pro --output build/dex build/classes.jar "${LIBS[@]}"
+(cd build/dex && zip -q ../unsigned.apk classes*.dex)
 
 "$BT/zipalign" -f 4 build/unsigned.apk build/aligned.apk
 

@@ -197,7 +197,7 @@ tile turns solid white.
 
 ## Profiles
 
-- Up to **3 profiles**, each with a **unique emoji** on a pastel circle.
+- Up to **4 profiles**, each with a **unique emoji** on a pastel circle.
 - Each keeps its own app layout and hidden apps, background, carousel choices and Continue Watching.
 - The avatar opens a full-screen **Who's Watching?** switcher with large centred avatars over a
   blurred Home Screen and **+ Add User**. Long-press OK (or Menu) on a profile: Rename, Change

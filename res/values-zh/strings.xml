@@ -25,10 +25,8 @@
     <string name="text_align_center" formatted="false">"居中"</string>
     <string name="text_align_left" formatted="false">"居左"</string>
     <string name="text_align_right" formatted="false">"居右"</string>
-    <string name="text_all_341_models" formatted="false">"全部 341 个型号"</string>
     <string name="text_allow" formatted="false">"去允许…"</string>
     <string name="text_allowed" formatted="false">"已允许"</string>
-    <string name="text_already_disabled" formatted="false">" [已禁用]"</string>
     <string name="text_always_on" formatted="false">"始终开启"</string>
     <string name="text_ambient_colour_themes_028289" formatted="false">"氛围色彩主题…"</string>
     <string name="text_ambient_mode" formatted="false">"环境模式"</string>
@@ -37,7 +35,6 @@
     <string name="text_application" formatted="false">"应用信息"</string>
     <string name="text_applications" formatted="false">"应用"</string>
     <string name="text_apps_825c0a" formatted="false">"应用"</string>
-    <string name="text_apps_ebb18e" formatted="false">"个应用"</string>
     <string name="text_apps_using_nuvio" formatted="false">"使用 Nuvio 的应用"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"为每个遥控器按键分配单击 (1x)、双击 (2x) 和三击 (3x) 操作 — 例如打开控制中心、最近应用切换器或任意已安装应用。"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"分配单击 (1x)、双击 (2x) 和三击 (3x) 操作"</string>
@@ -62,12 +59,10 @@
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"选择应用后方显示的照片或氛围色彩主题。"</string>
     <string name="text_choose_how_you_want_your_home_screen_to" formatted="false">"选择您希望主屏幕呈现的外观样式。"</string>
     <string name="text_choose_image_44c803" formatted="false">"选择图片…"</string>
-    <string name="text_choose_tv_model_eb4b40" formatted="false">"选择电视型号"</string>
     <string name="text_choose_which_scenes_take_turns_behind_th" formatted="false">"选择在玻璃时钟后轮换显示的场景。"</string>
     <string name="text_choose_your_scenes" formatted="false">"选择场景"</string>
     <string name="text_classic" formatted="false">"经典"</string>
     <string name="text_classic_background" formatted="false">"经典背景"</string>
-    <string name="text_cleanyourtv_beta" formatted="false">"CLEANYOURTV（测试版）"</string>
     <string name="text_clear_aeec76" formatted="false">"晴朗"</string>
     <string name="text_clock" formatted="false">"时钟"</string>
     <string name="text_clock_font" formatted="false">"时钟字体"</string>
@@ -88,27 +83,19 @@
     <string name="text_dash_news" formatted="false">"实时新闻"</string>
     <string name="text_dash_top_media" formatted="false">"高分电影与剧集"</string>
     <string name="text_debloat_complete" formatted="false">"精简完成"</string>
-    <string name="text_debloat_status" formatted="false">"精简（Debloat）状态"</string>
-    <string name="text_debloat_tv_3ec289" formatted="false">"开始精简电视应用…"</string>
     <string name="text_default_home_screen_57e442" formatted="false">"默认主屏幕"</string>
     <string name="text_detected_automatically" formatted="false">"自动检测"</string>
     <string name="text_developer" formatted="false">"开发者"</string>
     <string name="text_disable" formatted="false">"禁用"</string>
-    <string name="text_disable_selected" formatted="false">"禁用所选应用"</string>
-    <string name="text_disabled_31f3e7" formatted="false">" [已禁用]"</string>
-    <string name="text_disabled_a89c2a" formatted="false">" [已禁用]"</string>
-    <string name="text_disabled_apps_backup" formatted="false">"已禁用应用备份记录"</string>
     <string name="text_do_not_disturb" formatted="false">"勿扰模式"</string>
     <string name="text_dock_rows" formatted="false">"程序坞行数"</string>
     <string name="text_don_t_show_weather" formatted="false">"不显示天气"</string>
     <string name="text_done" formatted="false">"完成"</string>
     <string name="text_double_tap_2x" formatted="false">"双击 (2x)"</string>
-    <string name="text_download_cleanyourtv" formatted="false">"下载 CleanYourTV"</string>
     <string name="text_each_scene_stays" formatted="false">"每个场景停留时间"</string>
     <string name="text_enable_adb_debugging" formatted="false">"启用 ADB 调试"</string>
     <string name="text_enable_in_accessibility" formatted="false">"在无障碍设置中启用…"</string>
     <string name="text_enable_in_accessibility_so_remapped_butt" formatted="false">"在无障碍中启用以在所有应用中使用映射按键"</string>
-    <string name="text_enabled" formatted="false">" [已启用]"</string>
     <string name="text_finish_setting_up" formatted="false">"完成设置"</string>
     <string name="text_get_started" formatted="false">"开始使用"</string>
     <string name="text_github_release_latest_version" formatted="false">"GitHub 最新版本"</string>
@@ -117,7 +104,6 @@
     <string name="text_good_evening" formatted="false">"晚上好"</string>
     <string name="text_good_morning" formatted="false">"早上好"</string>
     <string name="text_good_night" formatted="false">"晚安"</string>
-    <string name="text_google_tv_wi_fi_warning" formatted="false">"Google TV Wi-Fi 警告"</string>
     <string name="text_hidden_apps" formatted="false">"隐藏的应用"</string>
     <string name="text_hide_input" formatted="false">"隐藏输入源"</string>
     <string name="text_home_permissions" formatted="false">"主页与权限"</string>
@@ -132,7 +118,6 @@
     <string name="text_left" formatted="false">"居左"</string>
     <string name="text_let_s_set_up_tvos_launcher" formatted="false">"让我们开始设置 4TreesTV。"</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"关联使用同一 Nuvio 账号登录的 Nuvio 分支版本（如 Nuvio Native Legacy）。其程序坞图标将显示 Nuvio 的继续观看，搜索也会在其中打开影片。"</string>
-    <string name="text_live_cricket_scores" formatted="false">"板球实时比分"</string>
     <string name="text_location_873ca7" formatted="false">"位置"</string>
     <string name="text_long_press_volume_button_fix" formatted="false">"长按音量键修复"</string>
     <string name="text_look" formatted="false">"外观"</string>
@@ -156,9 +141,6 @@
     <string name="text_no_recent_apps_yet" formatted="false">"暂无最近使用的应用"</string>
     <string name="text_none" formatted="false">"无"</string>
     <string name="text_none_clear_action" formatted="false">"无（清除操作）"</string>
-    <string name="text_none_saved" formatted="false">"暂无记录"</string>
-    <string name="text_not_done" formatted="false">"未执行"</string>
-    <string name="text_not_done_select_tv_model_first" formatted="false">"未执行（请先选择电视型号）"</string>
     <string name="text_not_installed" formatted="false">"未安装"</string>
     <string name="text_not_on_this_tv" formatted="false">"此电视不支持"</string>
     <string name="status_off" formatted="false">"关闭"</string>
@@ -174,10 +156,8 @@
     <string name="text_open_4f0000" formatted="false">"打开"</string>
     <string name="text_open_55abf9" formatted="false">"打开"</string>
     <string name="text_open_android_tv_settings" formatted="false">"打开 Android TV 系统设置…"</string>
-    <string name="text_optional" formatted="false">" [可选]"</string>
     <string name="text_other_apps_5ccac2" formatted="false">"应用"</string>
     <string name="text_other_apps_bdcc9c" formatted="false">"应用"</string>
-    <string name="text_packages" formatted="false">"个包"</string>
     <string name="text_pair_now" formatted="false">"立即配对"</string>
     <string name="text_pair_repair_adb_connection" formatted="false">"配对 / 修复 ADB 连接"</string>
     <string name="text_people_3a2eb8" formatted="false">"用户"</string>
@@ -188,7 +168,6 @@
     <string name="text_press_on_an_app_to_close_it" formatted="false">"在应用上按 ▲ 将其关闭"</string>
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"请按下遥控器上要重新映射的按键…\n\n（方向键、OK 键和返回键保留用于正常导航。）"</string>
     <string name="text_quick_settings" formatted="false">"快捷设置"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"已重新连接 Wi-Fi（继续）"</string>
     <string name="text_recent_apps" formatted="false">"最近使用的应用"</string>
     <string name="text_recent_apps_switcher" formatted="false">"最近应用切换器"</string>
     <string name="text_recent_apps_switcher_overlay" formatted="false">"最近应用切换器（悬浮层）"</string>
@@ -211,22 +190,16 @@
     <string name="text_reset_settings_to_defaults" formatted="false">"恢复默认设置"</string>
     <string name="text_reset_to_default" formatted="false">"恢复默认"</string>
     <string name="text_reset_to_default_icon" formatted="false">"恢复默认图标"</string>
-    <string name="text_restore" formatted="false">"恢复 ›"</string>
-    <string name="text_restore_all_9e718c" formatted="false">"全部恢复"</string>
     <string name="text_restore_complete" formatted="false">"恢复完成"</string>
-    <string name="text_restore_debloated_apps_3d05c1" formatted="false">"恢复已精简的应用…"</string>
     <string name="text_right" formatted="false">"居右"</string>
     <string name="text_run_first_time_setup_again" formatted="false">"重新运行初始设置…"</string>
     <string name="text_save" formatted="false">"保存"</string>
-    <string name="text_scan_apps_adb" formatted="false">"扫描系统应用 (ADB)"</string>
     <string name="text_scenes" formatted="false">"场景"</string>
     <string name="text_screensaver" formatted="false">"屏幕保护程序"</string>
     <string name="text_scroll_for_more" formatted="false">"滚动查看更多 ›"</string>
     <string name="text_search_946f53" formatted="false">"搜索"</string>
     <string name="text_search_by_name" formatted="false">"按名称搜索"</string>
-    <string name="text_search_def46e" formatted="false">"搜索…"</string>
     <string name="text_search_for_a_city_or_town" formatted="false">"搜索城市或地区…"</string>
-    <string name="text_select_all_none" formatted="false">"全选 / 取消全选"</string>
     <string name="text_set_as_default" formatted="false">"设为默认…"</string>
     <string name="text_set_manually" formatted="false">"手动设置"</string>
     <string name="text_settings" formatted="false">"设置"</string>
@@ -235,14 +208,11 @@
     <string name="text_show_on_home_screen" formatted="false">"在主屏幕上显示"</string>
     <string name="text_single_tap_1x" formatted="false">"单击 (1x)"</string>
     <string name="text_skip_setup" formatted="false">"跳过设置"</string>
-    <string name="text_skip_setupwraith" formatted="false">"跳过 setupwraith"</string>
     <string name="text_sleep_timer_3ba051" formatted="false">"睡眠定时器"</string>
     <string name="text_sleep_timer_e034d8" formatted="false">"睡眠定时器"</string>
     <string name="text_small_clock" formatted="false">"小尺寸时钟"</string>
     <string name="text_sound" formatted="false">"声音"</string>
-    <string name="text_start" formatted="false">"开始 ›"</string>
     <string name="text_suggested" formatted="false">"推荐"</string>
-    <string name="text_tap_to_detect_select" formatted="false">"点击自动识别 / 选择…"</string>
     <string name="text_temperature" formatted="false">"温度单位"</string>
     <string name="text_this_resets_look_scenes_clock_and_langua" formatted="false">"这将把外观、场景、时钟和语言设置恢复为默认值。"</string>
     <string name="text_triple_tap_3x" formatted="false">"三击 (3x)"</string>
@@ -277,7 +247,6 @@
     <string name="text_weather_updating" formatted="false">"正在更新…"</string>
     <string name="text_welcome" formatted="false">"欢迎"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"Wi-Fi、画面、声音及其他电视设置"</string>
-    <string name="text_wi_fi_settings" formatted="false">"Wi-Fi 设置…"</string>
     <string name="text_you_re_all_set" formatted="false">"一切就绪"</string>
     <string name="weather_condition_sunny">"晴"</string>
     <string name="weather_condition_clear">"晴朗"</string>
@@ -302,8 +271,6 @@
     <string name="scene_night" formatted="false">"夜晚"</string>
     <string name="scene_rainforest_dawn" formatted="false">"雨林破晓"</string>
     <string name="scene_waterline" formatted="false">"水岸线"</string>
-    <string name="cyt_summary_done" formatted="false">"完成 (%1$s 个应用)"</string>
-    <string name="cyt_summary_not_done" formatted="false">"未执行 (%1$s/%2$s)"</string>
     <string name="dock_move_tooltip" formatted="false">"移动 %1$s  ·  Left/Right, OK when done"</string>
     <string name="dock_move_tooltip_empty" formatted="false">"移动   ·  Left/Right, OK when done"</string>
     <string name="profile_switch_to" formatted="false">"切换: %1$s"</string>
@@ -478,65 +445,17 @@
     <string name="control_item_search">"搜索 / 语音助手快捷方式"</string>
     <string name="control_item_settings">"设置快捷方式"</string>
     <string name="control_item_weather_panel">"天气面板（当前与明日）"</string>
-    <string name="cyt_all_count">"全部 (%1$s)"</string>
-    <string name="cyt_all_system_apps">"全部系统应用（%1$s — 点击以禁用 / 启用）"</string>
-    <string name="cyt_all_tv_models">"全部电视型号 (%1$s)"</string>
-    <string name="cyt_brand_oem">"品牌/OEM：%1$s"</string>
-    <string name="cyt_checking_model">"正在通过 ADB 检查 %1$s 的已安装软件包…"</string>
-    <string name="cyt_checking_model_empty">"正在通过 ADB 检查已安装软件包…"</string>
-    <string name="cyt_checking_model_wifi">"正在通过 ADB 检查 %1$s 的已安装软件包和 Wi-Fi 状态…"</string>
-    <string name="cyt_checking_model_wifi_empty">"正在通过 ADB 检查已安装软件包和 Wi-Fi 状态…"</string>
-    <string name="cyt_closest_matches_scanned">"最接近匹配（已扫描 %1$s 个应用）"</string>
-    <string name="cyt_core_package_warning">"%1$s (%2$s) 是核心系统软件包。\n\n禁用它可能导致系统设置、电视输入源异常或系统不稳定。仍要禁用吗？"</string>
-    <string name="cyt_core_package_warning_hebrew_fallback">"%1$s (%2$s) 是核心系统软件包。\n\n禁用它可能导致系统设置、电视输入源异常或系统不稳定。仍要禁用吗？"</string>
     <string name="cyt_critical_service_warning">"%1$s (%2$s) 是电视遥控器和蓝牙连接所必需的关键系统服务。\n\n在任何情况下都无法禁用。"</string>
-    <string name="cyt_critical_service_warning_hebrew_fallback">"%1$s (%2$s) 是电视遥控器和蓝牙连接所必需的关键系统服务。\n\n在任何情况下都无法禁用。"</string>
-    <string name="cyt_disable_selected_packages">"禁用所选软件包 (%1$s)"</string>
-    <string name="cyt_disabled_apps">"已禁用的应用（%1$s — 点击应用即可重新启用）"</string>
-    <string name="cyt_disabled_for_model">"已成功为 %2$s 禁用 %1$s 个软件包。\n\n• 已保存禁用应用列表（%3$s 个应用），可用于一键还原。\n• 已将软件包状态写入磁盘 (sync)。"</string>
-    <string name="cyt_disabled_for_model_empty">"已成功禁用 %1$s 个软件包。\n\n• 已保存禁用应用列表（%3$s 个应用），可用于一键还原。\n• 已将软件包状态写入磁盘 (sync)。"</string>
     <string name="cyt_disabling_progress">"正在禁用 (%1$s/%2$s)：\n%3$s"</string>
     <string name="cyt_enabling_progress">"正在启用 (%1$s/%2$s)：\n%3$s"</string>
-    <string name="cyt_model_search">"搜索：“%1$s” (%2$s)"</string>
-    <string name="cyt_models_count">"型号 (%1$s)"</string>
-    <string name="cyt_no_direct_model">"未找到与 %1$s 直接匹配的型号名称。请使用上方的“通过 ADB 扫描已安装系统应用”查找最接近的电视配置。"</string>
-    <string name="cyt_no_direct_model_empty">"未找到直接匹配的型号名称。请使用上方的“通过 ADB 扫描已安装系统应用”查找最接近的电视配置。"</string>
-    <string name="cyt_no_model_packages">"%1$s 中列出的软件包均未安装在此电视上。"</string>
-    <string name="cyt_no_model_packages_empty">"列表中包含的软件包均未安装在此电视上。"</string>
-    <string name="cyt_no_model_packages_scan">"%1$s (%2$s) 中列出的软件包均未安装在此电视上。\n\n是否要通过 ADB 扫描电视上已安装的应用，以查找最匹配的电视型号？"</string>
-    <string name="cyt_no_model_packages_scan_hebrew_fallback">"%1$s (%2$s) 中列出的软件包均未安装在此电视上。\n\n是否要通过 ADB 扫描电视上已安装的应用，以查找最匹配的电视型号？"</string>
-    <string name="cyt_oem_package_match">"%1$s/%2$s 个 OEM 软件包：%3$s"</string>
-    <string name="cyt_one_model_kept">"已保留 1 个型号 (%1$s) · 点击下载全部"</string>
-    <string name="cyt_package_match_reason">"%1$s/%2$s 个应用 (%3$s)"</string>
-    <string name="cyt_packages_on_tv">"此电视上的软件包 (%1$s)"</string>
-    <string name="cyt_page_number">"第 %1$s 页，共 %2$s 页"</string>
-    <string name="cyt_page_range">"第 %1$s / %2$s 页（第 %3$s–%4$s 项，共 %5$s 项）"</string>
     <string name="cyt_protected_package">"%1$s 是受保护的核心系统软件包，无法自动禁用。"</string>
-    <string name="cyt_reenable_model_packages">"重新启用 %1$s 中的所有软件包"</string>
-    <string name="cyt_reenable_model_packages_empty">"重新启用其中的所有软件包"</string>
-    <string name="cyt_restore_all_saved_packages">"还原所有已保存软件包 (%1$s)"</string>
-    <string name="cyt_restore_model_confirmation">"未找到已保存的禁用应用列表。\n\n还原将使用您所选的电视型号 (%1$s)，并通过 ADB 重新启用其 %2$s 个软件包。"</string>
-    <string name="cyt_restore_model_confirmation_empty">"未找到已保存的禁用应用列表。\n\n还原将使用您所选的电视型号，并通过 ADB 重新启用其 %2$s 个软件包。"</string>
-    <string name="cyt_restore_model_list">"还原型号列表 (%1$s)"</string>
-    <string name="cyt_restore_package_count">"还原 (%1$s 个软件包)"</string>
-    <string name="cyt_restore_saved">"还原已保存 (%1$s)"</string>
-    <string name="cyt_restore_saved_confirmation">"找到已保存的禁用应用数据（%1$s 个软件包）。\n\n是否通过 ADB 重新启用全部 %1$s 个已保存软件包？"</string>
-    <string name="cyt_restore_saved_disabled_apps">"还原已保存的禁用应用（%1$s 个软件包）"</string>
-    <string name="cyt_restore_selected_model">"还原所选型号配置（%1$s — %2$s 个软件包）"</string>
-    <string name="cyt_restore_selected_model_empty">"还原所选型号配置（%2$s 个软件包）"</string>
     <string name="cyt_restore_success">"已在此电视上重新启用 %1$s 个软件包，并将状态写入磁盘 (sync)。"</string>
-    <string name="cyt_select_apps_for_model">"选择要禁用的应用 — %1$s（找到 %2$s 个）"</string>
-    <string name="cyt_select_apps_for_model_empty">"选择要禁用的应用（找到 %2$s 个）"</string>
-    <string name="cyt_selected_model">"已选型号：%1$s"</string>
-    <string name="cyt_selected_model_empty">"已选型号："</string>
-    <string name="cyt_similar_apps_scanned">"系统应用相似的型号（已扫描 %1$s 个应用）"</string>
     <string name="cyt_starting_disable">"正在开始通过 ADB 精简 %1$s 个软件包…"</string>
     <string name="cyt_starting_restore">"正在通过 ADB 重新启用 %1$s 个软件包…"</string>
     <string name="folder_no_image_files">"此文件夹中没有图片文件 (%1$s)"</string>
     <string name="folder_select_shuffle_count">"选择此文件夹并随机轮播（%1$s 张图片）"</string>
     <string name="folder_shuffle_enabled">"已启用文件夹随机轮播：%1$s"</string>
     <string name="folder_shuffle_enabled_empty">"已启用文件夹随机轮播："</string>
-    <string name="football_favorite_team_added">"已添加收藏球队：%1$s"</string>
     <string name="launcher_desc_amazon_fire_os_home_button_interceptor">"Amazon Fire OS 主页键拦截器"</string>
     <string name="launcher_desc_amazon_oem_tv_home_screen">"Amazon OEM 电视主屏幕"</string>
     <string name="launcher_desc_amlogic_oem_tv_box_home_caution_disabling_may_bootloop_some">"Amlogic OEM 电视盒子主屏幕 — 注意：禁用可能导致部分盒子无限重启；请先尝试“设为默认 + 开机启动”"</string>
@@ -561,17 +480,13 @@
     <string name="launcher_desc_zeasn_oem_tv_home_screen">"Zeasn OEM 电视主屏幕"</string>
     <string name="lock_folder_shuffle_enabled">"已启用锁屏文件夹随机轮播：%1$s"</string>
     <string name="lock_folder_shuffle_enabled_empty">"已启用锁屏文件夹随机轮播："</string>
-    <string name="message_all_1_s_tv_models">"全部 %1$s 款电视型号"</string>
     <string name="message_app_back_home">"%1$s 已回到主屏幕"</string>
     <string name="message_app_hidden">"已隐藏 %1$s（设置 &gt; 应用 &gt; 已隐藏应用）"</string>
     <string name="message_app_moved_to_other_apps">"已将 %1$s 移至“应用”"</string>
     <string name="message_app_not_installed">"此电视未安装 %1$s"</string>
     <string name="message_app_restored_home">"%1$s 已还原至主屏幕。"</string>
-    <string name="message_board_device_1_s">"主板/设备：%1$s"</string>
-    <string name="message_browse_search_all_1_s_tv_models">"浏览 / 搜索全部 %1$s 款电视型号"</string>
     <string name="message_cannot_open_app">"无法打开 %1$s"</string>
     <string name="message_cannot_switch_input">"无法切换至 %1$s"</string>
-    <string name="message_choose_closest_tv_model_1_s">"选择最接近的电视型号 — %1$s"</string>
     <string name="message_cloud_sign_in">"登录 %1$s"</string>
     <string name="message_cloud_sign_in_instructions">"要登录，请在主屏幕上选中 %1$s 磁贴并扫描二维码。"</string>
     <string name="message_cloud_sign_out_details">"程序坞上的“继续观看”将不再显示您的 %1$s 内容。%1$s 应用本身仍保持登录状态。"</string>
@@ -580,33 +495,18 @@
     <string name="message_cloud_unreachable">"无法连接到 %1$s"</string>
     <string name="message_cloud_unreachable_retry">"无法连接到 %1$s。请再次选中该磁贴重试。"</string>
     <string name="message_connected_paired_port_1_s_open">"已连接并配对（端口 %1$s 已开放）"</string>
-    <string name="message_could_not_download_cleanyourtv_from_github_1_s">"无法从 GitHub 下载 CleanYourTV。\n\n%1$s"</string>
     <string name="message_delete_profile">"要删除“%1$s”吗？"</string>
-    <string name="message_deleting_unnecessary_model_files_1_s_2_s">"正在删除多余的型号文件… (%1$s / %2$s)"</string>
-    <string name="message_downloaded_1_s_tv_models_ready">"已下载（%1$s 款电视型号已就绪）"</string>
-    <string name="message_downloading_to_download_folder_1_s">"正在下载到 Download 文件夹… (%1$s)"</string>
-    <string name="message_exact_tv_model_found_and_selected_automatically">"已找到完全匹配的电视型号并自动选中：\n\n• %1$s (%2$s)\n%3$s"</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an">"“保持活跃”会监控无障碍服务，并在电视将其关闭时自动恢复。\n\n✓ 由于此电视已授予 WRITE_SECURE_SETTINGS 权限，“保持活跃”可直接在进程内修复无障碍服务，无需保持网络 ADB（端口 5555）开启。"</string>
     <string name="message_location_set">"位置已设为 %1$s。"</string>
-    <string name="message_model_1_s">"型号：%1$s"</string>
-    <string name="message_no_disabled_app_list_has_been_saved_by_cleanyour">"CleanYourTV 尚未保存任何禁用应用列表。\n\n运行“开始精简”后，每个被禁用的软件包都会记录在此处，方便您查看、单独重新启用或全部还原。"</string>
     <string name="message_no_place_found">"未找到“%1$s”相关地点。"</string>
-    <string name="message_no_saved_disabled_app_backup_was_found_and_no_tv">"未找到已保存的禁用应用备份，且未选择电视型号。\n\n请先选择您的电视型号，以便“还原”确定要重新启用哪些软件包。"</string>
     <string name="message_not_available_on_tv">"此电视上不可用"</string>
-    <string name="message_oem_family_1_s">"OEM 系列：%1$s"</string>
-    <string name="message_on_google_tv_sets_wi_fi_networks_saved_during_in">"在 Google TV 设备上，初始设置期间保存的 Wi-Fi 网络归属于 com.google.android.tungsten.setupwraith。禁用 setupwraith 以防止原生 Google TV 启动器恢复时，会删除由其持有的 Wi-Fi 网络。\n\n禁用 setupwraith 之前：\n1. 打开 Wi-Fi 设置 → 选择您的 Wi-Fi 网络 → 忘记网络。\n2. 重新连接您的 Wi-Fi 网络（此后将归属于 com.android.tv.settings）。\n3. 返回此处并点击“我已忘记并重新添加 Wi-Fi — 继续”。"</string>
     <string name="message_persistent_adb_mode_keep_port_1_s_open">"持久 ADB 模式（保持端口 %1$s 开放）"</string>
     <string name="message_port_1_s_open_ready_to_pair">"端口 %1$s 已开放 · 可配对"</string>
-    <string name="message_product_1_s">"产品：%1$s"</string>
     <string name="message_refreshing">"正在刷新"</string>
     <string name="message_removed">"已移除 %1$s"</string>
-    <string name="message_scanning_installed_system_packages_over_adb_and">"正在通过 ADB 扫描已安装的系统软件包，并与 %1$s 款电视型号进行比对…"</string>
     <string name="message_security_warning_keep_alive_monitors_and_restore">"安全警告：\n\n如果电视在后台关闭权限，“保持活跃”会监控并恢复这些权限。\n\n在未授予 WRITE_SECURE_SETTINGS 的情况下，“保持活跃”需要在您的家庭网络上保持开启网络调试（端口 5555 的 ADB）。为了更安全，请先在安全模式下运行“配对 / 修复 ADB”，以授予 WRITE_SECURE_SETTINGS 并关闭端口 5555。\n\n仍要启用“保持活跃”吗？"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"所选电视文件缺失 (%1$s) — 请重新下载 CleanYourTV"</string>
-    <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"已选电视型号：\n%1$s\n\n是否删除其他不需要的 CleanYourTV 型号文件以释放存储空间？"</string>
     <string name="message_sleep_off_in_minutes">"%1$s 分钟后关闭"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over">"此操作将通过本地 ADB 运行 \'settings put global adb_enabled 0\'，并验证家庭网络上的端口 5555 已关闭。\n\n如果已授予 WRITE_SECURE_SETTINGS，4TreesTV 将继续在进程内修复无障碍服务，无需使用 ADB！\n\n提示：为了获得最高安全性，您还可以打开“开发者选项”并点击“撤销 USB 调试授权”。"</string>
-    <string name="message_unzipping_tv_models_in_download_folder_1_s_files">"正在 Download 文件夹中解压电视型号…（%1$s 个文件）"</string>
     <string name="message_update_available_details">"GitHub 上有可用的新版本 4TreesTV。\n当前版本：v%1$s  →  新版本：v%2$s\n\n%3$s"</string>
     <string name="message_update_changelog">"更新日志 — v%1$s"</string>
     <string name="message_update_current">"已是最新版本 (v%1$s)"</string>
@@ -614,7 +514,6 @@
     <string name="message_update_installing_adb">"正在通过 ADB 自动安装更新 v%1$s…"</string>
     <string name="message_update_signature_mismatch">"下载的更新 (v%1$s) 与已安装应用的签名密钥不同。\n\nAndroid 要求在更改签名前先卸载现有版本。如需安装，请先在“设置 -&gt; 备份与还原”中备份您的设置，然后再重新安装。"</string>
     <string name="message_use_arrows_to_move">"使用方向键移动 · 完成后按 OK"</string>
-    <string name="message_warning_manual_debloat_lists_all_system_apps_ins">"警告：手动精简会列出电视上安装的全部系统应用。\n\n• 仅在您确切了解操作后果时再禁用软件包。\n• 禁用核心 Android 系统服务、电视输入源/调谐器服务或设置软件包，可能导致 HDMI 输入、Wi-Fi、遥控器失效，甚至导致无限重启。\n\n是否自担风险继续？"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio">"WRITE_SECURE_SETTINGS 及所有启动器权限现已激活，出于安全考虑，ADB（端口 5555）已关闭。\n\n提示：为了获得最高安全性，您还可以在“开发者选项”中选择“撤销 USB 调试授权”。"</string>
     <string name="message_your_current_tvos_launcher_settings_have_been_sa">"您当前的 4TreesTV 设置已保存至：\n\n%1$s"</string>
     <string name="network_no_internet">"无网络连接"</string>
@@ -843,7 +742,7 @@
     <string name="settings_restore_from_folder">"从此文件夹恢复 (%1$s)"</string>
     <string name="settings_restored_from_path">"已成功从以下路径恢复设置：\\n%1$s"</string>
     <string name="setup_adb_close_steps">"1. 打开电视“设置” → “系统” → “关于”，连续点击“版本号”7 次以解锁开发者选项。\\n2. 打开“设置” → “系统” → “开发者选项”，启用 USB 调试 / 网络调试。\\n3. 返回此处并选择“立即授予权限”（设置完成后将自动关闭 ADB 端口 5555）。"</string>
-    <string name="setup_adb_keep_steps">"1. 打开电视“设置” → “系统” → “关于”，连续点击“版本号”7 次以解锁开发者选项。\\n2. 打开“设置” → “系统” → “开发者选项”，启用 USB 调试 / 网络调试。\\n3. 返回此处并选择“立即授予权限”（ADB 将保持开启以供 CleanYourTV 使用）。"</string>
+    <string name="setup_adb_keep_steps">"1. 打开电视“设置” → “系统” → “关于”，连续点击“版本号”7 次以解锁开发者选项。\\n2. 打开“设置” → “系统” → “开发者选项”，启用 USB 调试 / 网络调试。\\n3. 返回此处并选择“立即授予权限”（ADB 将保持开启以供 4TreesTV 使用）。"</string>
     <string name="text_1_set_tvos_launcher_as_default_via_local">"1. 通过本地 ADB 将 4TreesTV 设为默认启动器"</string>
     <string name="text_2_disable_system_launchers_google_tv_and">"2. 禁用系统启动器 (Google TV / Android TV / OEM)"</string>
     <string name="text_3_days">"3 天"</string>
@@ -854,7 +753,6 @@
     <string name="text_accessibility">"无障碍"</string>
     <string name="text_accessibility_service_bb9182">"无障碍服务"</string>
     <string name="text_account">"账户"</string>
-    <string name="text_actions">"操作"</string>
     <string name="text_active_set_as_default_home_launcher">"已启用 — 已设为默认主屏幕启动器"</string>
     <string name="text_active_works_in_all_apps">"已启用（在所有应用中生效）"</string>
     <string name="text_activities_in">"活动位于 "</string>
@@ -875,34 +773,27 @@
     <string name="text_add_a_person_ef7edb">"添加成员…"</string>
     <string name="text_add_as_many_custom_wallpapers_as_you_wan">"随心添加任意数量的自定义壁纸，无数量限制"</string>
     <string name="text_add_custom_subreddit">"添加自定义子版块…"</string>
-    <string name="text_add_favorite_football_team_0ba5b6">"添加喜爱的足球队…"</string>
-    <string name="text_add_favorite_football_team_56b172">"添加喜爱的足球队"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho">"通过同一 Wi-Fi 下的手机或电脑添加图片、视频或网页。"</string>
     <string name="text_add_new_wallpaper">"添加新壁纸…"</string>
     <string name="text_add_subreddit">"添加子版块"</string>
     <string name="text_add_user">"添加用户"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"已添加自定义壁纸 #%s。"</string>
     <string name="text_adds_a_presentation_card_to_home">"在主屏幕添加展示卡片"</string>
-    <string name="text_advanced_981d59">"高级 ›"</string>
     <string name="text_align_dynamic">"动态"</string>
     <string name="text_all_button_mappings_cleared">"已清除所有按键映射。"</string>
     <string name="text_all_disabled_s" formatted="false">"已全部停用 (%s)"</string>
     <string name="text_all_permissions_granted_automatically">"所有权限已自动授予！"</string>
-    <string name="text_all_s" formatted="false">"全部 (%s)"</string>
     <string name="text_ambient_colour_themes_930057">"环境色彩主题"</string>
     <string name="text_ambient_mode_standby">"环境模式 / 待机显示"</string>
     <string name="text_ambient_themes">"环境主题"</string>
     <string name="text_and_enter">" 并输入："</string>
-    <string name="text_android_accessibility_suite_talkback_opt">"Android 无障碍套件 / TalkBack（可选）"</string>
     <string name="text_android_power_menu">"Android 电源菜单"</string>
     <string name="text_android_power_menu_shutdown_reboot_stand">"Android 电源菜单（关机 / 重启 / 待机）"</string>
-    <string name="text_android_tv_remote_service_optional_keep">"Android TV 遥控服务（可选 — 若使用 Google TV 手机遥控器请保留）"</string>
     <string name="text_app_icon_editor">"应用图标编辑器"</string>
     <string name="text_app_icon_reset_to_default">"应用图标已恢复默认"</string>
     <string name="text_app_icon_updated">"应用图标已更新"</string>
     <string name="text_app_info_c575c9">"应用信息"</string>
     <string name="text_app_layout_reset_to_default">"应用布局已恢复默认。"</string>
-    <string name="text_app_name_or_package_name">"应用名称或包名…"</string>
     <string name="text_app_switch_recents_187">"应用切换 / 最近任务 (187)"</string>
     <string name="text_appearance">"外观"</string>
     <string name="text_apply">"应用"</string>
@@ -929,13 +820,11 @@
     <string name="text_backup_settings_to_download">"将设置备份至 Download 文件夹"</string>
     <string name="text_big_clock_night_scene_style">"大时钟（夜景样式）"</string>
     <string name="text_black">"黑色"</string>
-    <string name="text_bloatware_background_service">"预装冗余软件 / 后台服务"</string>
     <string name="text_blue">"蓝色"</string>
     <string name="text_blue_button">"蓝色键"</string>
     <string name="text_bluetooth">"蓝牙"</string>
     <string name="text_bm_inputs_overlay">"电视输入源面板（悬浮层）"</string>
     <string name="text_bookmark_favorite">"书签 / 收藏"</string>
-    <string name="text_browse_all_341_tv_models">"浏览全部 341 款电视型号"</string>
     <string name="text_built_in_actions">"内置操作"</string>
     <string name="text_button_mapper_accessibility_service">"按键映射无障碍服务"</string>
     <string name="text_button_mapper_control_panel_accessibilit">"按键映射与控制面板（无障碍）"</string>
@@ -950,7 +839,6 @@
     <string name="text_change_any_of_this_later_in_settings_fro">"您可以随时通过控制中心内的齿轮图标进入“设置”进行更改。"</string>
     <string name="text_change_colour">"更改颜色"</string>
     <string name="text_change_emoji">"更改表情符号"</string>
-    <string name="text_change_model">"更改型号…"</string>
     <string name="text_channel_down">"频道减"</string>
     <string name="text_channel_up">"频道加"</string>
     <string name="text_channels">"频道"</string>
@@ -968,11 +856,8 @@
     <string name="text_choose_image_d3f17f">"选择图片 ›"</string>
     <string name="text_choose_lock_screen_folder_to_shuffle">"选择要随机轮换的锁屏文件夹"</string>
     <string name="text_choose_lock_screen_image">"选择锁屏图片"</string>
-    <string name="text_choose_tv_model_6fead7">"选择电视型号…"</string>
-    <string name="text_choose_tv_model_fcb2e7">"选择电视型号…"</string>
     <string name="text_choose_tvos_launcher_when_asked">"提示时请选择 4TreesTV"</string>
     <string name="text_choose_wallpaper_folder_to_shuffle">"选择要随机轮换的壁纸文件夹"</string>
-    <string name="text_chromecast_built_in_google_cast_receiver">"Chromecast built-in / Google Cast 接收器（可选 — 若需从手机投屏请保留）"</string>
     <string name="text_city_name_e_g_istanbul">"城市名称，例如 Istanbul"</string>
     <string name="text_classic_clock_weather">"经典时钟与天气"</string>
     <string name="text_classic_custom_wallpaper">"经典自定义壁纸"</string>
@@ -980,15 +865,8 @@
     <string name="text_classic_photo">"经典照片"</string>
     <string name="text_classic_top_shelf">"经典顶部展架"</string>
     <string name="text_classic_wallpapers">"经典壁纸"</string>
-    <string name="text_clean_up_space">"清理空间？"</string>
-    <string name="text_cleaning_up_files">"正在清理文件…"</string>
-    <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de">"CleanYourTV（测试版）无需电脑，直接通过本地 ADB 在电视上运行 CleanYourTV 精简方案。选择您的电视型号（或按已安装的系统应用包名扫描），即可停用原厂启动器或预装冗余软件，并可随时一键恢复。"</string>
-    <string name="text_cleanyourtv_downloaded_to_download_folde">"CleanYourTV 已下载至 Download 文件夹。"</string>
-    <string name="text_cleanyourtv_files_missing">"缺少 CleanYourTV 文件"</string>
     <string name="text_clear_all_remapped_buttons">"清除所有重映射按键"</string>
     <string name="text_clear_continue_watching_history">"清除“继续观看”历史记录"</string>
-    <string name="text_clear_filter">"清除筛选"</string>
-    <string name="text_clear_filter_show_all">"清除筛选（显示全部）"</string>
     <string name="text_clock_alignment">"时钟对齐方式"</string>
     <string name="text_close_adb_disable_port_5555">"关闭 ADB（禁用 5555 端口）"</string>
     <string name="text_close_adb_now">"立即关闭 ADB"</string>
@@ -1004,8 +882,6 @@
     <string name="text_control_center">"控制中心"</string>
     <string name="text_control_panel_actions_and_items_reset_to">"控制面板操作和项目已恢复默认。"</string>
     <string name="text_control_panel_items_show_hide">"控制面板项目（显示 / 隐藏）"</string>
-    <string name="text_core_system_package">"核心系统组件"</string>
-    <string name="text_core_system_package_disabling_may_affect">"核心系统组件 — 停用可能会影响系统稳定性"</string>
     <string name="text_could_not_check_for_updates">"无法检查更新。"</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw">"无法连接到 ADB — 请开启 USB/网络调试，或使用第 3 步 / 第 4 步。"</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75">"无法连接到 5555 端口的本地 ADB。\\n\\n请确保已在“开发者选项”中开启“USB 调试 / 网络调试”，然后重试 — 或选择“手动设置”。"</string>
@@ -1024,8 +900,6 @@
     <string name="text_cp_bg_transparent">"透明"</string>
     <string name="text_create_your_profile">"创建您的个人资料"</string>
     <string name="text_critical_system_service">"关键系统服务"</string>
-    <string name="text_critical_system_service_protected">" [关键系统服务 — 受保护]"</string>
-    <string name="text_critical_system_service_protected_cannot">"关键系统服务 — 受保护（无法停用）"</string>
     <string name="text_currently_synced_to_d6cd7b">"当前同步至："</string>
     <string name="text_custom_background_updated">"自定义背景已更新。"</string>
     <string name="text_custom_folder_shuffle">"自定义与文件夹轮换"</string>
@@ -1041,10 +915,8 @@
     <string name="text_custom_wallpaper_settings">"自定义壁纸设置…"</string>
     <string name="text_custom_wallpapers_unlimited">"自定义壁纸（无数量限制）"</string>
     <string name="text_dark">"深色"</string>
-    <string name="text_dash_football">"足球赛事"</string>
     <string name="text_dashboard_widgets">"仪表盘小组件"</string>
     <string name="text_date_time">"日期与时间"</string>
-    <string name="text_debloat_tv_af7d50">"精简电视 — "</string>
     <string name="text_debloating_tv">"正在精简电视…"</string>
     <string name="text_default">"默认"</string>
     <string name="text_default_ambient_mode">"默认（环境模式）"</string>
@@ -1060,20 +932,17 @@
     <string name="text_depth_effect_foreground_png">"景深效果前景 (PNG) #"</string>
     <string name="text_depth_effect_foreground_removed">"已移除景深效果前景。"</string>
     <string name="text_depth_effect_foreground_updated">"已更新景深效果前景。"</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o">"检测到：您当前的 Wi-Fi 网络归属于 setupwraith (cname=com.google.android.tungsten.setupwraith)。\\n\\n"</string>
     <string name="text_developer_options">"开发者选项…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a">"未听清 — 请按麦克风键重试"</string>
     <string name="text_disable_all">"全部停用 ›"</string>
     <string name="text_disable_all_stock_launchers">"停用所有原厂启动器"</string>
     <string name="text_disable_all_stock_launchers_set_tvos_lau">"停用所有原厂启动器并将 4TreesTV 设为主屏幕"</string>
-    <string name="text_disable_anyway">"仍然停用"</string>
     <string name="text_disable_stock_tv_launchers_tcl_philips_g">"停用电视原厂启动器（TCL / Philips / Google TV）"</string>
     <string name="text_disable_system_launchers_072c87">"停用系统启动器"</string>
     <string name="text_disable_system_launchers_13dcb9">"停用系统启动器"</string>
     <string name="text_disable_system_launchers_e1810e">"停用系统启动器…"</string>
     <string name="text_disabled_62ff42">"已停用"</string>
     <string name="text_disabled_ae652f">"已停用"</string>
-    <string name="text_disabled_apps_record">"已停用应用记录"</string>
     <string name="text_disabled_tap_to_enable_85233e">" [已停用 — 点击启用]"</string>
     <string name="text_disabled_tap_to_enable_ad587c">" [已停用 — 点击启用]"</string>
     <string name="text_disabling_package">"正在停用软件包…"</string>
@@ -1085,16 +954,7 @@
     <string name="text_dock_size">"程序坞大小"</string>
     <string name="text_down">"向下"</string>
     <string name="text_download">"下载"</string>
-    <string name="text_download_all_tv_models_again">"重新下载所有电视型号数据？"</string>
-    <string name="text_download_cleanyourtv_first">"请先下载 CleanYourTV"</string>
-    <string name="text_download_cleanyourtv_now">"立即下载 CleanYourTV"</string>
-    <string name="text_download_cleanyourtv_required">"需要下载 CleanYourTV"</string>
-    <string name="text_download_failed">"下载失败"</string>
-    <string name="text_downloading_cleanyourtv">"正在下载 CleanYourTV…"</string>
-    <string name="text_downloading_to_download_folder">"正在下载至 Download 文件夹…"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input">"例如：85（播放/暂停）、164（静音）、178（电视输入源）"</string>
-    <string name="text_e_g_tcl_philips_sony_hisense_xiaomi">"例如：tcl、philips、sony、hisense、xiaomi…"</string>
-    <string name="text_e_g_tcl_sony_hisense_xiaomi_philips_skyw">"例如：tcl、sony、hisense、xiaomi、philips、skyworth…"</string>
     <string name="text_each_person_keeps_their_own_keep_watchin">"每位用户各自保留自己的“继续观看”行及应用顺序。"</string>
     <string name="text_each_tv_brand_uses_different_package_and">"不同电视品牌的 Wi-Fi、蓝牙、声音、输入源和微光模式使用的软件包和活动名称各不相同。您也可以将“锁屏”设为微光模式（适用于未内置微光模式的电视），并单独开启或关闭控制面板中的各个项目。"</string>
     <string name="text_each_wallpaper_stays">"每张壁纸停留"</string>
@@ -1120,36 +980,16 @@
     <string name="text_enabling_package">"正在启用软件包…"</string>
     <string name="text_endpoint_not_found">"未找到端点"</string>
     <string name="text_enter_android_key_code">"输入 Android 按键代码"</string>
-    <string name="text_enter_any_club_or_national_team">"输入任意俱乐部或国家队…"</string>
-    <string name="text_exact_model_code_match">"型号代码精确匹配"</string>
-    <string name="text_exact_model_match">"型号精确匹配"</string>
     <string name="text_fast_forward">"快进"</string>
     <string name="text_fetching_next_reddit_wallpaper">"正在获取下一张 Reddit 壁纸…"</string>
-    <string name="text_filter_all_matches">"筛选：全部比赛"</string>
     <string name="text_filter_b3bfd1">"筛选"</string>
-    <string name="text_filter_bf262c">"筛选 ›"</string>
-    <string name="text_filter_favorites">"筛选：★ 收藏"</string>
-    <string name="text_filter_system_apps_b26cf2">"筛选系统应用…"</string>
-    <string name="text_filter_system_apps_f2c530">"筛选系统应用"</string>
-    <string name="text_filter_tv_models">"筛选电视型号"</string>
     <string name="text_fix_home_button_launch_tvos_launcher">"修复主屏幕键（启动 4TreesTV）"</string>
     <string name="text_folder_shuffle">"文件夹随机轮播"</string>
-    <string name="text_football_fav_teams">"收藏球队"</string>
-    <string name="text_football_loading">"正在加载赛程…"</string>
-    <string name="text_football_no_matches">"暂无已安排的比赛"</string>
     <string name="text_forecast_provider">"天气预报来源"</string>
     <string name="text_found_from_your_internet_connection">"已根据您的网络连接自动定位"</string>
     <string name="text_free_forecast_service_no_account_needed">"免费天气预报服务，无需账号"</string>
-    <string name="text_generic_android_tv_google_tv_profile">"通用 Android TV / Google TV 配置"</string>
     <string name="text_get">"获取"</string>
     <string name="text_getting_the_weather">"正在获取天气…"</string>
-    <string name="text_google_assistant_voice_search_optional">"Google Assistant / 语音搜索（可选）"</string>
-    <string name="text_google_play_games_optional">"Google Play 游戏（可选）"</string>
-    <string name="text_google_telemetry_diagnostics">"Google 遥测与诊断"</string>
-    <string name="text_google_tv_notice_setupwraith_wi_fi_check">"ℹ️ Google TV 提示（setupwraith Wi-Fi 检测）：\n\n"</string>
-    <string name="text_google_tv_setup_wizard_launcher_watchdog">"Google TV 设置向导与启动器守护进程"</string>
-    <string name="text_google_tv_store_movies_tv">"Google TV 商店 / 影视"</string>
-    <string name="text_google_tv_wi_fi_notice">"GOOGLE TV WI-FI 提示"</string>
     <string name="text_grant_all">"全部授权 ›"</string>
     <string name="text_grant_all_files_access">"授予所有文件访问权限…"</string>
     <string name="text_grant_all_permissions_via_local_adb">"通过本地 ADB 授予所有权限"</string>
@@ -1182,7 +1022,6 @@
     <string name="text_hourly_forecast">"逐小时预报"</string>
     <string name="text_how_to_watch">"观看方式"</string>
     <string name="text_humidity">"湿度 "</string>
-    <string name="text_i_understand_open_manual_debloat">"我已了解 — 打开手动精简"</string>
     <string name="text_images">"张图片"</string>
     <string name="text_images_videos_and_webpages_sent_from_any">"从同一 Wi-Fi 下的任意手机或电脑发送的图片、视频和网页。可供本电视上的所有人查看。"</string>
     <string name="text_in_control_center_needs_location_access">"位于控制中心（需要位置权限）"</string>
@@ -1202,18 +1041,16 @@
     <string name="text_keep_alive_disabled">"保活已停用。"</string>
     <string name="text_keep_alive_enabled">"保活已启用。"</string>
     <string name="text_keep_screen_awake">"保持屏幕常亮"</string>
-    <string name="text_keeps_network_adb_enabled_for_cleanyourt">"保持网络 ADB 开启以供 CleanYourTV 精简系统应用（注意：会在局域网开放 5555 端口）"</string>
+    <string name="text_keeps_network_adb_enabled_for_cleanyourt">"保持网络 ADB 开启以供 4TreesTV 精简系统应用（注意：会在局域网开放 5555 端口）"</string>
     <string name="text_key">"按键: "</string>
     <string name="text_l">"低:"</string>
     <string name="text_last_channel">"上一个频道"</string>
     <string name="text_launch_automatically_on_system_boot">"开机自动启动"</string>
     <string name="text_listening">"正在聆听…"</string>
     <string name="text_live_news_headlines">"实时新闻头条"</string>
-    <string name="text_loading_cricket_scores">"正在加载板球比分…"</string>
     <string name="text_loading_imdb_top">"正在加载 IMDb 榜单…"</string>
     <string name="text_loading_next_reddit_wallpaper">"正在加载下一张 Reddit 壁纸…"</string>
     <string name="text_loading_top_headlines">"正在加载热门头条…"</string>
-    <string name="text_loading_tv_models">"正在加载电视型号…"</string>
     <string name="text_lock_now">"立即锁屏"</string>
     <string name="text_lock_screen">"锁屏"</string>
     <string name="text_lock_screen_options">"锁屏选项"</string>
@@ -1227,10 +1064,6 @@
     <string name="text_make_tvos_launcher_default_home">"将 4TreesTV 设为默认主屏幕"</string>
     <string name="text_make_tvos_launcher_your_home_screen">"将 4TreesTV 设为您的主屏幕？"</string>
     <string name="text_manage_system_apps_in_tv_settings">"在电视设置中管理系统应用…"</string>
-    <string name="text_manual_debloat_all_system_apps_22aced">"手动精简（所有系统应用）"</string>
-    <string name="text_manual_debloat_all_system_apps_99b35c">"手动精简（所有系统应用）…"</string>
-    <string name="text_manual_debloat_warning">"手动精简警告"</string>
-    <string name="text_matching_models_for">"匹配型号： "</string>
     <string name="text_matching_places">"匹配地点"</string>
     <string name="text_media_file_is_missing_for_slide">"幻灯片缺少媒体文件"</string>
     <string name="text_media_item_not_found">"未找到媒体项目"</string>
@@ -1245,14 +1078,12 @@
     <string name="text_mode_manual_setup_without_adb">"模式：手动设置（不使用 ADB）"</string>
     <string name="text_mode_persistent_adb_setup_keep_adb_open">"模式：持久 ADB 设置（保持 ADB 开启）"</string>
     <string name="text_mode_secure_auto_setup_close_adb_recomme">"模式：安全自动设置并关闭 ADB（推荐）"</string>
-    <string name="text_models_by_system_app_similarity">"按系统应用相似度排序的型号"</string>
     <string name="text_movie">"电影"</string>
     <string name="text_movies_tv">"电影与剧集"</string>
     <string name="text_mute_unmute_164">"静音 / 取消静音 (164)"</string>
     <string name="text_my_location">"我的位置"</string>
     <string name="text_new_profile">"新建个人资料"</string>
     <string name="text_next_b8f003">"下一个: "</string>
-    <string name="text_next_page">"下一页"</string>
     <string name="text_next_track">"下一曲"</string>
     <string name="text_next_wallpaper_b7a1c2">"下一张壁纸"</string>
     <string name="text_next_wallpaper_f38b4f">"下一张壁纸"</string>
@@ -1261,27 +1092,21 @@
     <string name="text_night_scenes_custom_wallpaper">"夜间场景自定义壁纸"</string>
     <string name="text_no_apps_to_close">"没有可关闭的应用"</string>
     <string name="text_no_changelog_text_provided_for_this_rele">"此版本未提供更新日志。"</string>
-    <string name="text_no_disabled_packages_have_been_recorded">"CleanYourTV 尚未记录任何已停用的软件包。"</string>
     <string name="text_no_enabled_slides_in_the_active_playlist">"当前播放列表中没有已启用的幻灯片"</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde">"此文件夹中没有图片（请打开下方子文件夹）"</string>
-    <string name="text_no_keep_all">"不，全部保留"</string>
-    <string name="text_no_matching_apps_found">"未找到匹配的应用"</string>
     <string name="text_no_movies_or_shows_found">"未找到电影或剧集"</string>
     <string name="text_no_results">"无结果"</string>
-    <string name="text_no_saved_disabled_app_backup_was_found_a">"未找到已保存的停用应用备份，且尚未选择电视型号。如需按型号配置文件恢复，请先选择电视型号。"</string>
     <string name="text_no_screensaver_or_sleep_while_presenting">"演示时不启用屏保或休眠"</string>
     <string name="text_no_settings_backup_json_found_in_this_fo">"此文件夹中未找到设置备份 (.json)"</string>
     <string name="text_no_stock_android_tv_google_tv_launcher_p">"此电视上未检测到原厂 Android TV / Google TV 启动器软件包。"</string>
     <string name="text_no_stock_android_tv_google_tv_oem_launch">"此电视上未检测到原厂 Android TV / Google TV / OEM 启动器软件包。"</string>
     <string name="text_no_system_file_picker_available_on_this">"此电视上没有可用的系统文件选择器。"</string>
-    <string name="text_no_upcoming_or_live_matches_found_for_yo">"未找到您关注球队的即将开赛或正在进行的比赛。"</string>
     <string name="text_none_choose_png">"无 — 选择 PNG ›"</string>
     <string name="text_none_found">"未找到"</string>
     <string name="text_none_no_action">"无（无操作）"</string>
     <string name="text_not_allowed">"不允许"</string>
     <string name="text_not_connected_85d0dd">"未连接"</string>
     <string name="text_not_connected_ebd8d2">"未连接"</string>
-    <string name="text_not_downloaded_tap_to_download">"未下载 · 点按下载 ›"</string>
     <string name="text_not_now">"暂不"</string>
     <string name="text_not_selected">"未选择"</string>
     <string name="text_not_set">"未设置"</string>
@@ -1295,14 +1120,12 @@
     <string name="text_ok">"OK"</string>
     <string name="text_ok_to_switch_or_edit">"按 OK 切换或编辑"</string>
     <string name="text_on_default">"开启（默认）"</string>
-    <string name="text_on_google_tv_if_you_disable_setupwraith">"在 Google TV 上，如果您停用了 setupwraith，请确保已在 Wi-Fi 设置中重新添加 Wi-Fi 网络。"</string>
     <string name="text_on_pressing_home_launches_tvos_launcher">"开启 — 按主屏幕键启动 4TreesTV"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"在 TCL 和 Philips 的 Android 11/12 电视上，OEM 固件通常会隐藏 Android 默认主屏幕界面，并在按主屏幕键时强制打开原厂启动器。停用原厂启动器（选项 2）或启用主屏幕键修复（选项 3）可确保按主屏幕键始终打开 4TreesTV。"</string>
     <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa">"在 TCL、Philips 和 Google TV 上，OEM 固件通常会在按主屏幕键时强制打开原厂启动器。请按照以下步骤操作，使按主屏幕键始终打开 4TreesTV，然后点击继续。"</string>
     <string name="text_on_the_lock_screen_only_clock_date_and_g">"在锁屏界面上，所选背景上方仅显示时钟、日期和问候语。按遥控器任意按键即可返回之前的位置。"</string>
     <string name="text_one_tap_actions">"一键操作"</string>
     <string name="text_one_wallpaper_has_to_stay_on">"至少需保留一张壁纸处于开启状态。"</string>
-    <string name="text_only_your_currently_selected_tv_model_is">"Download 文件夹中仅保留了您当前所选的电视型号。\\n\\n是否重新下载所有 CleanYourTV 型号以选择其他电视型号？"</string>
     <string name="text_open_android_default_home_settings">"打开 Android 默认主屏幕设置"</string>
     <string name="text_open_developer_options">"打开开发者选项…"</string>
     <string name="text_open_developer_options_and_turn_on_usb_d_9d4f5e">"打开开发者选项并开启 USB 调试 / 网络调试。"</string>
@@ -1313,11 +1136,9 @@
     <string name="text_open_system_file_picker">"打开系统文件选择器…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"打开系统选择器（若电视支持）›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"打开电视微光模式 / 屏保（或内置备用屏保）"</string>
-    <string name="text_open_wi_fi_settings">"打开 Wi-Fi 设置…"</string>
     <string name="text_options">"选项"</string>
     <string name="text_or_open">"或打开 "</string>
     <string name="text_orange">"橙色"</string>
-    <string name="text_page_navigation">"页面导航"</string>
     <string name="text_pair_repair_adb">"配对 / 重新配对 ADB"</string>
     <string name="text_pair_with_the_tv_pin_first">"请先使用电视 PIN 码配对"</string>
     <string name="text_paired">" 已配对"</string>
@@ -1330,7 +1151,7 @@
     <string name="text_permission_status">"权限状态"</string>
     <string name="text_permissions_granted_adb_closed">"权限已授予且 ADB 已关闭"</string>
     <string name="text_persistent_adb_mode_required">"需要持久 ADB 模式"</string>
-    <string name="text_persistent_adb_mode_selected_port_5555_s">"已选择持久 ADB 模式 — 端口 5555 将保持开启，供 CleanYourTV 和 ADB 工具使用。"</string>
+    <string name="text_persistent_adb_mode_selected_port_5555_s">"已选择持久 ADB 模式 — 端口 5555 将保持开启，供 4TreesTV 和 ADB 工具使用。"</string>
     <string name="text_persistent_adb_setup">"持久 ADB 设置"</string>
     <string name="text_pictures">"图片"</string>
     <string name="text_pink">"粉色"</string>
@@ -1339,15 +1160,11 @@
     <string name="text_play_pause">"播放 / 暂停"</string>
     <string name="text_playing">"正在播放"</string>
     <string name="text_please_allow_install_unknown_apps_for_tv">"请为 4TreesTV 允许“安装未知应用”。"</string>
-    <string name="text_please_download_cleanyourtv_first_it_wil">"请先下载 CleanYourTV。它会将最新版本下载到您的 Download 文件夹并解压电视配置文件。"</string>
     <string name="text_please_enable_usb_debugging_network_debu">"请在开发者选项中启用 USB 调试 / 网络调试，然后返回此处运行此步骤。"</string>
     <string name="text_popular_movies_and_series_on_your_stream">"流媒体服务上的热门电影和剧集"</string>
     <string name="text_power_menu">"电源菜单"</string>
     <string name="text_power_off_screen_off">"关闭电源（息屏）"</string>
-    <string name="text_preparing_cleanyourtv">"正在准备 CleanYourTV…"</string>
-    <string name="text_preparing_download_folder">"正在准备 Download 文件夹…"</string>
     <string name="text_preparing_qr_code">"正在准备二维码…"</string>
-    <string name="text_preparing_to_clean_up_unnecessary_files">"正准备清理不必要的文件…"</string>
     <string name="text_preparing_uninstall">"正在准备卸载…"</string>
     <string name="text_presentation_isn_t_on_screen">"演示未在屏幕上显示"</string>
     <string name="text_presentation_isn_t_on_screen_start_it_fr">"演示未在屏幕上显示。请从电视上启动或开启“开机启动”。"</string>
@@ -1357,18 +1174,12 @@
     <string name="text_press_ok_to_select_this_country">"按 OK 选择此国家/地区"</string>
     <string name="text_preview">"预览"</string>
     <string name="text_preview_lock_screen_now">"立即预览锁屏"</string>
-    <string name="text_previous_page">"上一页"</string>
     <string name="text_previous_track">"上一曲"</string>
     <string name="text_proceed_to_the_next_setup_step_when_you">"此处完成后请前往下一步设置"</string>
     <string name="text_profile">"配置文件 "</string>
     <string name="text_protected_core_package">"受保护的核心软件包"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_17de20">"从 ADB 获取完整应用列表，并按系统/OEM 软件包名称匹配型号"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_795599">"从 ADB 获取完整应用列表，并按 OEM/系统软件包匹配型号"</string>
-    <string name="text_pulling_full_package_list_from_adb_and_c">"正在从 ADB 获取完整软件包列表，并与 341 款电视型号的系统/OEM 软件包名称进行比对…"</string>
     <string name="text_purple">"紫色"</string>
-    <string name="text_quick_brand_filters">"快速品牌筛选"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM 已用 %s / 共 %s"</string>
-    <string name="text_re_enable_all_packages_disabled_by_clean">"通过 ADB 重新启用所有被 CleanYourTV 停用的软件包"</string>
     <string name="text_re_enable_all_stock_launchers">"重新启用所有原厂启动器"</string>
     <string name="text_recent_apps_manager_cannot_clear_apps_wh">"安全 ADB 模式启用时，最近应用管理器无法清理应用。\\n\\n请在 设置 › 高级 › ADB 运行模式 中启用持久 ADB 模式，以使用最近应用功能。"</string>
     <string name="text_recent_searches">"最近搜索"</string>
@@ -1379,8 +1190,6 @@
     <string name="text_reddit_wallpaper_updated">"Reddit 壁纸已更新。"</string>
     <string name="text_reddit_wallpapers">"Reddit 壁纸"</string>
     <string name="text_refresh_carousel">"刷新轮播"</string>
-    <string name="text_refresh_scores">"刷新比分"</string>
-    <string name="text_refresh_system_app_list">"↻ 刷新系统应用列表"</string>
     <string name="text_region_mode">"地区模式"</string>
     <string name="text_remapped_buttons_1x_2x_3x_tap">"已重映射按键（单击 / 双击 / 三击）"</string>
     <string name="text_remember_what_you_play_in_each_app">"记住您在每个应用中播放的内容"</string>
@@ -1399,20 +1208,14 @@
     <string name="text_required_so_mapped_buttons_work_over_eve">"需要此权限以使映射按键在所有应用上均可生效"</string>
     <string name="text_reset_app_order_unhide_all">"重置应用顺序并取消全部隐藏"</string>
     <string name="text_reset_layout">"重置布局"</string>
-    <string name="text_restore_all_0aeae4">"全部恢复 ›"</string>
     <string name="text_restore_apps_launchers_first">"先恢复应用和启动器"</string>
-    <string name="text_restore_by_selected_tv_model">"按所选电视型号恢复"</string>
-    <string name="text_restore_debloated_apps_2f2301">"恢复已精简的应用"</string>
-    <string name="text_restore_debloated_apps_43153c">"恢复已精简的应用"</string>
     <string name="text_restore_debloated_apps_disabled_launcher">"恢复已精简的应用和已停用的启动器、撤销权限并卸载 ›"</string>
     <string name="text_restore_failed">"恢复失败"</string>
-    <string name="text_restore_options">"恢复选项"</string>
     <string name="text_restore_settings_from_folder">"从文件夹恢复设置…"</string>
     <string name="text_restoring_apps">"正在恢复应用…"</string>
     <string name="text_resume_06852b">"继续"</string>
     <string name="text_resume_45e750">"继续"</string>
     <string name="text_resume_playback">"继续播放"</string>
-    <string name="text_retry">"重试"</string>
     <string name="text_revoke">"撤销 ›"</string>
     <string name="text_revoke_all_permissions">"撤销所有权限"</string>
     <string name="text_revoking_all_permissions">"正在撤销所有权限…"</string>
@@ -1422,22 +1225,14 @@
     <string name="text_rotating_nature_scenes_with_a_glass_cloc">"轮换自然风景，搭配玻璃时钟和底部程序坞"</string>
     <string name="text_run_role_home_set_home_activity">"运行 ROLE_HOME 与 set-home-activity ›"</string>
     <string name="text_run_role_home_set_home_activity_over_loc">"通过本地 ADB 运行 ROLE_HOME 与 set-home-activity ›"</string>
-    <string name="text_run_via_adb">"通过 ADB 运行 ›"</string>
     <string name="text_running_settings_put_global_adb_enabled">"正在运行 settings put global adb_enabled 0 并验证端口 5555…"</string>
     <string name="text_s_active_s_found" formatted="false">"已启用 %s / 找到 %s ›"</string>
-    <string name="text_saved_disabled_packages_tap_to_re_enable">"已保存的停用软件包（点按重新启用）"</string>
     <string name="text_say_a_movie_show_or_app">"说出电影、剧集或应用名称"</string>
-    <string name="text_scan_installed_apps">"扫描已安装应用"</string>
-    <string name="text_scan_installed_system_apps_to_find_match">"扫描已安装系统应用以查找匹配型号"</string>
-    <string name="text_scan_installed_system_apps_via_adb">"通过 ADB 扫描已安装系统应用"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a">"扫描二维码或在同 Wi-Fi 下的手机或电脑上打开此地址。"</string>
     <string name="text_scan_with_your_phone_and_approve">"使用手机扫描并批准。"</string>
-    <string name="text_scanning_tv_system_apps">"正在扫描电视系统应用…"</string>
     <string name="text_screen_off">"息屏"</string>
     <string name="text_screen_saver">"屏幕保护"</string>
     <string name="text_search_button">"搜索键"</string>
-    <string name="text_search_filter_by_brand_or_model">"按品牌或型号搜索 / 筛选…"</string>
-    <string name="text_search_tv_model_or_brand">"搜索电视型号或品牌"</string>
     <string name="text_searching">"正在搜索…"</string>
     <string name="text_seconds_344f8a">"秒"</string>
     <string name="text_seconds_ee379b">" 秒"</string>
@@ -1450,11 +1245,8 @@
     <string name="text_security_note_keep_alive_is_enabled_by_d">"安全说明：默认已开启保活。在安全模式下，4TreesTV 会使用 WRITE_SECURE_SETTINGS 在进程内直接恢复无障碍服务，无需调用 ADB（即使电视已开启 ADB）。在持久 ADB 模式下，保活也可通过 5555 端口使用本地 ADB。"</string>
     <string name="text_select_a_folder_and_enable_or_disable_in">"选择一个文件夹，并启用或禁用其中的单个壁纸"</string>
     <string name="text_select_a_usage_mode_for_permissions_butt">"选择权限使用模式（按键映射无障碍、继续观看和 Wi-Fi）。请在下方选择一种模式："</string>
-    <string name="text_select_all_select_none">"全选 / 取消全选"</string>
-    <string name="text_select_at_least_one_package_first">"请先至少选择一个软件包。"</string>
     <string name="text_select_home_app">"选择主屏幕应用"</string>
     <string name="text_select_transparent_png_foreground">"选择透明 PNG 前景图"</string>
-    <string name="text_select_tv_model_first">"请先选择电视型号"</string>
     <string name="text_select_wallpaper_folder_0c14ac">"选择壁纸文件夹"</string>
     <string name="text_select_wallpaper_folder_9bea6b">"选择壁纸文件夹…"</string>
     <string name="text_select_wallpaper_image">"选择壁纸图片"</string>
@@ -1488,7 +1280,6 @@
     <string name="text_shuffle_folder_dc8ec3">"随机轮播文件夹"</string>
     <string name="text_sign_out">"退出登录"</string>
     <string name="text_signed_in_sign_out">"已登录 · 退出登录"</string>
-    <string name="text_similar_model_name">"相似型号名称"</string>
     <string name="text_single_multi_wallpapers">"单张 / 多张壁纸"</string>
     <string name="text_skip_now">"暂跳过 ›"</string>
     <string name="text_skip_restore_continue">"跳过恢复并继续"</string>
@@ -1506,8 +1297,6 @@
     <string name="text_step_2_disable_system_launchers_google_t">"第 2 步：禁用系统启动器（Google TV / Android TV / OEM）"</string>
     <string name="text_step_3_fix_home_button_via_accessibility">"第 3 步：通过无障碍修复主页键（按键映射）"</string>
     <string name="text_step_4_open_android_system_home_settings">"第 4 步：打开 Android 系统主屏幕设置"</string>
-    <string name="text_stock_android_tv_home_sponsored_rows">"原生 Android TV 主屏幕与推广行"</string>
-    <string name="text_stock_google_tv_home_banner_ads">"原生 Google TV 主屏幕与横幅广告"</string>
     <string name="text_stop">"停止"</string>
     <string name="text_storage">"存储空间"</string>
     <string name="text_subreddits_select_single_or_multiple">"SUBREDDITS（单选或多选）"</string>
@@ -1517,7 +1306,6 @@
     <string name="text_switch_profile">"切换个人资料"</string>
     <string name="text_switch_tv_hdmi_inputs_on_screen_even_if">"即使禁用了 Google TV 启动器，也可在屏幕上切换电视 / HDMI 输入源"</string>
     <string name="text_system_home_launcher_detected_on_this_tv">"在此电视上检测到系统主屏幕启动器"</string>
-    <string name="text_system_launchers_83a49b">"系统启动器"</string>
     <string name="text_system_launchers_d659b5">"系统启动器"</string>
     <string name="text_tall_glass">"高透玻璃"</string>
     <string name="text_tap_actions">"点击操作"</string>
@@ -1557,7 +1345,6 @@
     <string name="text_turning_on_adb">"正在开启 ADB…"</string>
     <string name="text_turning_on_adb_debugging_for_this_troubl">"正在为此故障排查步骤开启 ADB 调试…"</string>
     <string name="text_tv_input_source">"电视输入 / 信号源"</string>
-    <string name="text_tv_model_matched">"已匹配电视型号"</string>
     <string name="text_tv_speakers">"电视扬声器"</string>
     <string name="text_tvos_launcher_will_launch_immediately_on">"4TreesTV 将在系统开机时立即启动。"</string>
     <string name="text_tvos_launcher_works_best_as_the_home_scr">"4TreesTV 作为主屏幕使用时体验最佳。请一次性授予以下权限；此电视不支持的项目将自动跳过。"</string>
@@ -1579,7 +1366,6 @@
     <string name="text_uses_local_adb_to_grant_permissions_and">"使用本地 ADB 授予权限并保持 ADB 开启"</string>
     <string name="text_video_failed_1_s_2_s">"视频播放失败：%1$s\n%2$s"</string>
     <string name="text_video_failed_1_s_media_error_2_d_3_d">"视频播放失败：%1$s\n媒体错误 %2$d (%3$d)"</string>
-    <string name="text_view_or_filter_the_complete_list_of_supp">"查看或筛选支持的完整电视型号列表"</string>
     <string name="text_voice_input_isn_t_available_on_this_tv">"此电视不支持语音输入"</string>
     <string name="text_voice_needs_the_internet">"语音功能需要网络连接"</string>
     <string name="text_volume_button_fix_mode_28c643">"音量键修复模式"</string>
@@ -1608,15 +1394,11 @@
     <string name="text_wind">"风速 "</string>
     <string name="text_yellow">"黄色"</string>
     <string name="text_yellow_button">"黄色按钮"</string>
-    <string name="text_yes_delete_unnecessary_files">"是，删除多余文件"</string>
     <string name="text_you_can_also_configure_buttons_later_in">"您也可以稍后在“设置”中配置按钮"</string>
     <string name="text_you_need_the_adb_mode_enabled_for_this_t">"此故障排查步骤需要开启 ADB 模式。您之后随时可以在“设置”中更改 ADB 模式。\n\n您想现在开启 ADB，还是跳过此步骤？"</string>
     <string name="text_your_home_screen">"您的主屏幕"</string>
     <string name="text_your_name">"您的名称"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee">"您的名称和头像。每位用户的个人资料都会独立保存应用、背景和主屏幕，最多支持三人。"</string>
-    <string name="text_your_selected_tv_model_s_files_in_the_do">"您所选电视型号在 Download 文件夹中的文件已被删除。\n\n是否重新下载 CleanYourTV 以继续？"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by">"您的 Wi-Fi 网络当前归 setupwraith 所有。在禁用 setupwraith 之前，请打开 Wi-Fi 设置，“忘记”您的 Wi-Fi 网络并重新连接，以确保 Wi-Fi 配置保留。"</string>
-    <string name="text_youtube_music_optional">"YouTube Music（可选）"</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee">"您的名称和头像。每位用户的个人资料都会独立保存应用、背景和主屏幕，最多支持四人。"</string>
     <string name="text_zoom">"缩放"</string>
     <string name="text_zoom_in">"放大"</string>
     <string name="text_zoom_out">"缩小"</string>

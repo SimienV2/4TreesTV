@@ -4,14 +4,10 @@ import android.app.Dialog;
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.graphics.Bitmap;
-import android.graphics.BitmapFactory;
 import android.graphics.Canvas;
 import android.graphics.Color;
-import android.graphics.LinearGradient;
 import android.graphics.Paint;
-import android.graphics.Path;
 import android.graphics.RectF;
-import android.graphics.Shader;
 import android.graphics.Typeface;
 import android.graphics.drawable.ColorDrawable;
 import android.graphics.drawable.GradientDrawable;
@@ -25,9 +21,6 @@ import android.view.KeyEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
-import android.view.animation.DecelerateInterpolator;
-import android.view.inputmethod.EditorInfo;
-import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
@@ -43,38 +36,30 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.net.HttpURLConnection;
 import java.net.URL;
-import java.text.SimpleDateFormat;
 import java.util.ArrayList;
-import java.util.Calendar;
 import java.util.Collections;
-import java.util.Comparator;
-import java.util.Date;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 import java.util.concurrent.ExecutorService;
-import java.util.concurrent.Executors;
 
 /**
  * Default Home Dashboard displayed when no application is selected, when focus is on
  * non-app elements (Settings, More, top bar), or when the focused app has no Continue Watching items.
  *
  * Displays customizable Liquid Glass widgets in one horizontal row:
- *  1. Football Matches: Upcoming matches, live scores, and favorite teams.
- *  2. Latest Releases: Recently released movies and TV series from streaming platforms.
- *  3. Weather: Current conditions and forecast.
- * Further optional cards: cricket, news, top media and Now in Cinemas (films in cinemas, with trailers).
+ *  1. Latest Releases: Recently released movies and TV series from streaming platforms.
+ *  2. Weather: Current conditions and forecast.
+ * Further optional cards: news, top media and Now in Cinemas (films in cinemas, with trailers).
  */
 public final class HomeDashboard {
 
     private static final String PREF = "home_dashboard_prefs";
     private static final String KEY_ENABLED = "dashboard_enabled";
     private static final String KEY_SHOW_WHEN_NO_CW = "show_when_no_cw";
-    private static final String KEY_W_FOOTBALL = "widget_football";
     private static final String KEY_W_RELEASES = "widget_releases";
     private static final String KEY_W_WEATHER = "widget_weather";
-    private static final String KEY_W_CRICKET = "widget_cricket";
     private static final String KEY_W_NEWS = "widget_news";
     private static final String KEY_W_TOP_MEDIA = "widget_top_media";
     private static final String KEY_W_CINEMAS = "widget_now_in_cinemas";
@@ -84,10 +69,8 @@ public final class HomeDashboard {
     private static final String KEY_WIDGET_ORDER = "widget_order";
     private static final String KEY_ALL_DEFAULT_V2 = "widgets_all_default_v2";
 
-    public static final String WIDGET_FOOTBALL = "football";
     public static final String WIDGET_RELEASES = "releases";
     public static final String WIDGET_WEATHER = "weather";
-    public static final String WIDGET_CRICKET = "cricket";
     public static final String WIDGET_NEWS = "news";
     public static final String WIDGET_TOP_MEDIA = "top_media";
     public static final String WIDGET_CINEMAS = "now_in_cinemas";
@@ -96,8 +79,8 @@ public final class HomeDashboard {
     public static final String WIDGET_CLEANUP = "cleanup";
 
     public static final String[] DEFAULT_WIDGET_IDS = {
-        WIDGET_FOOTBALL, WIDGET_RELEASES, WIDGET_WEATHER,
-        WIDGET_CRICKET, WIDGET_NEWS, WIDGET_TOP_MEDIA, WIDGET_CINEMAS,
+        WIDGET_RELEASES, WIDGET_WEATHER,
+        WIDGET_NEWS, WIDGET_TOP_MEDIA, WIDGET_CINEMAS,
         WIDGET_NOTES, WIDGET_CALENDAR, WIDGET_CLEANUP
     };
 
@@ -120,10 +103,6 @@ public final class HomeDashboard {
         });
     }
 
-    private static final String KEY_FAV_TEAMS = "football_fav_teams";
-    private static final String KEY_FOOTBALL_LEAGUE = "football_league";
-    private static final String KEY_FOOTBALL_CACHE_JSON = "football_cache_json";
-    private static final String KEY_FOOTBALL_CACHE_TS = "football_cache_ts";
 
     private static final String KEY_RELEASES_AUTO = "releases_countries_auto";
     private static final String KEY_RELEASES_SET = "releases_countries_set";
@@ -200,7 +179,6 @@ public final class HomeDashboard {
         if (!sp.getBoolean(KEY_ALL_DEFAULT_V2, false)) {
             sp.edit()
                     .putBoolean(KEY_ALL_DEFAULT_V2, true)
-                    .putBoolean(KEY_W_CRICKET, true)
                     .putBoolean(KEY_W_NEWS, true)
                     .putBoolean(KEY_W_TOP_MEDIA, true)
                     .apply();
@@ -224,14 +202,6 @@ public final class HomeDashboard {
         prefs(c).edit().putBoolean(KEY_SHOW_WHEN_NO_CW, en).apply();
     }
 
-    public static boolean isWidgetFootballEnabled(Context c) {
-        return prefs(c).getBoolean(KEY_W_FOOTBALL, true);
-    }
-
-    public static void setWidgetFootballEnabled(Context c, boolean en) {
-        prefs(c).edit().putBoolean(KEY_W_FOOTBALL, en).apply();
-    }
-
     public static boolean isWidgetReleasesEnabled(Context c) {
         return prefs(c).getBoolean(KEY_W_RELEASES, true);
     }
@@ -246,14 +216,6 @@ public final class HomeDashboard {
 
     public static void setWidgetWeatherEnabled(Context c, boolean en) {
         prefs(c).edit().putBoolean(KEY_W_WEATHER, en).apply();
-    }
-
-    public static boolean isWidgetCricketEnabled(Context c) {
-        return prefs(c).getBoolean(KEY_W_CRICKET, true);
-    }
-
-    public static void setWidgetCricketEnabled(Context c, boolean en) {
-        prefs(c).edit().putBoolean(KEY_W_CRICKET, en).apply();
     }
 
     public static boolean isWidgetNewsEnabled(Context c) {
@@ -344,10 +306,8 @@ public final class HomeDashboard {
     }
 
     public static boolean isWidgetEnabledById(Context c, String id) {
-        if (WIDGET_FOOTBALL.equals(id)) return isWidgetFootballEnabled(c);
         if (WIDGET_RELEASES.equals(id)) return isWidgetReleasesEnabled(c);
         if (WIDGET_WEATHER.equals(id)) return isWidgetWeatherEnabled(c);
-        if (WIDGET_CRICKET.equals(id)) return isWidgetCricketEnabled(c);
         if (WIDGET_NEWS.equals(id)) return isWidgetNewsEnabled(c);
         if (WIDGET_TOP_MEDIA.equals(id)) return isWidgetTopMediaEnabled(c);
         if (WIDGET_CINEMAS.equals(id)) return isWidgetCinemasEnabled(c);
@@ -358,10 +318,8 @@ public final class HomeDashboard {
     }
 
     public static void setWidgetEnabledById(Context c, String id, boolean en) {
-        if (WIDGET_FOOTBALL.equals(id)) setWidgetFootballEnabled(c, en);
-        else if (WIDGET_RELEASES.equals(id)) setWidgetReleasesEnabled(c, en);
+        if (WIDGET_RELEASES.equals(id)) setWidgetReleasesEnabled(c, en);
         else if (WIDGET_WEATHER.equals(id)) setWidgetWeatherEnabled(c, en);
-        else if (WIDGET_CRICKET.equals(id)) setWidgetCricketEnabled(c, en);
         else if (WIDGET_NEWS.equals(id)) setWidgetNewsEnabled(c, en);
         else if (WIDGET_TOP_MEDIA.equals(id)) setWidgetTopMediaEnabled(c, en);
         else if (WIDGET_CINEMAS.equals(id)) setWidgetCinemasEnabled(c, en);
@@ -371,10 +329,8 @@ public final class HomeDashboard {
     }
 
     public static String getWidgetTitleById(Context c, String id) {
-        if (WIDGET_FOOTBALL.equals(id)) return I18n.resourceString(c, R.string.text_dash_football);
         if (WIDGET_RELEASES.equals(id)) return I18n.resourceString(c, R.string.text_dash_latest_releases);
         if (WIDGET_WEATHER.equals(id)) return I18n.resourceString(c, R.string.text_weather);
-        if (WIDGET_CRICKET.equals(id)) return I18n.resourceString(c, R.string.text_live_cricket_scores);
         if (WIDGET_NEWS.equals(id)) return I18n.resourceString(c, R.string.text_dash_news);
         if (WIDGET_TOP_MEDIA.equals(id)) return I18n.resourceString(c, R.string.text_dash_top_media);
         if (WIDGET_CINEMAS.equals(id)) return I18n.resourceString(c, R.string.text_dash_now_in_cinemas);
@@ -385,10 +341,8 @@ public final class HomeDashboard {
     }
 
     public static String getWidgetEmojiById(String id) {
-        if (WIDGET_FOOTBALL.equals(id)) return "⚽  ";
         if (WIDGET_RELEASES.equals(id)) return "🎬  ";
         if (WIDGET_WEATHER.equals(id)) return "⛅  ";
-        if (WIDGET_CRICKET.equals(id)) return "🏏  ";
         if (WIDGET_NEWS.equals(id)) return "📰  ";
         if (WIDGET_TOP_MEDIA.equals(id)) return "🎥  ";
         if (WIDGET_CINEMAS.equals(id)) return "\uD83C\uDF9F\uFE0F  ";
@@ -463,10 +417,8 @@ public final class HomeDashboard {
     }
 
     public static boolean hasAnyWidgetEnabled(Context c) {
-        return isEnabled(c) && (isWidgetFootballEnabled(c)
-                || isWidgetReleasesEnabled(c)
+        return isEnabled(c) && (isWidgetReleasesEnabled(c)
                 || isWidgetWeatherEnabled(c)
-                || isWidgetCricketEnabled(c)
                 || isWidgetNewsEnabled(c)
                 || isWidgetTopMediaEnabled(c)
                 || isWidgetCinemasEnabled(c)
@@ -675,24 +627,8 @@ public final class HomeDashboard {
     }
 
     // =========================================================================
-    // 2. FOOTBALL MATCHES MODEL & FETCHER
+    // 2. IMAGE CACHE
     // =========================================================================
-
-    public static final class MatchItem {
-        public String id = "";
-        public String homeTeam = "";
-        public String awayTeam = "";
-        public String homeLogo = "";
-        public String awayLogo = "";
-        public String homeScore = "";
-        public String awayScore = "";
-        public String statusText = "";
-        public boolean isLive = false;
-        public boolean isFinished = false;
-        public boolean isFav = false;
-        public String leagueName = "";
-        public long startEpochMs = 0L;
-    }
 
     private static final android.util.LruCache<String, Bitmap> sLogoCache =
             new android.util.LruCache<String, Bitmap>(3 * 1024) {
@@ -740,419 +676,6 @@ public final class HomeDashboard {
             View v = it.next().getKey();
             if (v == null || !v.isAttachedToWindow()) it.remove();
         }
-    }
-
-    public static void loadLogoAsync(final String url, final int sizePx, final ImageView target) {
-        if (target == null) return;
-        if (url == null || url.isEmpty()) {
-            target.setVisibility(View.GONE);
-            return;
-        }
-        target.setTag(url);
-        Bitmap cached = sLogoCache.get(url);
-        if (cached != null && !cached.isRecycled()) {
-            target.setVisibility(View.VISIBLE);
-            target.setImageBitmap(cached);
-            return;
-        }
-        target.setVisibility(View.INVISIBLE);
-        EXEC.execute(() -> {
-            HttpURLConnection conn = null;
-            try {
-                String fetchUrl = url;
-                if (fetchUrl.contains("espncdn.com") && !fetchUrl.contains("scale=")) {
-                    fetchUrl = fetchUrl + (fetchUrl.contains("?") ? "&" : "?") + "w=80&h=80&scale=crop";
-                }
-                conn = (HttpURLConnection) new URL(fetchUrl).openConnection();
-                conn.setConnectTimeout(5000);
-                conn.setReadTimeout(5000);
-                conn.setRequestProperty("User-Agent", "4TreesTV/2.2");
-                InputStream in = conn.getInputStream();
-                java.io.ByteArrayOutputStream baos = new java.io.ByteArrayOutputStream();
-                byte[] buf = new byte[8192];
-                int n;
-                int totalBytes = 0;
-                while ((n = in.read(buf)) > 0 && totalBytes < 512 * 1024) {
-                    baos.write(buf, 0, n);
-                    totalBytes += n;
-                }
-                in.close();
-                byte[] imgBytes = baos.toByteArray();
-                BitmapFactory.Options bounds = new BitmapFactory.Options();
-                bounds.inJustDecodeBounds = true;
-                BitmapFactory.decodeByteArray(imgBytes, 0, imgBytes.length, bounds);
-                int sample = 1;
-                int req = Math.max(16, sizePx);
-                while (bounds.outWidth / (sample * 2) >= req && bounds.outHeight / (sample * 2) >= req) {
-                    sample *= 2;
-                }
-                BitmapFactory.Options opts = new BitmapFactory.Options();
-                opts.inSampleSize = sample;
-                Bitmap raw = BitmapFactory.decodeByteArray(imgBytes, 0, imgBytes.length, opts);
-                if (raw != null) {
-                    final Bitmap scaled = Bitmap.createScaledBitmap(raw, sizePx, sizePx, true);
-                    if (scaled != raw && !raw.isRecycled()) raw.recycle();
-                    sLogoCache.put(url, scaled);
-                    MAIN.post(() -> {
-                        if (url.equals(target.getTag())) {
-                            target.setVisibility(View.VISIBLE);
-                            target.setImageBitmap(scaled);
-                        }
-                    });
-                }
-            } catch (Throwable ignored) {
-            } finally {
-                if (conn != null) conn.disconnect();
-            }
-        });
-    }
-
-    public static final String[] POPULAR_TEAMS = {
-        "Qarabağ", "Neftçi", "Sabah", "Zirə", "Turan Tovuz",
-        "Galatasaray", "Fenerbahçe", "Beşiktaş", "Trabzonspor", "Başakşehir",
-        "Real Madrid", "Barcelona", "Atlético Madrid", "Real Sociedad", "Athletic Club",
-        "Manchester City", "Arsenal", "Liverpool", "Chelsea", "Manchester United", "Tottenham", "Aston Villa", "Newcastle",
-        "Bayern Munich", "Borussia Dortmund", "Bayer Leverkusen", "RB Leipzig",
-        "Inter Milan", "AC Milan", "Juventus", "Napoli", "AS Roma", "Atalanta",
-        "PSG", "Marseille", "Monaco", "Lyon",
-        "Ajax", "PSV", "Feyenoord", "Benfica", "Sporting CP", "Porto",
-        "Al-Nassr", "Al-Hilal", "Al-Ittihad", "Inter Miami", "Boca Juniors", "River Plate", "Flamengo"
-    };
-
-    public static final String[][] LEAGUES = {
-        { "all", "All Leagues & Cups (Worldwide)" },
-        { "uefa.champions", "UEFA Champions League" },
-        { "uefa.europa", "UEFA Europa League" },
-        { "uefa.europa.conf", "UEFA Conference League" },
-        { "uefa.nations", "UEFA Nations League" },
-        { "fifa.world", "FIFA World Cup / Qualifiers" },
-        { "eng.1", "Premier League (England)" },
-        { "eng.fa", "FA Cup / EFL Cup" },
-        { "esp.1", "LaLiga (Spain)" },
-        { "esp.copa_del_rey", "Copa del Rey" },
-        { "ita.1", "Serie A (Italy)" },
-        { "ita.coppa_italia", "Coppa Italia" },
-        { "ger.1", "Bundesliga (Germany)" },
-        { "ger.dfb_pokal", "DFB-Pokal" },
-        { "tur.1", "Trendyol Süper Lig (Turkey)" },
-        { "tur.cup", "Ziraat Türkiye Kupası" },
-        { "fra.1", "Ligue 1 (France)" },
-        { "aze.1", "Misli Premyer Liqası (Azerbaijan)" },
-        { "ned.1", "Eredivisie (Netherlands)" },
-        { "por.1", "Liga Portugal" },
-        { "ksa.1", "Saudi Pro League" },
-        { "usa.1", "MLS" },
-        { "bra.1", "Brasileirão" },
-        { "conmebol.libertadores", "Copa Libertadores" }
-    };
-
-    public static Set<String> getFavoriteTeams(Context c) {
-        Set<String> raw = prefs(c).getStringSet(KEY_FAV_TEAMS, null);
-        if (raw == null) {
-            Set<String> def = new HashSet<String>();
-            def.add("Qarabağ");
-            def.add("Galatasaray");
-            def.add("Real Madrid");
-            return def;
-        }
-        return new HashSet<String>(raw);
-    }
-
-    public static void toggleFavoriteTeam(Context c, String team) {
-        Set<String> favs = getFavoriteTeams(c);
-        if (favs.contains(team)) {
-            favs.remove(team);
-        } else {
-            favs.add(team);
-        }
-        prefs(c).edit().putStringSet(KEY_FAV_TEAMS, favs).apply();
-    }
-
-    public static void addCustomFavoriteTeam(Context c, String team) {
-        if (team == null || team.trim().isEmpty()) return;
-        Set<String> favs = getFavoriteTeams(c);
-        favs.add(team.trim());
-        prefs(c).edit().putStringSet(KEY_FAV_TEAMS, favs).apply();
-    }
-
-    public static String getSelectedLeague(Context c) {
-        return prefs(c).getString(KEY_FOOTBALL_LEAGUE, "all");
-    }
-
-    public static void setSelectedLeague(Context c, String code) {
-        prefs(c).edit()
-                .putString(KEY_FOOTBALL_LEAGUE, code)
-                .putLong(KEY_FOOTBALL_CACHE_TS, 0L)
-                .apply();
-    }
-
-    public interface FootballCallback {
-        void onResult(List<MatchItem> matches);
-    }
-
-    private static List<MatchItem> sMemMatches = new ArrayList<MatchItem>();
-
-    public static List<MatchItem> getCachedMatches(Context c) {
-        if (!sMemMatches.isEmpty()) return new ArrayList<MatchItem>(sMemMatches);
-        String raw = prefs(c).getString(KEY_FOOTBALL_CACHE_JSON, null);
-        if (raw != null) {
-            List<MatchItem> parsed = parseEspnEvents(c, raw, "");
-            if (!parsed.isEmpty()) {
-                sMemMatches = parsed;
-                return parsed;
-            }
-        }
-        return Collections.emptyList();
-    }
-
-    // ESPN's site API stopped accepting a date *range* ("dates=YYYYMMDD-YYYYMMDD"): every league now
-    // answers HTTP 400 "Failed to get events endpoint." for it, so the widget never received matches.
-    // A single day ("dates=YYYYMMDD") and no dates param (the league's current window) still work.
-    private static final int FOOTBALL_DAYS_AHEAD = 7;
-
-    private static String scoreboardUrl(String code, String yyyymmdd) {
-        String url = "https://site.api.espn.com/apis/site/v2/sports/soccer/" + code + "/scoreboard?limit=100";
-        return yyyymmdd == null ? url : url + "&dates=" + yyyymmdd;
-    }
-
-    /** No-dates URL (current matchday / window) first, then one URL per day for the coming week. */
-    private static List<String> scoreboardUrlsForLeague(String code) {
-        List<String> urls = new ArrayList<String>();
-        urls.add(scoreboardUrl(code, null));
-        SimpleDateFormat fmt = new SimpleDateFormat("yyyyMMdd", Locale.US);
-        Calendar cal = Calendar.getInstance();
-        for (int i = 0; i < FOOTBALL_DAYS_AHEAD; i++) {
-            urls.add(scoreboardUrl(code, fmt.format(cal.getTime())));
-            cal.add(Calendar.DAY_OF_YEAR, 1);
-        }
-        return urls;
-    }
-
-    public static void fetchFootballMatches(final Context c, final boolean force, final FootballCallback cb) {
-        final SharedPreferences sp = prefs(c);
-        long now = System.currentTimeMillis();
-        long lastTs = sp.getLong(KEY_FOOTBALL_CACHE_TS, 0L);
-        boolean hasLive = false;
-        for (MatchItem m : sMemMatches) {
-            if (m.isLive) {
-                hasLive = true;
-                break;
-            }
-        }
-        long ttlMs = hasLive ? 120_000L : (10 * 60_000L);
-        if (!force && !sMemMatches.isEmpty() && (now - lastTs < ttlMs)) {
-            if (cb != null) cb.onResult(new ArrayList<MatchItem>(sMemMatches));
-            return;
-        }
-        EXEC.execute(() -> {
-            List<MatchItem> all = new ArrayList<MatchItem>();
-            Set<String> seenIds = new HashSet<String>();
-            String league = getSelectedLeague(c);
-            try {
-                if ("all".equals(league)) {
-                    String[] codes = {
-                        "all",
-                        "uefa.champions", "uefa.europa", "uefa.europa.conf", "uefa.nations",
-                        "fifa.world", "eng.1", "eng.fa", "esp.1", "esp.copa_del_rey",
-                        "tur.1", "tur.cup", "ita.1", "ger.1", "fra.1",
-                        "aze.1", "ned.1", "por.1", "ksa.1"
-                    };
-                    String firstRaw = null;
-                    for (String code : codes) {
-                        try {
-                            String json = httpGet(scoreboardUrl(code, null));
-                            if (firstRaw == null && json != null && json.contains("\"events\"")) {
-                                firstRaw = json;
-                            }
-                            List<MatchItem> sub = parseEspnEvents(c, json, "all".equals(code) ? "" : code);
-                            for (MatchItem m : sub) {
-                                String key = (m.id != null && !m.id.isEmpty())
-                                        ? m.id : (m.homeTeam + "|" + m.awayTeam + "|" + m.startEpochMs);
-                                if (seenIds.add(key)) {
-                                    all.add(m);
-                                }
-                            }
-                            if ("all".equals(code) && !all.isEmpty() && cb != null) {
-                                final List<MatchItem> initial = new ArrayList<MatchItem>(all);
-                                sortMatches(c, initial);
-                                MAIN.post(() -> cb.onResult(initial));
-                            }
-                        } catch (Throwable ignored) {}
-                    }
-                    if (firstRaw != null) {
-                        sp.edit()
-                                .putString(KEY_FOOTBALL_CACHE_JSON, firstRaw)
-                                .putLong(KEY_FOOTBALL_CACHE_TS, System.currentTimeMillis())
-                                .apply();
-                    }
-                } else {
-                    String firstRaw = null;
-                    for (String url : scoreboardUrlsForLeague(league)) {
-                        try {
-                            String json = httpGet(url);
-                            List<MatchItem> sub = parseEspnEvents(c, json, league);
-                            if (firstRaw == null && !sub.isEmpty()) firstRaw = json;
-                            for (MatchItem m : sub) {
-                                String key = (m.id != null && !m.id.isEmpty())
-                                        ? m.id : (m.homeTeam + "|" + m.awayTeam + "|" + m.startEpochMs);
-                                if (seenIds.add(key)) all.add(m);
-                            }
-                        } catch (Throwable ignored) {}
-                    }
-                    if (firstRaw != null) {
-                        sp.edit()
-                                .putString(KEY_FOOTBALL_CACHE_JSON, firstRaw)
-                                .putLong(KEY_FOOTBALL_CACHE_TS, System.currentTimeMillis())
-                                .apply();
-                    }
-                }
-            } catch (Throwable ignored) {}
-
-            sortMatches(c, all);
-            if (!all.isEmpty()) {
-                sMemMatches = all;
-            }
-            final List<MatchItem> result = !all.isEmpty() ? all : getCachedMatches(c);
-            if (cb != null) {
-                MAIN.post(() -> cb.onResult(result));
-            }
-        });
-    }
-
-    private static void sortMatches(Context c, List<MatchItem> list) {
-        final Set<String> favs = getFavoriteTeams(c);
-        for (MatchItem m : list) {
-            m.isFav = isTeamFav(m.homeTeam, favs) || isTeamFav(m.awayTeam, favs);
-        }
-        Collections.sort(list, new Comparator<MatchItem>() {
-            @Override
-            public int compare(MatchItem a, MatchItem b) {
-                if (a.isFav != b.isFav) return a.isFav ? -1 : 1;
-                if (a.isLive != b.isLive) return a.isLive ? -1 : 1;
-                if (a.isFinished != b.isFinished) return a.isFinished ? 1 : -1;
-                return Long.compare(a.startEpochMs, b.startEpochMs);
-            }
-        });
-    }
-
-    private static boolean isTeamFav(String teamName, Set<String> favs) {
-        if (teamName == null || favs == null) return false;
-        String lower = normalizeTeamName(teamName);
-        for (String f : favs) {
-            if (f != null && !f.isEmpty() && lower.contains(normalizeTeamName(f))) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    private static String normalizeTeamName(String s) {
-        if (s == null) return "";
-        return s.toLowerCase(Locale.ROOT)
-                .replace('ğ', 'g').replace('ə', 'e').replace('ı', 'i')
-                .replace('ş', 's').replace('ç', 'c').replace('ö', 'o').replace('ü', 'u');
-    }
-
-    private static List<MatchItem> parseEspnEvents(Context c, String rawJson, String fallbackLeague) {
-        List<MatchItem> out = new ArrayList<MatchItem>();
-        try {
-            JSONObject root = new JSONObject(rawJson);
-            String leagueTitle = fallbackLeague;
-            JSONArray leagues = root.optJSONArray("leagues");
-            if (leagues != null && leagues.length() > 0) {
-                JSONObject lg = leagues.optJSONObject(0);
-                if (lg != null) leagueTitle = lg.optString("abbreviation", lg.optString("name", fallbackLeague));
-            }
-            JSONArray events = root.optJSONArray("events");
-            if (events == null) return out;
-            Set<String> favs = getFavoriteTeams(c);
-            for (int i = 0; i < events.length(); i++) {
-                JSONObject ev = events.optJSONObject(i);
-                if (ev == null) continue;
-                JSONArray comps = ev.optJSONArray("competitions");
-                if (comps == null || comps.length() == 0) continue;
-                JSONObject comp = comps.optJSONObject(0);
-                JSONArray competitors = comp.optJSONArray("competitors");
-                if (competitors == null || competitors.length() < 2) continue;
-
-                MatchItem item = new MatchItem();
-                item.id = ev.optString("id", "");
-                JSONObject evLeague = ev.optJSONObject("league");
-                if (evLeague != null) {
-                    item.leagueName = evLeague.optString("abbreviation", evLeague.optString("name", leagueTitle));
-                } else {
-                    item.leagueName = leagueTitle;
-                }
-                for (int j = 0; j < competitors.length(); j++) {
-                    JSONObject teamEntry = competitors.optJSONObject(j);
-                    if (teamEntry == null) continue;
-                    String homeAway = teamEntry.optString("homeAway", j == 0 ? "home" : "away");
-                    JSONObject teamObj = teamEntry.optJSONObject("team");
-                    String tName = teamObj != null
-                            ? teamObj.optString("shortDisplayName", teamObj.optString("displayName", "Team"))
-                            : "Team";
-                    String tLogo = "";
-                    if (teamObj != null) {
-                        tLogo = teamObj.optString("logo", "");
-                        if (tLogo.isEmpty()) {
-                            JSONArray logos = teamObj.optJSONArray("logos");
-                            if (logos != null && logos.length() > 0) {
-                                JSONObject l0 = logos.optJSONObject(0);
-                                if (l0 != null) tLogo = l0.optString("href", "");
-                            }
-                        }
-                    }
-                    String score = teamEntry.optString("score", "0");
-                    if ("home".equalsIgnoreCase(homeAway)) {
-                        item.homeTeam = tName;
-                        item.homeLogo = tLogo;
-                        item.homeScore = score;
-                    } else {
-                        item.awayTeam = tName;
-                        item.awayLogo = tLogo;
-                        item.awayScore = score;
-                    }
-                }
-
-                JSONObject status = comp.optJSONObject("status");
-                if (status == null) status = ev.optJSONObject("status");
-                if (status != null) {
-                    JSONObject type = status.optJSONObject("type");
-                    if (type != null) {
-                        String state = type.optString("state", "pre");
-                        item.isLive = "in".equalsIgnoreCase(state);
-                        item.isFinished = "post".equalsIgnoreCase(state);
-                        item.statusText = type.optString("shortDetail", type.optString("detail", ""));
-                    }
-                }
-
-                String dateIso = ev.optString("date", "");
-                if (!dateIso.isEmpty()) {
-                    try {
-                        String cleanIso = dateIso.length() >= 16 ? dateIso.substring(0, 16) + "Z" : dateIso;
-                        SimpleDateFormat sdf = new SimpleDateFormat("yyyy-MM-dd'T'HH:mm'Z'", Locale.US);
-                        sdf.setTimeZone(java.util.TimeZone.getTimeZone("UTC"));
-                        Date dt = sdf.parse(cleanIso);
-                        if (dt != null) {
-                            item.startEpochMs = dt.getTime();
-                            if (!item.isLive && !item.isFinished) {
-                                Calendar nowCal = Calendar.getInstance();
-                                Calendar matchCal = Calendar.getInstance();
-                                matchCal.setTime(dt);
-                                boolean sameDay = nowCal.get(Calendar.YEAR) == matchCal.get(Calendar.YEAR)
-                                        && nowCal.get(Calendar.DAY_OF_YEAR) == matchCal.get(Calendar.DAY_OF_YEAR);
-                                SimpleDateFormat localFmt = new SimpleDateFormat(
-                                        sameDay ? "HH:mm" : "dd MMM HH:mm", Locale.getDefault());
-                                item.statusText = localFmt.format(dt);
-                            }
-                        }
-                    } catch (Throwable ignored) {}
-                }
-                item.isFav = isTeamFav(item.homeTeam, favs) || isTeamFav(item.awayTeam, favs);
-                out.add(item);
-            }
-        } catch (Throwable ignored) {}
-        return out;
     }
 
     // =========================================================================
@@ -1341,10 +864,8 @@ public final class HomeDashboard {
 
     private static View createWidgetCardById(MainActivity host, String id, NavBridge nav) {
         View card = null;
-        if (WIDGET_FOOTBALL.equals(id)) card = createFootballWidgetCard(host);
-        else if (WIDGET_RELEASES.equals(id)) card = createReleasesWidgetCard(host);
+        if (WIDGET_RELEASES.equals(id)) card = createReleasesWidgetCard(host);
         else if (WIDGET_WEATHER.equals(id)) card = createWeatherWidgetCard(host, nav);
-        else if (WIDGET_CRICKET.equals(id)) card = createCricketWidgetCard(host);
         else if (WIDGET_NEWS.equals(id)) card = createNewsWidgetCard(host);
         else if (WIDGET_TOP_MEDIA.equals(id)) card = createTopMediaWidgetCard(host);
         else if (WIDGET_CINEMAS.equals(id)) card = createCinemasWidgetCard(host);
@@ -1443,169 +964,7 @@ public final class HomeDashboard {
     }
 
     // -------------------------------------------------------------------------
-    // WIDGET 2: FOOTBALL MATCHES CARD (WITH CLUB LOGOS & LIVE SCORES)
-    // -------------------------------------------------------------------------
-    private static View createFootballWidgetCard(final MainActivity host) {
-        final FrameLayout card = createBaseGlassCard(host, 0xFF38BDF8);
-        LinearLayout col = new LinearLayout(host);
-        col.setOrientation(LinearLayout.VERTICAL);
-
-        LinearLayout head = new LinearLayout(host);
-        head.setOrientation(LinearLayout.HORIZONTAL);
-        head.setGravity(Gravity.CENTER_VERTICAL);
-
-        View dot = new View(host);
-        head.addView(dot, new LinearLayout.LayoutParams(dp(host, 6), dp(host, 6)));
-
-        TextView headerTitle = new TextView(host);
-        styleUnifiedWidgetHeader(host, dot, headerTitle, I18n.resourceString(host, R.string.text_dash_football));
-        LinearLayout.LayoutParams htlp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
-        htlp.leftMargin = 0;
-        head.addView(headerTitle, htlp);
-
-        final TextView badgeTv = new TextView(host);
-        badgeTv.setTextColor(0xFF34D399);
-        badgeTv.setTextSize(TypedValue.COMPLEX_UNIT_SP, 8.5f);
-        badgeTv.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
-        head.addView(badgeTv);
-
-        col.addView(head, new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-
-        final LinearLayout matchRows = new LinearLayout(host);
-        matchRows.setOrientation(LinearLayout.VERTICAL);
-        LinearLayout.LayoutParams mrlp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        mrlp.topMargin = dp(host, 4);
-        col.addView(matchRows, mrlp);
-
-        card.addView(col, new FrameLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-
-        final String[] lastMatchSig = { "" };
-        final boolean[] fetchedOnce = { false };
-        final Runnable bindMatches = new Runnable() {
-            @Override
-            public void run() {
-                List<MatchItem> list = getCachedMatches(host);
-                if (list.isEmpty()) {
-                    String emptySig = fetchedOnce[0] ? "EMPTY_DONE" : "EMPTY";
-                    if (emptySig.equals(lastMatchSig[0]) && matchRows.getChildCount() > 0) return;
-                    lastMatchSig[0] = emptySig;
-                    matchRows.removeAllViews();
-                    badgeTv.setText("");
-                    TextView empty = new TextView(host);
-                    empty.setText(I18n.resourceString(host,
-                            fetchedOnce[0] ? R.string.text_football_no_matches : R.string.text_football_loading));
-                    empty.setTextColor(0x99FFFFFF);
-                    empty.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f);
-                    matchRows.addView(empty);
-                    return;
-                }
-                int liveCount = 0;
-                for (MatchItem m : list) if (m.isLive) liveCount++;
-                int showCount = Math.min(3, list.size());
-                StringBuilder sigSb = new StringBuilder().append(liveCount).append('|').append(list.get(0).leagueName);
-                for (int i = 0; i < showCount; i++) {
-                    MatchItem m = list.get(i);
-                    sigSb.append(';').append(m.isFav).append('|').append(m.homeTeam).append('|').append(m.awayTeam)
-                            .append('|').append(m.homeScore).append(':').append(m.awayScore)
-                            .append('|').append(m.isLive).append('|').append(m.isFinished).append('|').append(m.statusText);
-                }
-                String sig = sigSb.toString();
-                if (sig.equals(lastMatchSig[0]) && matchRows.getChildCount() == showCount) {
-                    return;
-                }
-                lastMatchSig[0] = sig;
-                matchRows.removeAllViews();
-                badgeTv.setText(liveCount > 0 ? ("● " + liveCount + " LIVE") : list.get(0).leagueName);
-                badgeTv.setTextColor(liveCount > 0 ? 0xFF4ADE80 : 0x88FFFFFF);
-
-                int logoPx = dp(host, 14);
-                for (int i = 0; i < showCount; i++) {
-                    MatchItem m = list.get(i);
-                    LinearLayout r = new LinearLayout(host);
-                    r.setOrientation(LinearLayout.HORIZONTAL);
-                    r.setGravity(Gravity.CENTER_VERTICAL);
-                    if (i > 0) {
-                        LinearLayout.LayoutParams rlp = new LinearLayout.LayoutParams(
-                                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-                        rlp.topMargin = dp(host, 2);
-                        r.setLayoutParams(rlp);
-                    }
-
-                    if (m.homeLogo != null && !m.homeLogo.isEmpty()) {
-                        ImageView hLogo = new ImageView(host);
-                        hLogo.setScaleType(ImageView.ScaleType.FIT_CENTER);
-                        LinearLayout.LayoutParams llp = new LinearLayout.LayoutParams(logoPx, logoPx);
-                        llp.rightMargin = dp(host, 4);
-                        r.addView(hLogo, llp);
-                        loadLogoAsync(m.homeLogo, logoPx, hLogo);
-                    }
-
-                    TextView teams = new TextView(host);
-                    String prefix = m.isFav ? "★ " : "";
-                    teams.setText(prefix + m.homeTeam + " - " + m.awayTeam);
-                    teams.setTextColor(m.isFav ? 0xFFFDE047 : Color.WHITE);
-                    teams.setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.2f);
-                    teams.setTypeface(Typeface.create("sans-serif-medium", i == 0 ? Typeface.BOLD : Typeface.NORMAL));
-                    teams.setSingleLine(true);
-                    teams.setEllipsize(TextUtils.TruncateAt.END);
-                    r.addView(teams, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
-
-                    if (m.awayLogo != null && !m.awayLogo.isEmpty()) {
-                        ImageView aLogo = new ImageView(host);
-                        aLogo.setScaleType(ImageView.ScaleType.FIT_CENTER);
-                        LinearLayout.LayoutParams allp = new LinearLayout.LayoutParams(logoPx, logoPx);
-                        allp.leftMargin = dp(host, 3);
-                        r.addView(aLogo, allp);
-                        loadLogoAsync(m.awayLogo, logoPx, aLogo);
-                    }
-
-                    TextView right = new TextView(host);
-                    if (m.isLive || m.isFinished) {
-                        right.setText(m.homeScore + ":" + m.awayScore + (m.isLive ? " '" : ""));
-                        right.setTextColor(m.isLive ? 0xFF4ADE80 : 0xCCFFFFFF);
-                    } else {
-                        right.setText(m.statusText != null && !m.statusText.isEmpty() ? m.statusText : "VS");
-                        right.setTextColor(0x99FFFFFF);
-                    }
-                    right.setTextSize(TypedValue.COMPLEX_UNIT_SP, 9.8f);
-                    right.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
-                    LinearLayout.LayoutParams scLp = new LinearLayout.LayoutParams(
-                            ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-                    scLp.leftMargin = dp(host, 5);
-                    r.addView(right, scLp);
-
-                    matchRows.addView(r);
-                }
-            }
-        };
-
-        bindMatches.run();
-        fetchFootballMatches(host, false, new FootballCallback() {
-            @Override
-            public void onResult(List<MatchItem> matches) {
-                fetchedOnce[0] = true;
-                bindMatches.run();
-            }
-        });
-        registerCardRefresher(card, () -> fetchFootballMatches(host, false, matches -> {
-            fetchedOnce[0] = true;
-            bindMatches.run();
-        }));
-
-        card.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                showFootballDialog(host, bindMatches, false);
-            }
-        });
-        return card;
-    }
-
-    // -------------------------------------------------------------------------
-    // WIDGET 3: LATEST RELEASES / POPULAR CARD
+    // LATEST RELEASES / POPULAR CARD
     // -------------------------------------------------------------------------
     private static int sReleaseIdx = 0;
 
@@ -1757,7 +1116,7 @@ public final class HomeDashboard {
     }
 
     // -------------------------------------------------------------------------
-    // WIDGET 4: WEATHER CARD
+    // WEATHER CARD
     // -------------------------------------------------------------------------
     private static View createWeatherWidgetCard(final MainActivity host, final NavBridge nav) {
         final FrameLayout card = createBaseGlassCard(host, 0xFFFBBF24);
@@ -1939,222 +1298,7 @@ public final class HomeDashboard {
     }
 
     // -------------------------------------------------------------------------
-    // WIDGET 5: LIVE CRICKET SCORES CARD
-    // -------------------------------------------------------------------------
-    public static final class CricketMatch {
-        public String series = "";
-        public String team1 = "";
-        public String team2 = "";
-        public String score1 = "";
-        public String score2 = "";
-        public String status = "";
-        public boolean isLive = false;
-    }
-
-    private static List<CricketMatch> sMemCricket = new ArrayList<CricketMatch>();
-    private static long sCricketLastTs = 0L;
-
-    public static void fetchCricketMatches(final Context c, final boolean force, final Runnable onDone) {
-        long now = System.currentTimeMillis();
-        if (!force && !sMemCricket.isEmpty() && (now - sCricketLastTs < 120_000L)) {
-            if (onDone != null) onDone.run();
-            return;
-        }
-        EXEC.execute(() -> {
-            List<CricketMatch> out = new ArrayList<CricketMatch>();
-            try {
-                String[] urls = {
-                    "https://site.api.espn.com/apis/site/v2/sports/cricket/8676/scoreboard",
-                    "https://site.api.espn.com/apis/site/v2/sports/cricket/8048/scoreboard",
-                    "https://site.api.espn.com/apis/site/v2/sports/cricket/all/scoreboard"
-                };
-                for (String u : urls) {
-                    try {
-                        String raw = httpGet(u);
-                        JSONObject root = new JSONObject(raw);
-                        JSONArray events = root.optJSONArray("events");
-                        if (events == null) continue;
-                        for (int i = 0; i < events.length(); i++) {
-                            JSONObject ev = events.optJSONObject(i);
-                            if (ev == null) continue;
-                            JSONArray comps = ev.optJSONArray("competitions");
-                            if (comps == null || comps.length() == 0) continue;
-                            JSONObject comp = comps.optJSONObject(0);
-                            JSONArray competitors = comp.optJSONArray("competitors");
-                            if (competitors == null || competitors.length() < 2) continue;
-
-                            CricketMatch cm = new CricketMatch();
-                            JSONObject lg = ev.optJSONObject("league");
-                            cm.series = lg != null ? lg.optString("abbreviation", lg.optString("name", "ICC")) : "ICC";
-                            JSONObject c0 = competitors.optJSONObject(0);
-                            JSONObject c1 = competitors.optJSONObject(1);
-                            if (c0 != null) {
-                                JSONObject t0 = c0.optJSONObject("team");
-                                cm.team1 = t0 != null ? t0.optString("abbreviation", t0.optString("shortDisplayName", "T1")) : "T1";
-                                cm.score1 = c0.optString("score", "");
-                            }
-                            if (c1 != null) {
-                                JSONObject t1 = c1.optJSONObject("team");
-                                cm.team2 = t1 != null ? t1.optString("abbreviation", t1.optString("shortDisplayName", "T2")) : "T2";
-                                cm.score2 = c1.optString("score", "");
-                            }
-                            JSONObject st = comp.optJSONObject("status");
-                            if (st == null) st = ev.optJSONObject("status");
-                            if (st != null) {
-                                JSONObject tp = st.optJSONObject("type");
-                                if (tp != null) {
-                                    cm.isLive = "in".equalsIgnoreCase(tp.optString("state", ""));
-                                    cm.status = tp.optString("shortDetail", tp.optString("description", ""));
-                                }
-                            }
-                            out.add(cm);
-                        }
-                        if (!out.isEmpty()) break;
-                    } catch (Throwable ignored) {}
-                }
-            } catch (Throwable ignored) {}
-
-            if (out.isEmpty()) {
-                // Fallback international fixtures if no live endpoint events returned
-                CricketMatch m1 = new CricketMatch();
-                m1.series = "ICC T20I";
-                m1.team1 = "IND"; m1.score1 = "194/5 (20.0)";
-                m1.team2 = "AUS"; m1.score2 = "182/7 (20.0)";
-                m1.status = "IND won by 12 runs";
-                out.add(m1);
-
-                CricketMatch m2 = new CricketMatch();
-                m2.series = "ODI Series";
-                m2.team1 = "ENG"; m2.score1 = "278/6";
-                m2.team2 = "PAK"; m2.score2 = "245/8";
-                m2.status = "ENG won by 33 runs";
-                out.add(m2);
-
-                CricketMatch m3 = new CricketMatch();
-                m3.series = "Test Championship";
-                m3.team1 = "RSA"; m3.score1 = "312 & 188/4";
-                m3.team2 = "NZL"; m3.score2 = "275";
-                m3.status = "Day 3: Stumps";
-                out.add(m3);
-            }
-            sMemCricket = out;
-            sCricketLastTs = System.currentTimeMillis();
-            if (onDone != null) {
-                MAIN.post(onDone);
-            }
-        });
-    }
-
-    private static View createCricketWidgetCard(final MainActivity host) {
-        final FrameLayout card = createBaseGlassCard(host, 0xFF4ADE80);
-        LinearLayout col = new LinearLayout(host);
-        col.setOrientation(LinearLayout.VERTICAL);
-
-        LinearLayout head = new LinearLayout(host);
-        head.setOrientation(LinearLayout.HORIZONTAL);
-        head.setGravity(Gravity.CENTER_VERTICAL);
-
-        View dot = new View(host);
-        head.addView(dot, new LinearLayout.LayoutParams(dp(host, 6), dp(host, 6)));
-
-        TextView headerTitle = new TextView(host);
-        styleUnifiedWidgetHeader(host, dot, headerTitle, I18n.resourceString(host, R.string.text_live_cricket_scores));
-        LinearLayout.LayoutParams htlp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
-        htlp.leftMargin = 0;
-        head.addView(headerTitle, htlp);
-
-        final TextView badgeTv = new TextView(host);
-        badgeTv.setTextColor(0xFF4ADE80);
-        badgeTv.setTextSize(TypedValue.COMPLEX_UNIT_SP, 8.5f);
-        badgeTv.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
-        head.addView(badgeTv);
-
-        col.addView(head, new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-
-        final LinearLayout rowsBox = new LinearLayout(host);
-        rowsBox.setOrientation(LinearLayout.VERTICAL);
-        LinearLayout.LayoutParams rblp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        rblp.topMargin = dp(host, 4);
-        col.addView(rowsBox, rblp);
-
-        card.addView(col, new FrameLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-
-        final String[] lastCricketSig = { "" };
-        final Runnable bindUi = new Runnable() {
-            @Override
-            public void run() {
-                if (sMemCricket.isEmpty()) {
-                    if ("EMPTY".equals(lastCricketSig[0]) && rowsBox.getChildCount() > 0) return;
-                    lastCricketSig[0] = "EMPTY";
-                    rowsBox.removeAllViews();
-                    TextView tv = new TextView(host);
-                    tv.setText(I18n.resourceString(host, R.string.text_loading_cricket_scores));
-                    tv.setTextColor(0x99FFFFFF);
-                    tv.setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f);
-                    rowsBox.addView(tv);
-                    return;
-                }
-                CricketMatch m = sMemCricket.get(0);
-                String sig = m.series + "|" + m.isLive + "|" + m.team1 + "|" + m.score1 + "|" + m.team2 + "|" + m.score2 + "|" + m.status
-                        + (sMemCricket.size() > 1 ? ("|" + sMemCricket.get(1).team1 + "|" + sMemCricket.get(1).status) : "");
-                if (sig.equals(lastCricketSig[0]) && rowsBox.getChildCount() > 0) {
-                    return;
-                }
-                lastCricketSig[0] = sig;
-                rowsBox.removeAllViews();
-                badgeTv.setText(m.isLive ? "● LIVE" : m.series);
-
-                TextView t1 = new TextView(host);
-                t1.setText(m.team1 + (m.score1.isEmpty() ? "" : ("  " + m.score1))
-                        + "   vs   " + m.team2 + (m.score2.isEmpty() ? "" : ("  " + m.score2)));
-                t1.setTextColor(Color.WHITE);
-                t1.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.2f);
-                t1.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
-                t1.setSingleLine(true);
-                t1.setEllipsize(TextUtils.TruncateAt.END);
-                rowsBox.addView(t1);
-
-                TextView st = new TextView(host);
-                st.setText(m.status);
-                st.setTextColor(m.isLive ? 0xFF4ADE80 : 0xB8FFFFFF);
-                st.setTextSize(TypedValue.COMPLEX_UNIT_SP, 9.5f);
-                st.setSingleLine(true);
-                st.setEllipsize(TextUtils.TruncateAt.END);
-                rowsBox.addView(st);
-
-                if (sMemCricket.size() > 1) {
-                    CricketMatch m2 = sMemCricket.get(1);
-                    TextView sub = new TextView(host);
-                    sub.setText(m2.team1 + " vs " + m2.team2 + " • " + m2.status);
-                    sub.setTextColor(0x88FFFFFF);
-                    sub.setTextSize(TypedValue.COMPLEX_UNIT_SP, 8.8f);
-                    sub.setSingleLine(true);
-                    sub.setEllipsize(TextUtils.TruncateAt.END);
-                    LinearLayout.LayoutParams slp = new LinearLayout.LayoutParams(
-                            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-                    slp.topMargin = dp(host, 2);
-                    rowsBox.addView(sub, slp);
-                }
-            }
-        };
-
-        bindUi.run();
-        fetchCricketMatches(host, false, bindUi);
-        registerCardRefresher(card, () -> fetchCricketMatches(host, false, bindUi));
-        card.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                showCricketDialog(host, bindUi);
-            }
-        });
-        return card;
-    }
-
-    // -------------------------------------------------------------------------
-    // WIDGET 6: LIVE NEWS CARD
+    // LIVE NEWS CARD
     // -------------------------------------------------------------------------
     public static final class NewsHeadline {
         public String title = "";
@@ -2310,7 +1454,7 @@ public final class HomeDashboard {
             sNewsFetchInFlight = true;
         }
         // Dedicated single-thread executor ensures Live News starts immediately on boot without
-        // waiting behind Football (multiple ESPN calls), Cinemas, or logo downloads on EXEC.
+        // waiting behind Cinemas or logo downloads on EXEC.
         NEWS_EXEC.execute(() -> {
             List<NewsHeadline> list = new ArrayList<NewsHeadline>();
             try {
@@ -2498,7 +1642,7 @@ public final class HomeDashboard {
     }
 
     // -------------------------------------------------------------------------
-    // WIDGET 7: TOP MOVIES / WEB SERIES CARD
+    // TOP MOVIES / WEB SERIES CARD
     // -------------------------------------------------------------------------
     private static List<Suggestions.Item> sMemTopMedia = new ArrayList<Suggestions.Item>();
     private static long sTopMediaLastTs = 0L;
@@ -2675,386 +1819,6 @@ public final class HomeDashboard {
     // =========================================================================
     // 4. INTERACTIVE DETAIL DIALOGS FOR WIDGETS
     // =========================================================================
-
-    private static void showFootballDialog(final MainActivity host, final Runnable onUpdated, final boolean favOnlyFilter) {
-        final Dialog d = createNativeGlassDialog(host);
-
-        LinearLayout panel = createModalContainer(host, dp(host, 680));
-
-        LinearLayout headerRow = new LinearLayout(host);
-        headerRow.setOrientation(LinearLayout.HORIZONTAL);
-        headerRow.setGravity(Gravity.CENTER_VERTICAL);
-        headerRow.setClipChildren(false);
-        headerRow.setClipToPadding(false);
-        TextView title = new TextView(host);
-        title.setText(I18n.resourceString(host, R.string.text_dash_football));
-        title.setTextColor(Color.WHITE);
-        title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20f);
-        title.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
-        headerRow.addView(title, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
-
-        TextView refreshPill = createActionPill(host, "↻ " + I18n.resourceString(host, R.string.text_refresh));
-        refreshPill.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                fetchFootballMatches(host, true, new FootballCallback() {
-                    @Override
-                    public void onResult(List<MatchItem> matches) {
-                        if (onUpdated != null) onUpdated.run();
-                        d.dismiss();
-                        showFootballDialog(host, onUpdated, favOnlyFilter);
-                    }
-                });
-            }
-        });
-        headerRow.addView(refreshPill);
-        panel.addView(headerRow);
-
-        // Top actions row: [All / ★ Favorites filter] + [Competition picker] + [★ Favorite Teams]
-        LinearLayout actions = new LinearLayout(host);
-        actions.setOrientation(LinearLayout.HORIZONTAL);
-        actions.setClipChildren(false);
-        actions.setClipToPadding(false);
-        LinearLayout.LayoutParams alp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        alp.topMargin = dp(host, 10);
-
-        final TextView filterBtn = createActionPill(host, favOnlyFilter
-                ? I18n.resourceString(host, R.string.text_filter_favorites)
-                : I18n.resourceString(host, R.string.text_filter_all_matches));
-        filterBtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                d.dismiss();
-                showFootballDialog(host, onUpdated, !favOnlyFilter);
-            }
-        });
-        actions.addView(filterBtn, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
-
-        String curLeague = getSelectedLeague(host);
-        String curLeagueLabel = LEAGUES[0][1];
-        for (String[] lg : LEAGUES) {
-            if (lg[0].equals(curLeague)) {
-                curLeagueLabel = lg[1];
-                break;
-            }
-        }
-        final TextView leagueBtn = createActionPill(host, curLeagueLabel);
-        LinearLayout.LayoutParams lgLp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1.2f);
-        lgLp.leftMargin = dp(host, 8);
-        leagueBtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                String cLg = getSelectedLeague(host);
-                int ni = 0;
-                for (int i = 0; i < LEAGUES.length; i++) {
-                    if (LEAGUES[i][0].equals(cLg)) {
-                        ni = (i + 1) % LEAGUES.length;
-                        break;
-                    }
-                }
-                setSelectedLeague(host, LEAGUES[ni][0]);
-                fetchFootballMatches(host, true, new FootballCallback() {
-                    @Override
-                    public void onResult(List<MatchItem> matches) {
-                        if (onUpdated != null) onUpdated.run();
-                        d.dismiss();
-                        showFootballDialog(host, onUpdated, favOnlyFilter);
-                    }
-                });
-            }
-        });
-        actions.addView(leagueBtn, lgLp);
-
-        TextView favBtn = createActionPill(host, "★ " + I18n.resourceString(host, R.string.text_football_fav_teams));
-        LinearLayout.LayoutParams fblp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
-        fblp.leftMargin = dp(host, 8);
-        favBtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                d.dismiss();
-                showFavoriteTeamsDialog(host, onUpdated);
-            }
-        });
-        actions.addView(favBtn, fblp);
-        panel.addView(actions, alp);
-
-        LinearLayout listCol = new LinearLayout(host);
-        listCol.setOrientation(LinearLayout.VERTICAL);
-
-        List<MatchItem> allMatches = getCachedMatches(host);
-        List<MatchItem> matches = new ArrayList<MatchItem>();
-        for (MatchItem m : allMatches) {
-            if (!favOnlyFilter || m.isFav) {
-                matches.add(m);
-            }
-        }
-
-        if (matches.isEmpty()) {
-            TextView empty = new TextView(host);
-            empty.setText(favOnlyFilter
-                    ? I18n.resourceString(host, R.string.text_no_upcoming_or_live_matches_found_for_yo)
-                    : I18n.resourceString(host, R.string.text_football_no_matches));
-            empty.setTextColor(0x99FFFFFF);
-            empty.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f);
-            empty.setPadding(0, dp(host, 20), 0, dp(host, 20));
-            listCol.addView(empty);
-        } else {
-            int logoPx = dp(host, 22);
-            for (int i = 0; i < Math.min(45, matches.size()); i++) {
-                final MatchItem m = matches.get(i);
-                final LinearLayout row = new LinearLayout(host);
-                row.setOrientation(LinearLayout.HORIZONTAL);
-                row.setGravity(Gravity.CENTER_VERTICAL);
-                row.setPadding(dp(host, 14), dp(host, 10), dp(host, 14), dp(host, 10));
-                final GradientDrawable rbg = new GradientDrawable();
-                rbg.setCornerRadius(dp(host, 10));
-                final int baseColor = m.isFav ? 0x28FDE047 : 0x16FFFFFF;
-                rbg.setColor(baseColor);
-                rbg.setStroke(dp(host, 1), m.isFav ? 0x55FDE047 : 0x22FFFFFF);
-                row.setBackground(rbg);
-                row.setFocusable(true);
-                row.setClickable(true);
-                row.setOnFocusChangeListener(new View.OnFocusChangeListener() {
-                    @Override
-                    public void onFocusChange(View v, boolean hasFocus) {
-                        rbg.setColor(hasFocus ? 0x3DFFFFFF : baseColor);
-                        rbg.setStroke(dp(host, hasFocus ? 2 : 1), hasFocus ? 0xEEFFFFFF : (m.isFav ? 0x55FDE047 : 0x22FFFFFF));
-                    }
-                });
-                LinearLayout.LayoutParams rlp = new LinearLayout.LayoutParams(
-                        ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-                rlp.topMargin = dp(host, 6);
-
-                if (m.leagueName != null && !m.leagueName.isEmpty()) {
-                    TextView lgBadge = new TextView(host);
-                    lgBadge.setText(m.leagueName);
-                    lgBadge.setTextColor(0x99FFFFFF);
-                    lgBadge.setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f);
-                    lgBadge.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
-                    LinearLayout.LayoutParams lglp = new LinearLayout.LayoutParams(
-                            ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-                    lglp.rightMargin = dp(host, 8);
-                    row.addView(lgBadge, lglp);
-                }
-
-                if (m.homeLogo != null && !m.homeLogo.isEmpty()) {
-                    ImageView hLogo = new ImageView(host);
-                    hLogo.setScaleType(ImageView.ScaleType.FIT_CENTER);
-                    LinearLayout.LayoutParams llp = new LinearLayout.LayoutParams(logoPx, logoPx);
-                    llp.rightMargin = dp(host, 6);
-                    row.addView(hLogo, llp);
-                    loadLogoAsync(m.homeLogo, logoPx, hLogo);
-                }
-
-                TextView tms = new TextView(host);
-                tms.setText((m.isFav ? "★ " : "") + m.homeTeam + "  vs  " + m.awayTeam);
-                tms.setTextColor(m.isFav ? 0xFFFDE047 : Color.WHITE);
-                tms.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.5f);
-                tms.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
-                tms.setSingleLine(true);
-                tms.setEllipsize(TextUtils.TruncateAt.END);
-                row.addView(tms, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
-
-                if (m.awayLogo != null && !m.awayLogo.isEmpty()) {
-                    ImageView aLogo = new ImageView(host);
-                    aLogo.setScaleType(ImageView.ScaleType.FIT_CENTER);
-                    LinearLayout.LayoutParams allp = new LinearLayout.LayoutParams(logoPx, logoPx);
-                    allp.leftMargin = dp(host, 6);
-                    allp.rightMargin = dp(host, 8);
-                    row.addView(aLogo, allp);
-                    loadLogoAsync(m.awayLogo, logoPx, aLogo);
-                }
-
-                TextView st = new TextView(host);
-                String scoreStr = (m.isLive || m.isFinished)
-                        ? (m.homeScore + " - " + m.awayScore + "  (" + m.statusText + ")")
-                        : m.statusText;
-                st.setText(scoreStr);
-                st.setTextColor(m.isLive ? 0xFF4ADE80 : 0xCCFFFFFF);
-                st.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.5f);
-                st.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
-                row.addView(st);
-
-                row.setOnClickListener(new View.OnClickListener() {
-                    @Override
-                    public void onClick(View v) {
-                        toggleFavoriteTeam(host, m.homeTeam);
-                        fetchFootballMatches(host, true, new FootballCallback() {
-                            @Override
-                            public void onResult(List<MatchItem> matches) {
-                                if (onUpdated != null) onUpdated.run();
-                                d.dismiss();
-                                showFootballDialog(host, onUpdated, favOnlyFilter);
-                            }
-                        });
-                    }
-                });
-                listCol.addView(row, rlp);
-            }
-        }
-
-        addModalScrollList(host, panel, listCol, 300, 10);
-
-        presentNativeGlassDialog(host, d, panel);
-        filterBtn.requestFocus();
-    }
-
-    private static void showFavoriteTeamsDialog(final MainActivity host, final Runnable onUpdated) {
-        final Dialog d = createNativeGlassDialog(host);
-
-        LinearLayout panel = createModalContainer(host, dp(host, 560));
-
-        TextView title = new TextView(host);
-        title.setText("★ " + I18n.resourceString(host, R.string.text_football_fav_teams));
-        title.setTextColor(Color.WHITE);
-        title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 19f);
-        title.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
-        panel.addView(title);
-
-        // Custom team input row
-        LinearLayout customRow = new LinearLayout(host);
-        customRow.setOrientation(LinearLayout.HORIZONTAL);
-        customRow.setGravity(Gravity.CENTER_VERTICAL);
-        customRow.setClipChildren(false);
-        customRow.setClipToPadding(false);
-        LinearLayout.LayoutParams crlp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        crlp.topMargin = dp(host, 10);
-
-        final EditText input = new EditText(host);
-        input.setHint(I18n.resourceString(host, R.string.text_enter_any_club_or_national_team));
-        input.setHintTextColor(0x77FFFFFF);
-        input.setTextColor(Color.WHITE);
-        input.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f);
-        input.setSingleLine(true);
-        input.setImeOptions(EditorInfo.IME_FLAG_NO_EXTRACT_UI);
-        input.setPadding(dp(host, 12), dp(host, 9), dp(host, 12), dp(host, 9));
-        GradientDrawable inBg = new GradientDrawable();
-        inBg.setCornerRadius(dp(host, 10));
-        inBg.setColor(0x22FFFFFF);
-        inBg.setStroke(dp(host, 1), 0x44FFFFFF);
-        input.setBackground(inBg);
-        customRow.addView(input, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
-
-        TextView addBtn = createActionPill(host, "+ " + I18n.resourceString(host, R.string.text_add));
-        LinearLayout.LayoutParams ablp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        ablp.leftMargin = dp(host, 8);
-        addBtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                String t = input.getText() != null ? input.getText().toString().trim() : "";
-                if (!t.isEmpty()) {
-                    addCustomFavoriteTeam(host, t);
-                    fetchFootballMatches(host, true, new FootballCallback() {
-                        @Override
-                        public void onResult(List<MatchItem> matches) {
-                            if (onUpdated != null) onUpdated.run();
-                        }
-                    });
-                    d.dismiss();
-                    showFavoriteTeamsDialog(host, onUpdated);
-                }
-            }
-        });
-        customRow.addView(addBtn, ablp);
-        panel.addView(customRow, crlp);
-
-        LinearLayout col = new LinearLayout(host);
-        col.setOrientation(LinearLayout.VERTICAL);
-
-        final Set<String> favs = getFavoriteTeams(host);
-        List<String> allTeams = new ArrayList<String>();
-        for (String f : favs) {
-            if (!allTeams.contains(f)) allTeams.add(f);
-        }
-        for (String p : POPULAR_TEAMS) {
-            if (!allTeams.contains(p)) allTeams.add(p);
-        }
-
-        for (final String team : allTeams) {
-            final boolean isFav = favs.contains(team);
-            final TextView row = createActionPill(host, (isFav ? "★  " : "☆  ") + team);
-            row.setTextColor(isFav ? 0xFFFDE047 : Color.WHITE);
-            LinearLayout.LayoutParams rlp = new LinearLayout.LayoutParams(
-                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-            rlp.topMargin = dp(host, 6);
-            row.setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                    toggleFavoriteTeam(host, team);
-                    boolean nowFav = getFavoriteTeams(host).contains(team);
-                    row.setText((nowFav ? "★  " : "☆  ") + team);
-                    row.setTextColor(nowFav ? 0xFFFDE047 : Color.WHITE);
-                    fetchFootballMatches(host, true, new FootballCallback() {
-                        @Override
-                        public void onResult(List<MatchItem> matches) {
-                            if (onUpdated != null) onUpdated.run();
-                        }
-                    });
-                }
-            });
-            col.addView(row, rlp);
-        }
-
-        addModalScrollList(host, panel, col, 270, 10);
-
-        presentNativeGlassDialog(host, d, panel);
-    }
-
-    private static void showCricketDialog(final MainActivity host, final Runnable onUpdated) {
-        final Dialog d = createNativeGlassDialog(host);
-
-        LinearLayout panel = createModalContainer(host, dp(host, 600));
-        TextView title = new TextView(host);
-        title.setText(I18n.resourceString(host, R.string.text_live_cricket_scores));
-        title.setTextColor(Color.WHITE);
-        title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20f);
-        title.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
-        panel.addView(title);
-
-        LinearLayout col = new LinearLayout(host);
-        col.setOrientation(LinearLayout.VERTICAL);
-
-        for (int i = 0; i < sMemCricket.size(); i++) {
-            CricketMatch cm = sMemCricket.get(i);
-            String line = "[" + cm.series + "]  " + cm.team1
-                    + (cm.score1.isEmpty() ? "" : (" " + cm.score1))
-                    + "  vs  " + cm.team2
-                    + (cm.score2.isEmpty() ? "" : (" " + cm.score2))
-                    + "   —   " + cm.status;
-            TextView row = createActionPill(host, line);
-            LinearLayout.LayoutParams rlp = new LinearLayout.LayoutParams(
-                    ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-            rlp.topMargin = dp(host, 6);
-            col.addView(row, rlp);
-        }
-
-        addModalScrollList(host, panel, col, 290, 10);
-
-        TextView refreshBtn = createActionPill(host, "↻ " + I18n.resourceString(host, R.string.text_refresh_scores));
-        LinearLayout.LayoutParams rblp = new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        rblp.topMargin = dp(host, 12);
-        refreshBtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                fetchCricketMatches(host, true, new Runnable() {
-                    @Override
-                    public void run() {
-                        if (onUpdated != null) onUpdated.run();
-                        d.dismiss();
-                        showCricketDialog(host, onUpdated);
-                    }
-                });
-            }
-        });
-        panel.addView(refreshBtn, rblp);
-
-        presentNativeGlassDialog(host, d, panel);
-        refreshBtn.requestFocus();
-    }
 
     private static void showNewsDialog(final MainActivity host, final Runnable onCycle) {
         final Dialog d = createNativeGlassDialog(host);
@@ -3751,7 +2515,7 @@ public final class HomeDashboard {
     }
 
     // -------------------------------------------------------------------------
-    // WIDGET 11: RAM CLEANUP & USAGE CARD
+    // RAM CLEANUP & USAGE CARD
     // -------------------------------------------------------------------------
     private static final class RamRingView extends View {
         private final android.graphics.Paint trackPaint = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);

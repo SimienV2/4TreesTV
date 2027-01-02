@@ -2,6 +2,31 @@
 
 Newest first. Versions are major.minor.build. The build number goes up by 1 with every build, and the owner sets major and minor.
 
+## 1.0.002 (2027-01-02)
+
+Installs over 1.0.001 and keeps the settings.
+
+**This TV** (Settings, Quick and Home)
+- Room name, above the greeting on Home. Asked at setup, and once after this update
+- Go blank when idle: a black picture after 15 minutes with no button pressed and nothing playing, only while 4TreesTV is on screen. Off, 5, 10, 15, 30 or 60
+- Plex Manager: connect the TV with a code. Both sides then keep its name, address and version the same
+
+**Home**
+- Blank screen now and Go blank when idle are in the notifications menu
+- The clock moves a few pixels every 3 minutes, against burn-in
+- Football Matches and Cricket are removed
+- Four profiles on each TV. When the names don't fit beside the clock, the others show only their icon
+
+**Settings**
+- Back up settings to a network share, and restore from one
+- CleanYourTV is removed from Advanced. Disable system launchers and Ad-blocking Private DNS stay
+- About says "Inspired by: tvOS by Apple Inc."
+
+**Updates**
+- Each build is published as a release. The home server can push it to a TV, and saves the settings first
+- Settings can be backed up and restored over ADB
+- The license and credits are in the APK
+
 ## 1.0.001 (2027-01-01)
 
 Signed with the permanent key. Moving to it from 1.0.0 takes one last uninstall, so back up the settings first.

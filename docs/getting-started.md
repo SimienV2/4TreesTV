@@ -59,7 +59,7 @@ VERSION_CODE=88 VERSION_NAME=7.5 ./build.sh                 # release builds set
 ```
 
 What `build.sh` does, in order: `aapt2` compiles resources and assets → `javac` compiles `src/` →
-`d8` converts to DEX → `zipalign` → `apksigner` signs with a local debug key (`debug.keystore`,
+`R8` (in the same file as `d8`) converts to DEX → `zipalign` → `apksigner` signs with a local debug key (`debug.keystore`,
 created on first build, never committed). A full build takes
 about 15 seconds. If a tool is missing it says which one and how to get it.
 

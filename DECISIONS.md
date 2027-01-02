@@ -58,7 +58,13 @@ Feature F4. Planned. The owner's words:
 - "As the clock moves around the screen based on its rotation and layout, this will feel like its live and in constant updates."
 - A custom RSS feed may come later. It is on the Wish List.
 - Keep: the Home Screen's open landscape and large clock, as decided in Look and style.
-- Open: where the information goes, which Plex Manager information to show beyond the widget sources in F5, how the TV signs in to Plex Manager, and which teams, leagues, news sources and zip codes.
+- Open: where the information goes, which Plex Manager information to show beyond the widget sources in F5, and which teams, leagues, news sources and zip codes.
+
+## Connection to Plex Manager
+Used by F4, F5, F6, F9 and F22.
+- Largely settled: 4TreesTV uses Plex Manager's own TV connection, a two-way API with pairing. The Plex Manager project reported it live on 2027-01-01. 4TreesTV pairs with it and keeps its own entry up to date since 1.0.002.
+- Still missing: the data for the widgets. The API was asked to leave room for it, and adding it is work for the Plex Manager project.
+- Check the API's current guide, in the Plex Manager project, before building.
 
 ## Home Screen Widgets
 Feature F5. Planned. Related to F4 (Live Home Screen), F6 and F7. The owner's words:
@@ -76,13 +82,62 @@ Feature F5. Planned. Related to F4 (Live Home Screen), F6 and F7. The owner's wo
   - Plex Manager - Unread Messages
 - Open: whether 20% transparency means 20% see-through (80% solid) or 20% solid. Menus and panels are 30% see-through.
 - Open: where the widgets go on the screen. Agree a mockup before coding.
-- Open: how the TV reaches Plex Manager (same question as F4).
+- Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
+
+## Plex Manager library widgets
+Feature F22. Planned. Extends F5. Related to F6, F7 and F17. The owner's words:
+- "add Plex Manager library information as a 4TreesTV widget"
+  - "most watched TV Shows"
+  - "most Watch Movies"
+  - "recently added TV Shows and Movies"
+  - "currently streaming widget that shows the User who is actively watching and what is being watch; include the physical location (closest town) of the user"
+
+How it fits with F5, so nothing is built twice:
+
+| This Feature | Already in F5 as |
+|---|---|
+| Most watched TV Shows | Most Watched TV Shows. The same widget |
+| Most watched Movies | Most Popular Movies. Build one widget, unless the owner wants both |
+| Recently added TV Shows and Movies | New |
+| Currently streaming | Watching Now. The same widget, with the user and the closest town added |
+
+- Decided: "Plex Manager Location - if its unknown, please leave it blank". The widget shows no town when the location is unknown.
+- The closest town comes from a location lookup in Plex Manager. The owner is adding it there now (2027-01-01: "I'll add the feature now to Plex Manager"). The widget includes the town once that is live. The other parts of the widget don't depend on it.
+- A town worked out from an internet address is approximate. It can show a nearby city, or be wrong on a mobile connection or a VPN.
+- Recommended, not decided: who is watching, and where they are, is personal. Show this widget only in Known User mode, for the Admin.
+- Open: the widget data from Plex Manager. See [Connection to Plex Manager](#connection-to-plex-manager).
+- Open: whether only the Admin sees the streaming widget.
 
 ## Account Links
 Feature F6. Planned. Related to F4 and F5. The owner's words:
 - "need to be able to link a Plex Manager User to a 4TreesTV user"
-- Open: how the TV reaches Plex Manager (same question as F4).
-- Open: how the link is made with a TV remote, and whether a 4TreesTV user is one of the app's existing profiles (up to 3).
+- How the TV reaches Plex Manager: see [Connection to Plex Manager](#connection-to-plex-manager).
+- "we need to figure out how to link this content to a user, but we'll add that later on". For later: said about the widget content and the room name (F10, F11), which don't wait for it.
+- Open: how the link is made with a TV remote, and whether the app's existing profiles become those profiles.
+
+Users and TVs, the end goal. Not part of the next build. The owner's words:
+- "the relationship between Plex Manager User and TVs will be a many to many relationship"
+- "a User can have a profile to many TVs"
+- "a TV will be shared by many Users"
+
+Where it starts. The owner's words:
+- "today, there is an Admin user"
+- "that Admin User has many TVs"
+- Recommended first step, not decided: link every TV to the Admin now, stored in Plex Manager as a link between a user and a TV. More users can then be added later without redoing it. The push to a TV doesn't read these links.
+
+Recommended, not decided:
+- Plex Manager holds the links between users and TVs.
+- Some settings belong to the TV (room name, address, version). Others belong to the user's profile (calendar, news choices, unread messages) and follow the user to each TV.
+- Personal data needs that user's own approval on the TV, not just the TV's key.
+
+Checked against the next build. Nothing has to change first:
+- F9: the list of TVs stores nothing about users. Links go in a separate list later, never as one user on a TV's entry.
+- F11: the room name belongs to the TV, so it stays as designed.
+- F12: a backup covers the whole TV, with every profile on it. Restoring one replaces the settings of everyone who uses that TV. Later, a restore for one user needs the profile settings kept apart from the TV settings.
+
+To change when this is built, and to keep in mind for F5 and F7:
+- The app allows 3 profiles on a TV today. F13 raises that to 4.
+- Widget choices, notes and calendar settings are stored once per TV today, so every profile shares them. New calendar and news choices (F5, F7) should be stored per profile from the start.
 
 ## Widget connections
 Feature F7. Planned. Related to F4 and F5. The owner's words:
@@ -91,14 +146,380 @@ Feature F7. Planned. Related to F4 and F5. The owner's words:
 - Open: how to sign in to a calendar with a TV remote.
 - Open: which news and sports resources to offer, and whether "input" means the owner can also type in their own source. W1 (custom RSS feed) is related.
 
+## Remove Football and Cricket
+Feature F10. Built in 1.0.002. Related to F5. The owner's words:
+- "Remove Football Matches, Cricket from Widget content"
+- Build note: both widgets go from the Home Screen and from the widget choices in Settings. The other widgets stay. US Sports Headlines (F5) is a separate source and is still wanted.
+- Build note: a TV that already has them switched on, and a settings backup that includes them, must still load without an error or a gap on the Home Screen.
+
+## Room name
+Feature F11. Built in 1.0.002. Related to F9 (the shared list of TVs). The owner's words:
+- "when installing 4TreesTV you need to get the name of the Room the TV is going into"
+- "this is displayed on the Home Screen, but that we'll change later on"
+- What the app does today: first-time setup asks for a profile name and avatar, not a room. The name in the Home Screen greeting ("Good evening, ...") is that profile name, so the room name is a new, separate setting.
+- Build note: a TV that is already set up doesn't run setup again, so the app must ask for the room name once after the update.
+- Build note: the room name belongs to the TV, not to a profile. Restoring one TV's backup on another TV must not give both the same room name without asking.
+- Decided: for now, the room name is on its own small line above the greeting on Home.
+- Build note: the greeting can be switched off in Settings. The room name still shows in the same place.
+- Built: it can be changed in Settings, Quick and Home, This TV. On a TV that is connected to Plex Manager, both sides use the same name, and the newest change wins. A restored backup never changes the name of a TV that has one.
+
+## Lists in the app
+Feature F8. Planned. The owner's words:
+- "the Features, Wish List and Parked Item appear in the about menu option in settings"
+- "keep this as a standard concept in all projects"
+- "I want this constantly updated as the project is developed"
+- "this is constantly fed into GitHub"
+
+Reference: the Features & Ideas page in Plex Manager, from the owner's screenshots.
+- Three lists side by side, each with its count.
+- Unfinished items come first, each with its status beside it. Finished items are grouped by area, with a count for each area.
+- Everything is closed to one line at first. Opening an item shows its full text, its status, and a dated history: when it was added, moved or changed status, and which version it was built in.
+- Plex Manager can also add, edit, move and delete items on that page.
+- The list names here stay Features, Wish List and Parked Items.
+
+Open and recommended:
+- Open: whether the TV only shows the lists, or can also add and edit them.
+- Recommended, not decided: the TV only shows them, and reads them from this public GitHub repo. Editing from the TV would need a GitHub key stored on it.
+- Open: the layout. Agree a mockup before coding.
+- For the build: the History table in FEATURES.md holds the dates. The Built table has no areas yet, so finished items need one before they can be grouped.
+
+## Live deploy
+Feature F9, was P1. Built in 1.0.002. The owner's words:
+- "the next major update is the auto deploy feature"
+- "after the current build has been created and you have an APK the next deploy needs to be able to auto deploy straight to the TV"
+- "this can be done via ADB as I can push an APK to it today from atvtools"
+- "later we will have an auto update feature that you can enable/disable in settings"
+
+The owner's workflow, called Active Build Mode:
+1. "I send you ideas for features"
+2. "you build these features when I say 'build it'"
+3. "you ask me all your clarifying questions before a build can be made"
+4. "I send you the answers"
+5. "you incorporate them into the features"
+6. "you build the current set of features"
+7. "you tell github to make an aplk"
+8. "when the apk is done" Claude tells the home server "to push to the respective TV"
+
+Settled:
+- Decided: F9 is the next build after 1.0.001 has an APK.
+- Decided: **nothing is unattended.** Claude starts each push, in the same conversation, once the APK is done. No timer, nothing that watches GitHub, and no waiting for the TV to be idle.
+- Decided: the home server pushes over ADB. There can be more than one TV, and each build goes to the one the owner means. The first is the TV where ADB already works from another device.
+- Decided: this is temporary. Later, an auto update feature with an on/off switch in Settings replaces it. That is not a list item yet. The app already has an Automatic updates switch in Settings, Updates, but it only controls a popup, and someone still has to press Install.
+
+Design. It copies how Plex Manager is deployed:
+- One on-demand job per TV on the home server. It is switched off in the schedule, so it runs only when Claude starts it.
+- The job downloads the APK of the newest release, checks the file against the SHA-256 that GitHub lists for it, installs it over ADB, opens Home, and prints the version now on the TV. Claude compares that with the version just built and reports it.
+- The permanent key is checked twice: the GitHub build checks the fingerprint (see Signing) before it publishes, and Android refuses an update signed with a different key. So the server needs no Java or signing tools.
+- Don't use a self-hosted GitHub runner: this repo is public, and a pull request from a stranger could run code on the server.
+- Claude can only start the job while the owner's computer, which has the connection to the home server, is on and connected.
+
+One-time setup on the home server. The owner said to add the job:
+- The `adb` package.
+- One folder, not shared on the network, with the script, one list of TVs (`tvs.json`), the server's ADB key, and the last APK and log.
+- One on-demand job for each TV, so the TV is always an explicit choice. The job holds only the TV's id. Its address and port come from the list.
+- It adds no service that keeps running, no open port and no GitHub key.
+- The script is `tools/deploy/push-to-tv.sh`, and the steps are in docs/deploy.md. Names, addresses and keys stay on the server.
+
+One-time setup on each TV:
+- 1.0.0 was signed with a one-time key, so 1.0.001 can't install over it. Uninstall 1.0.0 first. Every later build installs in place.
+- The settings backup goes to the TV's Download folder and survives the uninstall. It doesn't include custom icon and wallpaper files, or the app's own ADB key. After restoring it, use Pair / Repair, because the backup says paired when the new install is not.
+- ADB operating mode must be Persistent. The default, Secure, closes ADB after setup, which also cuts off the home server. Persistent leaves the ADB port open on the home network.
+- Approve "Allow USB debugging?" once for the home server, with "Always allow".
+- Recommended, not decided: turn off Automatic updates in Settings, Updates. Otherwise the app's own popup can appear for the same release before the push. Pressing Install there does no harm. Restoring a settings backup can turn it on again.
+
+One shared list of TVs. The owner's words:
+- "we need to centrally store the TVs (could be multiple TVs) where we want to connect and push installs"
+- "this should be in Plex Manager and the projects need to be able to share this information between them"
+- "updates can come from both sides; Plex Manager and 4TreesTV"
+- What that means: Plex Manager holds the one list, the push reads from it, and both Plex Manager and 4TreesTV can add and update TVs.
+- Update, 2027-01-01: the Plex Manager project reports that its TVs list and the pairing below are live. Check what it offers against this entry before building. See [Connection to Plex Manager](#connection-to-plex-manager).
+- Written before that: Plex Manager has no such list yet, so `tvs.json` in the home server's private folder holds it, for Plex Manager to take over later. Nothing about a TV is written in the script or the job.
+- The Plex Manager side is work for the Plex Manager project.
+- The format of `tvs.json` is in tools/deploy/README.md. Plex Manager is built to match it, so change both together.
+
+How the two share the list. Built in 1.0.002, the way Plex Manager offers it:
+- Pairing: the TV shows a short code, the owner approves it in Plex Manager, and Plex Manager gives that TV its own key.
+- A small API in Plex Manager, with a version number, on the home network only. Each TV can read its own entry and update its own name, address, ADB port, installed version and last-seen time. It can't change another TV, or whether pushes are allowed.
+- Plex Manager rewrites `tvs.json` on the home server.
+- For the app, this means a pairing screen in Settings, a private place for the key, and an update to Plex Manager when something changes. Keep the key out of the settings backup, which is a plain file in the TV's Download folder and copies every stored setting.
+- Built: Settings, Quick and Home, This TV, Plex Manager. The TV shows a code, and sends its name, address, ADB port and version when they change. The newest name wins. The key is stored encrypted on the TV and is never in a backup.
+- When pushes are off for a TV, Plex Manager leaves its address empty in `tvs.json`, so the script can't reach it. The script records each push in `log/<id>.log`, which Plex Manager reads today, and in `results/<id>.json`.
+
+Built: each build on `main` publishes a release with the signed APK, and only when it has the permanent key. The repo is public, so each APK is a public download. The app's own update check finds the same release.
+
+## Backup before an update
+Feature F12. Built in 1.0.002. Related to F9 (Live deploy). The owner's words:
+- "when deploying a new update, we need to make sure there is a backup created beforehand"
+- "backups and settings stored in JSON will be stored" on the home server, and "pushed from" it "when required"
+- "maybe not everytime there is a build but a centrally located backup would be help"
+
+What the app does today:
+- Settings has Backup and Restore. The backup is one JSON file in the TV's Download folder.
+- It copies every stored setting, including private ones in plain text: the TMDB token, the Stremio and Nuvio sign-ins, notes, the weather location, profile names and the scrambled (hashed) PINs.
+- It leaves out everything the app keeps as a file: custom icons, custom wallpapers, each profile's Continue Watching list, and the app's own ADB key.
+- The home server can't start a backup or a restore. Both need someone to press the row in Settings. The app gives ADB no command for it, Android's own backup is switched off for the app, and a release build doesn't let ADB read its private files.
+
+Built:
+- In the app: a backup command and a restore command that work over ADB with nobody at the TV. Only ADB may use them, not other apps on the TV, because the backup holds sign-ins.
+- Keep the backup format, so older backups still restore.
+- In the push script: back up, check that the file is complete, and only then install. The same script restores a chosen backup.
+- After a restore, the ADB pairing state must match the TV and not the backup. Today a restored backup can say paired when the app is not.
+- The version on the TV needs these commands before the server can use them. So before the first update that adds them, the owner makes the backup by hand in Settings.
+
+Decided: back up before every push, and keep the last 5 for each TV.
+
+Built this way:
+- The push stops if the backup fails.
+- A restore runs only when the owner asks, and first saves what is on the TV now.
+- Backups stay in the private folder on the home server, one set per TV, and never go in this repo.
+
+Not in this build: custom icons and wallpapers stay out of the backup, as today. They aren't settings, and they make it bigger.
+
+## Four profiles
+Feature F13. Built in 1.0.002. Related to F6. The owner's words:
+- "up that to 4 profiles per TV"
+- Build note: the limit is `MAX` in `Profiles.java`.
+- Build note: the profile picker already shows four items today (3 profiles and Add User), so 4 profiles take the same width and the remote moves along them in the same way. Settings, Profiles is a list and needs no layout change.
+- Build note: the name bar at the top right of Home shows every profile's name side by side and has no length limit. Test it with four long names, and shorten long names if they crowd the screen.
+- Build note: first-time setup says "Up to three people can have one". Change it in the English text and the 19 translations, and change "3" in README.md, docs/README.md, docs/features.md and docs/architecture.md.
+- The existing 3 profiles and older backups keep working.
+- Built: four long names covered the greeting and the date on Home. When the names don't fit beside them, only the current profile shows its name and the others show their icon.
+
+## Remove CleanYourTV
+Feature F14. Built in 1.0.002. Related to F2. The owner's words:
+- "Feature Removal - Advanced-CleanYourTV"
+- "remove all the menu options to CleanYourTV"
+- "keep disable system launchers and ad-blocking private DNS"
+
+| Option in Settings, Advanced, CleanYourTV (Beta) | What happens |
+|---|---|
+| Download CleanYourTV | Goes |
+| Choose TV model, with its scan and full model list | Goes |
+| Debloat status | Goes |
+| Debloat TV… | Goes |
+| Disable system launchers… | **Stays** |
+| Manual debloat (All system apps)… | Goes |
+| Disabled apps backup | Goes |
+| Restore debloated apps… | Goes |
+| Ad-blocking Private DNS (AdGuard) | **Stays** |
+| The CleanYourTV note under the list | Goes |
+
+What depends on what:
+- Neither option that stays needs the CleanYourTV download or a TV model. Both need the app's ADB connection, as they do today.
+- Ad-blocking Private DNS stands alone, and the same row turns it off again.
+- Disable system launchers shares code with the parts that go: the list of apps turned off, and the turn off and turn on commands. Keep those. Its own screen turns launchers back on, one at a time or all together.
+- The launcher screen also opens from the Default Home screen, first-time setup and the permission prompts. Those stay.
+- Uninstall 4TreesTV offers to turn apps and launchers back on first. That stays.
+
+The gap: apps turned off with Debloat TV or Manual debloat can't be turned back on from the app once the restore rows go, except by uninstalling 4TreesTV.
+- Decided: one row, "Turn apps back on", shown only on a TV where the app's list still holds such apps. It disappears when they are all back on.
+- The app's list is lost when the app is uninstalled, unless a settings backup is restored. Apps turned off before that can only be turned on in Android's own settings or over ADB.
+
+Decided layout. The last section of Advanced gets a plain name and two rows:
+
+```
+SYSTEM LAUNCHERS & AD BLOCKING
+  Disable system launchers…             All disabled (2)
+  Ad-blocking Private DNS (AdGuard)     On
+```
+
+- Build note: the launcher screen shares messages such as "Debloating TV". Reword them, and the Uninstall row's "Restore debloated apps".
+- Build note: when the last app is turned back on, the saved list is read again from an older file, so apps can look turned off when they are on. Clear that file too.
+- Build note: keep the preference names, so older backups still restore. Keep the CleanYourTV credit in NOTICE.
+- Build note: "Turn apps back on" goes under these two rows when it shows.
+
+## Network backup
+Feature F15. Built in 1.0.002. Related to F12. The owner's words:
+- "Backup Settings - add an option to save to an SMB location"
+- "Restore Settings - add an option to save to an SMB location". Read as: restore from an SMB location.
+
+What the app does today: backup saves to the TV's Download folder, and restore picks a file from a folder on the TV. Both rows appear in two places in Settings, including About. The app has no SMB support.
+
+How it relates to F12: F12 is started by the home server over ADB, before an update. F15 is started by the owner on the TV. Both can use the same file format and the same share.
+
+Decided layout. The same rows in both places:
+
+```
+BACKUP & RESTORE
+  Back up settings to Download
+  Back up settings to network share
+  Restore settings from folder…
+  Restore settings from network share…
+  Network share                          Not set up
+```
+
+Built this way:
+- Enter the share once (address, folder, user name, password) and use it for both. If it isn't set up, either row opens that screen first.
+- Put the room name (F11) and the date in the file name, so TVs don't overwrite each other.
+- Store the password encrypted on the TV. Never write it into a backup. Today's backup copies every stored setting, so it has to be left out on purpose, and a restore must not clear the share that is set up.
+- A backup holds sign-ins as readable text (see F12), so use a share that only the owner can open.
+
+Decided: add a ready-made SMB library to the app. Android has no built-in way to save to an SMB share.
+- Build note: this is the project's first library. smbj 0.14.0 (Apache 2.0), with asn-one, mbassador, SLF4J and Bouncy Castle. All are credited in NOTICE. The build downloads them from Maven Central and checks each file, so the repo holds no library files. It speaks SMB 2 and 3, not the old SMB 1. Not tested on Android 6.0.
+
+## About text
+Feature F16. Built in 1.0.002. The owner's words:
+- "under About menu option update the Original Project text to tvOS by Apple, INC."
+- "remove reference to techgenius; include reference to Apple, INC"
+
+Decided: on the About screen, the line Original project, "tvOS Launcher by techgenius", goes. In its place: Inspired by, "tvOS by Apple Inc."
+- It says "Inspired by" and not "Original project", because the code comes from tvOS Launcher and not from Apple.
+
+What stays, because the license (Apache 2.0, section 4) requires it when the app is shared:
+- A copy of the license.
+- The original copyright and credits from NOTICE: "tvOS Launcher, Copyright 2026 techgenius", and the projects listed there.
+- A notice that the files were changed.
+- None of this has to be on the About screen, as long as the files go with the app.
+
+Built: LICENSE and NOTICE are files inside the APK. Keep both in the repo.
+
+## Room awareness
+Wish List item W2. Parts 2 and 4 moved to Features as F17 and F18: see Two modes and profile PIN. Parts 1 and 3 are not planned for a build yet. Related to W3 (notification hub), F4, F5, F6 and F13. The owner's words, with the profile name replaced by [name] because this repo is public:
+
+> Room Awareness
+> two real modes - Unknown User and Known User
+>
+> Default Mode is Unknown User
+> when an Unknown User access the TV via the Home Launcher
+> then the Home Launcher provides access to any anonymous features
+> all apps and displayed anonymous information via like weather and news
+>
+> Then Everything else is Known User
+> this will present via the Home Launcher User specific information
+>
+> - text messages
+> - Plex Manager Messages
+> - cell Phone calls
+> - google meet calls
+> - AI Summary of email inboxes
+> - upcoming google calendar events
+>
+> the User Story is
+> TV is on, screen is off or blank
+> a User walks in the room and the TV either hears the user or sees the user
+> the TV screen is turned on and non user specific information is displayed
+>
+> - see the home screen desktop which shows the current time
+> - and widgets that show weather and news
+>
+> the user picks up the remote or presses a button
+> the home screen makes the user select a user profile
+>
+> - or keep in anonymous mode and interact with apps
+>
+> OR (Wish List Item)
+> the user tells the TV to use the '[name]' profile ("TV, use the [name] profile")
+> and the home screen launcher selects the profile for [name] and enables all the User specific information
+>
+> so, multiple things here
+> anonymous person recognition or awareness
+> user profile selection when using the remote
+> user profile selection by speaking to the TV (not voice recognition)
+> and continued anonymous usage if the issue warrants
+
+Four parts, which can be built at different times:
+1. Noticing that someone is in the room, and turning the screen on with the time, weather and news.
+2. Choosing a profile with the remote.
+3. Choosing a profile by speaking. This is a spoken command. It doesn't recognize whose voice it is.
+4. Carrying on anonymously, with all apps.
+
+What the app does today:
+- Profiles: a "Who's watching" screen, opened from the name bar on Home. It can also open when the TV wakes, if that is switched on and there are two or more profiles.
+- PIN: each profile can have its own 4-digit PIN, asked when switching to it and after a restart. It isn't asked when the TV wakes on the same profile.
+- Unknown User: there is no guest or anonymous mode. One profile is always active, and the TV wakes on the last one used.
+- Screen: see Always awake and blank screen.
+- Senses: the app doesn't use a microphone or a camera.
+
+What senses the person. The owner's words:
+- "awareness will be via someone pressing a button on the remote". This one is built, in F17.
+- "awareness can be via a motion sensor in the room (easiest)"
+- "is there a way we can add a USB camera to the TV and the home launcher can pick up any motion via the USB camera plugged into the TV"
+- "is there a way we can add a USB microphone to the TV and the home launcher can pick up any sounds via the USB microphone plugged into the TV"
+
+Open:
+- Which of the three later ones to use: motion sensor, USB camera or USB microphone.
+
+## Always awake and blank screen
+Features F19, F20 and F21. Also applies to W2 and F17. The owner's words:
+- "we want 4TreesTV to constantly be awake and on screen"
+- "the home screen launcher needs to include a blank screen or screen off option"
+- "add these to features"
+- F19: "go blank after N minutes with no button pressed and nothing playing"
+- F20: "Shift the clock slightly now and then, because nothing protects against burn-in today"
+- F21: "add a blank screen option in the notifications menu options; it can enabled there"
+
+What the app does today:
+
+| | What it does | Where it is | What brings the picture back | Does the app keep running |
+|---|---|---|---|---|
+| Screen off | Shows a full black picture and pauses what is playing. The TV stays on, so it is not standby. Only if that fails, it asks Android to sleep | Control Center, Power Off. Also the Sleep Timer and a remapped remote button | Any button on the remote | Yes, so it could receive a sensor signal |
+| Caffeine | Keeps the TV awake and blocks Android's own screensaver and sleep. Off by default | Settings, Advanced, Startup & keep alive | Not needed | Yes |
+| The TV's own standby | The TV is off, or nearly off | The power button on the remote | The remote | Don't count on it. Some TVs also leave the network |
+
+- So always awake plus a black picture suits W2: the app keeps running, and can remove the black picture itself when it gets a signal. Nothing in the app listens for a sensor today.
+- A black picture is not the same as off. On many TVs the backlight stays on, so the room may still see a faint glow, and the TV uses more power than in standby.
+- Burn-in: nothing in the app is made to prevent it. Caffeine also blocks Android's screensaver, so the clock, dock and widgets would stay in one place for hours.
+
+F19, go blank after N minutes:
+- Built in 1.0.002. N is a setting: 15 minutes unless it is changed, with choices Off, 5, 10, 15, 30 and 60.
+- It uses the same black picture as Screen off, so any button brings the picture back.
+- Build note: Android reports whether sound is playing. A silent video or a photo slideshow counts as nothing playing.
+- Build note: Settings can already open the Lock Screen after some idle minutes. Going blank must still work from the Lock Screen.
+- Decided: only while 4TreesTV is on screen, so it never covers another app.
+
+F20, shift the clock. Built in 1.0.002: one small step every 3 minutes.
+- Build note: move the clock, and the date and greeting with it, a few pixels every few minutes, slowly enough not to be noticed. Do it on Home and on the Lock Screen.
+- The dock and widgets stay where they are. F19 covers them, by going blank.
+
+F21, Blank screen in the notifications menu. The Notifications panel opens from Home together with Control Center, and sits on the left. Built in 1.0.002, with this layout:
+
+```
+Notifications (3)  [gear]            Clear All
+  Blank screen now
+  Go blank when idle             After 15 min
+  ------------------------------------------
+  (notifications, as today)
+```
+
+- "Blank screen now" shows the black picture right away. "Go blank when idle" steps through Off and the minutes (F19).
+- Build note: both rows show even with no notifications, or without notification access.
+- Build note: Power Off in Control Center keeps its own Screen off, as today. The Notifications panel can be hidden in Settings, and these rows go with it, so "Go blank when idle" is also in Settings, Quick and Home.
+- Decided: as in the picture shown to the owner on 2027-01-01, where each new row is its own card above the notifications.
+
+## Two modes and profile PIN
+Features F17 and F18. Planned, and best built together. They come from W2 (see Room awareness for the full story). Related to F5, F6, F13 and W3. The owner's words:
+- "Move to Features - the Two Modes and Picking a Profile"
+- "add a Security Pin to the User Profile"
+- "awareness will be via someone pressing a button on the remote"
+- "for this User Privacy is a multi-tiered aspect": "a Pin will be added to the User Profile", and "don't setup messaging at all for that user"
+
+F17, what it does:
+- The default is Unknown User: all apps, and anonymous information such as the time, weather and news.
+- Pressing a button on the remote asks the person to select a profile, or to stay anonymous and use the apps.
+- Known User shows that person's own information. What that is comes with F5, F6, F7 and W3.
+
+F18, privacy in tiers:
+- A profile can have a PIN.
+- A profile can have messaging not set up at all, so there is nothing private to show.
+- What the app does today: each profile can already have a 4-digit PIN. It is asked when switching to the profile and after a restart, but not when the TV wakes on the same profile. F18 closes that gap: with F17 the TV starts as Unknown User, so opening a profile with a PIN always asks for it.
+
+- Build note: Unknown User is not one of the 4 profiles in F13. Decide which apps row and wallpaper it uses in the mockup.
+- Build note: apps such as streaming apps keep their own sign-ins, so an Unknown User sees whatever account is signed in there. App Lock can already put a PIN on an app.
+
+Open:
+- The screens. Agree a mockup before coding.
+- When the TV goes back to Unknown User.
+
 ## Credits
 - Decided: the original author is credited, and other references to him are removed.
-- Keep: LICENSE, his copyright in NOTICE, the line in README, and Original project on the About screen. The license requires the first two.
+- Keep: LICENSE, his copyright in NOTICE, and the line in README. The license requires the first two, in the repo and with every APK.
+- Changed: the About screen no longer names the original project since 1.0.002. See About text.
 
 ## Builds
 - Decided: ideas are queued, and a build starts only on "build it". One build takes every Ready Feature.
+- Decided: builds follow Active Build Mode, where the owner is present and Claude does each step in turn. See Live deploy for the owner's words.
 - How: GitHub builds only when `version.txt` changes on `main`, or when started by hand.
-- Decided: live deploy comes later.
+- Each build on `main` also publishes a release with the APK. See Live deploy.
 
 ## Signing
 - Decided: one permanent key, made on the owner's computer by `tools/signing/create-key.ps1` and stored as GitHub secrets.

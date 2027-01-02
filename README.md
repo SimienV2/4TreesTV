@@ -27,15 +27,13 @@ The feature list below comes from the original project.
   - Filters **Movies & TV** results to your actually installed streaming apps and active region, plus **Search in Apps** quick launchers and **In-App Results** from installed TV apps' search providers.
   - Toggleable **Search shortcut** button next to the Weather & Control Panel buttons on the Home Screen (**Settings → Home Dashboard / Quick & Home**).
 
-- **Home Dashboard (10 Interactive & Customizable Widgets)**
+- **Home Dashboard (8 Interactive & Customizable Widgets)**
   - Displays a horizontally scrollable row of Liquid Glass widget tiles with native Liquid Glass detail popups (**Hold OK** on any widget to **Move** or **Disable** directly from the Home Screen, and zero-flash Home button handling):
     - 🧠 **Memory Cleanup**: Live circular usage gauge (`%` ring, used/total memory) with one-tap background app cleanup synchronized with Recent Apps.
     - 🎥 **Now in Cinemas**: Current cinema releases with posters, IMDb ratings, and built-in full-screen trailer playback.
     - 📝 **Notes & Calendar**: Quick TV notes and local / iCal / device Calendar events (with **Vietnamese Lunar Calendar** support when `vi` is active).
-    - ⚽ **Interactive Football Matches**: Upcoming and live fixtures across global leagues and competitions with dual team logos and D-Pad browsing.
     - 🎬 **Most Watched (Çok İzlenenler)**: Popular and trending movies and TV series across streaming platforms synced with your UI language or custom countries.
     - ⛅ **Weather**: Current temperature, condition, location name, and today's & tomorrow's forecast.
-    - 🏏 **Live Cricket Scores**: Real-time international and league cricket match scores and updates.
     - 📰 **Live News**: Curated breaking headlines and top news stories with a **Country selector** (including Vietnam `VN:vi` edition, auto-synced with UI language by default).
     - 🍿 **Top Movies & Series**: Highest-rated trending movies and series recommendations.
   - Fully available and configurable on both **Scenic** and **App Grid**.
@@ -82,14 +80,20 @@ The feature list below comes from the original project.
     - **Mode 2 (HY320 / Projector)**: Binder dump watcher with IR pulse-burst handling tailored for Magcubic HY320 and Android 9–12 projectors.
     - **Mode 3 (Onn TV Box)**: Optimized repeat speed and instant release handling specifically tuned for Onn Google TV streaming boxes.
 
-- **CleanYourTV (Beta) — Built-In PC-Free Android TV Debloater & Uninstaller Helper (`Settings → Advanced`)**
-  - Downloads the latest **[CleanYourTV](https://github.com/Gathin23/cleanyourtv)** release archive on demand into `Download/cleanyourtv`, extracts TV debloat profiles with a live progress popup, and lets you clean up unneeded model files after selecting your TV to keep storage usage minimal.
-  - **Smart OEM Model Detection & ADB Package Similarity Scanner**: Automatically identifies exact or similar models from hardware properties or scans installed vendor packages.
-  - **One-Tap Stock Launcher Disabler & Manual Debloater**: Disable stock launchers (*Google TV Home / LauncherX, Android TV Home / Leanback, TCL, Philips, Xiaomi, Sony, Amlogic/Droidlogic*) with safety confirmations and one-tap restore.
-  - **Safe Uninstall Helper**: Dedicated **Uninstall 4TreesTV** option in Advanced Settings that offers to restore debloated apps and re-enable OEM launchers, revokes special permissions cleanly, and opens the system uninstall screen.
+- **System launchers and ad blocking (`Settings → Advanced`)**
+  - Turn off stock launchers (*Google TV Home / LauncherX, Android TV Home / Leanback, TCL, Philips, Xiaomi, Sony, Amlogic/Droidlogic*) with safety confirmations, and turn them back on.
+  - Ad-blocking Private DNS (AdGuard), on or off in one row.
+  - **Uninstall 4TreesTV** first offers to turn disabled apps and launchers back on.
+
+- **This TV: room name, blank screen and Plex Manager (`Settings → Quick & Home`)**
+  - The name of the room is above the greeting on Home.
+  - The picture goes black after some minutes with no button pressed and nothing playing (15 by default), only while 4TreesTV is on screen. Any button brings it back. Also in the notifications menu, with **Blank screen now**.
+  - The clock moves a few pixels now and then, against burn-in.
+  - Connect the TV to its entry in Plex Manager with a code. Both sides then keep its name, address and version the same.
 
 - **Settings Backup & Restore (`Settings → System / About / Quick & Home`)**
-  - Full backup of launcher preferences, dock order, custom app names, custom icons, button remapping, and scene settings to `Download/tvos-launcher-settings.json`.
+  - Full backup of launcher preferences, dock order, custom app names, custom icons, button remapping, and scene settings to `Download/tvos-launcher-settings.json`, or to a folder on your network (SMB share), and back from either.
+  - The same backup and restore over ADB, for the owner's home server. See [docs/deploy.md](docs/deploy.md).
 
 - **App Icon Changer & Interactive Icon Editor (`JPG / PNG / ICO`)**
   - Hold **OK** on any app to pick any `.jpg`, `.jpeg`, `.png`, or Windows `.ico` file from internal storage or USB drives with a built-in 14-color rounded-square **App Icon Editor** (live preview, auto edge-color sampling, zoom, and pan).
@@ -100,16 +104,16 @@ The feature list below comes from the original project.
 - **Dual-Mode Secure Local ADB Setup (with Dynamic Port Discovery & ADB Wi-Fi TLS/SPAKE2)**
   - Automatically scans and connects to your TV's local ADB port (`5555`, `5070`, `adb.tcp.port`) OR pairs natively over **Android 11–14+ Wireless Debugging (ADB Wi-Fi)** using BoringSSL TLS 1.3 + SPAKE2 with guided on-screen pairing.
   - **Secure Mode (Default & Recommended)**: Grants permissions once and immediately closes network ADB (`adb_enabled = 0`).
-  - **Persistent ADB Mode**: Keeps network ADB open for runtime debloating, Recent Apps management, and silent background auto-updates.
+  - **Persistent ADB Mode**: Keeps network ADB open for Recent Apps management, and silent background auto-updates.
 
 - **Languages (Full RTL Support for Hebrew & Arabic)**
   - Localized in **English, Turkish, Azerbaijani (Azərbaycan dili), Swedish, Hindi, Spanish, French, German, Italian, Russian, Polish, Portuguese, Brazilian Portuguese (Português do Brasil), Arabic, Japanese, Chinese, Korean (한국어), Hebrew (עברית), and Vietnamese (Tiếng Việt)** with right-to-left UI mirroring for both Hebrew and Arabic.
 
 - **Multi-User Profiles & Live Weather**
-  - Up to 3 profiles, each with its own app order, hidden apps, and Continue Watching list, plus a free 5-day weather forecast via Open-Meteo, MET Norway, or wttr.in (no API key required).
+  - Up to 4 profiles, each with its own app order, hidden apps, and Continue Watching list, plus a free 5-day weather forecast via Open-Meteo, MET Norway, or wttr.in (no API key required).
 
 - **Ultra-Lightweight, Fast & Legacy Android TV Ready (Android 6.0 – Android 14+)**
-  - Pure Android SDK Java — no Gradle, no Kotlin runtime, no AndroidX bloat. Baked Liquid Glass surfaces, lazy Classic view creation, in-place widget refreshes, zero-flash Home presses, and full compatibility from **Android 6.0 (API 23)** up to **Android 14+** TV firmwares.
+  - Pure Android SDK Java — no Gradle, no Kotlin runtime, no AndroidX bloat. One library, for network shares. Baked Liquid Glass surfaces, lazy Classic view creation, in-place widget refreshes, zero-flash Home presses, and full compatibility from **Android 6.0 (API 23)** up to **Android 14+** TV firmwares.
 
 ---
 
@@ -168,8 +172,9 @@ Special thanks to the open-source projects that inspired and contributed to the 
 
 - **[Hume Launcher](https://github.com/petrobot-admin/hume-launcher)** by [@petrobot-admin](https://github.com/petrobot-admin) — Foundation for the zero-dependency Android TV Java architecture, Classic home layout, and system integrations.
 - **[Couch TV](https://github.com/Seagey/couch-tv)** by [@Seagey](https://github.com/Seagey) — Design and inspiration for the Scenic depth wallpapers, giant glass clock, and glassmorphic Home Settings UI.
-- **[CleanYourTV](https://github.com/Gathin23/cleanyourtv)** by [@Gathin23](https://github.com/Gathin23) — Community-curated Android TV / Google TV debloat profiles (`examples/`) and safety guidelines powering the built-in CleanYourTV (Beta) debloater.
+- **[CleanYourTV](https://github.com/Gathin23/cleanyourtv)** by [@Gathin23](https://github.com/Gathin23) — Community-curated Android TV / Google TV debloat profiles (`examples/`) and safety guidelines behind the original's debloater. 4TreesTV keeps only its launcher and ad-blocking parts.
 - **Inter Typeface** (SIL Open Font License 1.1) & **Project Nayuki QR Code Generator** (MIT License).
+- **[smbj](https://github.com/hierynomus/smbj)** with asn-one (Apache 2.0), **mbassador**, **SLF4J** and **Bouncy Castle** (MIT): network shares.
 - Weather data powered by **Open-Meteo**, **MET Norway**, and **wttr.in**.
 
 ---

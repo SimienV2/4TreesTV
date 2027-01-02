@@ -66,7 +66,6 @@
     <string name="text_choose_folder_840d4f" formatted="false">"Välj mapp ›"</string>
     <string name="text_choose_how_you_want_your_home_screen_to" formatted="false">"Välj hur du vill att hemskärmen ska se ut."</string>
     <string name="text_choose_image_44c803" formatted="false">"Välj bild…"</string>
-    <string name="text_choose_tv_model_eb4b40" formatted="false">"Välj TV-modell"</string>
     <string name="text_choose_which_scenes_take_turns_behind_th" formatted="false">"Välj vilka scener som turas om bakom glasklockan."</string>
     <string name="text_choose_your_scenes" formatted="false">"Välj dina scener"</string>
     <string name="text_classic" formatted="false">"Klassisk"</string>
@@ -93,19 +92,15 @@
     <string name="text_dash_latest_releases" formatted="false">"Mest sedda"</string>
     <string name="text_dash_news" formatted="false">"Livenyheter"</string>
     <string name="text_dash_top_media" formatted="false">"Toppfilmer och serier"</string>
-    <string name="text_debloat_status" formatted="false">"Debloat-status"</string>
-    <string name="text_debloat_tv_3ec289" formatted="false">"Rensa TV (Debloat)…"</string>
     <string name="text_detected_automatically" formatted="false">"Identifierad automatiskt"</string>
     <string name="text_developer" formatted="false">"Utvecklare"</string>
     <string name="text_disable" formatted="false">"Inaktivera"</string>
-    <string name="text_disabled_apps_backup" formatted="false">"Säkerhetskopia av inaktiverade appar"</string>
     <string name="text_do_not_disturb" formatted="false">"Stör ej"</string>
     <string name="text_dock_rows" formatted="false">"Dockrader"</string>
     <string name="text_don_t_show_weather" formatted="false">"Visa inte väder"</string>
     <string name="text_done" formatted="false">"Klar"</string>
     <string name="text_double_tap_2x" formatted="false">"Dubbeltryck (2x)"</string>
     <string name="text_down" formatted="false">"Ner"</string>
-    <string name="text_download_cleanyourtv" formatted="false">"Ladda ner CleanYourTV"</string>
     <string name="text_each_scene_stays" formatted="false">"Varje scen visas i"</string>
     <string name="text_enable_adb_debugging" formatted="false">"Aktivera ADB-felsökning"</string>
     <string name="text_enable_in_accessibility" formatted="false">"Aktivera i Tillgänglighet…"</string>
@@ -133,7 +128,6 @@
     <string name="text_left" formatted="false">"Vänster"</string>
     <string name="text_let_s_set_up_tvos_launcher" formatted="false">"Låt oss ställa in 4TreesTV."</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"Länka Nuvio-forkar (som Nuvio Native Legacy) som loggar in med samma Nuvio-konto. Deras ruta i dockan visar då Nuvios Fortsätt titta, och Sök öppnar titlar i dem."</string>
-    <string name="text_live_cricket_scores" formatted="false">"Live-cricketresultat"</string>
     <string name="text_location_873ca7" formatted="false">"PLATS"</string>
     <string name="text_long_press_volume_button_fix" formatted="false">"Fix för långt tryck på volymknappen"</string>
     <string name="text_look" formatted="false">"UTSEENDE"</string>
@@ -192,8 +186,6 @@
     <string name="text_reset_settings_to_defaults" formatted="false">"Återställ inställningar till standard"</string>
     <string name="text_reset_to_default" formatted="false">"Återställ till standard"</string>
     <string name="text_reset_to_default_icon" formatted="false">"Återställ till standardikon"</string>
-    <string name="text_restore" formatted="false">"Återställ ›"</string>
-    <string name="text_restore_debloated_apps_3d05c1" formatted="false">"Återställ inaktiverade appar…"</string>
     <string name="text_restore_settings_from_folder" formatted="false">"Återställ inställningar från mapp…"</string>
     <string name="text_right" formatted="false">"Höger"</string>
     <string name="text_save" formatted="false">"Spara"</string>
@@ -214,7 +206,6 @@
     <string name="text_sleep_timer_e034d8" formatted="false">"Insomningstimer"</string>
     <string name="text_small_clock" formatted="false">"Liten klocka"</string>
     <string name="text_sound" formatted="false">"Ljud"</string>
-    <string name="text_start" formatted="false">"Starta ›"</string>
     <string name="text_suggested" formatted="false">"Föreslagen"</string>
     <string name="text_tap_check_for_updates" formatted="false">"Tryck på Sök efter uppdateringar"</string>
     <string name="text_teal" formatted="false">"Turkos"</string>
@@ -280,8 +271,6 @@
     <string name="scene_night" formatted="false">"Natt"</string>
     <string name="scene_rainforest_dawn" formatted="false">"Regnskogsgryning"</string>
     <string name="scene_waterline" formatted="false">"Vattenlinje"</string>
-    <string name="cyt_summary_done" formatted="false">"Klar (%1$s apps)"</string>
-    <string name="cyt_summary_not_done" formatted="false">"Not done (%1$s/%2$s)"</string>
     <string name="dock_move_tooltip" formatted="false">"Flytta %1$s  ·  Left/Right, OK when done"</string>
     <string name="dock_move_tooltip_empty" formatted="false">"Flytta   ·  Left/Right, OK when done"</string>
     <string name="profile_switch_to" formatted="false">"Byt: %1$s"</string>
@@ -456,65 +445,17 @@
     <string name="control_item_search">"Genväg till Sök / Assistent"</string>
     <string name="control_item_settings">"Genväg till Inställningar"</string>
     <string name="control_item_weather_panel">"Väderpanel (Nu &amp; imorgon)"</string>
-    <string name="cyt_all_count">"Alla (%1$s)"</string>
-    <string name="cyt_all_system_apps">"ALLA SYSTEMAPPAR (%1$s — TRYCK FÖR ATT INAKTIVERA / AKTIVERA)"</string>
-    <string name="cyt_all_tv_models">"Alla TV-modeller (%1$s)"</string>
-    <string name="cyt_brand_oem">"Märke/OEM: %1$s"</string>
-    <string name="cyt_checking_model">"Kontrollerar installerade paket via ADB för %1$s…"</string>
-    <string name="cyt_checking_model_empty">"Kontrollerar installerade paket via ADB för …"</string>
-    <string name="cyt_checking_model_wifi">"Kontrollerar installerade paket och Wi-Fi-status via ADB för %1$s…"</string>
-    <string name="cyt_checking_model_wifi_empty">"Kontrollerar installerade paket och Wi-Fi-status via ADB för …"</string>
-    <string name="cyt_closest_matches_scanned">"NÄRMASTE TRÄFFAR (%1$s APPAR SKANNADE)"</string>
-    <string name="cyt_core_package_warning">"%1$s (%2$s) är ett centralt systempaket.\\n\\nAtt inaktivera det kan skada systeminställningar, TV-ingångar eller orsaka instabilitet. Inaktivera ändå?"</string>
-    <string name="cyt_core_package_warning_hebrew_fallback">"%1$s (%2$s) är ett centralt systempaket.\\n\\nAtt inaktivera det kan skada systeminställningar, TV-ingångar eller orsaka instabilitet. Inaktivera ändå?"</string>
     <string name="cyt_critical_service_warning">"%1$s (%2$s) är en kritisk systemtjänst som krävs för TV-fjärrkontrollen och Bluetooth-anslutning.\\n\\nDen kan inte inaktiveras under några omständigheter."</string>
-    <string name="cyt_critical_service_warning_hebrew_fallback">"%1$s (%2$s) är en kritisk systemtjänst som krävs för TV-fjärrkontrollen och Bluetooth-anslutning.\\n\\nDen kan inte inaktiveras under några omständigheter."</string>
-    <string name="cyt_disable_selected_packages">"Inaktivera valda paket (%1$s)"</string>
-    <string name="cyt_disabled_apps">"Inaktiverade appar (%1$s — Tryck på en app för att återaktivera)"</string>
-    <string name="cyt_disabled_for_model">"Inaktiverade %1$s paket för %2$s.\\n\\n• Sparade lista över inaktiverade appar (%3$s appar) för återställning med ett tryck.\\n• Skrev paketstatus till disk (sync)."</string>
-    <string name="cyt_disabled_for_model_empty">"Inaktiverade %1$s paket för .\\n\\n• Sparade lista över inaktiverade appar (%3$s appar) för återställning med ett tryck.\\n• Skrev paketstatus till disk (sync)."</string>
     <string name="cyt_disabling_progress">"Inaktiverar (%1$s/%2$s):\\n%3$s"</string>
     <string name="cyt_enabling_progress">"Aktiverar (%1$s/%2$s):\\n%3$s"</string>
-    <string name="cyt_model_search">"Sök: \"%1$s\" (%2$s)"</string>
-    <string name="cyt_models_count">"MODELLER (%1$s)"</string>
-    <string name="cyt_no_direct_model">"Ingen direkt träff på modellnamn för %1$s. Använd Skanna installerade systemappar via ADB ovan för att hitta närmaste TV-profil."</string>
-    <string name="cyt_no_direct_model_empty">"Ingen direkt träff på modellnamn för . Använd Skanna installerade systemappar via ADB ovan för att hitta närmaste TV-profil."</string>
-    <string name="cyt_no_model_packages">"Inget av paketen som listas i %1$s är installerat på den här TV:n."</string>
-    <string name="cyt_no_model_packages_empty">"Inget av paketen som listas i  är installerat på den här TV:n."</string>
-    <string name="cyt_no_model_packages_scan">"Inget av paketen som listas i %1$s (%2$s) är installerat på den här TV:n.\\n\\nVill du skanna TV:ns installerade appar via ADB för att hitta närmaste matchande TV-modell?"</string>
-    <string name="cyt_no_model_packages_scan_hebrew_fallback">"Inget av paketen som listas i %1$s (%2$s) är installerat på den här TV:n.\\n\\nVill du skanna TV:ns installerade appar via ADB för att hitta närmaste matchande TV-modell?"</string>
-    <string name="cyt_oem_package_match">"%1$s/%2$s OEM-paket: %3$s"</string>
-    <string name="cyt_one_model_kept">"1 modell behållen (%1$s) · Tryck för att hämta alla"</string>
-    <string name="cyt_package_match_reason">"%1$s/%2$s appar (%3$s)"</string>
-    <string name="cyt_packages_on_tv">"PAKET PÅ DENNA TV (%1$s)"</string>
-    <string name="cyt_page_number">"Sida %1$s av %2$s"</string>
-    <string name="cyt_page_range">"SIDA %1$s AV %2$s (%3$s–%4$s AV %5$s)"</string>
     <string name="cyt_protected_package">"%1$s är ett skyddat centralt systempaket och kan inte inaktiveras automatiskt."</string>
-    <string name="cyt_reenable_model_packages">"Återaktivera alla paket i %1$s"</string>
-    <string name="cyt_reenable_model_packages_empty">"Återaktivera alla paket i "</string>
-    <string name="cyt_restore_all_saved_packages">"Återställ alla sparade paket (%1$s)"</string>
-    <string name="cyt_restore_model_confirmation">"Ingen sparad lista över inaktiverade appar hittades.\\n\\nÅterställning använder din valda TV-modell (%1$s) och återaktiverar dess %2$s paket via ADB."</string>
-    <string name="cyt_restore_model_confirmation_empty">"Ingen sparad lista över inaktiverade appar hittades.\\n\\nÅterställning använder din valda TV-modell () och återaktiverar dess %2$s paket via ADB."</string>
-    <string name="cyt_restore_model_list">"Återställ modellista (%1$s)"</string>
-    <string name="cyt_restore_package_count">"Återställ (%1$s paket)"</string>
-    <string name="cyt_restore_saved">"Återställ sparade (%1$s)"</string>
-    <string name="cyt_restore_saved_confirmation">"Hittade sparad data för inaktiverade appar (%1$s paket).\\n\\nÅteraktivera alla %1$s sparade paket via ADB?"</string>
-    <string name="cyt_restore_saved_disabled_apps">"Återställ sparade inaktiverade appar (%1$s paket)"</string>
-    <string name="cyt_restore_selected_model">"Återställ vald modellprofil (%1$s — %2$s paket)"</string>
-    <string name="cyt_restore_selected_model_empty">"Återställ vald modellprofil ( — %2$s paket)"</string>
     <string name="cyt_restore_success">"Återaktiverade %1$s paket på denna TV och skrev status till disk (sync)."</string>
-    <string name="cyt_select_apps_for_model">"Välj appar att inaktivera — %1$s (%2$s hittades)"</string>
-    <string name="cyt_select_apps_for_model_empty">"Välj appar att inaktivera —  (%2$s hittades)"</string>
-    <string name="cyt_selected_model">"Vald modell: %1$s"</string>
-    <string name="cyt_selected_model_empty">"Vald modell: "</string>
-    <string name="cyt_similar_apps_scanned">"Modeller med liknande systemappar (%1$s appar skannade)"</string>
     <string name="cyt_starting_disable">"Startar ADB-rensning för %1$s paket…"</string>
     <string name="cyt_starting_restore">"Återaktiverar %1$s paket via ADB…"</string>
     <string name="folder_no_image_files">"Inga bildfiler (%1$s) i den här mappen"</string>
     <string name="folder_select_shuffle_count">"Välj denna mapp &amp; blanda (%1$s bilder)"</string>
     <string name="folder_shuffle_enabled">"Mappblandning aktiverad: %1$s"</string>
     <string name="folder_shuffle_enabled_empty">"Mappblandning aktiverad: "</string>
-    <string name="football_favorite_team_added">"Lade till favoritlag: %1$s"</string>
     <string name="launcher_desc_amazon_fire_os_home_button_interceptor">"Amazon Fire OS-avlyssnare för hemknapp"</string>
     <string name="launcher_desc_amazon_oem_tv_home_screen">"Amazon OEM TV-hemskärm"</string>
     <string name="launcher_desc_amlogic_oem_tv_box_home_caution_disabling_may_bootloop_some">"Amlogic OEM TV-box-hemskärm — Varning: inaktivering kan orsaka omstartsloop på vissa boxar; prova Ange som standard + Starta vid uppstart först"</string>
@@ -539,17 +480,13 @@
     <string name="launcher_desc_zeasn_oem_tv_home_screen">"Zeasn OEM TV-hemskärm"</string>
     <string name="lock_folder_shuffle_enabled">"Mappblandning för låsskärm aktiverad: %1$s"</string>
     <string name="lock_folder_shuffle_enabled_empty">"Mappblandning för låsskärm aktiverad: "</string>
-    <string name="message_all_1_s_tv_models">"Alla %1$s TV-modeller"</string>
     <string name="message_app_back_home">"%1$s är tillbaka på hemskärmen"</string>
     <string name="message_app_hidden">"%1$s dold (Inställningar &gt; Appar &gt; Dolda appar)"</string>
     <string name="message_app_moved_to_other_apps">"%1$s flyttad till Övriga appar"</string>
     <string name="message_app_not_installed">"%1$s är inte installerad på den här TV:n"</string>
     <string name="message_app_restored_home">"%1$s återställd till hemskärmen."</string>
-    <string name="message_board_device_1_s">"Kort/Enhet: %1$s"</string>
-    <string name="message_browse_search_all_1_s_tv_models">"Bläddra / Sök bland alla %1$s TV-modeller"</string>
     <string name="message_cannot_open_app">"Kan inte öppna %1$s"</string>
     <string name="message_cannot_switch_input">"Kan inte byta till %1$s"</string>
-    <string name="message_choose_closest_tv_model_1_s">"Välj närmaste TV-modell — %1$s"</string>
     <string name="message_cloud_sign_in">"Logga in på %1$s"</string>
     <string name="message_cloud_sign_in_instructions">"För att logga in, markera rutan %1$s på hemskärmen och skanna QR-koden."</string>
     <string name="message_cloud_sign_out_details">"Fortsätt titta på dockan slutar visa dina titlar från %1$s. Själva appen %1$s förblir inloggad."</string>
@@ -558,33 +495,18 @@
     <string name="message_cloud_unreachable">"Kunde inte nå %1$s"</string>
     <string name="message_cloud_unreachable_retry">"Kunde inte nå %1$s. Markera rutan igen för att försöka igen."</string>
     <string name="message_connected_paired_port_1_s_open">"Ansluten &amp; parkopplad (Port %1$s öppen)"</string>
-    <string name="message_could_not_download_cleanyourtv_from_github_1_s">"Kunde inte hämta CleanYourTV från GitHub.\\n\\n%1$s"</string>
     <string name="message_delete_profile">"Ta bort “%1$s”?"</string>
-    <string name="message_deleting_unnecessary_model_files_1_s_2_s">"Tar bort onödiga modellfiler… (%1$s / %2$s)"</string>
-    <string name="message_downloaded_1_s_tv_models_ready">"Hämtad (%1$s TV-modeller klara)"</string>
-    <string name="message_downloading_to_download_folder_1_s">"Hämtar till mappen Download… (%1$s)"</string>
-    <string name="message_exact_tv_model_found_and_selected_automatically">"Exakt TV-modell hittades och valdes automatiskt:\\n\\n• %1$s (%2$s)\\n%3$s"</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an">"Keep Alive övervakar tillgänglighetstjänsten och återställer den automatiskt om TV:n stänger av den.\\n\\n✓ Eftersom WRITE_SECURE_SETTINGS är beviljad på den här TV:n reparerar Keep Alive tillgängligheten direkt i processen utan att nätverks-ADB (port 5555) behöver hållas öppen."</string>
     <string name="message_location_set">"Plats inställd på %1$s."</string>
-    <string name="message_model_1_s">"Modell: %1$s"</string>
-    <string name="message_no_disabled_app_list_has_been_saved_by_cleanyour">"Ingen lista över inaktiverade appar har sparats av CleanYourTV ännu.\\n\\nNär du kör Starta rensning registreras varje inaktiverat paket här så att du kan granska eller återaktivera enskilda appar eller återställa alla."</string>
     <string name="message_no_place_found">"Ingen plats hittades för “%1$s”."</string>
-    <string name="message_no_saved_disabled_app_backup_was_found_and_no_tv">"Ingen sparad säkerhetskopia av inaktiverade appar hittades och ingen TV-modell är vald.\\n\\nVälj din TV-modell först så att Återställ vet vilka paket som ska återaktiveras."</string>
     <string name="message_not_available_on_tv">"Inte tillgängligt på den här TV:n"</string>
-    <string name="message_oem_family_1_s">"OEM-familj: %1$s"</string>
-    <string name="message_on_google_tv_sets_wi_fi_networks_saved_during_in">"På Google TV-apparater tillhör Wi-Fi-nätverk som sparats under den första installationen com.google.android.tungsten.setupwraith. Om du inaktiverar setupwraith så att standardlaunchern för Google TV förblir inaktiv raderas Wi-Fi-nätverk som ägs av setupwraith.\\n\\nInnan du inaktiverar setupwraith:\\n1. Öppna Wi-Fi-inställningar → välj ditt Wi-Fi-nätverk → Glöm nätverk.\\n2. Återanslut till ditt Wi-Fi-nätverk (det tillhör nu com.android.tv.settings).\\n3. Återvänd hit och tryck på \"Jag har glömt &amp; lagt till Wi-Fi igen — Fortsätt\"."</string>
     <string name="message_persistent_adb_mode_keep_port_1_s_open">"Beständigt ADB-läge (Håll port %1$s öppen)"</string>
     <string name="message_port_1_s_open_ready_to_pair">"Port %1$s öppen · Redo att parkoppla"</string>
-    <string name="message_product_1_s">"Produkt: %1$s"</string>
     <string name="message_refreshing">"Uppdaterar"</string>
     <string name="message_removed">"Tog bort %1$s"</string>
-    <string name="message_scanning_installed_system_packages_over_adb_and">"Skannar installerade systempaket via ADB och jämför med %1$s TV-modeller…"</string>
     <string name="message_security_warning_keep_alive_monitors_and_restore">"Säkerhetsvarning:\\n\\nKeep Alive övervakar och återställer behörigheter om din TV stänger av dem i bakgrunden.\\n\\nUtan WRITE_SECURE_SETTINGS kräver Keep Alive att nätverksfelsökning (ADB på port 5555) förblir aktiverad på ditt hemnätverk. För bättre säkerhet, kör Parkoppla / Reparera ADB i säkert läge först så att WRITE_SECURE_SETTINGS beviljas och port 5555 kan stängas.\\n\\nAktivera Keep Alive ändå?"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"Valda TV-filer saknas (%1$s) — Hämta CleanYourTV igen"</string>
-    <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"Vald TV-modell:\\n%1$s\\n\\nVill du ta bort övriga onödiga CleanYourTV-modellfiler för att frigöra lagringsutrymme?"</string>
     <string name="message_sleep_off_in_minutes">"Av om %1$s min"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over">"Detta kör \'settings put global adb_enabled 0\' via lokal ADB och verifierar att port 5555 är stängd på ditt hemnätverk.\\n\\nOm WRITE_SECURE_SETTINGS redan är beviljad fortsätter 4TreesTV att reparera tillgängligheten i processen utan att behöva ADB!\\n\\nTips: För maximal säkerhet kan du också öppna Utvecklaralternativ och klicka på \'Återkalla auktoriseringar för USB-felsökning\'."</string>
-    <string name="message_unzipping_tv_models_in_download_folder_1_s_files">"Packar upp TV-modeller i mappen Download… (%1$s filer)"</string>
     <string name="message_update_available_details">"En ny version av 4TreesTV finns tillgänglig på GitHub.\\nNuvarande version: v%1$s  →  Ny version: v%2$s\\n\\n%3$s"</string>
     <string name="message_update_changelog">"Ändringslogg — v%1$s"</string>
     <string name="message_update_current">"Du har senaste versionen (v%1$s)"</string>
@@ -592,7 +514,6 @@
     <string name="message_update_installing_adb">"Installerar uppdatering v%1$s automatiskt via ADB…"</string>
     <string name="message_update_signature_mismatch">"Den hämtade uppdateringen (v%1$s) är signerad med en annan nyckel än din installerade app.\\n\\nAndroid kräver att befintliga installationer avinstalleras innan signatur byts. För att installera, säkerhetskopiera dina inställningar i Inställningar -&gt; Säkerhetskopiering &amp; återställning och installera sedan om."</string>
     <string name="message_use_arrows_to_move">"Använd pilar för att flytta · OK när du är klar"</string>
-    <string name="message_warning_manual_debloat_lists_all_system_apps_ins">"VARNING: Manuell rensning listar ALLA systemappar som är installerade på din TV.\\n\\n• Inaktivera endast paket om du vet exakt vad du gör.\\n• Att inaktivera centrala Android-systemtjänster, TV-ingångs-/mottagartjänster eller inställningspaket kan förstöra HDMI-ingångar, Wi-Fi, fjärrkontroll eller orsaka en omstartsloop.\\n\\nFortsätt på egen risk?"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio">"WRITE_SECURE_SETTINGS och alla launcher-behörigheter är nu aktiva, och ADB (port 5555) har stängts för din säkerhet.\\n\\nTips: För maximal säkerhet kan du också välja “Återkalla auktoriseringar för USB-felsökning” i Utvecklaralternativ."</string>
     <string name="message_your_current_tvos_launcher_settings_have_been_sa">"Dina nuvarande inställningar för 4TreesTV har sparats till:\\n\\n%1$s"</string>
     <string name="network_no_internet">"Inget internet"</string>
@@ -819,7 +740,7 @@
     <string name="settings_restore_from_folder">"Återställ från den här mappen (%1$s)"</string>
     <string name="settings_restored_from_path">"Inställningarna har återställts från:\\n%1$s"</string>
     <string name="setup_adb_close_steps">"1. Öppna TV-inställningar → System → Om och klicka på Build-nummer 7 gånger för att låsa upp Utvecklaralternativ.\\n2. Öppna Inställningar → System → Utvecklaralternativ och aktivera USB-felsökning / Nätverksfelsökning.\\n3. Återgå hit och välj Bevilja behörigheter nu (ADB-port 5555 stängs automatiskt direkt efter konfigurationen)."</string>
-    <string name="setup_adb_keep_steps">"1. Öppna TV-inställningar → System → Om och klicka på Build-nummer 7 gånger för att låsa upp Utvecklaralternativ.\\n2. Öppna Inställningar → System → Utvecklaralternativ och aktivera USB-felsökning / Nätverksfelsökning.\\n3. Återgå hit och välj Bevilja behörigheter nu (ADB förblir aktiverat för CleanYourTV)."</string>
+    <string name="setup_adb_keep_steps">"1. Öppna TV-inställningar → System → Om och klicka på Build-nummer 7 gånger för att låsa upp Utvecklaralternativ.\\n2. Öppna Inställningar → System → Utvecklaralternativ och aktivera USB-felsökning / Nätverksfelsökning.\\n3. Återgå hit och välj Bevilja behörigheter nu (ADB förblir aktiverat för 4TreesTV)."</string>
     <string name="text_1_set_tvos_launcher_as_default_via_local">"1. Ställ in 4TreesTV som standard via lokal ADB"</string>
     <string name="text_2_disable_system_launchers_google_tv_and">"2. Inaktivera systemstartare (Google TV / Android TV / OEM)"</string>
     <string name="text_3_days">"3 dagar"</string>
@@ -830,7 +751,6 @@
     <string name="text_accessibility">"Tillgänglighet"</string>
     <string name="text_accessibility_service_bb9182">"Tillgänglighetstjänst"</string>
     <string name="text_account">"Konto"</string>
-    <string name="text_actions">"ÅTGÄRDER"</string>
     <string name="text_active_set_as_default_home_launcher">"Aktiv — Inställd som standardstartare"</string>
     <string name="text_active_works_in_all_apps">"Aktiv (fungerar i alla appar)"</string>
     <string name="text_activities_in">"AKTIVITETER I "</string>
@@ -852,8 +772,6 @@
     <string name="text_add_a_person_ef7edb">"Lägg till en person…"</string>
     <string name="text_add_as_many_custom_wallpapers_as_you_wan">"Lägg till så många anpassade bakgrunder du vill utan begränsning"</string>
     <string name="text_add_custom_subreddit">"Lägg till anpassad subreddit…"</string>
-    <string name="text_add_favorite_football_team_0ba5b6">"Lägg till favoritfotbollslag…"</string>
-    <string name="text_add_favorite_football_team_56b172">"Lägg till favoritfotbollslag"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho">"Lägg till bilder, videor eller webbsidor från en telefon eller dator på samma Wi-Fi."</string>
     <string name="text_add_new_button_to_remap_7d8e68">"+ Lägg till ny knapp att mappa om…"</string>
     <string name="text_add_new_button_to_remap_e322f7">"Lägg till ny knapp att mappa om"</string>
@@ -862,31 +780,23 @@
     <string name="text_add_user">"Lägg till användare"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"Lade till anpassad bakgrund #%s."</string>
     <string name="text_adds_a_presentation_card_to_home">"Lägger till ett presentationskort på startskärmen"</string>
-    <string name="text_advanced_981d59">"Avancerat ›"</string>
     <string name="text_align_dynamic">"Dynamisk"</string>
-    <string name="text_all_341_models">"Alla 341 modeller"</string>
     <string name="text_all_button_mappings_cleared">"Alla knappmappningar rensades."</string>
     <string name="text_all_disabled_s" formatted="false">"Alla inaktiverade (%s)"</string>
     <string name="text_all_permissions_granted_automatically">"Alla behörigheter beviljades automatiskt!"</string>
-    <string name="text_all_s" formatted="false">"Alla (%s)"</string>
     <string name="text_allow">"Tillåt…"</string>
     <string name="text_allowed">"Tillåten"</string>
-    <string name="text_already_disabled">" [Redan inaktiverad]"</string>
     <string name="text_ambient_colour_themes_930057">"Färgteman för Ambient-läge"</string>
     <string name="text_ambient_mode_standby">"Ambient-läge / StandBy"</string>
     <string name="text_ambient_themes">"AMBIENT-TEMAN"</string>
     <string name="text_and_enter">" och ange:"</string>
-    <string name="text_android_accessibility_suite_talkback_opt">"Android Accessibility Suite / TalkBack (valfritt)"</string>
     <string name="text_android_power_menu">"Android-strömmeny"</string>
     <string name="text_android_power_menu_shutdown_reboot_stand">"Android-strömmeny (Stäng av / Starta om / Vänteläge)"</string>
-    <string name="text_android_tv_remote_service_optional_keep">"Android TV Remote Service (valfritt — behåll om du använder Google TV-fjärrkontroll på telefonen)"</string>
     <string name="text_app_icon_reset_to_default">"Appikon återställd till standard"</string>
     <string name="text_app_info_c575c9">"Appinfo"</string>
     <string name="text_app_layout_reset_to_default">"Applayout återställd till standard."</string>
-    <string name="text_app_name_or_package_name">"Appnamn eller paketnamn…"</string>
     <string name="text_app_switch_recents_187">"Appväxlare / Senaste (187)"</string>
     <string name="text_appearance">"Utseende"</string>
-    <string name="text_apps_ebb18e">"appar"</string>
     <string name="text_apps_settings">"Appar &amp; Inställningar"</string>
     <string name="text_ask_who_is_watching_on_wake">"Fråga vem som tittar vid uppvakning"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_and_t">"Tilldela åtgärder för enkeltryck (1x), dubbeltryck (2x) och trippeltryck (3x) för varje fjärrkontrollsknapp — till exempel att öppna Kontrollpanelen, växlaren för senaste appar eller valfri installerad app."</string>
@@ -906,12 +816,10 @@
     <string name="text_background_mode">"BAKGRUNDSLÄGE"</string>
     <string name="text_backup_failed">"Säkerhetskopiering misslyckades"</string>
     <string name="text_big_clock_night_scene_style">"Stor klocka (Nattscen-stil)"</string>
-    <string name="text_bloatware_background_service">"Bloatware / bakgrundstjänst"</string>
     <string name="text_blue_button">"Blå knapp"</string>
     <string name="text_bluetooth">"Bluetooth"</string>
     <string name="text_bm_inputs_overlay">"Panel för TV-ingångar (överlägg)"</string>
     <string name="text_bookmark_favorite">"Bokmärke / Favorit"</string>
-    <string name="text_browse_all_341_tv_models">"Bläddra bland alla 341 TV-modeller"</string>
     <string name="text_built_in_actions">"INBYGGDA ÅTGÄRDER"</string>
     <string name="text_button_mapper_accessibility_service">"Tillgänglighetstjänst för knappmappning"</string>
     <string name="text_button_mapper_control_panel_accessibilit">"Knappmappning &amp; Kontrollpanel (Tillgänglighet)"</string>
@@ -926,7 +834,6 @@
     <string name="text_change_any_of_this_later_in_settings_fro">"Ändra detta senare i Inställningar via kugghjulet i Kontrollcenter."</string>
     <string name="text_change_colour">"Ändra färg"</string>
     <string name="text_change_emoji">"Ändra emoji"</string>
-    <string name="text_change_model">"Byt modell…"</string>
     <string name="text_channel_down">"Kanal ned"</string>
     <string name="text_channel_up">"Kanal upp"</string>
     <string name="text_channels">"Kanaler"</string>
@@ -940,11 +847,8 @@
     <string name="text_choose_image_d3f17f">"Välj bild ›"</string>
     <string name="text_choose_lock_screen_folder_to_shuffle">"Välj låsskärmsmapp att blanda"</string>
     <string name="text_choose_lock_screen_image">"Välj låsskärmsbild"</string>
-    <string name="text_choose_tv_model_6fead7">"Välj TV-modell…"</string>
-    <string name="text_choose_tv_model_fcb2e7">"Välj TV-modell…"</string>
     <string name="text_choose_tvos_launcher_when_asked">"Välj 4TreesTV när du tillfrågas"</string>
     <string name="text_choose_wallpaper_folder_to_shuffle">"Välj bakgrundsmapp att blanda"</string>
-    <string name="text_chromecast_built_in_google_cast_receiver">"Chromecast built-in / Google Cast-mottagare (valfritt — behåll om du castar från telefonen)"</string>
     <string name="text_city_name_e_g_istanbul">"Stadens namn, t.ex. Istanbul"</string>
     <string name="text_classic_clock_weather">"KLASSISK KLOCKA &amp; VÄDER"</string>
     <string name="text_classic_custom_wallpaper">"Klassisk anpassad bakgrund"</string>
@@ -952,16 +856,8 @@
     <string name="text_classic_photo">"Klassiskt foto"</string>
     <string name="text_classic_top_shelf">"Klassisk Top Shelf"</string>
     <string name="text_classic_wallpapers">"KLASSISKA BAKGRUNDER"</string>
-    <string name="text_clean_up_space">"Rensa utrymme?"</string>
-    <string name="text_cleaning_up_files">"Rensar filer…"</string>
-    <string name="text_cleanyourtv_beta">"CLEANYOURTV (BETA)"</string>
-    <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de">"CleanYourTV (Beta) kör CleanYourTV-debloatprofiler direkt på din TV via lokal ADB utan dator. Välj din TV-modell (eller skanna efter installerade systempaket), inaktivera standardlaunchers eller bloatware och återställ dem när som helst med ett tryck."</string>
-    <string name="text_cleanyourtv_downloaded_to_download_folde">"CleanYourTV laddades ned till mappen Download."</string>
-    <string name="text_cleanyourtv_files_missing">"CleanYourTV-filer saknas"</string>
     <string name="text_clear_all_remapped_buttons">"Rensa alla ommappade knappar"</string>
     <string name="text_clear_continue_watching_history">"Rensa historik för Fortsätt titta"</string>
-    <string name="text_clear_filter">"Rensa filter"</string>
-    <string name="text_clear_filter_show_all">"Rensa filter (Visa alla)"</string>
     <string name="text_clock_alignment">"Klockjustering"</string>
     <string name="text_close_adb_disable_port_5555">"Stäng ADB (Inaktivera port 5555)"</string>
     <string name="text_close_adb_now">"Stäng ADB nu"</string>
@@ -978,8 +874,6 @@
     <string name="text_control_center">"Kontrollcenter"</string>
     <string name="text_control_panel_actions_and_items_reset_to">"Kontrollpanelens åtgärder och objekt återställdes till standard."</string>
     <string name="text_control_panel_items_show_hide">"OBJEKT I KONTROLLPANELEN (VISA / DÖLJ)"</string>
-    <string name="text_core_system_package">"Centralt systempaket"</string>
-    <string name="text_core_system_package_disabling_may_affect">"Centralt systempaket — inaktivering kan påverka systemets stabilitet"</string>
     <string name="text_could_not_check_for_updates">"Kunde inte söka efter uppdateringar."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw">"Kunde inte ansluta till ADB — aktivera USB-/nätverksfelsökning eller använd steg 3 / steg 4."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75">"Kunde inte ansluta till lokal ADB på port 5555.\\n\\nKontrollera att USB-felsökning / nätverksfelsökning är PÅ i Utvecklaralternativ och försök igen — eller välj manuell konfiguration."</string>
@@ -997,8 +891,6 @@
     <string name="text_cp_bg_transparent">"Genomskinlig"</string>
     <string name="text_create_your_profile">"Skapa din profil"</string>
     <string name="text_critical_system_service">"Kritisk systemtjänst"</string>
-    <string name="text_critical_system_service_protected">" [Kritisk systemtjänst — Skyddad]"</string>
-    <string name="text_critical_system_service_protected_cannot">"Kritisk systemtjänst — skyddad (kan inte inaktiveras)"</string>
     <string name="text_currently_synced_to_d6cd7b">"Synkas just nu med: "</string>
     <string name="text_custom_folder_shuffle">"ANPASSAD &amp; MAPPBLANDNING"</string>
     <string name="text_custom_image">"Anpassad bild"</string>
@@ -1011,11 +903,9 @@
     <string name="text_custom_wallpaper_mode_f2890b">"Läge för anpassad bakgrund"</string>
     <string name="text_custom_wallpaper_settings">"Inställningar för anpassad bakgrund…"</string>
     <string name="text_custom_wallpapers_unlimited">"ANPASSADE BAKGRUNDER (OBEGRÄNSAT)"</string>
-    <string name="text_dash_football">"Fotbollsmatcher"</string>
     <string name="text_dashboard_widgets">"DASHBOARD-WIDGETAR"</string>
     <string name="text_date_time">"Datum &amp; tid"</string>
     <string name="text_debloat_complete">"Debloat slutförd"</string>
-    <string name="text_debloat_tv_af7d50">"Debloata TV — "</string>
     <string name="text_debloating_tv">"Debloatar TV…"</string>
     <string name="text_default">"Standard"</string>
     <string name="text_default_ambient_mode">"Standard (Ambient-läge)"</string>
@@ -1032,23 +922,17 @@
     <string name="text_depth_effect_foreground_png">"Förgrund för djupeffekt (PNG) #"</string>
     <string name="text_depth_effect_foreground_removed">"Förgrund för djupeffekt borttagen."</string>
     <string name="text_depth_effect_foreground_updated">"Förgrund för djupeffekt uppdaterad."</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o">"Upptäckt: Ditt nuvarande Wi-Fi-nätverk ÄGS av setupwraith (cname=com.google.android.tungsten.setupwraith).\\n\\n"</string>
     <string name="text_developer_options">"Utvecklaralternativ…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a">"Uppfattade inte det — tryck på mikrofonen för att försöka igen"</string>
     <string name="text_disable_all">"Inaktivera alla ›"</string>
     <string name="text_disable_all_stock_launchers">"Inaktivera alla standardlaunchers"</string>
     <string name="text_disable_all_stock_launchers_set_tvos_lau">"Inaktivera alla standardlaunchers och ange 4TreesTV som startskärm"</string>
-    <string name="text_disable_anyway">"Inaktivera ändå"</string>
-    <string name="text_disable_selected">"Inaktivera markerade"</string>
     <string name="text_disable_stock_tv_launchers_tcl_philips_g">"Inaktivera inbyggda TV-launchers (TCL / Philips / Google TV)"</string>
     <string name="text_disable_system_launchers_072c87">"Inaktivera systemlaunchers"</string>
     <string name="text_disable_system_launchers_13dcb9">"Inaktivera systemlaunchers"</string>
     <string name="text_disable_system_launchers_e1810e">"Inaktivera systemlaunchers…"</string>
-    <string name="text_disabled_31f3e7">" [Inaktiverad]"</string>
     <string name="text_disabled_62ff42">"Inaktiverad"</string>
-    <string name="text_disabled_a89c2a">" [Inaktiverad]"</string>
     <string name="text_disabled_ae652f">"Inaktiverad"</string>
-    <string name="text_disabled_apps_record">"Logg över inaktiverade appar"</string>
     <string name="text_disabled_tap_to_enable_85233e">" [Inaktiverad — Tryck för att aktivera]"</string>
     <string name="text_disabled_tap_to_enable_ad587c">" [Inaktiverad — Tryck för att aktivera]"</string>
     <string name="text_disabling_package">"Inaktiverar paket…"</string>
@@ -1059,16 +943,7 @@
     <string name="text_dock_scale_50_to_50" formatted="false">"DOCKSKALA (-50% TILL +50%)"</string>
     <string name="text_dock_size">"Dockstorlek"</string>
     <string name="text_download">"Ladda ner"</string>
-    <string name="text_download_all_tv_models_again">"Ladda ner alla TV-modeller igen?"</string>
-    <string name="text_download_cleanyourtv_first">"Ladda ner CleanYourTV först"</string>
-    <string name="text_download_cleanyourtv_now">"Ladda ner CleanYourTV nu"</string>
-    <string name="text_download_cleanyourtv_required">"CleanYourTV måste laddas ner"</string>
-    <string name="text_download_failed">"Nedladdningen misslyckades"</string>
-    <string name="text_downloading_cleanyourtv">"Laddar ner CleanYourTV…"</string>
-    <string name="text_downloading_to_download_folder">"Laddar ner till Download-mappen…"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input">"t.ex. 85 (Spela/Pausa), 164 (Ljud av), 178 (TV-ingång)"</string>
-    <string name="text_e_g_tcl_philips_sony_hisense_xiaomi">"t.ex. tcl, philips, sony, hisense, xiaomi…"</string>
-    <string name="text_e_g_tcl_sony_hisense_xiaomi_philips_skyw">"t.ex. tcl, sony, hisense, xiaomi, philips, skyworth…"</string>
     <string name="text_each_person_keeps_their_own_keep_watchin">"Varje person behåller sin egen Fortsätt titta-rad och appordning."</string>
     <string name="text_each_tv_brand_uses_different_package_and">"Varje TV-märke använder olika paket- och aktivitetsnamn för Wi-Fi, Bluetooth, Ljud, Ingångar och Ambient Mode. Du kan också välja Låsskärm som Ambient Mode (för TV-apparater utan inbyggt Ambient Mode) och slå på eller av enskilda objekt i Kontrollpanelen."</string>
     <string name="text_each_wallpaper_stays">"Varje bakgrund visas i"</string>
@@ -1085,7 +960,6 @@
     <string name="text_enable_keep_alive_5ae818">"Aktivera Håll aktiv?"</string>
     <string name="text_enable_usb_network_debugging_in_develope">"Aktivera USB-/nätverksfelsökning i Utvecklaralternativ"</string>
     <string name="text_enable_via_adb">"Aktivera via ADB"</string>
-    <string name="text_enabled">" [Aktiverad]"</string>
     <string name="text_enabled_in_shuffle">"Aktiverad i blandning"</string>
     <string name="text_enabled_tap_to_disable_046b6f">" [Aktiverad — Tryck för att inaktivera]"</string>
     <string name="text_enabled_tap_to_disable_fff589">" [Aktiverad — Tryck för att inaktivera]"</string>
@@ -1095,36 +969,15 @@
     <string name="text_enabling_package">"Aktiverar paket…"</string>
     <string name="text_endpoint_not_found">"Slutpunkten hittades inte"</string>
     <string name="text_enter_android_key_code">"Ange Android-tangentkod"</string>
-    <string name="text_enter_any_club_or_national_team">"Ange valfri klubb eller landslag…"</string>
-    <string name="text_exact_model_code_match">"Exakt matchning av modellkod"</string>
-    <string name="text_exact_model_match">"Exakt modellmatchning"</string>
     <string name="text_fast_forward">"Snabbspola framåt"</string>
     <string name="text_fetching_next_reddit_wallpaper">"Hämtar nästa Reddit-bakgrund…"</string>
-    <string name="text_filter_all_matches">"Filter: Alla matcher"</string>
     <string name="text_filter_b3bfd1">"Filtrera"</string>
-    <string name="text_filter_bf262c">"Filtrera ›"</string>
-    <string name="text_filter_favorites">"Filter: ★ Favoriter"</string>
-    <string name="text_filter_system_apps_b26cf2">"Filtrera systemappar…"</string>
-    <string name="text_filter_system_apps_f2c530">"Filtrera systemappar"</string>
-    <string name="text_filter_tv_models">"Filtrera TV-modeller"</string>
     <string name="text_fix_home_button_launch_tvos_launcher">"Åtgärda Hemknapp (starta 4TreesTV)"</string>
     <string name="text_folder_shuffle">"Mappblandning"</string>
-    <string name="text_football_fav_teams">"Favoritlag"</string>
-    <string name="text_football_loading">"Läser in matcher…"</string>
-    <string name="text_football_no_matches">"Inga schemalagda matcher just nu"</string>
     <string name="text_forecast_provider">"PROGNOSLEVERANTÖR"</string>
     <string name="text_found_from_your_internet_connection">"Hittades via din internetanslutning"</string>
-    <string name="text_generic_android_tv_google_tv_profile">"Allmän Android TV- / Google TV-profil"</string>
     <string name="text_get">"Hämta"</string>
     <string name="text_getting_the_weather">"Hämtar vädret…"</string>
-    <string name="text_google_assistant_voice_search_optional">"Google Assistent / Röstsökning (valfritt)"</string>
-    <string name="text_google_play_games_optional">"Google Play Spel (valfritt)"</string>
-    <string name="text_google_telemetry_diagnostics">"Google-telemetri och diagnostik"</string>
-    <string name="text_google_tv_notice_setupwraith_wi_fi_check">"ℹ️ Google TV-meddelande (setupwraith Wi-Fi-kontroll):\\n\\n"</string>
-    <string name="text_google_tv_setup_wizard_launcher_watchdog">"Google TV-installationsguide och launcher-övervakare"</string>
-    <string name="text_google_tv_store_movies_tv">"Google TV-butik / Filmer och TV"</string>
-    <string name="text_google_tv_wi_fi_notice">"GOOGLE TV WI-FI-MEDDELANDE"</string>
-    <string name="text_google_tv_wi_fi_warning">"Google TV Wi-Fi-varning"</string>
     <string name="text_grant_all">"Bevilja alla ›"</string>
     <string name="text_grant_all_files_access">"Ge åtkomst till alla filer…"</string>
     <string name="text_grant_all_permissions_via_local_adb">"Bevilja alla behörigheter via lokal ADB"</string>
@@ -1155,7 +1008,6 @@
     <string name="text_hourly_forecast">"TIMPROGNOS"</string>
     <string name="text_how_to_watch">"SÅ TITTAR DU"</string>
     <string name="text_humidity">"Luftfuktighet "</string>
-    <string name="text_i_understand_open_manual_debloat">"Jag förstår — Öppna manuell rensning"</string>
     <string name="text_images">"bilder"</string>
     <string name="text_images_videos_and_webpages_sent_from_any">"Bilder, videor och webbsidor som skickats från valfri telefon eller dator på samma Wi-Fi. För alla på denna TV."</string>
     <string name="text_in_control_center_needs_location_access">"I Kontrollcenter (kräver platsåtkomst)"</string>
@@ -1177,18 +1029,16 @@
     <string name="text_keep_alive_disabled">"Håll aktiv inaktiverad."</string>
     <string name="text_keep_alive_enabled">"Håll aktiv aktiverad."</string>
     <string name="text_keep_screen_awake">"Håll skärmen vaken"</string>
-    <string name="text_keeps_network_adb_enabled_for_cleanyourt">"Behåller nätverks-ADB aktiverat för rensning med CleanYourTV (Obs: lämnar port 5555 öppen på LAN)"</string>
+    <string name="text_keeps_network_adb_enabled_for_cleanyourt">"Behåller nätverks-ADB aktiverat för rensning med 4TreesTV (Obs: lämnar port 5555 öppen på LAN)"</string>
     <string name="text_key">"Tangent: "</string>
     <string name="text_l">"L:"</string>
     <string name="text_last_channel">"Föregående kanal"</string>
     <string name="text_launch_automatically_on_system_boot">"Starta automatiskt vid systemstart"</string>
     <string name="text_listening">"Lyssnar…"</string>
     <string name="text_live_news_headlines">"Direktsända nyhetsrubriker"</string>
-    <string name="text_loading_cricket_scores">"Läser in cricketresultat…"</string>
     <string name="text_loading_imdb_top">"Läser in IMDb Top…"</string>
     <string name="text_loading_next_reddit_wallpaper">"Läser in nästa Reddit-bakgrund…"</string>
     <string name="text_loading_top_headlines">"Läser in huvudrubriker…"</string>
-    <string name="text_loading_tv_models">"Läser in TV-modeller…"</string>
     <string name="text_lock_now">"Lås nu"</string>
     <string name="text_lock_screen">"Låsskärm"</string>
     <string name="text_lock_screen_options">"ALTERNATIV FÖR LÅSSKÄRM"</string>
@@ -1202,11 +1052,7 @@
     <string name="text_make_tvos_launcher_default_home">"Gör 4TreesTV till standardhemskärm"</string>
     <string name="text_make_tvos_launcher_your_home_screen">"Vill du göra 4TreesTV till din hemskärm?"</string>
     <string name="text_manage_system_apps_in_tv_settings">"Hantera systemappar i TV-inställningar…"</string>
-    <string name="text_manual_debloat_all_system_apps_22aced">"Manuell rensning (alla systemappar)"</string>
-    <string name="text_manual_debloat_all_system_apps_99b35c">"Manuell rensning (alla systemappar)…"</string>
-    <string name="text_manual_debloat_warning">"Varning för manuell rensning"</string>
     <string name="text_map_any_button_on_your_remote_with_singl">"Mappa valfri knapp på fjärrkontrollen med enkeltryck (1x), dubbeltryck (2x) och trippeltryck (3x) — öppna Kontrollpanelen, växlaren för senaste appar eller valfri app."</string>
-    <string name="text_matching_models_for">"MATCHANDE MODELLER FÖR "</string>
     <string name="text_matching_places">"Matchande platser"</string>
     <string name="text_media_file_is_missing_for_slide">"Mediefil saknas för bild"</string>
     <string name="text_media_item_not_found">"Medieobjektet hittades inte"</string>
@@ -1221,7 +1067,6 @@
     <string name="text_mode_manual_setup_without_adb">"Läge: Manuell konfiguration (utan ADB)"</string>
     <string name="text_mode_persistent_adb_setup_keep_adb_open">"Läge: Beständig ADB-konfiguration (behåll ADB öppen)"</string>
     <string name="text_mode_secure_auto_setup_close_adb_recomme">"Läge: Säker automatisk konfiguration och stäng ADB (rekommenderas)"</string>
-    <string name="text_models_by_system_app_similarity">"Modeller efter likhet i systemappar"</string>
     <string name="text_movie">"Film"</string>
     <string name="text_movies_tv">"Filmer och TV"</string>
     <string name="text_mute_unmute_164">"Ljud av / på (164)"</string>
@@ -1232,7 +1077,6 @@
     <string name="text_news">"Nyheter"</string>
     <string name="text_news_country_setting">"Land för direktsända nyheter"</string>
     <string name="text_next_b8f003">"Nästa: "</string>
-    <string name="text_next_page">"Nästa sida"</string>
     <string name="text_next_track">"Nästa spår"</string>
     <string name="text_next_wallpaper_b7a1c2">"Nästa bakgrund"</string>
     <string name="text_next_wallpaper_f38b4f">"Nästa bakgrund"</string>
@@ -1241,31 +1085,22 @@
     <string name="text_night_scenes_custom_wallpaper">"Anpassad bakgrund för Nattscener"</string>
     <string name="text_no_apps_to_close">"Inga appar att stänga"</string>
     <string name="text_no_changelog_text_provided_for_this_rele">"Ingen ändringslogg angavs för den här versionen."</string>
-    <string name="text_no_disabled_packages_have_been_recorded">"Inga inaktiverade paket har registrerats av CleanYourTV ännu."</string>
     <string name="text_no_enabled_slides_in_the_active_playlist">"Inga aktiverade bilder i den aktiva spellistan"</string>
     <string name="text_no_hidden_apps_hold_ok_on_any_app_on_the">"Inga dolda appar. Håll OK på valfri app i hemskärmsdockan och välj Dölj."</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde">"Inga bilder i den här mappen (öppna en undermapp nedan)"</string>
-    <string name="text_no_keep_all">"Nej, behåll alla"</string>
-    <string name="text_no_matching_apps_found">"Inga matchande appar hittades"</string>
     <string name="text_no_movies_or_shows_found">"Inga filmer eller serier hittades"</string>
     <string name="text_no_results">"Inga resultat"</string>
-    <string name="text_no_saved_disabled_app_backup_was_found_a">"Ingen sparad säkerhetskopia av inaktiverade appar hittades, och ingen TV-modell är vald ännu. Välj en TV-modell först om du vill återställa efter modellprofil."</string>
     <string name="text_no_screensaver_or_sleep_while_presenting">"Ingen skärmsläckare eller vila under presentation"</string>
     <string name="text_no_settings_backup_json_found_in_this_fo">"Ingen säkerhetskopia av inställningar (.json) hittades i den här mappen"</string>
     <string name="text_no_stock_android_tv_google_tv_launcher_p">"Inga standardpaket för Android TV / Google TV-launcher upptäcktes på den här TV:n."</string>
     <string name="text_no_stock_android_tv_google_tv_oem_launch">"Inga standardpaket för Android TV / Google TV / OEM-launcher upptäcktes på den här TV:n."</string>
     <string name="text_no_system_file_picker_available_on_this">"Ingen systemfilväljare tillgänglig på den här TV:n."</string>
-    <string name="text_no_upcoming_or_live_matches_found_for_yo">"Inga kommande eller pågående matcher hittades för dina favoritlag."</string>
     <string name="text_none_choose_png">"Ingen — Välj PNG ›"</string>
     <string name="text_none_found">"Inga hittades"</string>
     <string name="text_none_no_action">"Ingen (ingen åtgärd)"</string>
-    <string name="text_none_saved">"Inga sparade"</string>
     <string name="text_not_allowed">"Inte tillåtet"</string>
     <string name="text_not_connected_85d0dd">"Inte ansluten"</string>
     <string name="text_not_connected_ebd8d2">"Inte ansluten"</string>
-    <string name="text_not_done">"Inte klar"</string>
-    <string name="text_not_done_select_tv_model_first">"Inte klar (välj TV-modell först)"</string>
-    <string name="text_not_downloaded_tap_to_download">"Inte nedladdad · Tryck för att ladda ned ›"</string>
     <string name="text_not_now">"Inte nu"</string>
     <string name="text_not_on_this_tv">"Inte på den här TV:n"</string>
     <string name="text_not_selected">"Inte vald"</string>
@@ -1281,14 +1116,12 @@
     <string name="text_ok_to_open_hold_ok_to_restore">"OK för att öppna  ·  Håll OK för att återställa"</string>
     <string name="text_ok_to_switch_or_edit">"OK för att byta eller redigera"</string>
     <string name="text_on_default">"På (standard)"</string>
-    <string name="text_on_google_tv_if_you_disable_setupwraith">"På Google TV: om du inaktiverar setupwraith, se till att ditt Wi-Fi-nätverk har lagts till igen i Wi-Fi-inställningarna."</string>
     <string name="text_on_pressing_home_launches_tvos_launcher">"På — Tryck på Hem öppnar 4TreesTV"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"På TCL- och Philips-TV med Android 11/12 döljer OEM-programvaran ofta Androids standardgränssnitt för hemapp och tvingar fram standardlaunchern när du trycker på Hem. Om du inaktiverar standardlaunchern (alternativ 2) eller aktiverar Hemknapp-fixen (alternativ 3) öppnas alltid 4TreesTV när du trycker på Hem."</string>
     <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa">"På TCL-, Philips- och Google TV-enheter tvingar OEM-programvaran ofta fram standardlaunchern när du trycker på Hem. Följ stegen nedan så att tryck på Hem alltid öppnar 4TreesTV och klicka sedan på Fortsätt."</string>
     <string name="text_on_the_lock_screen_only_clock_date_and_g">"På låsskärmen visas bara klocka, datum och hälsning ovanpå dina valda bakgrunder. Tryck på valfri fjärrkontrollsknapp för att återgå till där du var."</string>
     <string name="text_one_tap_actions">"SNABBÅTGÄRDER"</string>
     <string name="text_one_wallpaper_has_to_stay_on">"Minst en bakgrund måste vara aktiverad."</string>
-    <string name="text_only_your_currently_selected_tv_model_is">"Endast din nuvarande valda TV-modell behålls i mappen Download.\\n\\nVill du ladda ned alla CleanYourTV-modeller igen för att välja en annan TV-modell?"</string>
     <string name="text_open_android_default_home_settings">"Öppna Androids standardinställningar för hemapp"</string>
     <string name="text_open_android_tv_settings">"Öppna Android TV-inställningar…"</string>
     <string name="text_open_developer_options">"Öppna Utvecklaralternativ…"</string>
@@ -1300,13 +1133,9 @@
     <string name="text_open_system_file_picker">"Öppna systemets filväljare…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"Öppna systemväljare (om TV:n stöder det) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"Öppna TV:ns Ambient Mode / Skärmsläckare (eller inbyggd reserv)"</string>
-    <string name="text_open_wi_fi_settings">"Öppna Wi-Fi-inställningar…"</string>
-    <string name="text_optional">" [Valfritt]"</string>
     <string name="text_options">"ALTERNATIV"</string>
     <string name="text_or_open">"Eller öppna "</string>
     <string name="text_orange">"Orange"</string>
-    <string name="text_packages">"paket"</string>
-    <string name="text_page_navigation">"SIDNAVIGERING"</string>
     <string name="text_pair_repair_adb">"Parkoppla / Reparera ADB"</string>
     <string name="text_pair_with_the_tv_pin_first">"Parkoppla med TV:ns PIN-kod först"</string>
     <string name="text_paired">" parkopplad"</string>
@@ -1319,7 +1148,7 @@
     <string name="text_permission_status">"BEHÖRIGHETSSTATUS"</string>
     <string name="text_permissions_granted_adb_closed">"Behörigheter beviljade och ADB stängt"</string>
     <string name="text_persistent_adb_mode_required">"Beständigt ADB-läge krävs"</string>
-    <string name="text_persistent_adb_mode_selected_port_5555_s">"Beständigt ADB-läge valt — Port 5555 förblir öppen för CleanYourTV och ADB-verktyg."</string>
+    <string name="text_persistent_adb_mode_selected_port_5555_s">"Beständigt ADB-läge valt — Port 5555 förblir öppen för 4TreesTV och ADB-verktyg."</string>
     <string name="text_persistent_adb_setup">"Konfiguration av beständigt ADB"</string>
     <string name="text_pictures">"Bilder"</string>
     <string name="text_play">"Spela upp"</string>
@@ -1327,15 +1156,11 @@
     <string name="text_play_pause">"Spela / Pausa"</string>
     <string name="text_playing">"Spelar"</string>
     <string name="text_please_allow_install_unknown_apps_for_tv">"Tillåt ”Installera okända appar” för 4TreesTV."</string>
-    <string name="text_please_download_cleanyourtv_first_it_wil">"Ladda ned CleanYourTV först. Den senaste versionen laddas ned till mappen Download och TV-profilerna packas upp."</string>
     <string name="text_please_enable_usb_debugging_network_debu">"Aktivera USB-felsökning / Nätverksfelsökning i Utvecklaralternativ och återvänd sedan hit för att köra det här steget."</string>
     <string name="text_popular_movies_and_series_on_your_stream">"Populära filmer och serier på dina streamingtjänster"</string>
     <string name="text_power_menu">"Strömmeny"</string>
     <string name="text_power_off_screen_off">"Stäng av (skärm av)"</string>
-    <string name="text_preparing_cleanyourtv">"Förbereder CleanYourTV…"</string>
-    <string name="text_preparing_download_folder">"Förbereder mappen Download…"</string>
     <string name="text_preparing_qr_code">"Förbereder QR-kod…"</string>
-    <string name="text_preparing_to_clean_up_unnecessary_files">"Förbereder rensning av onödiga filer…"</string>
     <string name="text_preparing_uninstall">"Förbereder avinstallation…"</string>
     <string name="text_presentation">"Presentation"</string>
     <string name="text_presentation_address_qr_code">"Presentationsadress och QR-kod"</string>
@@ -1348,18 +1173,11 @@
     <string name="text_press_ok_to_select_this_country">"Tryck på OK för att välja det här landet"</string>
     <string name="text_press_the_button_on_your_remote_that_you">"Tryck på knappen på fjärrkontrollen som du vill mappa om…\\n\\n(D-Pad-navigering, OK och Tillbaka behålls för vanlig navigering.)"</string>
     <string name="text_preview_lock_screen_now">"Förhandsgranska låsskärmen nu"</string>
-    <string name="text_previous_page">"Föregående sida"</string>
     <string name="text_previous_track">"Föregående spår"</string>
     <string name="text_proceed_to_the_next_setup_step_when_you">"Gå vidare till nästa konfigurationssteg när du är klar här"</string>
     <string name="text_profile">"Profil "</string>
     <string name="text_protected_core_package">"Skyddat kärnpaket"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_17de20">"Hämta fullständig applista från ADB och matcha modeller efter system-/OEM-paketnamn"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_795599">"Hämta fullständig applista från ADB och matcha modeller efter OEM-/systempaket"</string>
-    <string name="text_pulling_full_package_list_from_adb_and_c">"Hämtar fullständig paketlista från ADB och jämför system-/OEM-paketnamn över 341 TV-modeller…"</string>
-    <string name="text_quick_brand_filters">"SNABBFILTER FÖR MÄRKEN"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s använt av %s"</string>
-    <string name="text_re_added_wi_fi_continue">"Wi-Fi tillagt igen (Fortsätt)"</string>
-    <string name="text_re_enable_all_packages_disabled_by_clean">"Återaktivera alla paket som inaktiverats av CleanYourTV via ADB"</string>
     <string name="text_re_enable_all_stock_launchers">"Återaktivera alla standardlaunchers"</string>
     <string name="text_recent_apps_manager_cannot_clear_apps_wh">"Hanteraren för senaste appar kan inte rensa appar medan Säkert ADB-läge är aktivt.\\n\\nAktivera Beständigt ADB-läge i Inställningar › Avancerat › ADB-driftläge för att använda funktionen Senaste appar."</string>
     <string name="text_recent_searches">"Senaste sökningar"</string>
@@ -1371,8 +1189,6 @@
     <string name="text_reddit_wallpaper_updated">"Reddit-bakgrund uppdaterad."</string>
     <string name="text_reddit_wallpapers">"Reddit-bakgrunder"</string>
     <string name="text_refresh_carousel">"Uppdatera karusell"</string>
-    <string name="text_refresh_scores">"Uppdatera resultat"</string>
-    <string name="text_refresh_system_app_list">"↻ Uppdatera systemapplista"</string>
     <string name="text_region_mode">"REGIONLÄGE"</string>
     <string name="text_remapped_buttons_1x_2x_3x_tap">"OMMAPPADE KNAPPAR (1X / 2X / 3X TRYCK)"</string>
     <string name="text_remember_what_you_play_in_each_app">"Kom ihåg vad du spelar i varje app"</string>
@@ -1394,21 +1210,14 @@
     <string name="text_reset_app_order_unhide_all">"Återställ appordning och visa alla"</string>
     <string name="text_reset_control_panel_actions_to_default">"Återställ åtgärder i Kontrollpanel till standard"</string>
     <string name="text_reset_layout">"Återställ layout"</string>
-    <string name="text_restore_all_0aeae4">"Återställ alla ›"</string>
-    <string name="text_restore_all_9e718c">"Återställ alla"</string>
     <string name="text_restore_apps_launchers_first">"Återställ appar och launchers först"</string>
-    <string name="text_restore_by_selected_tv_model">"Återställ efter vald TV-modell"</string>
     <string name="text_restore_complete">"Återställning slutförd"</string>
-    <string name="text_restore_debloated_apps_2f2301">"Återställ borttagna appar"</string>
-    <string name="text_restore_debloated_apps_43153c">"Återställ borttagna appar"</string>
     <string name="text_restore_debloated_apps_disabled_launcher">"Återställ borttagna appar och inaktiverade launchers, återkalla behörigheter och avinstallera ›"</string>
     <string name="text_restore_failed">"Återställning misslyckades"</string>
-    <string name="text_restore_options">"ÅTERSTÄLLNINGSALTERNATIV"</string>
     <string name="text_restoring_apps">"Återställer appar…"</string>
     <string name="text_resume_06852b">"Återuppta"</string>
     <string name="text_resume_45e750">"Återuppta"</string>
     <string name="text_resume_playback">"Återuppta uppspelning"</string>
-    <string name="text_retry">"Försök igen"</string>
     <string name="text_revoke">"Återkalla ›"</string>
     <string name="text_revoke_all_permissions">"Återkalla alla behörigheter"</string>
     <string name="text_revoking_all_permissions">"Återkallar alla behörigheter…"</string>
@@ -1419,24 +1228,14 @@
     <string name="text_run_first_time_setup_again">"Kör första konfigureringen igen…"</string>
     <string name="text_run_role_home_set_home_activity">"Kör ROLE_HOME och set-home-activity ›"</string>
     <string name="text_run_role_home_set_home_activity_over_loc">"Kör ROLE_HOME och set-home-activity via lokal ADB ›"</string>
-    <string name="text_run_via_adb">"Kör via ADB ›"</string>
     <string name="text_running_settings_put_global_adb_enabled">"Kör settings put global adb_enabled 0 och verifierar port 5555…"</string>
     <string name="text_s_active_s_found" formatted="false">"%s aktiva / %s hittade ›"</string>
-    <string name="text_saved_disabled_packages_tap_to_re_enable">"SPARADE INAKTIVERADE PAKET (TRYCK FÖR ATT ÅTERAKTIVERA)"</string>
     <string name="text_say_a_movie_show_or_app">"Säg en film, serie eller app"</string>
-    <string name="text_scan_apps_adb">"Skanna appar (ADB)"</string>
-    <string name="text_scan_installed_apps">"Skanna installerade appar"</string>
-    <string name="text_scan_installed_system_apps_to_find_match">"Skanna installerade systemappar för att hitta matchande modell"</string>
-    <string name="text_scan_installed_system_apps_via_adb">"Skanna installerade systemappar via ADB"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a">"Skanna koden eller öppna den här adressen på en telefon eller dator på samma Wi-Fi."</string>
     <string name="text_scan_with_your_phone_and_approve">"Skanna med telefonen och godkänn."</string>
-    <string name="text_scanning_tv_system_apps">"Skannar TV-systemappar…"</string>
     <string name="text_screen_off">"Skärm av"</string>
     <string name="text_screen_saver">"Skärmsläckare"</string>
     <string name="text_search_button">"Sökknapp"</string>
-    <string name="text_search_def46e">"Sök…"</string>
-    <string name="text_search_filter_by_brand_or_model">"Sök / filtrera efter märke eller modell…"</string>
-    <string name="text_search_tv_model_or_brand">"Sök TV-modell eller märke"</string>
     <string name="text_searching">"Söker…"</string>
     <string name="text_seconds_344f8a">"sekunder"</string>
     <string name="text_secure_mode_active_adb_not_used_self_rep">"Säkert läge aktivt (ADB används inte · Självreparation redo)"</string>
@@ -1448,12 +1247,8 @@
     <string name="text_security_note_keep_alive_is_enabled_by_d">"Säkerhetsnotering: Keep Alive är aktiverat som standard. I säkert läge använder 4TreesTV WRITE_SECURE_SETTINGS för att återställa Tillgänglighet direkt i processen utan att röra ADB (även om ADB är aktiverat på TV:n). I beständigt ADB-läge kan Keep Alive även använda lokal ADB på port 5555."</string>
     <string name="text_select_a_folder_and_enable_or_disable_in">"Välj en mapp och aktivera eller inaktivera enskilda bakgrundsbilder i den"</string>
     <string name="text_select_a_usage_mode_for_permissions_butt">"Välj ett användningsläge för behörigheter (Knappmappning Tillgänglighet, Fortsätt titta och Wi-Fi). Välj ETT användningsläge nedan:"</string>
-    <string name="text_select_all_none">"Välj alla / ingen"</string>
-    <string name="text_select_all_select_none">"Välj alla / Välj ingen"</string>
-    <string name="text_select_at_least_one_package_first">"Välj minst ett paket först."</string>
     <string name="text_select_home_app">"Välj startapp"</string>
     <string name="text_select_transparent_png_foreground">"Välj transparent PNG-förgrund"</string>
-    <string name="text_select_tv_model_first">"Välj TV-modell först"</string>
     <string name="text_select_wallpaper_folder_0c14ac">"Välj mapp för bakgrundsbilder"</string>
     <string name="text_select_wallpaper_folder_9bea6b">"Välj mapp för bakgrundsbilder…"</string>
     <string name="text_select_wallpaper_image">"Välj bakgrundsbild"</string>
@@ -1489,11 +1284,9 @@
     <string name="text_shuffle_folder_dc8ec3">"Blanda mapp"</string>
     <string name="text_sign_out">"Logga ut"</string>
     <string name="text_signed_in_sign_out">"Inloggad · Logga ut"</string>
-    <string name="text_similar_model_name">"Liknande modellnamn"</string>
     <string name="text_single_multi_wallpapers">"Enstaka / flera bakgrundsbilder"</string>
     <string name="text_skip_now">"Hoppa över nu ›"</string>
     <string name="text_skip_restore_continue">"Hoppa över återställning och fortsätt"</string>
-    <string name="text_skip_setupwraith">"Hoppa över setupwraith"</string>
     <string name="text_skip_this_step">"Hoppa över detta steg"</string>
     <string name="text_skip_to_the_next_reddit_wallpaper">"Hoppa till nästa Reddit-bakgrundsbild"</string>
     <string name="text_skipping_this_slide">"Hoppar över den här bilden"</string>
@@ -1508,8 +1301,6 @@
     <string name="text_step_2_disable_system_launchers_google_t">"Steg 2: Inaktivera systemstartprogram (Google TV / Android TV / OEM)"</string>
     <string name="text_step_3_fix_home_button_via_accessibility">"Steg 3: Åtgärda Hem-knappen via Tillgänglighet (Knappmappning)"</string>
     <string name="text_step_4_open_android_system_home_settings">"Steg 4: Öppna Androids systeminställningar för startskärm"</string>
-    <string name="text_stock_android_tv_home_sponsored_rows">"Standardstartskärm för Android TV och sponsrade rader"</string>
-    <string name="text_stock_google_tv_home_banner_ads">"Standardstartskärm för Google TV och bannerannonser"</string>
     <string name="text_stop">"Stoppa"</string>
     <string name="text_storage">"Lagring"</string>
     <string name="text_subreddits_select_single_or_multiple">"SUBREDDITS (VÄLJ EN ELLER FLERA)"</string>
@@ -1519,11 +1310,9 @@
     <string name="text_switch_profile">"Byt profil"</string>
     <string name="text_switch_tv_hdmi_inputs_on_screen_even_if">"Byt TV-/HDMI-ingångar på skärmen även om Google TV Launcher är inaktiverad"</string>
     <string name="text_system_home_launcher_detected_on_this_tv">"Systemets startprogram identifierat på denna TV"</string>
-    <string name="text_system_launchers_83a49b">"Systemstartprogram"</string>
     <string name="text_system_launchers_d659b5">"Systemstartprogram"</string>
     <string name="text_tall_glass">"Högt glas"</string>
     <string name="text_tap_actions">"TRYCKÅTGÄRDER"</string>
-    <string name="text_tap_to_detect_select">"Tryck för att identifiera / välja…"</string>
     <string name="text_tap_to_include">"Tryck för att inkludera"</string>
     <string name="text_tap_to_set_as_active_wallpaper">"Tryck för att ange som aktiv bakgrundsbild"</string>
     <string name="text_tap_to_toggle_in_scene_rotation_long_pre">"Tryck för att växla i scenrotation · Håll nedtryckt eller använd åtgärderna nedan"</string>
@@ -1559,7 +1348,6 @@
     <string name="text_turning_on_adb">"Aktiverar ADB…"</string>
     <string name="text_turning_on_adb_debugging_for_this_troubl">"Aktiverar ADB-felsökning för detta felsökningssteg…"</string>
     <string name="text_tv_input_source">"TV-ingång / Källa"</string>
-    <string name="text_tv_model_matched">"TV-modell matchad"</string>
     <string name="text_tv_speakers">"TV-högtalare"</string>
     <string name="text_tvos_launcher_will_launch_immediately_on">"4TreesTV startar direkt vid systemstart."</string>
     <string name="text_tvos_launcher_works_best_as_the_home_scr">"4TreesTV fungerar bäst som startskärm. Tillåt dessa en gång; allt som den här TV:n inte stöder hoppas över."</string>
@@ -1582,7 +1370,6 @@
     <string name="text_version">"Version"</string>
     <string name="text_video_failed_1_s_2_s">"Videofel: %1$s\n%2$s"</string>
     <string name="text_video_failed_1_s_media_error_2_d_3_d">"Videofel: %1$s\nMediafel %2$d (%3$d)"</string>
-    <string name="text_view_or_filter_the_complete_list_of_supp">"Visa eller filtrera den fullständiga listan över TV-modeller som stöds"</string>
     <string name="text_voice_input_isn_t_available_on_this_tv">"Röstinmatning är inte tillgänglig på den här TV:n"</string>
     <string name="text_voice_needs_the_internet">"Röststyrning kräver internet"</string>
     <string name="text_volume_button_fix_mode_28c643">"Läge för volymknappsfix"</string>
@@ -1606,19 +1393,14 @@
     <string name="text_who_s_watching">"Vem tittar?"</string>
     <string name="text_wi_fi">"Wi-Fi"</string>
     <string name="text_wi_fi_name_location">"Wi-Fi-namn (Plats)"</string>
-    <string name="text_wi_fi_settings">"Wi-Fi-inställningar…"</string>
     <string name="text_widget_settings">"WIDGETINSTÄLLNINGAR"</string>
     <string name="text_wind">"Vind "</string>
     <string name="text_yellow_button">"Gul knapp"</string>
-    <string name="text_yes_delete_unnecessary_files">"Ja, ta bort onödiga filer"</string>
     <string name="text_you_can_also_configure_buttons_later_in">"Du kan också konfigurera knappar senare i Inställningar"</string>
     <string name="text_you_need_the_adb_mode_enabled_for_this_t">"Du måste ha ADB-läget aktiverat för detta felsökningssteg. Du kan alltid ändra ADB-läget i Inställningar senare.\n\nVill du aktivera ADB nu eller hoppa över detta steg?"</string>
     <string name="text_your_home_screen">"Din startskärm"</string>
     <string name="text_your_name">"Ditt namn"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee">"Ditt namn och en avatar. Varje profil behåller sina egna appar, sin bakgrund och sin startskärm. Upp till tre personer kan ha en."</string>
-    <string name="text_your_selected_tv_model_s_files_in_the_do">"Filerna för din valda TV-modell i mappen Hämtningar togs bort.\n\nVill du ladda ner CleanYourTV igen för att fortsätta?"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by">"Ditt Wi-Fi-nätverk ägs för närvarande av setupwraith. Innan du inaktiverar setupwraith bör du öppna Wi-Fi-inställningar, glömma ditt Wi-Fi-nätverk och ansluta igen så att Wi-Fi förblir sparat."</string>
-    <string name="text_youtube_music_optional">"YouTube Music (valfritt)"</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee">"Ditt namn och en avatar. Varje profil behåller sina egna appar, sin bakgrund och sin startskärm. Upp till fyra personer kan ha en."</string>
     <string name="text_zoom">"Zoom"</string>
     <string name="uninstall_restore_permissions_explanation">"Innan du avinstallerar 4TreesTV:\n\n1. Läs in / aktivera eventuella borttagna appar och inaktiverade systemstartare igen så att din TV har en fungerande standardstartskärm.\n2. Återkalla automatiskt alla särskilda behörigheter för 4TreesTV (Tillgänglighet, Håll aktiv, rollen Standardstartapp) så att Android kan avinstallera utan problem.\n3. Öppna avinstallationsskärmen i Android för 4TreesTV.\n\nHur vill du fortsätta?"</string>
     <string name="unit_hour_one">"timme"</string>

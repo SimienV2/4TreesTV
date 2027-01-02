@@ -23,8 +23,8 @@ import java.util.List;
 final class Profiles {
     private Profiles() { }
 
-    /** At most three profiles. */
-    static final int MAX = 3;
+    /** At most four profiles. */
+    static final int MAX = 4;
 
     static boolean canAdd(Context c) {
         return list(c).size() < MAX;

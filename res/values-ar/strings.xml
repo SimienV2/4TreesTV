@@ -25,10 +25,8 @@
     <string name="text_align_center" formatted="false">"وسط"</string>
     <string name="text_align_left" formatted="false">"يسار"</string>
     <string name="text_align_right" formatted="false">"يمين"</string>
-    <string name="text_all_341_models" formatted="false">"جميع الطرازات الـ 341"</string>
     <string name="text_allow" formatted="false">"سماح…"</string>
     <string name="text_allowed" formatted="false">"مسموح"</string>
-    <string name="text_already_disabled" formatted="false">" [معطل بالفعل]"</string>
     <string name="text_always_on" formatted="false">"مفعّل دائمًا"</string>
     <string name="text_ambient_colour_themes_028289" formatted="false">"سمات الألوان المحيطة…"</string>
     <string name="text_ambient_mode" formatted="false">"الوضع المحيطي"</string>
@@ -37,7 +35,6 @@
     <string name="text_application" formatted="false">"التطبيق"</string>
     <string name="text_applications" formatted="false">"التطبيقات"</string>
     <string name="text_apps_825c0a" formatted="false">"التطبيقات"</string>
-    <string name="text_apps_ebb18e" formatted="false">"تطبيقات"</string>
     <string name="text_apps_using_nuvio" formatted="false">"التطبيقات التي تستخدم Nuvio"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"عيّن إجراءات الضغطة الواحدة (1x) والمزدوجة (2x) والثلاثية (3x) لكل زر في الريموت — مثل فتح لوحة التحكم أو مبدل التطبيقات الحديثة أو أي تطبيق."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"تعيين إجراءات الضغطة الواحدة (1x) والمزدوجة (2x) والثلاثية (3x)"</string>
@@ -62,12 +59,10 @@
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"اختر صورة أو سمة لونية خلف تطبيقاتك."</string>
     <string name="text_choose_how_you_want_your_home_screen_to" formatted="false">"اختر كيف تريد أن تبدو الشاشة الرئيسية."</string>
     <string name="text_choose_image_44c803" formatted="false">"اختر صورة…"</string>
-    <string name="text_choose_tv_model_eb4b40" formatted="false">"اختر طراز التلفزيون"</string>
     <string name="text_choose_which_scenes_take_turns_behind_th" formatted="false">"اختر المشاهد التي تتناوب خلف الساعة الزجاجية."</string>
     <string name="text_choose_your_scenes" formatted="false">"اختر المشاهد"</string>
     <string name="text_classic" formatted="false">"كلاسيكي"</string>
     <string name="text_classic_background" formatted="false">"الخلفية الكلاسيكية"</string>
-    <string name="text_cleanyourtv_beta" formatted="false">"CLEANYOURTV (تجريبي)"</string>
     <string name="text_clear_aeec76" formatted="false">"صافي"</string>
     <string name="text_clock" formatted="false">"الساعة"</string>
     <string name="text_clock_font" formatted="false">"خط الساعة"</string>
@@ -88,27 +83,19 @@
     <string name="text_dash_news" formatted="false">"الأخبار المباشرة"</string>
     <string name="text_dash_top_media" formatted="false">"أفضل الأفلام والمسلسلات"</string>
     <string name="text_debloat_complete" formatted="false">"اكتمل التنظيف"</string>
-    <string name="text_debloat_status" formatted="false">"حالة إزالة البرامج الزائدة"</string>
-    <string name="text_debloat_tv_3ec289" formatted="false">"بدء تنظيف التلفزيون (Debloat)…"</string>
     <string name="text_default_home_screen_57e442" formatted="false">"الشاشة الرئيسية الافتراضية"</string>
     <string name="text_detected_automatically" formatted="false">"تم الاكتشاف تلقائياً"</string>
     <string name="text_developer" formatted="false">"المطور"</string>
     <string name="text_disable" formatted="false">"تعطيل"</string>
-    <string name="text_disable_selected" formatted="false">"تعطيل المحدد"</string>
-    <string name="text_disabled_31f3e7" formatted="false">" [معطل]"</string>
-    <string name="text_disabled_a89c2a" formatted="false">" [معطل]"</string>
-    <string name="text_disabled_apps_backup" formatted="false">"نسخة التطبيقات المعطلة الاحتياطية"</string>
     <string name="text_do_not_disturb" formatted="false">"عدم الإزعاج"</string>
     <string name="text_dock_rows" formatted="false">"صفوف الشريط"</string>
     <string name="text_don_t_show_weather" formatted="false">"عدم إظهار الطقس"</string>
     <string name="text_done" formatted="false">"تم"</string>
     <string name="text_double_tap_2x" formatted="false">"ضغطتان (2x)"</string>
-    <string name="text_download_cleanyourtv" formatted="false">"تنزيل CleanYourTV"</string>
     <string name="text_each_scene_stays" formatted="false">"مدة بقاء كل مشهد"</string>
     <string name="text_enable_adb_debugging" formatted="false">"تفعيل تصحيح أخطاء ADB"</string>
     <string name="text_enable_in_accessibility" formatted="false">"تفعيل في تسهيلات الاستخدام…"</string>
     <string name="text_enable_in_accessibility_so_remapped_butt" formatted="false">"تفعيل في تسهيلات الاستخدام لتعمل الأزرار في كل التطبيقات"</string>
-    <string name="text_enabled" formatted="false">" [مفعل]"</string>
     <string name="text_finish_setting_up" formatted="false">"إنهاء الإعداد"</string>
     <string name="text_get_started" formatted="false">"البدء"</string>
     <string name="text_github_release_latest_version" formatted="false">"أحدث إصدار على GitHub"</string>
@@ -117,7 +104,6 @@
     <string name="text_good_evening" formatted="false">"مساء الخير"</string>
     <string name="text_good_morning" formatted="false">"صباح الخير"</string>
     <string name="text_good_night" formatted="false">"تصبح على خير"</string>
-    <string name="text_google_tv_wi_fi_warning" formatted="false">"تحذير Wi-Fi لأجهزة Google TV"</string>
     <string name="text_hidden_apps" formatted="false">"التطبيقات المخفية"</string>
     <string name="text_hide_input" formatted="false">"إخفاء المدخل"</string>
     <string name="text_home_permissions" formatted="false">"الشاشة الرئيسية والأذونات"</string>
@@ -132,7 +118,6 @@
     <string name="text_left" formatted="false">"يسار"</string>
     <string name="text_let_s_set_up_tvos_launcher" formatted="false">"لنقم بإعداد 4TreesTV."</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"اربط إصدارات Nuvio المعدّلة (مثل Nuvio Native Legacy) التي تسجّل الدخول بحساب Nuvio نفسه. ستعرض أيقونتها في الشريط قائمة متابعة المشاهدة من Nuvio، وسيفتح البحث العناوين فيها."</string>
-    <string name="text_live_cricket_scores" formatted="false">"نتائج الكريكيت المباشرة"</string>
     <string name="text_location_873ca7" formatted="false">"الموقع"</string>
     <string name="text_long_press_volume_button_fix" formatted="false">"إصلاح الضغط المطول على زر الصوت"</string>
     <string name="text_look" formatted="false">"المظهر"</string>
@@ -156,9 +141,6 @@
     <string name="text_no_recent_apps_yet" formatted="false">"لا توجد تطبيقات حديثة بعد"</string>
     <string name="text_none" formatted="false">"لا شيء"</string>
     <string name="text_none_clear_action" formatted="false">"لا شيء (مسح الإجراء)"</string>
-    <string name="text_none_saved" formatted="false">"لا يوجد محفوظات"</string>
-    <string name="text_not_done" formatted="false">"لم يتم"</string>
-    <string name="text_not_done_select_tv_model_first" formatted="false">"لم يتم (اختر طراز التلفزيون أولاً)"</string>
     <string name="text_not_installed" formatted="false">"غير مثبّت"</string>
     <string name="text_not_on_this_tv" formatted="false">"غير متوفر على هذا التلفزيون"</string>
     <string name="status_off" formatted="false">"إيقاف"</string>
@@ -174,10 +156,8 @@
     <string name="text_open_4f0000" formatted="false">"فتح"</string>
     <string name="text_open_55abf9" formatted="false">"فتح"</string>
     <string name="text_open_android_tv_settings" formatted="false">"فتح إعدادات Android TV…"</string>
-    <string name="text_optional" formatted="false">" [اختياري]"</string>
     <string name="text_other_apps_5ccac2" formatted="false">"التطبيقات"</string>
     <string name="text_other_apps_bdcc9c" formatted="false">"التطبيقات"</string>
-    <string name="text_packages" formatted="false">"حزم"</string>
     <string name="text_pair_now" formatted="false">"إقران الآن"</string>
     <string name="text_pair_repair_adb_connection" formatted="false">"إقران / إصلاح اتصال ADB"</string>
     <string name="text_people_3a2eb8" formatted="false">"الأشخاص"</string>
@@ -188,7 +168,6 @@
     <string name="text_press_on_an_app_to_close_it" formatted="false">"اضغط ▲ على أي تطبيق لإغلاقه"</string>
     <string name="text_press_the_button_on_your_remote_that_you" formatted="false">"اضغط على الزر الذي تريد إعادة تعيينه في جهاز التحكم…\n\n(تظل أزرار الاتجاهات وموافق ورجوع للتنقل العادي.)"</string>
     <string name="text_quick_settings" formatted="false">"الإعدادات السريعة"</string>
-    <string name="text_re_added_wi_fi_continue" formatted="false">"تمت إعادة إضافة Wi-Fi (متابعة)"</string>
     <string name="text_recent_apps" formatted="false">"التطبيقات الحديثة"</string>
     <string name="text_recent_apps_switcher" formatted="false">"مبدل التطبيقات الحديثة"</string>
     <string name="text_recent_apps_switcher_overlay" formatted="false">"مبدل التطبيقات الحديثة (طبقة علوية)"</string>
@@ -211,22 +190,16 @@
     <string name="text_reset_settings_to_defaults" formatted="false">"إعادة ضبط الإعدادات إلى الافتراضية"</string>
     <string name="text_reset_to_default" formatted="false">"إعادة ضبط للافتراضي"</string>
     <string name="text_reset_to_default_icon" formatted="false">"إعادة تعيين الأيقونة الافتراضية"</string>
-    <string name="text_restore" formatted="false">"استعادة ›"</string>
-    <string name="text_restore_all_9e718c" formatted="false">"استعادة الكل"</string>
     <string name="text_restore_complete" formatted="false">"اكتملت الاستعادة"</string>
-    <string name="text_restore_debloated_apps_3d05c1" formatted="false">"استعادة التطبيقات المعطلة…"</string>
     <string name="text_right" formatted="false">"يمين"</string>
     <string name="text_run_first_time_setup_again" formatted="false">"إعادة تشغيل الإعداد الأولي…"</string>
     <string name="text_save" formatted="false">"حفظ"</string>
-    <string name="text_scan_apps_adb" formatted="false">"فحص التطبيقات (ADB)"</string>
     <string name="text_scenes" formatted="false">"المشاهد"</string>
     <string name="text_screensaver" formatted="false">"شاشة التوقف"</string>
     <string name="text_scroll_for_more" formatted="false">"مرّر للمزيد ›"</string>
     <string name="text_search_946f53" formatted="false">"بحث"</string>
     <string name="text_search_by_name" formatted="false">"البحث بالاسم"</string>
-    <string name="text_search_def46e" formatted="false">"بحث…"</string>
     <string name="text_search_for_a_city_or_town" formatted="false">"ابحث عن مدينة أو بلدة…"</string>
-    <string name="text_select_all_none" formatted="false">"تحديد الكل / إلغاء الكل"</string>
     <string name="text_set_as_default" formatted="false">"تعيين كافتراضي…"</string>
     <string name="text_set_manually" formatted="false">"تم التعيين يدوياً"</string>
     <string name="text_settings" formatted="false">"الإعدادات"</string>
@@ -235,14 +208,11 @@
     <string name="text_show_on_home_screen" formatted="false">"إظهار على الشاشة الرئيسية"</string>
     <string name="text_single_tap_1x" formatted="false">"ضغطة واحدة (1x)"</string>
     <string name="text_skip_setup" formatted="false">"تخطي الإعداد"</string>
-    <string name="text_skip_setupwraith" formatted="false">"تخطي setupwraith"</string>
     <string name="text_sleep_timer_3ba051" formatted="false">"مؤقت النوم"</string>
     <string name="text_sleep_timer_e034d8" formatted="false">"مؤقت النوم"</string>
     <string name="text_small_clock" formatted="false">"ساعة صغيرة"</string>
     <string name="text_sound" formatted="false">"الصوت"</string>
-    <string name="text_start" formatted="false">"بدء ›"</string>
     <string name="text_suggested" formatted="false">"مقترح"</string>
-    <string name="text_tap_to_detect_select" formatted="false">"اضغط للاكتشاف / الاختيار…"</string>
     <string name="text_temperature" formatted="false">"درجة الحرارة"</string>
     <string name="text_this_resets_look_scenes_clock_and_langua" formatted="false">"سيؤدي هذا إلى إعادة ضبط المظهر والمشاهد والساعة واللغة إلى الإعدادات الافتراضية."</string>
     <string name="text_triple_tap_3x" formatted="false">"ثلاث ضغطات (3x)"</string>
@@ -277,7 +247,6 @@
     <string name="text_weather_updating" formatted="false">"جارٍ التحديث…"</string>
     <string name="text_welcome" formatted="false">"مرحباً بك"</string>
     <string name="text_wi_fi_picture_sound_and_the_rest_of_the" formatted="false">"واي فاي والصورة والصوت وبقية إعدادات التلفزيون"</string>
-    <string name="text_wi_fi_settings" formatted="false">"إعدادات Wi-Fi…"</string>
     <string name="text_you_re_all_set" formatted="false">"أنت جاهز تماماً"</string>
     <string name="weather_condition_sunny">"مشمس"</string>
     <string name="weather_condition_clear">"صافي"</string>
@@ -302,8 +271,6 @@
     <string name="scene_night" formatted="false">"ليل"</string>
     <string name="scene_rainforest_dawn" formatted="false">"فجر الغابة المطيرة"</string>
     <string name="scene_waterline" formatted="false">"خط الماء"</string>
-    <string name="cyt_summary_done" formatted="false">"تم (%1$s تطبيقات)"</string>
-    <string name="cyt_summary_not_done" formatted="false">"لم يتم (%1$s/%2$s)"</string>
     <string name="dock_move_tooltip" formatted="false">"نقل %1$s  ·  Left/Right, OK when done"</string>
     <string name="dock_move_tooltip_empty" formatted="false">"نقل   ·  Left/Right, OK when done"</string>
     <string name="profile_switch_to" formatted="false">"تبديل: %1$s"</string>
@@ -478,65 +445,17 @@
     <string name="control_item_search">"اختصار البحث / المساعد"</string>
     <string name="control_item_settings">"اختصار الإعدادات"</string>
     <string name="control_item_weather_panel">"لوحة الطقس (الحالي والغد)"</string>
-    <string name="cyt_all_count">"الكل (%1$s)"</string>
-    <string name="cyt_all_system_apps">"كل تطبيقات النظام (%1$s — انقر للتعطيل / التمكين)"</string>
-    <string name="cyt_all_tv_models">"كل طرازات التلفاز (%1$s)"</string>
-    <string name="cyt_brand_oem">"العلامة التجارية/المصنّع: %1$s"</string>
-    <string name="cyt_checking_model">"جارٍ فحص الحزم المثبّتة عبر ADB لـ %1$s…"</string>
-    <string name="cyt_checking_model_empty">"جارٍ فحص الحزم المثبّتة عبر ADB لـ …"</string>
-    <string name="cyt_checking_model_wifi">"جارٍ فحص الحزم المثبّتة وحالة Wi-Fi عبر ADB لـ %1$s…"</string>
-    <string name="cyt_checking_model_wifi_empty">"جارٍ فحص الحزم المثبّتة وحالة Wi-Fi عبر ADB لـ …"</string>
-    <string name="cyt_closest_matches_scanned">"أقرب التطابقات (تم فحص %1$s تطبيق)"</string>
-    <string name="cyt_core_package_warning">"الحزمة %1$s (%2$s) هي حزمة نظام أساسية.\\n\\nقد يؤدي تعطيلها إلى تعطل إعدادات النظام أو مداخل التلفاز أو عدم الاستقرار. هل تريد التعطيل على أي حال؟"</string>
-    <string name="cyt_core_package_warning_hebrew_fallback">"الحزمة %1$s (%2$s) هي حزمة نظام أساسية.\\n\\nقد يؤدي تعطيلها إلى تعطل إعدادات النظام أو مداخل التلفاز أو عدم الاستقرار. هل تريد التعطيل على أي حال؟"</string>
     <string name="cyt_critical_service_warning">"الخدمة %1$s (%2$s) هي خدمة نظام حيوية ضرورية لجهاز التحكم عن بُعد والبلوتوث في التلفاز.\\n\\nلا يمكن تعطيلها تحت أي ظرف."</string>
-    <string name="cyt_critical_service_warning_hebrew_fallback">"الخدمة %1$s (%2$s) هي خدمة نظام حيوية ضرورية لجهاز التحكم عن بُعد والبلوتوث في التلفاز.\\n\\nلا يمكن تعطيلها تحت أي ظرف."</string>
-    <string name="cyt_disable_selected_packages">"تعطيل الحزم المحددة (%1$s)"</string>
-    <string name="cyt_disabled_apps">"التطبيقات المعطّلة (%1$s — انقر على تطبيق لإعادة تمكينه)"</string>
-    <string name="cyt_disabled_for_model">"تم تعطيل %1$s حزمة بنجاح لـ %2$s.\\n\\n• تم حفظ قائمة التطبيقات المعطّلة (%3$s تطبيق) للاستعادة بنقرة واحدة.\\n• تم تثبيت حالة الحزم على وحدة التخزين (sync)."</string>
-    <string name="cyt_disabled_for_model_empty">"تم تعطيل %1$s حزمة بنجاح لـ .\\n\\n• تم حفظ قائمة التطبيقات المعطّلة (%3$s تطبيق) للاستعادة بنقرة واحدة.\\n• تم تثبيت حالة الحزم على وحدة التخزين (sync)."</string>
     <string name="cyt_disabling_progress">"جارٍ التعطيل (%1$s/%2$s):\\n%3$s"</string>
     <string name="cyt_enabling_progress">"جارٍ التمكين (%1$s/%2$s):\\n%3$s"</string>
-    <string name="cyt_model_search">"بحث: \"%1$s\" (%2$s)"</string>
-    <string name="cyt_models_count">"الطرازات (%1$s)"</string>
-    <string name="cyt_no_direct_model">"لا يوجد تطابق مباشر لاسم الطراز %1$s. استخدم «فحص تطبيقات النظام المثبّتة عبر ADB» أعلاه للعثور على أقرب ملف تعريف للتلفاز."</string>
-    <string name="cyt_no_direct_model_empty">"لا يوجد تطابق مباشر لاسم الطراز . استخدم «فحص تطبيقات النظام المثبّتة عبر ADB» أعلاه للعثور على أقرب ملف تعريف للتلفاز."</string>
-    <string name="cyt_no_model_packages">"لا توجد أي من الحزم المدرجة في %1$s مثبّتة على هذا التلفاز."</string>
-    <string name="cyt_no_model_packages_empty">"لا توجد أي من الحزم المدرجة في  مثبّتة على هذا التلفاز."</string>
-    <string name="cyt_no_model_packages_scan">"لا توجد أي من الحزم المدرجة في %1$s (%2$s) مثبّتة على هذا التلفاز.\\n\\nهل تريد فحص التطبيقات المثبّتة على التلفاز عبر ADB للعثور على أقرب طراز تلفاز مطابق؟"</string>
-    <string name="cyt_no_model_packages_scan_hebrew_fallback">"لا توجد أي من الحزم المدرجة في %1$s (%2$s) مثبّتة على هذا التلفاز.\\n\\nهل تريد فحص التطبيقات المثبّتة على التلفاز عبر ADB للعثور على أقرب طراز تلفاز مطابق؟"</string>
-    <string name="cyt_oem_package_match">"%1$s/%2$s حزم المصنّع: %3$s"</string>
-    <string name="cyt_one_model_kept">"تم الاحتفاظ بطراز واحد (%1$s) · انقر لتنزيل الكل"</string>
-    <string name="cyt_package_match_reason">"%1$s/%2$s تطبيقات (%3$s)"</string>
-    <string name="cyt_packages_on_tv">"الحزم على هذا التلفاز (%1$s)"</string>
-    <string name="cyt_page_number">"صفحة %1$s من %2$s"</string>
-    <string name="cyt_page_range">"صفحة %1$s من %2$s (%3$s–%4$s من %5$s)"</string>
     <string name="cyt_protected_package">"الحزمة %1$s هي حزمة نظام أساسية محمية ولا يمكن تعطيلها تلقائيًا."</string>
-    <string name="cyt_reenable_model_packages">"إعادة تمكين كل الحزم في %1$s"</string>
-    <string name="cyt_reenable_model_packages_empty">"إعادة تمكين كل الحزم في "</string>
-    <string name="cyt_restore_all_saved_packages">"استعادة كل الحزم المحفوظة (%1$s)"</string>
-    <string name="cyt_restore_model_confirmation">"لم يتم العثور على قائمة محفوظة للتطبيقات المعطّلة.\\n\\nستستخدم الاستعادة طراز التلفاز المحدد (%1$s) وتعيد تمكين حزمه البالغ عددها %2$s عبر ADB."</string>
-    <string name="cyt_restore_model_confirmation_empty">"لم يتم العثور على قائمة محفوظة للتطبيقات المعطّلة.\\n\\nستستخدم الاستعادة طراز التلفاز المحدد () وتعيد تمكين حزمه البالغ عددها %2$s عبر ADB."</string>
-    <string name="cyt_restore_model_list">"استعادة قائمة الطراز (%1$s)"</string>
-    <string name="cyt_restore_package_count">"استعادة (%1$s حزمة)"</string>
-    <string name="cyt_restore_saved">"استعادة المحفوظ (%1$s)"</string>
-    <string name="cyt_restore_saved_confirmation">"تم العثور على بيانات التطبيقات المعطّلة المحفوظة (%1$s حزمة).\\n\\nهل تريد إعادة تمكين كل الحزم المحفوظة (%1$s) عبر ADB؟"</string>
-    <string name="cyt_restore_saved_disabled_apps">"استعادة التطبيقات المعطّلة المحفوظة (%1$s حزمة)"</string>
-    <string name="cyt_restore_selected_model">"استعادة ملف تعريف الطراز المحدد (%1$s — %2$s حزمة)"</string>
-    <string name="cyt_restore_selected_model_empty">"استعادة ملف تعريف الطراز المحدد ( — %2$s حزمة)"</string>
     <string name="cyt_restore_success">"تمت إعادة تمكين %1$s حزمة على هذا التلفاز وتثبيت الحالة على وحدة التخزين (sync)."</string>
-    <string name="cyt_select_apps_for_model">"تحديد التطبيقات لتعطيلها — %1$s (تم العثور على %2$s)"</string>
-    <string name="cyt_select_apps_for_model_empty">"تحديد التطبيقات لتعطيلها —  (تم العثور على %2$s)"</string>
-    <string name="cyt_selected_model">"الطراز المحدد: %1$s"</string>
-    <string name="cyt_selected_model_empty">"الطراز المحدد: "</string>
-    <string name="cyt_similar_apps_scanned">"طرازات بتطبيقات نظام مشابهة (تم فحص %1$s تطبيق)"</string>
     <string name="cyt_starting_disable">"جارٍ بدء تنظيف ADB لـ %1$s حزمة…"</string>
     <string name="cyt_starting_restore">"جارٍ إعادة تمكين %1$s حزمة عبر ADB…"</string>
     <string name="folder_no_image_files">"لا توجد ملفات صور (%1$s) في هذا المجلد"</string>
     <string name="folder_select_shuffle_count">"اختيار هذا المجلد والخلط (%1$s صورة)"</string>
     <string name="folder_shuffle_enabled">"تم تمكين خلط المجلد: %1$s"</string>
     <string name="folder_shuffle_enabled_empty">"تم تمكين خلط المجلد: "</string>
-    <string name="football_favorite_team_added">"تمت إضافة الفريق المفضّل: %1$s"</string>
     <string name="launcher_desc_amazon_fire_os_home_button_interceptor">"معترض زر الشاشة الرئيسية في Amazon Fire OS"</string>
     <string name="launcher_desc_amazon_oem_tv_home_screen">"الشاشة الرئيسية لتلفاز Amazon الأصلي"</string>
     <string name="launcher_desc_amlogic_oem_tv_box_home_caution_disabling_may_bootloop_some">"الشاشة الرئيسية لجهاز Amlogic TV Box الأصلي — تحذير: قد يسبب التعطيل حلقة إقلاع في بعض الأجهزة؛ جرّب التعيين كافتراضي + التشغيل عند الإقلاع أولًا"</string>
@@ -561,17 +480,13 @@
     <string name="launcher_desc_zeasn_oem_tv_home_screen">"الشاشة الرئيسية لتلفاز Zeasn الأصلي"</string>
     <string name="lock_folder_shuffle_enabled">"تم تمكين خلط مجلد شاشة القفل: %1$s"</string>
     <string name="lock_folder_shuffle_enabled_empty">"تم تمكين خلط مجلد شاشة القفل: "</string>
-    <string name="message_all_1_s_tv_models">"كل طرازات التلفاز (%1$s)"</string>
     <string name="message_app_back_home">"عاد %1$s إلى الشاشة الرئيسية"</string>
     <string name="message_app_hidden">"تم إخفاء %1$s (الإعدادات &gt; التطبيقات &gt; التطبيقات المخفية)"</string>
     <string name="message_app_moved_to_other_apps">"تم نقل %1$s إلى التطبيقات الأخرى"</string>
     <string name="message_app_not_installed">"%1$s غير مثبّت على هذا التلفاز"</string>
     <string name="message_app_restored_home">"تمت استعادة %1$s إلى الشاشة الرئيسية."</string>
-    <string name="message_board_device_1_s">"اللوحة/الجهاز: %1$s"</string>
-    <string name="message_browse_search_all_1_s_tv_models">"تصفح / بحث في كل طرازات التلفاز (%1$s)"</string>
     <string name="message_cannot_open_app">"تعذّر فتح %1$s"</string>
     <string name="message_cannot_switch_input">"تعذّر التبديل إلى %1$s"</string>
-    <string name="message_choose_closest_tv_model_1_s">"اختيار أقرب طراز تلفاز — %1$s"</string>
     <string name="message_cloud_sign_in">"تسجيل الدخول إلى %1$s"</string>
     <string name="message_cloud_sign_in_instructions">"لتسجيل الدخول، حدّد مربع %1$s في الشاشة الرئيسية وامسح رمز QR."</string>
     <string name="message_cloud_sign_out_details">"سيتوقف قسم متابعة المشاهدة في الشريط عن عرض عناوين %1$s الخاصة بك. سيبقى تطبيق %1$s نفسه مسجّل الدخول."</string>
@@ -580,33 +495,18 @@
     <string name="message_cloud_unreachable">"تعذّر الوصول إلى %1$s"</string>
     <string name="message_cloud_unreachable_retry">"تعذّر الوصول إلى %1$s. حدّد المربع مجددًا لإعادة المحاولة."</string>
     <string name="message_connected_paired_port_1_s_open">"متصل ومقترن (المنفذ %1$s مفتوح)"</string>
-    <string name="message_could_not_download_cleanyourtv_from_github_1_s">"تعذّر تنزيل CleanYourTV من GitHub.\\n\\n%1$s"</string>
     <string name="message_delete_profile">"حذف “%1$s”؟"</string>
-    <string name="message_deleting_unnecessary_model_files_1_s_2_s">"جارٍ حذف ملفات الطرازات غير الضرورية… (%1$s / %2$s)"</string>
-    <string name="message_downloaded_1_s_tv_models_ready">"تم التنزيل (%1$s طراز تلفاز جاهز)"</string>
-    <string name="message_downloading_to_download_folder_1_s">"جارٍ التنزيل إلى مجلد Download… (%1$s)"</string>
-    <string name="message_exact_tv_model_found_and_selected_automatically">"تم العثور على طراز التلفاز المطابق تمامًا وتحديده تلقائيًا:\\n\\n• %1$s (%2$s)\\n%3$s"</string>
     <string name="message_keep_alive_monitors_the_accessibility_service_an">"يراقب Keep Alive خدمة إمكانية الوصول ويعيد تشغيلها تلقائيًا إذا أوقفها التلفاز.\\n\\n✓ نظرًا لمنح إذن WRITE_SECURE_SETTINGS على هذا التلفاز، يصلح Keep Alive إمكانية الوصول مباشرةً دون الحاجة لإبقاء ADB الشبكي (المنفذ 5555) مفتوحًا."</string>
     <string name="message_location_set">"تم تعيين الموقع إلى %1$s."</string>
-    <string name="message_model_1_s">"الطراز: %1$s"</string>
-    <string name="message_no_disabled_app_list_has_been_saved_by_cleanyour">"لم يحفظ CleanYourTV أي قائمة تطبيقات معطّلة بعد.\\n\\nعند تشغيل «بدء التنظيف»، تُسجَّل كل حزمة معطّلة هنا لتتمكن من فحص التطبيقات الفردية أو إعادة تمكينها أو استعادة جميعها."</string>
     <string name="message_no_place_found">"لم يتم العثور على مكان لـ “%1$s”."</string>
-    <string name="message_no_saved_disabled_app_backup_was_found_and_no_tv">"لم يتم العثور على نسخة احتياطية محفوظة للتطبيقات المعطّلة، ولم يتم تحديد أي طراز تلفاز.\\n\\nيرجى تحديد طراز التلفاز أولًا لتعرف الاستعادة الحزم التي يجب إعادة تمكينها."</string>
     <string name="message_not_available_on_tv">"غير متوفر على هذا التلفاز"</string>
-    <string name="message_oem_family_1_s">"عائلة المصنّع: %1$s"</string>
-    <string name="message_on_google_tv_sets_wi_fi_networks_saved_during_in">"في أجهزة Google TV، تنتمي شبكات Wi-Fi المحفوظة أثناء الإعداد الأولي إلى com.google.android.tungsten.setupwraith. يؤدي تعطيل setupwraith لإبقاء مشغّل Google TV الافتراضي متوقفًا إلى حذف شبكة Wi-Fi المملوكة له.\\n\\nقبل تعطيل setupwraith:\\n1. افتح إعدادات Wi-Fi → حدد شبكة Wi-Fi الخاصة بك → نسيان الشبكة.\\n2. أعد الاتصال بشبكة Wi-Fi الخاصة بك (ستنتمي الآن إلى com.android.tv.settings).\\n3. عد إلى هنا وانقر على \"نسيتُ وأعدتُ إضافة Wi-Fi — متابعة\"."</string>
     <string name="message_persistent_adb_mode_keep_port_1_s_open">"وضع ADB الدائم (إبقاء المنفذ %1$s مفتوحًا)"</string>
     <string name="message_port_1_s_open_ready_to_pair">"المنفذ %1$s مفتوح · جاهز للإقران"</string>
-    <string name="message_product_1_s">"المنتج: %1$s"</string>
     <string name="message_refreshing">"جارٍ التحديث"</string>
     <string name="message_removed">"تمت إزالة %1$s"</string>
-    <string name="message_scanning_installed_system_packages_over_adb_and">"جارٍ فحص حزم النظام المثبّتة عبر ADB والمقارنة عبر %1$s طراز تلفاز…"</string>
     <string name="message_security_warning_keep_alive_monitors_and_restore">"تحذير أمني:\\n\\nيراقب Keep Alive الأذونات ويعيدها إذا أوقفها التلفاز في الخلفية.\\n\\nبدون WRITE_SECURE_SETTINGS، يتطلب Keep Alive بقاء تصحيح الأخطاء الشبكي (ADB على المنفذ 5555) ممكّنًا على شبكتك المنزلية. لأمان أفضل، شغّل إقران / إصلاح ADB في الوضع الآمن أولًا لمنح WRITE_SECURE_SETTINGS وإغلاق المنفذ 5555.\\n\\nهل تريد تمكين Keep Alive على أي حال؟"</string>
-    <string name="message_selected_tv_files_missing_1_s_download_cleanyour">"ملفات التلفاز المحدد مفقودة (%1$s) — نزّل CleanYourTV مجددًا"</string>
-    <string name="message_selected_tv_model_1_s_would_you_like_to_delete_t">"طراز التلفاز المحدد:\\n%1$s\\n\\nهل تريد حذف ملفات طرازات CleanYourTV الأخرى غير الضرورية لتوفير مساحة التخزين؟"</string>
     <string name="message_sleep_off_in_minutes">"إيقاف بعد %1$s د"</string>
     <string name="message_this_runs_settings_put_global_adb_enabled_0_over">"يشغّل هذا الأمر \'settings put global adb_enabled 0\' عبر ADB المحلي ويتحقق من إغلاق المنفذ 5555 على شبكتك المنزلية.\\n\\nإذا كان إذن WRITE_SECURE_SETTINGS ممنوحًا بالفعل، فسيواصل 4TreesTV إصلاح إمكانية الوصول مباشرةً دون الحاجة إلى ADB!\\n\\nتلميح: لأقصى درجات الأمان، يمكنك أيضًا فتح خيارات المطور والنقر على «إبطال تخويلات تصحيح أخطاء USB»."</string>
-    <string name="message_unzipping_tv_models_in_download_folder_1_s_files">"جارٍ فك ضغط طرازات التلفاز في مجلد Download… (%1$s ملف)"</string>
     <string name="message_update_available_details">"يتوفر إصدار جديد من 4TreesTV على GitHub.\\nالإصدار الحالي: v%1$s  →  الإصدار الجديد: v%2$s\\n\\n%3$s"</string>
     <string name="message_update_changelog">"سجل التغييرات — v%1$s"</string>
     <string name="message_update_current">"لديك أحدث إصدار (v%1$s)"</string>
@@ -614,7 +514,6 @@
     <string name="message_update_installing_adb">"جارٍ تثبيت التحديث v%1$s تلقائيًا عبر ADB…"</string>
     <string name="message_update_signature_mismatch">"التحديث الذي تم تنزيله (v%1$s) موقّع بمفتاح مختلف عن التطبيق المثبّت لديك.\\n\\nيتطلب Android إلغاء تثبيت النسخة الحالية قبل تبديل التوقيعات. للتثبيت، يرجى نسخ إعداداتك احتياطيًا من الإعدادات -&gt; النسخ الاحتياطي والاستعادة، ثم إعادة التثبيت."</string>
     <string name="message_use_arrows_to_move">"استخدم الأسهم للتحريك · OK عند الانتهاء"</string>
-    <string name="message_warning_manual_debloat_lists_all_system_apps_ins">"تحذير: يعرض التنظيف اليدوي كل تطبيقات النظام المثبّتة على التلفاز.\\n\\n• لا تعطّل أي حزمة إلا إذا كنت تعرف تمامًا ما تفعله.\\n• قد يؤدي تعطيل خدمات نظام Android الأساسية أو خدمات مداخل/موالف التلفاز أو حزم الإعدادات إلى تعطل مداخل HDMI أو Wi-Fi أو جهاز التحكم عن بُعد أو حدوث حلقة إقلاع.\\n\\nهل تريد المتابعة على مسؤوليتك الخاصة؟"</string>
     <string name="message_write_secure_settings_and_all_launcher_permissio">"تم تفعيل WRITE_SECURE_SETTINGS وكل أذونات المشغّل الآن، وأُغلق ADB (المنفذ 5555) حفاظًا على أمانك.\\n\\nتلميح: لأقصى درجات الأمان، يمكنك أيضًا تحديد «إبطال تخويلات تصحيح أخطاء USB» في خيارات المطور."</string>
     <string name="message_your_current_tvos_launcher_settings_have_been_sa">"تم حفظ إعدادات 4TreesTV الحالية في:\\n\\n%1$s"</string>
     <string name="network_no_internet">"لا يوجد اتصال بالإنترنت"</string>
@@ -843,7 +742,7 @@
     <string name="settings_restore_from_folder">"الاستعادة من هذا المجلد (%1$s)"</string>
     <string name="settings_restored_from_path">"تمت استعادة الإعدادات بنجاح من:\\n%1$s"</string>
     <string name="setup_adb_close_steps">"1. افتح إعدادات التلفاز → النظام → لمحة واضغط على رقم الإصدار 7 مرات لتفعيل خيارات المطوّر.\\n2. افتح الإعدادات → النظام → خيارات المطوّر وفعّل تصحيح أخطاء USB / تصحيح أخطاء الشبكة.\\n3. عد إلى هنا واختر «منح الأذونات الآن» (سيُغلق منفذ ADB 5555 تلقائيًا بعد الإعداد مباشرة)."</string>
-    <string name="setup_adb_keep_steps">"1. افتح إعدادات التلفاز → النظام → لمحة واضغط على رقم الإصدار 7 مرات لتفعيل خيارات المطوّر.\\n2. افتح الإعدادات → النظام → خيارات المطوّر وفعّل تصحيح أخطاء USB / تصحيح أخطاء الشبكة.\\n3. عد إلى هنا واختر «منح الأذونات الآن» (سيبقى ADB مفعّلًا لـ CleanYourTV)."</string>
+    <string name="setup_adb_keep_steps">"1. افتح إعدادات التلفاز → النظام → لمحة واضغط على رقم الإصدار 7 مرات لتفعيل خيارات المطوّر.\\n2. افتح الإعدادات → النظام → خيارات المطوّر وفعّل تصحيح أخطاء USB / تصحيح أخطاء الشبكة.\\n3. عد إلى هنا واختر «منح الأذونات الآن» (سيبقى ADB مفعّلًا لـ 4TreesTV)."</string>
     <string name="text_1_set_tvos_launcher_as_default_via_local">"1. تعيين 4TreesTV كافتراضي عبر ADB المحلي"</string>
     <string name="text_2_disable_system_launchers_google_tv_and">"2. تعطيل مشغلات النظام (Google TV / Android TV / OEM)"</string>
     <string name="text_3_days">"3 أيام"</string>
@@ -854,7 +753,6 @@
     <string name="text_accessibility">"إمكانية الوصول"</string>
     <string name="text_accessibility_service_bb9182">"خدمة إمكانية الوصول"</string>
     <string name="text_account">"الحساب"</string>
-    <string name="text_actions">"الإجراءات"</string>
     <string name="text_active_set_as_default_home_launcher">"نشط — معيّن كمشغل الشاشة الرئيسية الافتراضي"</string>
     <string name="text_active_works_in_all_apps">"نشط (يعمل في جميع التطبيقات)"</string>
     <string name="text_activities_in">"الأنشطة في "</string>
@@ -875,34 +773,27 @@
     <string name="text_add_a_person_ef7edb">"إضافة شخص…"</string>
     <string name="text_add_as_many_custom_wallpapers_as_you_wan">"أضف ما تشاء من الخلفيات المخصصة دون أي حد"</string>
     <string name="text_add_custom_subreddit">"إضافة Subreddit مخصص…"</string>
-    <string name="text_add_favorite_football_team_0ba5b6">"إضافة فريق كرة قدم مفضل…"</string>
-    <string name="text_add_favorite_football_team_56b172">"إضافة فريق كرة قدم مفضل"</string>
     <string name="text_add_images_videos_or_webpages_from_a_pho">"أضف صورًا أو مقاطع فيديو أو صفحات ويب من هاتف أو كمبيوتر على نفس شبكة Wi-Fi."</string>
     <string name="text_add_new_wallpaper">"إضافة خلفية جديدة…"</string>
     <string name="text_add_subreddit">"إضافة Subreddit"</string>
     <string name="text_add_user">"إضافة مستخدم"</string>
     <string name="text_added_custom_wallpaper_s" formatted="false">"تمت إضافة الخلفية المخصصة #%s."</string>
     <string name="text_adds_a_presentation_card_to_home">"يضيف بطاقة عرض تقديمي إلى الشاشة الرئيسية"</string>
-    <string name="text_advanced_981d59">"متقدمة ›"</string>
     <string name="text_align_dynamic">"ديناميكي"</string>
     <string name="text_all_button_mappings_cleared">"تم مسح جميع تعيينات الأزرار."</string>
     <string name="text_all_disabled_s" formatted="false">"الكل معطّل (%s)"</string>
     <string name="text_all_permissions_granted_automatically">"تم منح جميع الأذونات تلقائيًا!"</string>
-    <string name="text_all_s" formatted="false">"الكل (%s)"</string>
     <string name="text_ambient_colour_themes_930057">"سمات ألوان الوضع المحيطي"</string>
     <string name="text_ambient_mode_standby">"الوضع المحيطي / StandBy"</string>
     <string name="text_ambient_themes">"سمات الوضع المحيطي"</string>
     <string name="text_and_enter">" وأدخل:"</string>
-    <string name="text_android_accessibility_suite_talkback_opt">"حزمة إمكانية الوصول في Android / TalkBack (اختياري)"</string>
     <string name="text_android_power_menu">"قائمة طاقة Android"</string>
     <string name="text_android_power_menu_shutdown_reboot_stand">"قائمة طاقة Android (إيقاف التشغيل / إعادة التشغيل / وضع الاستعداد)"</string>
-    <string name="text_android_tv_remote_service_optional_keep">"خدمة جهاز التحكم عن بُعد لـ Android TV (اختياري — أبقِها إذا كنت تستخدم جهاز التحكم على الهاتف من Google TV)"</string>
     <string name="text_app_icon_editor">"محرر أيقونات التطبيقات"</string>
     <string name="text_app_icon_reset_to_default">"تمت إعادة تعيين أيقونة التطبيق إلى الافتراضي"</string>
     <string name="text_app_icon_updated">"تم تحديث أيقونة التطبيق"</string>
     <string name="text_app_info_c575c9">"معلومات التطبيق"</string>
     <string name="text_app_layout_reset_to_default">"تمت إعادة تعيين تخطيط التطبيقات إلى الافتراضي."</string>
-    <string name="text_app_name_or_package_name">"اسم التطبيق أو اسم الحزمة…"</string>
     <string name="text_app_switch_recents_187">"تبديل التطبيقات / الأخيرة (187)"</string>
     <string name="text_appearance">"المظهر"</string>
     <string name="text_apply">"تطبيق"</string>
@@ -929,13 +820,11 @@
     <string name="text_backup_settings_to_download">"نسخ الإعدادات احتياطيًا إلى مجلد Download"</string>
     <string name="text_big_clock_night_scene_style">"ساعة كبيرة (نمط المشهد الليلي)"</string>
     <string name="text_black">"أسود"</string>
-    <string name="text_bloatware_background_service">"تطبيق زائد / خدمة خلفية"</string>
     <string name="text_blue">"أزرق"</string>
     <string name="text_blue_button">"الزر الأزرق"</string>
     <string name="text_bluetooth">"البلوتوث"</string>
     <string name="text_bm_inputs_overlay">"لوحة مداخل التلفاز (طبقة علوية)"</string>
     <string name="text_bookmark_favorite">"إشارة مرجعية / مفضلة"</string>
-    <string name="text_browse_all_341_tv_models">"تصفح جميع طرازات التلفاز (341)"</string>
     <string name="text_built_in_actions">"الإجراءات المدمجة"</string>
     <string name="text_button_mapper_accessibility_service">"خدمة إمكانية الوصول لتعيين الأزرار"</string>
     <string name="text_button_mapper_control_panel_accessibilit">"تعيين الأزرار ولوحة التحكم (إمكانية الوصول)"</string>
@@ -950,7 +839,6 @@
     <string name="text_change_any_of_this_later_in_settings_fro">"يمكنك تغيير أي من هذا لاحقًا في الإعدادات، من رمز الترس في مركز التحكم."</string>
     <string name="text_change_colour">"تغيير اللون"</string>
     <string name="text_change_emoji">"تغيير الرمز التعبيري"</string>
-    <string name="text_change_model">"تغيير الطراز…"</string>
     <string name="text_channel_down">"القناة السابقة"</string>
     <string name="text_channel_up">"القناة التالية"</string>
     <string name="text_channels">"القنوات"</string>
@@ -968,11 +856,8 @@
     <string name="text_choose_image_d3f17f">"اختر صورة ›"</string>
     <string name="text_choose_lock_screen_folder_to_shuffle">"اختر مجلد شاشة القفل للتبديل العشوائي"</string>
     <string name="text_choose_lock_screen_image">"اختر صورة شاشة القفل"</string>
-    <string name="text_choose_tv_model_6fead7">"اختر طراز التلفاز…"</string>
-    <string name="text_choose_tv_model_fcb2e7">"اختر طراز التلفاز…"</string>
     <string name="text_choose_tvos_launcher_when_asked">"اختر 4TreesTV عند الطلب"</string>
     <string name="text_choose_wallpaper_folder_to_shuffle">"اختر مجلد الخلفيات للتبديل العشوائي"</string>
-    <string name="text_chromecast_built_in_google_cast_receiver">"Chromecast المدمج / مستقبل Google Cast (اختياري — أبقِه إذا كنت تبث من الهاتف)"</string>
     <string name="text_city_name_e_g_istanbul">"اسم المدينة، مثل: إسطنبول"</string>
     <string name="text_classic_clock_weather">"الساعة والطقس الكلاسيكيان"</string>
     <string name="text_classic_custom_wallpaper">"خلفية مخصصة كلاسيكية"</string>
@@ -980,15 +865,8 @@
     <string name="text_classic_photo">"صورة كلاسيكية"</string>
     <string name="text_classic_top_shelf">"الرف العلوي الكلاسيكي"</string>
     <string name="text_classic_wallpapers">"الخلفيات الكلاسيكية"</string>
-    <string name="text_clean_up_space">"تنظيف المساحة؟"</string>
-    <string name="text_cleaning_up_files">"جارٍ تنظيف الملفات…"</string>
-    <string name="text_cleanyourtv_beta_runs_the_cleanyourtv_de">"يشغّل CleanYourTV (تجريبي) ملفات تعريف إزالة التطبيقات الزائدة من CleanYourTV مباشرة على تلفازك عبر ADB المحلي دون الحاجة إلى كمبيوتر. اختر طراز تلفازك (أو افحص حزم تطبيقات النظام المثبتة)، وعطّل المشغّلات الافتراضية أو التطبيقات الزائدة، واستعدها في أي وقت بضغطة واحدة."</string>
-    <string name="text_cleanyourtv_downloaded_to_download_folde">"تم تنزيل CleanYourTV إلى مجلد Download."</string>
-    <string name="text_cleanyourtv_files_missing">"ملفات CleanYourTV مفقودة"</string>
     <string name="text_clear_all_remapped_buttons">"مسح جميع الأزرار المعاد تعيينها"</string>
     <string name="text_clear_continue_watching_history">"مسح سجل متابعة المشاهدة"</string>
-    <string name="text_clear_filter">"مسح التصفية"</string>
-    <string name="text_clear_filter_show_all">"مسح التصفية (عرض الكل)"</string>
     <string name="text_clock_alignment">"محاذاة الساعة"</string>
     <string name="text_close_adb_disable_port_5555">"إغلاق ADB (تعطيل المنفذ 5555)"</string>
     <string name="text_close_adb_now">"إغلاق ADB الآن"</string>
@@ -1004,8 +882,6 @@
     <string name="text_control_center">"مركز التحكم"</string>
     <string name="text_control_panel_actions_and_items_reset_to">"تمت إعادة تعيين إجراءات وعناصر لوحة التحكم إلى الافتراضي."</string>
     <string name="text_control_panel_items_show_hide">"عناصر لوحة التحكم (إظهار / إخفاء)"</string>
-    <string name="text_core_system_package">"حزمة نظام أساسية"</string>
-    <string name="text_core_system_package_disabling_may_affect">"حزمة نظام أساسية — قد يؤثر تعطيلها على استقرار النظام"</string>
     <string name="text_could_not_check_for_updates">"تعذر التحقق من التحديثات."</string>
     <string name="text_could_not_connect_to_adb_enable_usb_netw">"تعذر الاتصال بـ ADB — فعّل تصحيح أخطاء USB/الشبكة أو استخدم الخطوة 3 / الخطوة 4."</string>
     <string name="text_could_not_connect_to_local_adb_on_port_5_1f7e75">"تعذر الاتصال بـ ADB المحلي على المنفذ 5555.\\n\\nيرجى التأكد من تشغيل تصحيح أخطاء USB / تصحيح أخطاء الشبكة في خيارات المطور، ثم المحاولة مرة أخرى — أو اختر الإعداد اليدوي."</string>
@@ -1024,8 +900,6 @@
     <string name="text_cp_bg_transparent">"شفافة"</string>
     <string name="text_create_your_profile">"إنشاء ملفك الشخصي"</string>
     <string name="text_critical_system_service">"خدمة نظام حرجة"</string>
-    <string name="text_critical_system_service_protected">" [خدمة نظام حرجة — محمية]"</string>
-    <string name="text_critical_system_service_protected_cannot">"خدمة نظام حرجة — محمية (لا يمكن تعطيلها)"</string>
     <string name="text_currently_synced_to_d6cd7b">"تتم المزامنة حاليًا مع: "</string>
     <string name="text_custom_background_updated">"تم تحديث الخلفية المخصصة."</string>
     <string name="text_custom_folder_shuffle">"مخصص وتبديل المجلدات"</string>
@@ -1041,10 +915,8 @@
     <string name="text_custom_wallpaper_settings">"إعدادات الخلفية المخصصة…"</string>
     <string name="text_custom_wallpapers_unlimited">"خلفيات مخصصة (غير محدودة)"</string>
     <string name="text_dark">"داكن"</string>
-    <string name="text_dash_football">"مباريات كرة القدم"</string>
     <string name="text_dashboard_widgets">"أدوات لوحة المعلومات"</string>
     <string name="text_date_time">"التاريخ والوقت"</string>
-    <string name="text_debloat_tv_af7d50">"تنظيف التلفاز — "</string>
     <string name="text_debloating_tv">"جارٍ تنظيف التلفاز…"</string>
     <string name="text_default">"افتراضي"</string>
     <string name="text_default_ambient_mode">"الافتراضي (الوضع المحيطي)"</string>
@@ -1060,20 +932,17 @@
     <string name="text_depth_effect_foreground_png">"المقدمة بتأثير العمق (PNG) #"</string>
     <string name="text_depth_effect_foreground_removed">"تمت إزالة المقدمة بتأثير العمق."</string>
     <string name="text_depth_effect_foreground_updated">"تم تحديث المقدمة بتأثير العمق."</string>
-    <string name="text_detected_your_current_wi_fi_network_is_o">"تم الاكتشاف: شبكة Wi-Fi الحالية مملوكة لـ setupwraith (cname=com.google.android.tungsten.setupwraith).\\n\\n"</string>
     <string name="text_developer_options">"خيارات المطور…"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a">"لم أفهم ذلك — اضغط على الميكروفون للمحاولة مجددًا"</string>
     <string name="text_disable_all">"تعطيل الكل ›"</string>
     <string name="text_disable_all_stock_launchers">"تعطيل جميع المشغّلات الافتراضية"</string>
     <string name="text_disable_all_stock_launchers_set_tvos_lau">"تعطيل المشغّلات الافتراضية وتعيين 4TreesTV كشاشة رئيسية"</string>
-    <string name="text_disable_anyway">"تعطيل على أي حال"</string>
     <string name="text_disable_stock_tv_launchers_tcl_philips_g">"تعطيل مشغّلات التلفاز الافتراضية (TCL / Philips / Google TV)"</string>
     <string name="text_disable_system_launchers_072c87">"تعطيل مشغّلات النظام"</string>
     <string name="text_disable_system_launchers_13dcb9">"تعطيل مشغّلات النظام"</string>
     <string name="text_disable_system_launchers_e1810e">"تعطيل مشغّلات النظام…"</string>
     <string name="text_disabled_62ff42">"معطّل"</string>
     <string name="text_disabled_ae652f">"معطّل"</string>
-    <string name="text_disabled_apps_record">"سجل التطبيقات المعطّلة"</string>
     <string name="text_disabled_tap_to_enable_85233e">" [معطّل — اضغط للتفعيل]"</string>
     <string name="text_disabled_tap_to_enable_ad587c">" [معطّل — اضغط للتفعيل]"</string>
     <string name="text_disabling_package">"جارٍ تعطيل الحزمة…"</string>
@@ -1085,16 +954,7 @@
     <string name="text_dock_size">"حجم الشريط"</string>
     <string name="text_down">"أسفل"</string>
     <string name="text_download">"تنزيل"</string>
-    <string name="text_download_all_tv_models_again">"تنزيل جميع طرز التلفاز مجددًا؟"</string>
-    <string name="text_download_cleanyourtv_first">"نزّل CleanYourTV أولاً"</string>
-    <string name="text_download_cleanyourtv_now">"تنزيل CleanYourTV الآن"</string>
-    <string name="text_download_cleanyourtv_required">"مطلوب تنزيل CleanYourTV"</string>
-    <string name="text_download_failed">"فشل التنزيل"</string>
-    <string name="text_downloading_cleanyourtv">"جارٍ تنزيل CleanYourTV…"</string>
-    <string name="text_downloading_to_download_folder">"جارٍ التنزيل إلى مجلد التنزيلات…"</string>
     <string name="text_e_g_85_play_pause_164_mute_178_tv_input">"مثال: 85 (تشغيل/إيقاف مؤقت)، 164 (كتم الصوت)، 178 (إدخال التلفاز)"</string>
-    <string name="text_e_g_tcl_philips_sony_hisense_xiaomi">"مثال: tcl, philips, sony, hisense, xiaomi…"</string>
-    <string name="text_e_g_tcl_sony_hisense_xiaomi_philips_skyw">"مثال: tcl, sony, hisense, xiaomi, philips, skyworth…"</string>
     <string name="text_each_person_keeps_their_own_keep_watchin">"يحتفظ كل شخص بصف متابعة المشاهدة وترتيب التطبيقات الخاص به."</string>
     <string name="text_each_tv_brand_uses_different_package_and">"تستخدم كل علامة تجارية للتلفاز أسماء حزم وأنشطة مختلفة لشبكة Wi-Fi والبلوتوث والصوت والمداخل والوضع المحيطي. يمكنك أيضًا اختيار شاشة القفل للوضع المحيطي (لأجهزة التلفاز التي لا تتضمن وضعًا محيطيًا مدمجًا) وتبديل عناصر لوحة التحكم تشغيلًا أو إيقافًا."</string>
     <string name="text_each_wallpaper_stays">"تبقى كل خلفية"</string>
@@ -1120,36 +980,16 @@
     <string name="text_enabling_package">"جارٍ تفعيل الحزمة…"</string>
     <string name="text_endpoint_not_found">"نقطة النهاية غير موجودة"</string>
     <string name="text_enter_android_key_code">"أدخل رمز مفتاح Android"</string>
-    <string name="text_enter_any_club_or_national_team">"أدخل اسم أي نادٍ أو منتخب وطني…"</string>
-    <string name="text_exact_model_code_match">"تطابق تام لرمز الطراز"</string>
-    <string name="text_exact_model_match">"تطابق تام للطراز"</string>
     <string name="text_fast_forward">"تقديم سريع"</string>
     <string name="text_fetching_next_reddit_wallpaper">"جارٍ جلب خلفية Reddit التالية…"</string>
-    <string name="text_filter_all_matches">"التصفية: جميع المباريات"</string>
     <string name="text_filter_b3bfd1">"تصفية"</string>
-    <string name="text_filter_bf262c">"تصفية ›"</string>
-    <string name="text_filter_favorites">"التصفية: ★ المفضلة"</string>
-    <string name="text_filter_system_apps_b26cf2">"تصفية تطبيقات النظام…"</string>
-    <string name="text_filter_system_apps_f2c530">"تصفية تطبيقات النظام"</string>
-    <string name="text_filter_tv_models">"تصفية طرز التلفاز"</string>
     <string name="text_fix_home_button_launch_tvos_launcher">"إصلاح زر الشاشة الرئيسية (تشغيل 4TreesTV)"</string>
     <string name="text_folder_shuffle">"تبديل عشوائي للمجلد"</string>
-    <string name="text_football_fav_teams">"الفرق المفضلة"</string>
-    <string name="text_football_loading">"جارٍ تحميل المباريات…"</string>
-    <string name="text_football_no_matches">"لا توجد مباريات مجدولة حاليًا"</string>
     <string name="text_forecast_provider">"مزوّد توقعات الطقس"</string>
     <string name="text_found_from_your_internet_connection">"تم العثور عليه من اتصالك بالإنترنت"</string>
     <string name="text_free_forecast_service_no_account_needed">"خدمة توقعات مجانية، بدون الحاجة إلى حساب"</string>
-    <string name="text_generic_android_tv_google_tv_profile">"ملف Android TV / Google TV عام"</string>
     <string name="text_get">"جلب"</string>
     <string name="text_getting_the_weather">"جارٍ جلب حالة الطقس…"</string>
-    <string name="text_google_assistant_voice_search_optional">"مساعد Google / البحث الصوتي (اختياري)"</string>
-    <string name="text_google_play_games_optional">"ألعاب Google Play (اختياري)"</string>
-    <string name="text_google_telemetry_diagnostics">"القياس عن بُعد والتشخيص من Google"</string>
-    <string name="text_google_tv_notice_setupwraith_wi_fi_check">"ℹ️ تنبيه Google TV (فحص Wi-Fi عبر setupwraith):\\n\\n"</string>
-    <string name="text_google_tv_setup_wizard_launcher_watchdog">"معالج إعداد Google TV ومراقب المشغّل"</string>
-    <string name="text_google_tv_store_movies_tv">"متجر Google TV / الأفلام والتلفاز"</string>
-    <string name="text_google_tv_wi_fi_notice">"تنبيه Wi-Fi لـ Google TV"</string>
     <string name="text_grant_all">"منح الكل ›"</string>
     <string name="text_grant_all_files_access">"منح إذن الوصول إلى جميع الملفات…"</string>
     <string name="text_grant_all_permissions_via_local_adb">"منح جميع الأذونات عبر ADB المحلي"</string>
@@ -1182,7 +1022,6 @@
     <string name="text_hourly_forecast">"التوقعات بالساعة"</string>
     <string name="text_how_to_watch">"كيفية المشاهدة"</string>
     <string name="text_humidity">"الرطوبة "</string>
-    <string name="text_i_understand_open_manual_debloat">"أفهم ذلك — فتح الإزالة اليدوية للتطبيقات"</string>
     <string name="text_images">"صور"</string>
     <string name="text_images_videos_and_webpages_sent_from_any">"الصور ومقاطع الفيديو وصفحات الويب المُرسلة من أي هاتف أو حاسوب على شبكة Wi-Fi نفسها. متاحة للجميع على هذا التلفاز."</string>
     <string name="text_in_control_center_needs_location_access">"في مركز التحكم (يتطلب إذن الموقع)"</string>
@@ -1202,18 +1041,16 @@
     <string name="text_keep_alive_disabled">"تم تعطيل الإبقاء نشطًا."</string>
     <string name="text_keep_alive_enabled">"تم تفعيل الإبقاء نشطًا."</string>
     <string name="text_keep_screen_awake">"إبقاء الشاشة مضاءة"</string>
-    <string name="text_keeps_network_adb_enabled_for_cleanyourt">"يُبقي ADB الشبكي مفعّلًا لتنظيف CleanYourTV (ملاحظة: يترك المنفذ 5555 مفتوحًا على الشبكة المحلية)"</string>
+    <string name="text_keeps_network_adb_enabled_for_cleanyourt">"يُبقي ADB الشبكي مفعّلًا لتنظيف 4TreesTV (ملاحظة: يترك المنفذ 5555 مفتوحًا على الشبكة المحلية)"</string>
     <string name="text_key">"المفتاح: "</string>
     <string name="text_l">"ص:"</string>
     <string name="text_last_channel">"القناة السابقة"</string>
     <string name="text_launch_automatically_on_system_boot">"التشغيل تلقائيًا عند بدء النظام"</string>
     <string name="text_listening">"جارٍ الاستماع…"</string>
     <string name="text_live_news_headlines">"عناوين الأخبار المباشرة"</string>
-    <string name="text_loading_cricket_scores">"جارٍ تحميل نتائج الكريكيت…"</string>
     <string name="text_loading_imdb_top">"جارٍ تحميل قائمة أفضل IMDb…"</string>
     <string name="text_loading_next_reddit_wallpaper">"جارٍ تحميل خلفية Reddit التالية…"</string>
     <string name="text_loading_top_headlines">"جارٍ تحميل أهم العناوين…"</string>
-    <string name="text_loading_tv_models">"جارٍ تحميل طرز التلفاز…"</string>
     <string name="text_lock_now">"قفل الآن"</string>
     <string name="text_lock_screen">"شاشة القفل"</string>
     <string name="text_lock_screen_options">"خيارات شاشة القفل"</string>
@@ -1227,10 +1064,6 @@
     <string name="text_make_tvos_launcher_default_home">"تعيين 4TreesTV كشاشة رئيسية افتراضية"</string>
     <string name="text_make_tvos_launcher_your_home_screen">"تعيين 4TreesTV كشاشتك الرئيسية؟"</string>
     <string name="text_manage_system_apps_in_tv_settings">"إدارة تطبيقات النظام في إعدادات التلفاز…"</string>
-    <string name="text_manual_debloat_all_system_apps_22aced">"الإزالة اليدوية (جميع تطبيقات النظام)"</string>
-    <string name="text_manual_debloat_all_system_apps_99b35c">"الإزالة اليدوية (جميع تطبيقات النظام)…"</string>
-    <string name="text_manual_debloat_warning">"تحذير الإزالة اليدوية للتطبيقات"</string>
-    <string name="text_matching_models_for">"الطرز المطابقة لـ "</string>
     <string name="text_matching_places">"الأماكن المطابقة"</string>
     <string name="text_media_file_is_missing_for_slide">"ملف الوسائط مفقود للشريحة"</string>
     <string name="text_media_item_not_found">"عنصر الوسائط غير موجود"</string>
@@ -1245,14 +1078,12 @@
     <string name="text_mode_manual_setup_without_adb">"الوضع: إعداد يدوي (بدون ADB)"</string>
     <string name="text_mode_persistent_adb_setup_keep_adb_open">"الوضع: إعداد ADB الدائم (إبقاء ADB مفتوحًا)"</string>
     <string name="text_mode_secure_auto_setup_close_adb_recomme">"الوضع: إعداد تلقائي آمن وإغلاق ADB (موصى به)"</string>
-    <string name="text_models_by_system_app_similarity">"الطرز حسب تشابه تطبيقات النظام"</string>
     <string name="text_movie">"فيلم"</string>
     <string name="text_movies_tv">"الأفلام والتلفاز"</string>
     <string name="text_mute_unmute_164">"كتم / إلغاء كتم الصوت (164)"</string>
     <string name="text_my_location">"موقعي"</string>
     <string name="text_new_profile">"ملف شخصي جديد"</string>
     <string name="text_next_b8f003">"التالي: "</string>
-    <string name="text_next_page">"الصفحة التالية"</string>
     <string name="text_next_track">"المقطع التالي"</string>
     <string name="text_next_wallpaper_b7a1c2">"الخلفية التالية"</string>
     <string name="text_next_wallpaper_f38b4f">"الخلفية التالية"</string>
@@ -1261,27 +1092,21 @@
     <string name="text_night_scenes_custom_wallpaper">"خلفية مخصّصة للمشاهد الليلية"</string>
     <string name="text_no_apps_to_close">"لا توجد تطبيقات لإغلاقها"</string>
     <string name="text_no_changelog_text_provided_for_this_rele">"لم يتم توفير نص سجل التغييرات لهذا الإصدار."</string>
-    <string name="text_no_disabled_packages_have_been_recorded">"لم يتم تسجيل أي حزم معطّلة بواسطة CleanYourTV بعد."</string>
     <string name="text_no_enabled_slides_in_the_active_playlist">"لا توجد شرائح مفعّلة في قائمة التشغيل النشطة"</string>
     <string name="text_no_images_in_this_folder_open_a_subfolde">"لا توجد صور في هذا المجلد (افتح مجلدًا فرعيًا أدناه)"</string>
-    <string name="text_no_keep_all">"لا، إبقاء الكل"</string>
-    <string name="text_no_matching_apps_found">"لم يتم العثور على تطبيقات مطابقة"</string>
     <string name="text_no_movies_or_shows_found">"لم يتم العثور على أفلام أو مسلسلات"</string>
     <string name="text_no_results">"لا توجد نتائج"</string>
-    <string name="text_no_saved_disabled_app_backup_was_found_a">"لم يتم العثور على نسخة احتياطية محفوظة للتطبيقات المعطّلة، ولم يتم تحديد طراز تلفاز بعد. اختر طراز التلفاز أولًا إذا أردت الاستعادة حسب ملف تعريف الطراز."</string>
     <string name="text_no_screensaver_or_sleep_while_presenting">"منع شاشة التوقف أو السكون أثناء العرض"</string>
     <string name="text_no_settings_backup_json_found_in_this_fo">"لم يتم العثور على نسخة احتياطية للإعدادات (.json) في هذا المجلد"</string>
     <string name="text_no_stock_android_tv_google_tv_launcher_p">"لم يتم اكتشاف أي حزم مشغّل أساسية لـ Android TV / Google TV على هذا التلفاز."</string>
     <string name="text_no_stock_android_tv_google_tv_oem_launch">"لم يتم اكتشاف أي حزم مشغّل أساسية لـ Android TV / Google TV / OEM على هذا التلفاز."</string>
     <string name="text_no_system_file_picker_available_on_this">"لا يتوفر منتقي ملفات النظام على هذا التلفاز."</string>
-    <string name="text_no_upcoming_or_live_matches_found_for_yo">"لم يتم العثور على مباريات قادمة أو مباشرة لفرقك المفضّلة."</string>
     <string name="text_none_choose_png">"بلا — اختر PNG ›"</string>
     <string name="text_none_found">"لم يتم العثور على شيء"</string>
     <string name="text_none_no_action">"بلا (بدون إجراء)"</string>
     <string name="text_not_allowed">"غير مسموح"</string>
     <string name="text_not_connected_85d0dd">"غير متصل"</string>
     <string name="text_not_connected_ebd8d2">"غير متصل"</string>
-    <string name="text_not_downloaded_tap_to_download">"غير منزّل · انقر للتنزيل ›"</string>
     <string name="text_not_now">"ليس الآن"</string>
     <string name="text_not_selected">"غير محدد"</string>
     <string name="text_not_set">"غير معيّن"</string>
@@ -1295,14 +1120,12 @@
     <string name="text_ok">"OK"</string>
     <string name="text_ok_to_switch_or_edit">"OK للتبديل أو التعديل"</string>
     <string name="text_on_default">"مفعّل (الافتراضي)"</string>
-    <string name="text_on_google_tv_if_you_disable_setupwraith">"على Google TV، إذا عطّلت setupwraith، فتأكد من إعادة إضافة شبكة Wi-Fi في إعدادات Wi-Fi."</string>
     <string name="text_on_pressing_home_launches_tvos_launcher">"مفعّل — الضغط على الرئيسية يشغّل 4TreesTV"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the">"في أجهزة تلفاز TCL وPhilips بنظام Android 11/12، غالبًا ما يُخفي برنامج OEM الثابت واجهة الشاشة الرئيسية الافتراضية لـ Android ويفرض المشغّل الأساسي عند الضغط على الرئيسية. تعطيل المشغّل الأساسي (الخيار 2) أو تفعيل إصلاح زر الرئيسية (الخيار 3) يضمن فتح 4TreesTV دائمًا عند الضغط على الرئيسية."</string>
     <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa">"في أجهزة تلفاز TCL وPhilips وGoogle TV، غالبًا ما يفرض برنامج OEM الثابت المشغّل الأساسي عند الضغط على الرئيسية. اتبع الخطوات أدناه ليفتح 4TreesTV دائمًا عند الضغط على الرئيسية، ثم انقر على متابعة."</string>
     <string name="text_on_the_lock_screen_only_clock_date_and_g">"في شاشة القفل، تظهر الساعة والتاريخ والتحية فقط فوق الخلفيات التي اخترتها. يؤدي الضغط على أي زر في جهاز التحكم إلى العودة حيث كنت."</string>
     <string name="text_one_tap_actions">"إجراءات بنقرة واحدة"</string>
     <string name="text_one_wallpaper_has_to_stay_on">"يجب إبقاء خلفية واحدة مفعّلة."</string>
-    <string name="text_only_your_currently_selected_tv_model_is">"يتم الاحتفاظ بطراز التلفاز المحدد حاليًا فقط في مجلد Download.\\n\\nهل تريد تنزيل جميع طرازات CleanYourTV مجددًا لاختيار طراز تلفاز مختلف؟"</string>
     <string name="text_open_android_default_home_settings">"فتح إعدادات الرئيسية الافتراضية لـ Android"</string>
     <string name="text_open_developer_options">"فتح خيارات المطوّر…"</string>
     <string name="text_open_developer_options_and_turn_on_usb_d_9d4f5e">"افتح خيارات المطوّر وشغّل تصحيح أخطاء USB / تصحيح الأخطاء عبر الشبكة."</string>
@@ -1313,11 +1136,9 @@
     <string name="text_open_system_file_picker">"فتح منتقي ملفات النظام…"</string>
     <string name="text_open_system_selector_if_supported_by_tv">"فتح محدد النظام (إذا كان التلفاز يدعمه) ›"</string>
     <string name="text_open_tv_ambient_mode_screensaver_or_buil">"فتح الوضع المحيطي للتلفاز / شاشة التوقف (أو البديل المدمج)"</string>
-    <string name="text_open_wi_fi_settings">"فتح إعدادات Wi-Fi…"</string>
     <string name="text_options">"الخيارات"</string>
     <string name="text_or_open">"أو افتح "</string>
     <string name="text_orange">"برتقالي"</string>
-    <string name="text_page_navigation">"التنقل بين الصفحات"</string>
     <string name="text_pair_repair_adb">"اقتران / إعادة اقتران ADB"</string>
     <string name="text_pair_with_the_tv_pin_first">"اقترن برمز PIN الخاص بالتلفاز أولًا"</string>
     <string name="text_paired">" مقترن"</string>
@@ -1330,7 +1151,7 @@
     <string name="text_permission_status">"حالة الأذونات"</string>
     <string name="text_permissions_granted_adb_closed">"تم منح الأذونات وإغلاق ADB"</string>
     <string name="text_persistent_adb_mode_required">"وضع ADB الدائم مطلوب"</string>
-    <string name="text_persistent_adb_mode_selected_port_5555_s">"تم تحديد وضع ADB الدائم — يبقى المنفذ 5555 مفتوحًا لـ CleanYourTV وأدوات ADB."</string>
+    <string name="text_persistent_adb_mode_selected_port_5555_s">"تم تحديد وضع ADB الدائم — يبقى المنفذ 5555 مفتوحًا لـ 4TreesTV وأدوات ADB."</string>
     <string name="text_persistent_adb_setup">"إعداد ADB الدائم"</string>
     <string name="text_pictures">"الصور"</string>
     <string name="text_pink">"وردي"</string>
@@ -1339,15 +1160,11 @@
     <string name="text_play_pause">"تشغيل / إيقاف مؤقت"</string>
     <string name="text_playing">"قيد التشغيل"</string>
     <string name="text_please_allow_install_unknown_apps_for_tv">"يرجى السماح بـ «تثبيت التطبيقات غير المعروفة» لـ 4TreesTV."</string>
-    <string name="text_please_download_cleanyourtv_first_it_wil">"يرجى تنزيل CleanYourTV أولًا. سينزّل أحدث إصدار إلى مجلد Download ويستخرج ملفات تعريف التلفاز."</string>
     <string name="text_please_enable_usb_debugging_network_debu">"يرجى تفعيل تصحيح أخطاء USB / تصحيح الأخطاء عبر الشبكة في خيارات المطوّر، ثم العودة إلى هنا لتنفيذ هذه الخطوة."</string>
     <string name="text_popular_movies_and_series_on_your_stream">"الأفلام والمسلسلات الرائجة على خدمات البث لديك"</string>
     <string name="text_power_menu">"قائمة الطاقة"</string>
     <string name="text_power_off_screen_off">"إيقاف التشغيل (إطفاء الشاشة)"</string>
-    <string name="text_preparing_cleanyourtv">"جارٍ تجهيز CleanYourTV…"</string>
-    <string name="text_preparing_download_folder">"جارٍ تجهيز مجلد Download…"</string>
     <string name="text_preparing_qr_code">"جارٍ تجهيز رمز QR…"</string>
-    <string name="text_preparing_to_clean_up_unnecessary_files">"جارٍ التحضير لتنظيف الملفات غير الضرورية…"</string>
     <string name="text_preparing_uninstall">"جارٍ التحضير لإلغاء التثبيت…"</string>
     <string name="text_presentation_isn_t_on_screen">"العرض غير ظاهر على الشاشة"</string>
     <string name="text_presentation_isn_t_on_screen_start_it_fr">"العرض غير ظاهر على الشاشة. ابدأه من التلفاز أو فعّل «البدء عند التشغيل»."</string>
@@ -1357,18 +1174,12 @@
     <string name="text_press_ok_to_select_this_country">"اضغط OK لاختيار هذه الدولة"</string>
     <string name="text_preview">"معاينة"</string>
     <string name="text_preview_lock_screen_now">"معاينة شاشة القفل الآن"</string>
-    <string name="text_previous_page">"الصفحة السابقة"</string>
     <string name="text_previous_track">"المقطع السابق"</string>
     <string name="text_proceed_to_the_next_setup_step_when_you">"انتقل إلى خطوة الإعداد التالية عند الانتهاء هنا"</string>
     <string name="text_profile">"الملف الشخصي "</string>
     <string name="text_protected_core_package">"حزمة أساسية محمية"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_17de20">"جلب قائمة التطبيقات الكاملة عبر ADB ومطابقة الطرازات حسب أسماء حزم النظام/OEM"</string>
-    <string name="text_pull_full_app_list_from_adb_and_match_mo_795599">"جلب قائمة التطبيقات الكاملة عبر ADB ومطابقة الطرازات حسب حزم OEM/النظام"</string>
-    <string name="text_pulling_full_package_list_from_adb_and_c">"جارٍ جلب قائمة الحزم الكاملة عبر ADB ومقارنة أسماء حزم النظام/OEM عبر 341 طراز تلفاز…"</string>
     <string name="text_purple">"بنفسجي"</string>
-    <string name="text_quick_brand_filters">"فلاتر سريعة للعلامات التجارية"</string>
     <string name="text_ram_s_used_of_s" formatted="false">"RAM %s مستخدمة من %s"</string>
-    <string name="text_re_enable_all_packages_disabled_by_clean">"إعادة تفعيل جميع الحزم التي عطّلها CleanYourTV عبر ADB"</string>
     <string name="text_re_enable_all_stock_launchers">"إعادة تفعيل جميع المشغّلات الأساسية"</string>
     <string name="text_recent_apps_manager_cannot_clear_apps_wh">"لا يمكن لمدير التطبيقات الحديثة مسح التطبيقات أثناء تفعيل وضع ADB الآمن.\\n\\nفعّل وضع ADB الدائم من الإعدادات › خيارات متقدمة › وضع تشغيل ADB لاستخدام ميزة التطبيقات الحديثة."</string>
     <string name="text_recent_searches">"عمليات البحث الأخيرة"</string>
@@ -1379,8 +1190,6 @@
     <string name="text_reddit_wallpaper_updated">"تم تحديث خلفية Reddit."</string>
     <string name="text_reddit_wallpapers">"خلفيات Reddit"</string>
     <string name="text_refresh_carousel">"تحديث العرض الدوّار"</string>
-    <string name="text_refresh_scores">"تحديث النتائج"</string>
-    <string name="text_refresh_system_app_list">"↻ تحديث قائمة تطبيقات النظام"</string>
     <string name="text_region_mode">"وضع المنطقة"</string>
     <string name="text_remapped_buttons_1x_2x_3x_tap">"الأزرار المعاد تعيينها (نقرة / نقرتان / 3 نقرات)"</string>
     <string name="text_remember_what_you_play_in_each_app">"تذكّر ما تشغّله في كل تطبيق"</string>
@@ -1399,20 +1208,14 @@
     <string name="text_required_so_mapped_buttons_work_over_eve">"مطلوب لتعمل الأزرار المعاد تعيينها فوق كل تطبيق"</string>
     <string name="text_reset_app_order_unhide_all">"إعادة تعيين ترتيب التطبيقات وإظهار الكل"</string>
     <string name="text_reset_layout">"إعادة تعيين التخطيط"</string>
-    <string name="text_restore_all_0aeae4">"استعادة الكل ›"</string>
     <string name="text_restore_apps_launchers_first">"استعادة التطبيقات والمشغّلات أولًا"</string>
-    <string name="text_restore_by_selected_tv_model">"الاستعادة حسب طراز التلفاز المحدد"</string>
-    <string name="text_restore_debloated_apps_2f2301">"استعادة التطبيقات المُزالة"</string>
-    <string name="text_restore_debloated_apps_43153c">"استعادة التطبيقات المُزالة"</string>
     <string name="text_restore_debloated_apps_disabled_launcher">"استعادة التطبيقات المُزالة والمشغّلات المعطّلة، وسحب الأذونات، وإلغاء التثبيت ›"</string>
     <string name="text_restore_failed">"فشلت الاستعادة"</string>
-    <string name="text_restore_options">"خيارات الاستعادة"</string>
     <string name="text_restore_settings_from_folder">"استعادة الإعدادات من مجلد…"</string>
     <string name="text_restoring_apps">"جارٍ استعادة التطبيقات…"</string>
     <string name="text_resume_06852b">"استئناف"</string>
     <string name="text_resume_45e750">"استئناف"</string>
     <string name="text_resume_playback">"استئناف التشغيل"</string>
-    <string name="text_retry">"إعادة المحاولة"</string>
     <string name="text_revoke">"سحب ›"</string>
     <string name="text_revoke_all_permissions">"سحب جميع الأذونات"</string>
     <string name="text_revoking_all_permissions">"جارٍ سحب جميع الأذونات…"</string>
@@ -1422,22 +1225,14 @@
     <string name="text_rotating_nature_scenes_with_a_glass_cloc">"مشاهد طبيعية متبدّلة مع ساعة زجاجية وشريط سفلي"</string>
     <string name="text_run_role_home_set_home_activity">"تشغيل ROLE_HOME و set-home-activity ›"</string>
     <string name="text_run_role_home_set_home_activity_over_loc">"تشغيل ROLE_HOME و set-home-activity عبر ADB المحلي ›"</string>
-    <string name="text_run_via_adb">"تشغيل عبر ADB ›"</string>
     <string name="text_running_settings_put_global_adb_enabled">"جارٍ تشغيل settings put global adb_enabled 0 والتحقق من المنفذ 5555…"</string>
     <string name="text_s_active_s_found" formatted="false">"%s نشط / %s موجود ›"</string>
-    <string name="text_saved_disabled_packages_tap_to_re_enable">"الحزم المعطّلة المحفوظة (انقر لإعادة التفعيل)"</string>
     <string name="text_say_a_movie_show_or_app">"قل اسم فيلم أو مسلسل أو تطبيق"</string>
-    <string name="text_scan_installed_apps">"فحص التطبيقات المثبّتة"</string>
-    <string name="text_scan_installed_system_apps_to_find_match">"فحص تطبيقات النظام المثبّتة للعثور على الطراز المطابق"</string>
-    <string name="text_scan_installed_system_apps_via_adb">"فحص تطبيقات النظام المثبّتة عبر ADB"</string>
     <string name="text_scan_the_code_or_open_this_address_on_a">"امسح الرمز أو افتح هذا العنوان على هاتف أو كمبيوتر على شبكة Wi-Fi نفسها."</string>
     <string name="text_scan_with_your_phone_and_approve">"امسح بهاتفك ووافق."</string>
-    <string name="text_scanning_tv_system_apps">"جارٍ فحص تطبيقات نظام التلفاز…"</string>
     <string name="text_screen_off">"إطفاء الشاشة"</string>
     <string name="text_screen_saver">"شاشة التوقف"</string>
     <string name="text_search_button">"زر البحث"</string>
-    <string name="text_search_filter_by_brand_or_model">"بحث / تصفية حسب العلامة التجارية أو الطراز…"</string>
-    <string name="text_search_tv_model_or_brand">"البحث عن طراز التلفاز أو العلامة التجارية"</string>
     <string name="text_searching">"جارٍ البحث…"</string>
     <string name="text_seconds_344f8a">"ثوانٍ"</string>
     <string name="text_seconds_ee379b">" ثوانٍ"</string>
@@ -1450,11 +1245,8 @@
     <string name="text_security_note_keep_alive_is_enabled_by_d">"ملاحظة أمنية: ميزة الإبقاء نشطًا (Keep Alive) مفعّلة افتراضيًا. في الوضع الآمن، يستخدم 4TreesTV إذن WRITE_SECURE_SETTINGS لاستعادة إمكانية الوصول مباشرةً دون المساس بـ ADB (حتى لو كان ADB مفعّلًا على التلفاز). في وضع ADB المستمر، يمكن لميزة الإبقاء نشطًا أيضًا استخدام ADB المحلي على المنفذ 5555."</string>
     <string name="text_select_a_folder_and_enable_or_disable_in">"اختر مجلدًا وفعّل أو عطّل الخلفيات الفردية بداخله"</string>
     <string name="text_select_a_usage_mode_for_permissions_butt">"اختر وضع استخدام للأذونات (إمكانية الوصول لـ Button Mapper، ومتابعة المشاهدة، وWi-Fi). اختر وضع استخدام واحدًا أدناه:"</string>
-    <string name="text_select_all_select_none">"تحديد الكل / إلغاء التحديد"</string>
-    <string name="text_select_at_least_one_package_first">"حدد حزمة واحدة على الأقل أولًا."</string>
     <string name="text_select_home_app">"تحديد تطبيق الشاشة الرئيسية"</string>
     <string name="text_select_transparent_png_foreground">"اختيار صورة PNG شفافة للمقدمة"</string>
-    <string name="text_select_tv_model_first">"اختر طراز التلفاز أولًا"</string>
     <string name="text_select_wallpaper_folder_0c14ac">"اختيار مجلد الخلفيات"</string>
     <string name="text_select_wallpaper_folder_9bea6b">"اختيار مجلد الخلفيات…"</string>
     <string name="text_select_wallpaper_image">"اختيار صورة خلفية"</string>
@@ -1488,7 +1280,6 @@
     <string name="text_shuffle_folder_dc8ec3">"تبديل المجلد عشوائيًا"</string>
     <string name="text_sign_out">"تسجيل الخروج"</string>
     <string name="text_signed_in_sign_out">"مسجّل الدخول · تسجيل الخروج"</string>
-    <string name="text_similar_model_name">"اسم طراز مشابه"</string>
     <string name="text_single_multi_wallpapers">"خلفيات مفردة / متعددة"</string>
     <string name="text_skip_now">"تخطي الآن ›"</string>
     <string name="text_skip_restore_continue">"تخطي الاستعادة والمتابعة"</string>
@@ -1506,8 +1297,6 @@
     <string name="text_step_2_disable_system_launchers_google_t">"الخطوة 2: تعطيل مشغّلات النظام (Google TV / Android TV / الشركة المصنّعة)"</string>
     <string name="text_step_3_fix_home_button_via_accessibility">"الخطوة 3: إصلاح زر الشاشة الرئيسية عبر إمكانية الوصول (Button Mapper)"</string>
     <string name="text_step_4_open_android_system_home_settings">"الخطوة 4: فتح إعدادات الشاشة الرئيسية لنظام Android"</string>
-    <string name="text_stock_android_tv_home_sponsored_rows">"الشاشة الرئيسية الأصلية لـ Android TV والصفوف المموّلة"</string>
-    <string name="text_stock_google_tv_home_banner_ads">"الشاشة الرئيسية الأصلية لـ Google TV وإعلانات الشريط"</string>
     <string name="text_stop">"إيقاف"</string>
     <string name="text_storage">"التخزين"</string>
     <string name="text_subreddits_select_single_or_multiple">"منتديات Reddit (اختر واحدًا أو أكثر)"</string>
@@ -1517,7 +1306,6 @@
     <string name="text_switch_profile">"تبديل الملف الشخصي"</string>
     <string name="text_switch_tv_hdmi_inputs_on_screen_even_if">"تبديل مداخل التلفاز / HDMI على الشاشة حتى لو كان مشغّل Google TV معطّلًا"</string>
     <string name="text_system_home_launcher_detected_on_this_tv">"تم اكتشاف مشغّل شاشة رئيسية للنظام على هذا التلفاز"</string>
-    <string name="text_system_launchers_83a49b">"مشغّلات النظام"</string>
     <string name="text_system_launchers_d659b5">"مشغّلات النظام"</string>
     <string name="text_tall_glass">"زجاج طويل"</string>
     <string name="text_tap_actions">"إجراءات الضغط"</string>
@@ -1557,7 +1345,6 @@
     <string name="text_turning_on_adb">"جارٍ تشغيل ADB…"</string>
     <string name="text_turning_on_adb_debugging_for_this_troubl">"جارٍ تفعيل تصحيح أخطاء ADB لخطوة استكشاف الأخطاء هذه…"</string>
     <string name="text_tv_input_source">"مدخل / مصدر التلفاز"</string>
-    <string name="text_tv_model_matched">"تمت مطابقة طراز التلفاز"</string>
     <string name="text_tv_speakers">"سماعات التلفاز"</string>
     <string name="text_tvos_launcher_will_launch_immediately_on">"سيعمل 4TreesTV فور إقلاع النظام."</string>
     <string name="text_tvos_launcher_works_best_as_the_home_scr">"يعمل 4TreesTV بأفضل شكل كشاشة رئيسية. اسمح بهذه الأذونات مرة واحدة؛ وسيتم تخطي أي شيء لا يدعمه هذا التلفاز."</string>
@@ -1579,7 +1366,6 @@
     <string name="text_uses_local_adb_to_grant_permissions_and">"يستخدم ADB المحلي لمنح الأذونات ويبقي ADB مفتوحًا"</string>
     <string name="text_video_failed_1_s_2_s">"فشل الفيديو: %1$s\\n%2$s"</string>
     <string name="text_video_failed_1_s_media_error_2_d_3_d">"فشل الفيديو: %1$s\\nخطأ وسائط %2$d (%3$d)"</string>
-    <string name="text_view_or_filter_the_complete_list_of_supp">"عرض أو تصفية القائمة الكاملة لطرازات التلفاز المدعومة"</string>
     <string name="text_voice_input_isn_t_available_on_this_tv">"الإدخال الصوتي غير متوفر على هذا التلفاز"</string>
     <string name="text_voice_needs_the_internet">"يتطلب الصوت اتصالًا بالإنترنت"</string>
     <string name="text_volume_button_fix_mode_28c643">"وضع إصلاح أزرار الصوت"</string>
@@ -1608,15 +1394,11 @@
     <string name="text_wind">"الرياح "</string>
     <string name="text_yellow">"أصفر"</string>
     <string name="text_yellow_button">"الزر الأصفر"</string>
-    <string name="text_yes_delete_unnecessary_files">"نعم، احذف الملفات غير الضرورية"</string>
     <string name="text_you_can_also_configure_buttons_later_in">"يمكنك أيضًا تهيئة الأزرار لاحقًا من الإعدادات"</string>
     <string name="text_you_need_the_adb_mode_enabled_for_this_t">"تحتاج إلى تفعيل وضع ADB لخطوة استكشاف الأخطاء هذه. يمكنك دائمًا تغيير وضع ADB من الإعدادات لاحقًا.\\n\\nهل تريد تفعيل ADB الآن أم تخطي هذه الخطوة؟"</string>
     <string name="text_your_home_screen">"شاشتك الرئيسية"</string>
     <string name="text_your_name">"اسمك"</string>
-    <string name="text_your_name_and_an_avatar_each_profile_kee">"اسمك وصورة رمزية. يحتفظ كل ملف شخصي بتطبيقاته وخلفيته وشاشته الرئيسية. يمكن إنشاء ملف لثلاثة أشخاص كحد أقصى."</string>
-    <string name="text_your_selected_tv_model_s_files_in_the_do">"تم حذف ملفات طراز التلفاز المحدد من مجلد التنزيلات.\\n\\nهل تريد تنزيل CleanYourTV مجددًا للمتابعة؟"</string>
-    <string name="text_your_wi_fi_network_is_currently_owned_by">"شبكة Wi-Fi الخاصة بك مملوكة حاليًا بواسطة setupwraith. قبل تعطيل setupwraith، افتح إعدادات Wi-Fi، واختر نسيان شبكة Wi-Fi، ثم أعد الاتصال لتبقى شبكة Wi-Fi محفوظة."</string>
-    <string name="text_youtube_music_optional">"YouTube Music (اختياري)"</string>
+    <string name="text_your_name_and_an_avatar_each_profile_kee">"اسمك وصورة رمزية. يحتفظ كل ملف شخصي بتطبيقاته وخلفيته وشاشته الرئيسية. يمكن إنشاء ملف لأربعة أشخاص كحد أقصى."</string>
     <string name="text_zoom">"التكبير"</string>
     <string name="text_zoom_in">"تكبير"</string>
     <string name="text_zoom_out">"تصغير"</string>

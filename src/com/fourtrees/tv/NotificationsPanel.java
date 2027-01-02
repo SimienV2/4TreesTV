@@ -40,6 +40,8 @@ final class NotificationsPanel {
     private final FrameLayout settingsBtn;
     private final TextView clearAllBtn;
     private final FrameLayout bodyHost;
+    /** "Blank screen now" and "Go blank when idle": always here, with or without notifications. */
+    private final List<View> blankCards = new ArrayList<>();
 
     private final List<View> notifCards = new ArrayList<>();
     private final List<MediaWatchService.NotifItem> boundItems = new ArrayList<>();
@@ -176,6 +178,25 @@ final class NotificationsPanel {
                 ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
         rootContainer.addView(header, hlp);
 
+        LinearLayout blankBox = new LinearLayout(host);
+        blankBox.setOrientation(LinearLayout.VERTICAL);
+        blankBox.setClipChildren(false);
+        blankBox.setClipToPadding(false);
+        blankBox.setPadding(dp(8), 0, dp(8), 0);
+        addBlankCard(blankBox, "moon", R.string.blank_now, R.string.blank_now_desc, null, value -> {
+            host.closeProfilePicker();
+            if (!ControlPanelOverlay.showScreenOff(host)) PowerService.sleep();
+        });
+        addBlankCard(blankBox, "timer", R.string.blank_when_idle, R.string.blank_when_idle_desc,
+                IdleBlank.label(host), value -> {
+                    IdleBlank.cycle(host);
+                    value.setText(IdleBlank.label(host));
+                });
+        LinearLayout.LayoutParams bblp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        bblp.bottomMargin = dp(8);
+        rootContainer.addView(blankBox, bblp);
+
         bodyHost = new FrameLayout(host);
         bodyHost.setClipChildren(false);
         bodyHost.setClipToPadding(false);
@@ -183,6 +204,81 @@ final class NotificationsPanel {
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         refresh(false);
+    }
+
+    private interface ValueAction {
+        void run(TextView value);
+    }
+
+    private void addBlankCard(LinearLayout box, String glyph, int title, int desc, String value, ValueAction action) {
+        final LinearLayout card = new LinearLayout(host);
+        card.setOrientation(LinearLayout.HORIZONTAL);
+        card.setGravity(Gravity.CENTER_VERTICAL);
+        card.setPadding(dp(17), 0, dp(16), 0);
+        card.setFocusable(true);
+        card.setClickable(true);
+        final MainActivity.LiquidGlass glass = new MainActivity.LiquidGlass(
+                dp(20), Look.PANEL, blurryBg ? host.glassSource : () -> null, host.screenW, host.screenH, host.unit);
+        glass.lens = dp(7);
+        final GradientDrawable focusBg = new GradientDrawable();
+        focusBg.setCornerRadius(dp(20));
+        focusBg.setColor(Look.ACCENT);
+        card.setBackground(glass);
+
+        final ImageView iconIv = new ImageView(host);
+        final Bitmap icon = Glyphs.get(glyph, dp(20), 0xF2FFFFFF);
+        final Bitmap iconFocus = Glyphs.get(glyph, dp(20), Look.ON_ACCENT);
+        iconIv.setImageBitmap(icon);
+        card.addView(iconIv, new LinearLayout.LayoutParams(dp(20), dp(20)));
+
+        LinearLayout col = new LinearLayout(host);
+        col.setOrientation(LinearLayout.VERTICAL);
+        final TextView titleTv = new TextView(host);
+        titleTv.setText(I18n.resourceString(host, title));
+        titleTv.setTextColor(0xF5FFFFFF);
+        titleTv.setTypeface(Ui.font(host, "semibold"));
+        Ui.textSize(titleTv, 13.5f);
+        titleTv.setSingleLine(true);
+        titleTv.setEllipsize(TextUtils.TruncateAt.END);
+        col.addView(titleTv);
+        final TextView descTv = new TextView(host);
+        descTv.setText(I18n.resourceString(host, desc));
+        descTv.setTextColor(0x9EFFFFFF);
+        descTv.setTypeface(Ui.font(host, "regular"));
+        Ui.textSize(descTv, 11f);
+        descTv.setSingleLine(true);
+        descTv.setEllipsize(TextUtils.TruncateAt.END);
+        col.addView(descTv);
+        LinearLayout.LayoutParams clp = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
+        clp.leftMargin = dp(14);
+        card.addView(col, clp);
+
+        final TextView valueTv = new TextView(host);
+        valueTv.setText(value == null ? "" : value);
+        valueTv.setTextColor(0xE6FFFFFF);
+        valueTv.setTypeface(Ui.font(host, "medium"));
+        Ui.textSize(valueTv, 12.5f);
+        valueTv.setSingleLine(true);
+        LinearLayout.LayoutParams vlp = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        vlp.leftMargin = dp(8);
+        card.addView(valueTv, vlp);
+
+        card.setOnFocusChangeListener((v, has) -> {
+            card.setBackground(has ? focusBg : glass);
+            iconIv.setImageBitmap(has ? iconFocus : icon);
+            titleTv.setTextColor(has ? Look.ON_ACCENT : 0xF5FFFFFF);
+            descTv.setTextColor(has ? 0xA61B1503 : 0x9EFFFFFF);
+            valueTv.setTextColor(has ? Look.ON_ACCENT : 0xE6FFFFFF);
+            v.setTranslationZ(has ? dp(6) : 0);
+            v.animate().scaleX(has ? 1.03f : 1f).scaleY(has ? 1.03f : 1f)
+                    .setDuration(160).setInterpolator(MainActivity.EASE).start();
+        });
+        card.setOnClickListener(v -> action.run(valueTv));
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(52));
+        if (!blankCards.isEmpty()) lp.topMargin = dp(8);
+        box.addView(card, lp);
+        blankCards.add(card);
     }
 
     View getRootView() {
@@ -203,7 +299,8 @@ final class NotificationsPanel {
         boolean focusWasOurs = isOwnedFocus(currentFocus);
         String focusedKey = null;
         boolean wasClearAll = (currentFocus == clearAllBtn);
-        boolean wasSettingsBtn = (currentFocus == settingsBtn);
+        // The header and the two blank screen cards are not rebuilt, so they simply keep the focus.
+        boolean wasSettingsBtn = (currentFocus == settingsBtn || blankCards.contains(currentFocus));
         int focusedIdx = notifCards.indexOf(currentFocus);
         if (focusedIdx >= 0 && focusedIdx < boundItems.size()) {
             focusedKey = boundItems.get(focusedIdx).key;
@@ -222,7 +319,7 @@ final class NotificationsPanel {
             buildAccessNeededCard();
             syncPickerCells();
             if (restoreFocusIfOwned && focusWasOurs) {
-                if (wasSettingsBtn) settingsBtn.requestFocus();
+                if (wasSettingsBtn) currentFocus.requestFocus();
                 else if (enableBtn != null) enableBtn.requestFocus();
             }
             return;
@@ -239,7 +336,7 @@ final class NotificationsPanel {
             buildEmptyCard();
             syncPickerCells();
             if (restoreFocusIfOwned && focusWasOurs) {
-                if (wasSettingsBtn) settingsBtn.requestFocus();
+                if (wasSettingsBtn) currentFocus.requestFocus();
                 else focusRightFallback();
             }
             return;
@@ -257,7 +354,7 @@ final class NotificationsPanel {
         }
         clearAllBtn.setVisibility(anyClearable ? View.VISIBLE : View.GONE);
 
-        final int maxListH = Math.max(dp(180), maxHeight - dp(46));
+        final int maxListH = Math.max(dp(120), maxHeight - dp(46) - dp(120));
         final ScrollView sv = new ScrollView(host) {
             @Override
             protected void onMeasure(int widthMeasureSpec, int heightMeasureSpec) {
@@ -296,7 +393,7 @@ final class NotificationsPanel {
 
         if (restoreFocusIfOwned && focusWasOurs) {
             if (wasSettingsBtn) {
-                settingsBtn.requestFocus();
+                currentFocus.requestFocus();
             } else if (wasClearAll && clearAllBtn.getVisibility() == View.VISIBLE) {
                 clearAllBtn.requestFocus();
             } else if (focusedKey != null) {
@@ -667,13 +764,14 @@ final class NotificationsPanel {
 
     private boolean isOwnedFocus(View v) {
         if (v == null) return false;
-        return v == settingsBtn || v == clearAllBtn || v == enableBtn || notifCards.contains(v);
+        return v == settingsBtn || v == clearAllBtn || v == enableBtn || blankCards.contains(v) || notifCards.contains(v);
     }
 
     private void syncPickerCells() {
         sharedPickerCells.clear();
         sharedPickerCells.addAll(rightControlCells);
         if (settingsBtn != null) sharedPickerCells.add(settingsBtn);
+        sharedPickerCells.addAll(blankCards);
         if (enableBtn != null) sharedPickerCells.add(enableBtn);
         if (clearAllBtn.getVisibility() == View.VISIBLE) sharedPickerCells.add(clearAllBtn);
         sharedPickerCells.addAll(notifCards);
@@ -730,38 +828,32 @@ final class NotificationsPanel {
     }
 
     private void focusClosestLeftItem(View from) {
-        if (enableBtn != null && enableBtn.isAttachedToWindow() && enableBtn.isShown()) {
-            enableBtn.requestFocus();
-            return;
+        List<View> cards = new ArrayList<>(blankCards);
+        if (enableBtn != null) cards.add(enableBtn);
+        cards.addAll(notifCards);
+        float[] fc = new float[2];
+        if (from != null && from.isAttachedToWindow()) {
+            visualCenter(from, fc);
         }
-        if (!notifCards.isEmpty()) {
-            float[] fc = new float[2];
-            if (from != null && from.isAttachedToWindow()) {
-                visualCenter(from, fc);
+        View best = blankCards.get(0);
+        float bestDy = Float.MAX_VALUE;
+        float[] vc = new float[2];
+        for (View card : cards) {
+            if (!isVisibleInScrollViewport(card)) continue;
+            visualCenter(card, vc);
+            float dy = Math.abs(vc[1] - fc[1]);
+            if (dy < bestDy) {
+                bestDy = dy;
+                best = card;
             }
-            View best = null;
-            float bestDy = Float.MAX_VALUE;
-            float[] vc = new float[2];
-            for (View card : notifCards) {
-                if (!isVisibleInScrollViewport(card)) continue;
-                visualCenter(card, vc);
-                float dy = Math.abs(vc[1] - fc[1]);
-                if (dy < bestDy) {
-                    bestDy = dy;
-                    best = card;
-                }
-            }
-            if (best == null) best = notifCards.get(0);
-            best.requestFocus();
-            return;
         }
-        if (clearAllBtn.getVisibility() == View.VISIBLE && clearAllBtn.isAttachedToWindow()) {
-            clearAllBtn.requestFocus();
-            return;
-        }
-        if (settingsBtn.isAttachedToWindow() && settingsBtn.isShown()) {
-            settingsBtn.requestFocus();
-        }
+        best.requestFocus();
+    }
+
+    /** Up from the first blank screen card. */
+    private void focusHeader() {
+        if (clearAllBtn.getVisibility() == View.VISIBLE) clearAllBtn.requestFocus();
+        else settingsBtn.requestFocus();
     }
 
     private void moveWithinRightPanel(View cur, int keyCode) {
@@ -822,14 +914,27 @@ final class NotificationsPanel {
                 if (clearAllBtn.getVisibility() == View.VISIBLE) clearAllBtn.requestFocus();
                 else focusClosestRightTile(settingsBtn);
             } else if (keyCode == KeyEvent.KEYCODE_DPAD_DOWN) {
-                if (enableBtn != null) enableBtn.requestFocus();
+                blankCards.get(0).requestFocus();
+            }
+            return true;
+        }
+        int blankIdx = blankCards.indexOf(focused);
+        if (blankIdx >= 0) {
+            if (keyCode == KeyEvent.KEYCODE_DPAD_UP) {
+                if (blankIdx > 0) blankCards.get(blankIdx - 1).requestFocus();
+                else focusHeader();
+            } else if (keyCode == KeyEvent.KEYCODE_DPAD_DOWN) {
+                if (blankIdx + 1 < blankCards.size()) blankCards.get(blankIdx + 1).requestFocus();
+                else if (enableBtn != null) enableBtn.requestFocus();
                 else if (!notifCards.isEmpty()) notifCards.get(0).requestFocus();
+            } else if (keyCode == KeyEvent.KEYCODE_DPAD_RIGHT) {
+                focusClosestRightTile(focused);
             }
             return true;
         }
         if (focused == enableBtn) {
             if (keyCode == KeyEvent.KEYCODE_DPAD_UP) {
-                settingsBtn.requestFocus();
+                blankCards.get(blankCards.size() - 1).requestFocus();
             } else if (keyCode == KeyEvent.KEYCODE_DPAD_RIGHT) {
                 focusClosestRightTile(focused);
             }
@@ -838,8 +943,8 @@ final class NotificationsPanel {
         if (focused == clearAllBtn) {
             if (keyCode == KeyEvent.KEYCODE_DPAD_LEFT) {
                 settingsBtn.requestFocus();
-            } else if (keyCode == KeyEvent.KEYCODE_DPAD_DOWN && !notifCards.isEmpty()) {
-                notifCards.get(0).requestFocus();
+            } else if (keyCode == KeyEvent.KEYCODE_DPAD_DOWN) {
+                blankCards.get(0).requestFocus();
             } else if (keyCode == KeyEvent.KEYCODE_DPAD_RIGHT) {
                 focusClosestRightTile(focused);
             }
@@ -850,10 +955,8 @@ final class NotificationsPanel {
             if (keyCode == KeyEvent.KEYCODE_DPAD_UP) {
                 if (idx > 0) {
                     notifCards.get(idx - 1).requestFocus();
-                } else if (clearAllBtn.getVisibility() == View.VISIBLE) {
-                    clearAllBtn.requestFocus();
                 } else {
-                    settingsBtn.requestFocus();
+                    blankCards.get(blankCards.size() - 1).requestFocus();
                 }
             } else if (keyCode == KeyEvent.KEYCODE_DPAD_DOWN) {
                 if (idx + 1 < notifCards.size()) {

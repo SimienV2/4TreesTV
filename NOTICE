@@ -11,6 +11,9 @@ affiliated with or endorsed by techgenius or Apple. Changes from the original:
 - New colors, line icons, dialogs and menu names
 - Settings moved from the dock to the Apps folder
 - Turkish readme and original screenshots removed
+- Football, Cricket and the CleanYourTV screens removed
+- Room name, blank screen when idle, network share backup, backup over ADB and the connection to
+  Plex Manager added
 
 The original notice follows.
 
@@ -30,3 +33,28 @@ This product includes third-party components under their own licences:
   (assets/fonts/Inter-LICENSE.txt)
 - QR Code generator library (Java) — Copyright (c) Project Nayuki — MIT License
   (src/io/nayuki/qrcodegen)
+- smbj 0.14.0 and asn-one 0.6.0 (https://github.com/hierynomus) — Copyright the SMBJ and
+  ASN-One contributors — Apache License 2.0 (see LICENSE)
+- mbassador 1.3.0 (https://github.com/bennidi/mbassador) — Copyright (c) 2012 Benjamin Diedrichsen —
+  MIT License
+- slf4j-api 2.0.9 (https://www.slf4j.org) — Copyright (c) 2004-2022 QOS.ch Sarl (Switzerland) —
+  MIT License
+- Bouncy Castle 1.79 (https://www.bouncycastle.org) — Copyright (c) 2000-2024 The Legion of the
+  Bouncy Castle Inc. — MIT License
+
+MIT License, for the components marked with it above:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

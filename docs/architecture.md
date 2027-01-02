@@ -2,9 +2,10 @@
 
 ## Build
 
-No Gradle and no runtime libraries. `build.sh` runs `aapt2` (resources + assets) → `javac
---release 11` against `android.jar` (API 34) → `d8` (min API 24) → `zipalign` → `apksigner` (local debug key, or the private release key via
+No Gradle. `build.sh` downloads the libraries in `libs/libs.txt` from Maven Central, checks their SHA-256, and runs `aapt2` (resources + assets) → `javac
+--release 11` against `android.jar` (API 34) → `R8` from the same build-tools (min API 23; it only leaves out what is not used from Bouncy Castle, see `libs/r8.pro`) → `zipalign` → `apksigner` (local debug key, or the private release key via
 `RELEASE_KEYSTORE`).
+The one library is smbj, for network shares, with what it needs (asn-one, mbassador, SLF4J, Bouncy Castle).
 Fonts (Inter, OFL) and the Presentation web app are plain assets; the QR encoder is vendored
 source (Nayuki, MIT) under `src/io/nayuki/qrcodegen`.
 
@@ -20,7 +21,14 @@ source (Nayuki, MIT) under `src/io/nayuki/qrcodegen`.
 | `Search.java` | Search data: JustWatch title search (every service in India) and Cinemeta, matching each service to its installed app, Open / Get, recent searches |
 | `SearchPanel.java` | The search screen: one-row keyboard (English, digits, Hindi or Hebrew, voice), Apps & Settings and Movies & TV rows, the How to Watch sheet |
 | `MediaWatchService.java` | Notification listener → media sessions → Continue Watching store; DND access |
-| `Profiles.java` | Profiles (max 3), unique emoji avatars, per-profile storage names |
+| `Profiles.java` | Profiles (max 4), unique emoji avatars, per-profile storage names |
+| `ThisTv.java` | This TV's own facts: the room name, when it changed, and asking for it once |
+| `IdleBlank.java` | Go blank when idle: black picture after N minutes without a button or sound, only over 4TreesTV |
+| `NetworkBackup.java`, `SmbShare.java` | Settings backup and restore on a network share (SMB) |
+| `BackupProvider.java` | Settings backup and restore over ADB. Only ADB may call it |
+| `PlexManager.java`, `LanHttp.java` | Pairing with Plex Manager, and keeping this TV's entry the same on both sides. Home network addresses only |
+| `PrivateStore.java` | Facts that never go in a backup: the share, its password and the Plex Manager key, the last two encrypted with a key in the Android Keystore |
+| `CleanYourTv.java` | System launchers off and on, apps that are still turned off, Ad-blocking Private DNS |
 | `SleepReceiver.java` | Sleep via device admin (or PowerService); sleep timer alarm |
 | `Inputs.java` | TV inputs from the TV input framework; switching via the passthrough channel URI |
 | `News.java` | News for the top shelf: Indian newsrooms' RSS (India, local city, world), images, freshness |
